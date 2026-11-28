@@ -1,19 +1,19 @@
 {
- "maj": "2026-11-28T05:55:50.682263+00:00",
+ "maj": "2026-11-28T13:38:35.802102+00:00",
  "bookmakers": {
   "sport888": {
-   "n": 165,
-   "brier": 0.5404,
-   "relatif": -0.00039,
-   "favori_ok": 0.588,
-   "poids_mesure": 1.04
+   "n": 166,
+   "brier": 0.5397,
+   "relatif": -0.00023,
+   "favori_ok": 0.59,
+   "poids_mesure": 1.023
   },
   "betfair_ex_eu": {
-   "n": 187,
-   "brier": 0.5574,
-   "relatif": 0.00417,
-   "favori_ok": 0.551,
-   "poids_mesure": 0.659
+   "n": 188,
+   "brier": 0.5565,
+   "relatif": 0.00414,
+   "favori_ok": 0.553,
+   "poids_mesure": 0.661
   },
   "onexbet": {
    "n": 183,
@@ -23,25 +23,25 @@
    "poids_mesure": 1.135
   },
   "pmu_fr": {
-   "n": 158,
-   "brier": 0.5549,
-   "relatif": -0.00059,
-   "favori_ok": 0.563,
-   "poids_mesure": 1.061
+   "n": 159,
+   "brier": 0.5537,
+   "relatif": -0.00081,
+   "favori_ok": 0.566,
+   "poids_mesure": 1.084
   },
   "winamax_fr": {
-   "n": 171,
-   "brier": 0.5552,
-   "relatif": 0.00029,
-   "favori_ok": 0.567,
-   "poids_mesure": 0.972
+   "n": 172,
+   "brier": 0.5544,
+   "relatif": 0.0004,
+   "favori_ok": 0.57,
+   "poids_mesure": 0.961
   },
   "marathonbet": {
-   "n": 177,
-   "brier": 0.5535,
-   "relatif": -0.00147,
-   "favori_ok": 0.559,
-   "poids_mesure": 1.158
+   "n": 178,
+   "brier": 0.5526,
+   "relatif": -0.00149,
+   "favori_ok": 0.562,
+   "poids_mesure": 1.16
   },
   "betclic_fr": {
    "n": 171,
@@ -51,25 +51,25 @@
    "poids_mesure": 1.064
   },
   "pinnacle": {
-   "n": 183,
-   "brier": 0.5598,
-   "relatif": -0.00123,
-   "favori_ok": 0.546,
-   "poids_mesure": 1.13
+   "n": 184,
+   "brier": 0.5589,
+   "relatif": -0.00125,
+   "favori_ok": 0.549,
+   "poids_mesure": 1.133
   },
   "unibet_fr": {
-   "n": 174,
-   "brier": 0.562,
-   "relatif": 0.00089,
-   "favori_ok": 0.546,
-   "poids_mesure": 0.915
+   "n": 175,
+   "brier": 0.5611,
+   "relatif": 0.00095,
+   "favori_ok": 0.549,
+   "poids_mesure": 0.91
   },
   "netbet_fr": {
-   "n": 146,
-   "brier": 0.5538,
-   "relatif": -3e-05,
-   "favori_ok": 0.555,
-   "poids_mesure": 1.003
+   "n": 147,
+   "brier": 0.5526,
+   "relatif": -0.00011,
+   "favori_ok": 0.558,
+   "poids_mesure": 1.011
   }
  }
 }

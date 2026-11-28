@@ -1,6 +1,9 @@
 {
- "quand": "2026-11-28T05:55:50.682263+00:00",
- "etat": "active",
- "ok": 1,
- "erreurs": []
+ "quand": "2026-11-28T13:38:35.802102+00:00",
+ "etat": "erreur",
+ "ok": 0,
+ "erreurs": [
+  "plafond IA du jour atteint (0.23 €)",
+  "plafond IA du jour atteint (0.23 €)"
+ ]
 }
