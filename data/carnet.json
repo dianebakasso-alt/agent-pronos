@@ -83157,7 +83157,20 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 11-12, cadrés 1-2, possession 65-35 %). Kocaelispor a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.92,
@@ -83165,8 +83178,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:d3d47b94324eb7cde85bd93993437d1c",
@@ -83254,7 +83267,19 @@
     "traits": [
      "exterieur",
      "force_contre"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 14-7, cadrés 4-3, possession 47-53 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.18,
@@ -83262,8 +83287,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:bcf1bfc44adf70bf134bd132c4a5ba87",
@@ -83651,2091 +83676,6 @@
   "gain": 0.0
  },
  {
-  "cle": "match:dc63586a1b1d938a461d71bf5b36d982",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "dc63586a1b1d938a461d71bf5b36d982",
-    "date": "2026-11-29T14:00:00Z",
-    "domicile": "Sassuolo",
-    "exterieur": "Napoli",
-    "championnat": "Serie A",
-    "pari": "Victoire Napoli",
-    "cote": 1.69,
-    "proba": 0.5525,
-    "court": "2",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874992"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.5496,
-      "1": 0.2239,
-      "N": 0.2265
-     },
-     "winamax_fr": {
-      "2": 0.5402,
-      "1": 0.2299,
-      "N": 0.2299
-     },
-     "unibet_fr": {
-      "2": 0.5476,
-      "1": 0.2204,
-      "N": 0.232
-     },
-     "marathonbet": {
-      "2": 0.5596,
-      "1": 0.2126,
-      "N": 0.2278
-     },
-     "betclic_fr": {
-      "2": 0.5494,
-      "1": 0.2185,
-      "N": 0.2321
-     },
-     "onexbet": {
-      "2": 0.5594,
-      "1": 0.2127,
-      "N": 0.2279
-     },
-     "pmu_fr": {
-      "2": 0.561,
-      "1": 0.2072,
-      "N": 0.2318
-     },
-     "betfair_ex_eu": {
-      "2": 0.5622,
-      "1": 0.2117,
-      "N": 0.2261
-     },
-     "sport888": {
-      "2": 0.5433,
-      "1": 0.2199,
-      "N": 0.2368
-     },
-     "netbet_fr": {
-      "2": 0.551,
-      "1": 0.2217,
-      "N": 0.2273
-     }
-    },
-    "force_p": {
-     "1": 0.242,
-     "N": 0.185,
-     "2": 0.573
-    },
-    "marche_p": {
-     "1": 0.2182,
-     "N": 0.2293,
-     "2": 0.5525
-    },
-    "p_espn_matin": 0.5416,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.69,
-  "proba": 0.5525,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:a370db12aaff183a94f8e9a6acb6d4c9",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
-    "date": "2026-11-29T14:00:00Z",
-    "domicile": "Auxerre",
-    "exterieur": "Marseille",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Marseille",
-    "cote": 1.93,
-    "proba": 0.4859,
-    "court": "2",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876393"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "1": 0.2618,
-      "2": 0.4819,
-      "N": 0.2563
-     },
-     "winamax_fr": {
-      "1": 0.27,
-      "2": 0.479,
-      "N": 0.251
-     },
-     "onexbet": {
-      "1": 0.2635,
-      "2": 0.4902,
-      "N": 0.2463
-     },
-     "unibet_fr": {
-      "1": 0.2552,
-      "2": 0.4966,
-      "N": 0.2483
-     },
-     "marathonbet": {
-      "1": 0.2632,
-      "2": 0.4912,
-      "N": 0.2456
-     },
-     "pmu_fr": {
-      "1": 0.26,
-      "2": 0.491,
-      "N": 0.249
-     },
-     "betfair_ex_eu": {
-      "1": 0.2536,
-      "2": 0.4896,
-      "N": 0.2569
-     },
-     "sport888": {
-      "1": 0.2711,
-      "2": 0.4728,
-      "N": 0.2561
-     },
-     "betclic_fr": {
-      "1": 0.2647,
-      "2": 0.4801,
-      "N": 0.2552
-     },
-     "netbet_fr": {
-      "1": 0.2588,
-      "2": 0.4896,
-      "N": 0.2516
-     }
-    },
-    "force_p": {
-     "1": 0.308,
-     "N": 0.226,
-     "2": 0.466
-    },
-    "marche_p": {
-     "1": 0.2617,
-     "N": 0.2524,
-     "2": 0.4859
-    },
-    "p_espn_matin": 0.4803,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "doute_ia",
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.93,
-  "proba": 0.4859,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:2aa9aa95157eb36fed45135c995cdd80",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "2aa9aa95157eb36fed45135c995cdd80",
-    "date": "2026-11-29T14:30:00Z",
-    "domicile": "SC Freiburg",
-    "exterieur": "RB Leipzig",
-    "championnat": "Bundesliga",
-    "pari": "Victoire RB Leipzig",
-    "cote": 2.4,
-    "proba": 0.3909,
-    "court": "2",
-    "espn": {
-     "ligue": "ger.1",
-     "id": "401884724"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.4039,
-      "1": 0.3475,
-      "N": 0.2486
-     },
-     "onexbet": {
-      "2": 0.4005,
-      "1": 0.3481,
-      "N": 0.2513
-     },
-     "winamax_fr": {
-      "2": 0.3879,
-      "1": 0.3642,
-      "N": 0.2479
-     },
-     "unibet_fr": {
-      "2": 0.3933,
-      "1": 0.3539,
-      "N": 0.2528
-     },
-     "marathonbet": {
-      "2": 0.3848,
-      "1": 0.363,
-      "N": 0.2522
-     },
-     "betclic_fr": {
-      "2": 0.3861,
-      "1": 0.3634,
-      "N": 0.2505
-     },
-     "betfair_ex_eu": {
-      "2": 0.3818,
-      "1": 0.357,
-      "N": 0.2612
-     },
-     "pmu_fr": {
-      "2": 0.3873,
-      "1": 0.3604,
-      "N": 0.2523
-     },
-     "sport888": {
-      "2": 0.3863,
-      "1": 0.3509,
-      "N": 0.2627
-     },
-     "netbet_fr": {
-      "2": 0.3837,
-      "1": 0.3637,
-      "N": 0.2526
-     }
-    },
-    "force_p": {
-     "1": 0.373,
-     "N": 0.257,
-     "2": 0.37
-    },
-    "marche_p": {
-     "1": 0.3561,
-     "N": 0.253,
-     "2": 0.3909
-    },
-    "p_espn_matin": 0.3848,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.4,
-  "proba": 0.3909,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:f07207aafb2fb29c4a9f5ae9fc52ccd4",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "f07207aafb2fb29c4a9f5ae9fc52ccd4",
-    "date": "2026-11-29T15:00:00Z",
-    "domicile": "Royal Antwerp",
-    "exterieur": "Anderlecht",
-    "championnat": "Pro League",
-    "pari": "Victoire Anderlecht",
-    "cote": 1.82,
-    "proba": 0.4945,
-    "court": "2",
-    "espn": {
-     "ligue": "bel.1",
-     "id": "401878928"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "2": 0.5005,
-      "1": 0.2427,
-      "N": 0.2568
-     },
-     "betclic_fr": {
-      "2": 0.482,
-      "1": 0.2674,
-      "N": 0.2506
-     },
-     "unibet_fr": {
-      "2": 0.4831,
-      "1": 0.2665,
-      "N": 0.2504
-     },
-     "winamax_fr": {
-      "2": 0.4784,
-      "1": 0.2764,
-      "N": 0.2452
-     },
-     "onexbet": {
-      "2": 0.4944,
-      "1": 0.2658,
-      "N": 0.2398
-     },
-     "betfair_ex_eu": {
-      "2": 0.5035,
-      "1": 0.2467,
-      "N": 0.2498
-     },
-     "pinnacle": {
-      "2": 0.5024,
-      "1": 0.2545,
-      "N": 0.243
-     },
-     "marathonbet": {
-      "2": 0.4946,
-      "1": 0.2657,
-      "N": 0.2397
-     },
-     "sport888": {
-      "2": 0.4896,
-      "1": 0.2588,
-      "N": 0.2516
-     },
-     "netbet_fr": {
-      "2": 0.4999,
-      "1": 0.2536,
-      "N": 0.2465
-     }
-    },
-    "force_p": {
-     "1": 0.348,
-     "N": 0.242,
-     "2": 0.409
-    },
-    "marche_p": {
-     "1": 0.2586,
-     "N": 0.2469,
-     "2": 0.4945
-    },
-    "p_espn_matin": 0.4953,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "piege"
-    ]
-   }
-  ],
-  "cote": 1.82,
-  "proba": 0.4945,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:f745c0453880329819da1ecfde118f1c",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "f745c0453880329819da1ecfde118f1c",
-    "date": "2026-11-29T15:15:00Z",
-    "domicile": "Mallorca",
-    "exterieur": "CD Castellón",
-    "championnat": "Liga 2",
-    "pari": "Victoire Mallorca",
-    "cote": 2.3,
-    "proba": 0.3765,
-    "court": "1",
-    "espn": {
-     "ligue": "esp.2",
-     "id": "401882295"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "2": 0.3182,
-      "1": 0.4091,
-      "N": 0.2727
-     },
-     "betclic_fr": {
-      "2": 0.3355,
-      "1": 0.3872,
-      "N": 0.2773
-     },
-     "unibet_fr": {
-      "2": 0.3322,
-      "1": 0.3863,
-      "N": 0.2815
-     },
-     "onexbet": {
-      "2": 0.3334,
-      "1": 0.3765,
-      "N": 0.2901
-     },
-     "pinnacle": {
-      "2": 0.3406,
-      "1": 0.3608,
-      "N": 0.2986
-     },
-     "marathonbet": {
-      "2": 0.3332,
-      "1": 0.3763,
-      "N": 0.2905
-     },
-     "netbet_fr": {
-      "2": 0.3335,
-      "1": 0.3799,
-      "N": 0.2865
-     },
-     "winamax_fr": {
-      "2": 0.3471,
-      "1": 0.3773,
-      "N": 0.2755
-     },
-     "betfair_ex_eu": {
-      "2": 0.3457,
-      "1": 0.3635,
-      "N": 0.2908
-     }
-    },
-    "force_p": {
-     "1": 0.307,
-     "N": 0.228,
-     "2": 0.465
-    },
-    "marche_p": {
-     "1": 0.3765,
-     "N": 0.2869,
-     "2": 0.3366
-    },
-    "p_espn_matin": 0.3704,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "piege"
-    ]
-   }
-  ],
-  "cote": 2.3,
-  "proba": 0.3765,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:84823d7f9d7deb307b17327b31aefa51",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "84823d7f9d7deb307b17327b31aefa51",
-    "date": "2026-11-29T16:00:00Z",
-    "domicile": "Fenerbahce",
-    "exterieur": "Erzurum BB",
-    "championnat": "Süper Lig",
-    "pari": "Victoire Fenerbahce",
-    "cote": 1.2,
-    "proba": 0.7637,
-    "court": "1",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888238"
-    },
-    "bk_p": {
-     "unibet_fr": {
-      "2": 0.0997,
-      "1": 0.726,
-      "N": 0.1742
-     },
-     "onexbet": {
-      "2": 0.0729,
-      "1": 0.7877,
-      "N": 0.1394
-     },
-     "betclic_fr": {
-      "2": 0.0918,
-      "1": 0.7456,
-      "N": 0.1627
-     },
-     "pmu_fr": {
-      "2": 0.0844,
-      "1": 0.7574,
-      "N": 0.1582
-     },
-     "pinnacle": {
-      "2": 0.0781,
-      "1": 0.78,
-      "N": 0.1419
-     },
-     "marathonbet": {
-      "2": 0.0791,
-      "1": 0.7684,
-      "N": 0.1524
-     },
-     "sport888": {
-      "2": 0.0914,
-      "1": 0.7495,
-      "N": 0.159
-     },
-     "winamax_fr": {
-      "2": 0.0995,
-      "1": 0.7461,
-      "N": 0.1544
-     },
-     "betfair_ex_eu": {
-      "2": 0.0734,
-      "1": 0.7807,
-      "N": 0.1458
-     },
-     "netbet_fr": {
-      "2": 0.0841,
-      "1": 0.761,
-      "N": 0.1549
-     }
-    },
-    "force_p": {
-     "1": 0.737,
-     "N": 0.138,
-     "2": 0.125
-    },
-    "marche_p": {
-     "1": 0.7637,
-     "N": 0.1524,
-     "2": 0.0839
-    },
-    "p_espn_matin": 0.7679,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.2,
-  "proba": 0.7637,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:71c08940a73e9f42d503449f052a1bdf",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "71c08940a73e9f42d503449f052a1bdf",
-    "date": "2026-11-29T16:15:00Z",
-    "domicile": "Toulouse",
-    "exterieur": "Rennes",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Toulouse",
-    "cote": 2.2,
-    "proba": 0.4191,
-    "court": "1",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876386"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.3159,
-      "1": 0.4235,
-      "N": 0.2607
-     },
-     "winamax_fr": {
-      "2": 0.3251,
-      "1": 0.4158,
-      "N": 0.2591
-     },
-     "onexbet": {
-      "2": 0.3154,
-      "1": 0.4223,
-      "N": 0.2624
-     },
-     "unibet_fr": {
-      "2": 0.3143,
-      "1": 0.419,
-      "N": 0.2667
-     },
-     "marathonbet": {
-      "2": 0.3153,
-      "1": 0.4222,
-      "N": 0.2626
-     },
-     "betclic_fr": {
-      "2": 0.3163,
-      "1": 0.4212,
-      "N": 0.2625
-     },
-     "betfair_ex_eu": {
-      "2": 0.315,
-      "1": 0.4204,
-      "N": 0.2646
-     },
-     "pmu_fr": {
-      "2": 0.3326,
-      "1": 0.4043,
-      "N": 0.2631
-     },
-     "sport888": {
-      "2": 0.3153,
-      "1": 0.4157,
-      "N": 0.269
-     },
-     "netbet_fr": {
-      "2": 0.317,
-      "1": 0.4193,
-      "N": 0.2637
-     }
-    },
-    "force_p": {
-     "1": 0.407,
-     "N": 0.248,
-     "2": 0.345
-    },
-    "marche_p": {
-     "1": 0.4191,
-     "N": 0.2632,
-     "2": 0.3178
-    },
-    "p_espn_matin": 0.4226,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.2,
-  "proba": 0.4191,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:98dc79e39433bb4c59bf9753e35a5cdf",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "98dc79e39433bb4c59bf9753e35a5cdf",
-    "date": "2026-11-29T16:30:00Z",
-    "domicile": "TSG Hoffenheim",
-    "exterieur": "Augsburg",
-    "championnat": "Bundesliga",
-    "pari": "Victoire TSG Hoffenheim",
-    "cote": 1.7,
-    "proba": 0.5416,
-    "court": "1",
-    "espn": {
-     "ligue": "ger.1",
-     "id": "401884725"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.2539,
-      "1": 0.5358,
-      "N": 0.2104
-     },
-     "onexbet": {
-      "2": 0.2439,
-      "1": 0.5474,
-      "N": 0.2087
-     },
-     "winamax_fr": {
-      "2": 0.2634,
-      "1": 0.5331,
-      "N": 0.2035
-     },
-     "unibet_fr": {
-      "2": 0.246,
-      "1": 0.5432,
-      "N": 0.2108
-     },
-     "marathonbet": {
-      "2": 0.2434,
-      "1": 0.5481,
-      "N": 0.2085
-     },
-     "betclic_fr": {
-      "2": 0.2425,
-      "1": 0.5464,
-      "N": 0.2111
-     },
-     "betfair_ex_eu": {
-      "2": 0.2473,
-      "1": 0.5376,
-      "N": 0.2151
-     },
-     "pmu_fr": {
-      "2": 0.2337,
-      "1": 0.5549,
-      "N": 0.2114
-     },
-     "sport888": {
-      "2": 0.2488,
-      "1": 0.5321,
-      "N": 0.2192
-     },
-     "netbet_fr": {
-      "2": 0.2409,
-      "1": 0.5469,
-      "N": 0.2122
-     }
-    },
-    "force_p": {
-     "1": 0.534,
-     "N": 0.197,
-     "2": 0.268
-    },
-    "marche_p": {
-     "1": 0.5416,
-     "N": 0.2112,
-     "2": 0.2472
-    },
-    "p_espn_matin": 0.5314,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.7,
-  "proba": 0.5416,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:c979bd4559d2d81a8e2fe8f2d4aec376",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
-    "date": "2026-11-29T17:00:00Z",
-    "domicile": "AS Roma",
-    "exterieur": "Monza",
-    "championnat": "Serie A",
-    "pari": "Victoire AS Roma",
-    "cote": 1.18,
-    "proba": 0.7975,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874769"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "1": 0.793,
-      "2": 0.0802,
-      "N": 0.1268
-     },
-     "winamax_fr": {
-      "1": 0.7884,
-      "2": 0.0907,
-      "N": 0.1209
-     },
-     "unibet_fr": {
-      "1": 0.794,
-      "2": 0.0801,
-      "N": 0.1259
-     },
-     "marathonbet": {
-      "1": 0.8031,
-      "2": 0.0695,
-      "N": 0.1274
-     },
-     "betclic_fr": {
-      "1": 0.7858,
-      "2": 0.0863,
-      "N": 0.1279
-     },
-     "onexbet": {
-      "1": 0.8142,
-      "2": 0.0657,
-      "N": 0.1201
-     },
-     "pmu_fr": {
-      "1": 0.7927,
-      "2": 0.0746,
-      "N": 0.1327
-     },
-     "betfair_ex_eu": {
-      "1": 0.8147,
-      "2": 0.0641,
-      "N": 0.1212
-     },
-     "sport888": {
-      "1": 0.7893,
-      "2": 0.0776,
-      "N": 0.1331
-     },
-     "netbet_fr": {
-      "1": 0.795,
-      "2": 0.0755,
-      "N": 0.1295
-     }
-    },
-    "force_p": {
-     "1": 0.783,
-     "N": 0.108,
-     "2": 0.109
-    },
-    "marche_p": {
-     "1": 0.7975,
-     "N": 0.1263,
-     "2": 0.0762
-    },
-    "p_espn_matin": 0.7835,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "doute_ia",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.18,
-  "proba": 0.7975,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:630736ab8e87597d5ac6e58133d7f7d0",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "630736ab8e87597d5ac6e58133d7f7d0",
-    "date": "2026-11-29T17:30:00Z",
-    "domicile": "Standard Liege",
-    "exterieur": "Club Brugge",
-    "championnat": "Pro League",
-    "pari": "Victoire Club Brugge",
-    "cote": 1.47,
-    "proba": 0.6106,
-    "court": "2",
-    "espn": {
-     "ligue": "bel.1",
-     "id": "401878927"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "2": 0.6297,
-      "1": 0.1614,
-      "N": 0.2089
-     },
-     "unibet_fr": {
-      "2": 0.5909,
-      "1": 0.197,
-      "N": 0.2121
-     },
-     "betclic_fr": {
-      "2": 0.5977,
-      "1": 0.1931,
-      "N": 0.2092
-     },
-     "onexbet": {
-      "2": 0.6201,
-      "1": 0.1775,
-      "N": 0.2023
-     },
-     "pinnacle": {
-      "2": 0.6088,
-      "1": 0.1861,
-      "N": 0.2051
-     },
-     "betfair_ex_eu": {
-      "2": 0.6222,
-      "1": 0.1746,
-      "N": 0.2032
-     },
-     "marathonbet": {
-      "2": 0.6204,
-      "1": 0.1773,
-      "N": 0.2023
-     },
-     "sport888": {
-      "2": 0.6026,
-      "1": 0.1844,
-      "N": 0.2129
-     },
-     "winamax_fr": {
-      "2": 0.5899,
-      "1": 0.2051,
-      "N": 0.2051
-     },
-     "netbet_fr": {
-      "2": 0.6173,
-      "1": 0.1789,
-      "N": 0.2038
-     }
-    },
-    "force_p": {
-     "1": 0.212,
-     "N": 0.163,
-     "2": 0.625
-    },
-    "marche_p": {
-     "1": 0.1833,
-     "N": 0.2061,
-     "2": 0.6106
-    },
-    "p_espn_matin": 0.6016,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.47,
-  "proba": 0.6106,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:48a0a5242bc33406117258635a4b327f",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "48a0a5242bc33406117258635a4b327f",
-    "date": "2026-11-29T17:30:00Z",
-    "domicile": "Cádiz CF",
-    "exterieur": "Córdoba",
-    "championnat": "Liga 2",
-    "pari": "Victoire Córdoba",
-    "cote": 2.04,
-    "proba": 0.4375,
-    "court": "2",
-    "espn": {
-     "ligue": "esp.2",
-     "id": "401883105"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "1": 0.317,
-      "2": 0.4196,
-      "N": 0.2634
-     },
-     "betclic_fr": {
-      "1": 0.3054,
-      "2": 0.4397,
-      "N": 0.2549
-     },
-     "unibet_fr": {
-      "1": 0.3049,
-      "2": 0.4379,
-      "N": 0.2572
-     },
-     "onexbet": {
-      "1": 0.3079,
-      "2": 0.4406,
-      "N": 0.2515
-     },
-     "pinnacle": {
-      "1": 0.3057,
-      "2": 0.4405,
-      "N": 0.2537
-     },
-     "marathonbet": {
-      "1": 0.3079,
-      "2": 0.4407,
-      "N": 0.2513
-     },
-     "winamax_fr": {
-      "1": 0.3152,
-      "2": 0.4335,
-      "N": 0.2513
-     },
-     "netbet_fr": {
-      "1": 0.3088,
-      "2": 0.4312,
-      "N": 0.26
-     },
-     "betfair_ex_eu": {
-      "1": 0.3043,
-      "2": 0.4454,
-      "N": 0.2503
-     }
-    },
-    "force_p": {
-     "1": 0.324,
-     "N": 0.238,
-     "2": 0.438
-    },
-    "marche_p": {
-     "1": 0.308,
-     "N": 0.2545,
-     "2": 0.4375
-    },
-    "p_espn_matin": 0.431,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.04,
-  "proba": 0.4375,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:adf2cdd99a32b11949f854bb84271604",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "adf2cdd99a32b11949f854bb84271604",
-    "date": "2026-11-29T18:15:00Z",
-    "domicile": "Union Saint-Gilloise",
-    "exterieur": "Gent",
-    "championnat": "Pro League",
-    "pari": "Victoire Union Saint-Gilloise",
-    "cote": 1.4,
-    "proba": 0.6333,
-    "court": "1",
-    "espn": {
-     "ligue": "bel.1",
-     "id": "401878925"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "2": 0.1412,
-      "1": 0.6488,
-      "N": 0.2101
-     },
-     "unibet_fr": {
-      "2": 0.1656,
-      "1": 0.6135,
-      "N": 0.2209
-     },
-     "betclic_fr": {
-      "2": 0.164,
-      "1": 0.6151,
-      "N": 0.2208
-     },
-     "betfair_ex_eu": {
-      "2": 0.1403,
-      "1": 0.6462,
-      "N": 0.2135
-     },
-     "onexbet": {
-      "2": 0.1443,
-      "1": 0.6411,
-      "N": 0.2146
-     },
-     "pinnacle": {
-      "2": 0.1516,
-      "1": 0.6331,
-      "N": 0.2153
-     },
-     "marathonbet": {
-      "2": 0.1441,
-      "1": 0.6412,
-      "N": 0.2147
-     },
-     "sport888": {
-      "2": 0.15,
-      "1": 0.625,
-      "N": 0.225
-     },
-     "winamax_fr": {
-      "2": 0.168,
-      "1": 0.624,
-      "N": 0.208
-     },
-     "netbet_fr": {
-      "2": 0.1454,
-      "1": 0.6366,
-      "N": 0.218
-     }
-    },
-    "force_p": {
-     "1": 0.715,
-     "N": 0.13,
-     "2": 0.155
-    },
-    "marche_p": {
-     "1": 0.6333,
-     "N": 0.2159,
-     "2": 0.1508
-    },
-    "p_espn_matin": 0.64,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.4,
-  "proba": 0.6333,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:98415e21c147d701bd81e70b1af0f3a7",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "98415e21c147d701bd81e70b1af0f3a7",
-    "date": "2026-11-29T18:30:00Z",
-    "domicile": "Borussia Dortmund",
-    "exterieur": "Bayer Leverkusen",
-    "championnat": "Bundesliga",
-    "pari": "Victoire Borussia Dortmund",
-    "cote": 2.07,
-    "proba": 0.4473,
-    "court": "1",
-    "espn": {
-     "ligue": "ger.1",
-     "id": "401884727"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.3142,
-      "1": 0.4473,
-      "N": 0.2385
-     },
-     "onexbet": {
-      "2": 0.3109,
-      "1": 0.45,
-      "N": 0.2392
-     },
-     "winamax_fr": {
-      "2": 0.3188,
-      "1": 0.4463,
-      "N": 0.2349
-     },
-     "unibet_fr": {
-      "2": 0.3116,
-      "1": 0.4485,
-      "N": 0.24
-     },
-     "marathonbet": {
-      "2": 0.3104,
-      "1": 0.4505,
-      "N": 0.2391
-     },
-     "betclic_fr": {
-      "2": 0.3142,
-      "1": 0.4432,
-      "N": 0.2427
-     },
-     "betfair_ex_eu": {
-      "2": 0.3091,
-      "1": 0.4496,
-      "N": 0.2413
-     },
-     "pmu_fr": {
-      "2": 0.2994,
-      "1": 0.4483,
-      "N": 0.2523
-     },
-     "sport888": {
-      "2": 0.3097,
-      "1": 0.4425,
-      "N": 0.2478
-     },
-     "netbet_fr": {
-      "2": 0.3147,
-      "1": 0.4452,
-      "N": 0.2402
-     }
-    },
-    "force_p": {
-     "1": 0.632,
-     "N": 0.161,
-     "2": 0.206
-    },
-    "marche_p": {
-     "1": 0.4473,
-     "N": 0.2412,
-     "2": 0.3115
-    },
-    "p_espn_matin": 0.4499,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.07,
-  "proba": 0.4473,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:d0b3104f6b235f9a40a98879fffefb93",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "d0b3104f6b235f9a40a98879fffefb93",
-    "date": "2026-11-29T19:00:00Z",
-    "domicile": "Coritiba",
-    "exterieur": "Flamengo",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Flamengo",
-    "cote": 1.61,
-    "proba": 0.5797,
-    "court": "2",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841333"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "1": 0.2217,
-      "2": 0.5509,
-      "N": 0.2274
-     },
-     "unibet_fr": {
-      "1": 0.2015,
-      "2": 0.5658,
-      "N": 0.2327
-     },
-     "betclic_fr": {
-      "1": 0.2008,
-      "2": 0.5645,
-      "N": 0.2347
-     },
-     "onexbet": {
-      "1": 0.1846,
-      "2": 0.5853,
-      "N": 0.2302
-     },
-     "pinnacle": {
-      "1": 0.1922,
-      "2": 0.597,
-      "N": 0.2108
-     },
-     "winamax_fr": {
-      "1": 0.2075,
-      "2": 0.566,
-      "N": 0.2264
-     },
-     "marathonbet": {
-      "1": 0.1844,
-      "2": 0.5857,
-      "N": 0.2299
-     },
-     "sport888": {
-      "1": 0.199,
-      "2": 0.5721,
-      "N": 0.2289
-     },
-     "betfair_ex_eu": {
-      "1": 0.1834,
-      "2": 0.5966,
-      "N": 0.2201
-     }
-    },
-    "force_p": {
-     "1": 0.107,
-     "N": 0.144,
-     "2": 0.749
-    },
-    "marche_p": {
-     "1": 0.1958,
-     "N": 0.2244,
-     "2": 0.5797
-    },
-    "p_espn_matin": 0.5958,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.61,
-  "proba": 0.5797,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:195e2c2a346ef3e4fd8abf18706fb982",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "195e2c2a346ef3e4fd8abf18706fb982",
-    "date": "2026-11-29T19:00:00Z",
-    "domicile": "Vitoria",
-    "exterieur": "Santos",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Santos",
-    "cote": 2.15,
-    "proba": 0.4104,
-    "court": "2",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841332"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "2": 0.4187,
-      "1": 0.3082,
-      "N": 0.2731
-     },
-     "unibet_fr": {
-      "2": 0.4149,
-      "1": 0.3131,
-      "N": 0.272
-     },
-     "pinnacle": {
-      "2": 0.4075,
-      "1": 0.3302,
-      "N": 0.2623
-     },
-     "onexbet": {
-      "2": 0.4226,
-      "1": 0.3145,
-      "N": 0.2628
-     },
-     "betclic_fr": {
-      "2": 0.4061,
-      "1": 0.3189,
-      "N": 0.2751
-     },
-     "winamax_fr": {
-      "2": 0.4044,
-      "1": 0.3281,
-      "N": 0.2675
-     },
-     "marathonbet": {
-      "2": 0.4229,
-      "1": 0.3143,
-      "N": 0.2628
-     },
-     "sport888": {
-      "2": 0.4024,
-      "1": 0.3233,
-      "N": 0.2743
-     },
-     "betfair_ex_eu": {
-      "2": 0.402,
-      "1": 0.3292,
-      "N": 0.2688
-     }
-    },
-    "force_p": {
-     "1": 0.358,
-     "N": 0.287,
-     "2": 0.354
-    },
-    "marche_p": {
-     "1": 0.3217,
-     "N": 0.2679,
-     "2": 0.4104
-    },
-    "p_espn_matin": 0.4097,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur"
-    ]
-   }
-  ],
-  "cote": 2.15,
-  "proba": 0.4104,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:3876ad367184af2f8fc04a544fc894aa",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "3876ad367184af2f8fc04a544fc894aa",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Como",
-    "exterieur": "Juventus",
-    "championnat": "Serie A",
-    "pari": "Victoire Como",
-    "cote": 1.89,
-    "proba": 0.49,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874994"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "1": 0.4971,
-      "2": 0.2359,
-      "N": 0.267
-     },
-     "winamax_fr": {
-      "1": 0.4874,
-      "2": 0.2526,
-      "N": 0.26
-     },
-     "unibet_fr": {
-      "1": 0.4834,
-      "2": 0.2471,
-      "N": 0.2695
-     },
-     "marathonbet": {
-      "1": 0.4923,
-      "2": 0.2539,
-      "N": 0.2539
-     },
-     "betclic_fr": {
-      "1": 0.491,
-      "2": 0.2429,
-      "N": 0.2661
-     },
-     "onexbet": {
-      "1": 0.4924,
-      "2": 0.2538,
-      "N": 0.2538
-     },
-     "pmu_fr": {
-      "1": 0.468,
-      "2": 0.268,
-      "N": 0.264
-     },
-     "betfair_ex_eu": {
-      "1": 0.498,
-      "2": 0.2305,
-      "N": 0.2715
-     },
-     "sport888": {
-      "1": 0.485,
-      "2": 0.2504,
-      "N": 0.2647
-     },
-     "netbet_fr": {
-      "1": 0.4911,
-      "2": 0.2456,
-      "N": 0.2633
-     }
-    },
-    "force_p": {
-     "1": 0.581,
-     "N": 0.182,
-     "2": 0.236
-    },
-    "marche_p": {
-     "1": 0.49,
-     "N": 0.2641,
-     "2": 0.2459
-    },
-    "p_espn_matin": 0.4845,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.89,
-  "proba": 0.49,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:ca8aa566e27e1d05b47e8151b2066f9a",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "ca8aa566e27e1d05b47e8151b2066f9a",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Lyon",
-    "exterieur": "AS Monaco",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Lyon",
-    "cote": 2.25,
-    "proba": 0.4125,
-    "court": "1",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876389"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.3083,
-      "1": 0.415,
-      "N": 0.2767
-     },
-     "winamax_fr": {
-      "2": 0.3243,
-      "1": 0.4054,
-      "N": 0.2703
-     },
-     "onexbet": {
-      "2": 0.3148,
-      "1": 0.4175,
-      "N": 0.2677
-     },
-     "unibet_fr": {
-      "2": 0.3026,
-      "1": 0.4223,
-      "N": 0.2751
-     },
-     "marathonbet": {
-      "2": 0.3146,
-      "1": 0.4177,
-      "N": 0.2677
-     },
-     "betfair_ex_eu": {
-      "2": 0.309,
-      "1": 0.4086,
-      "N": 0.2825
-     },
-     "pmu_fr": {
-      "2": 0.3117,
-      "1": 0.4151,
-      "N": 0.2733
-     },
-     "betclic_fr": {
-      "2": 0.3165,
-      "1": 0.4079,
-      "N": 0.2756
-     },
-     "sport888": {
-      "2": 0.3185,
-      "1": 0.4016,
-      "N": 0.2799
-     },
-     "netbet_fr": {
-      "2": 0.3163,
-      "1": 0.4127,
-      "N": 0.271
-     }
-    },
-    "force_p": {
-     "1": 0.527,
-     "N": 0.204,
-     "2": 0.269
-    },
-    "marche_p": {
-     "1": 0.4125,
-     "N": 0.2747,
-     "2": 0.3128
-    },
-    "p_espn_matin": 0.4066,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.25,
-  "proba": 0.4125,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:d12e5cab1c311e27cef5a36e8a545f3b",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "d12e5cab1c311e27cef5a36e8a545f3b",
-    "date": "2026-11-29T20:00:00Z",
-    "domicile": "Almería",
-    "exterieur": "Sporting Gijón",
-    "championnat": "Liga 2",
-    "pari": "Victoire Almería",
-    "cote": 1.47,
-    "proba": 0.6062,
-    "court": "1",
-    "espn": {
-     "ligue": "esp.2",
-     "id": "401883106"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "1": 0.5821,
-      "2": 0.1802,
-      "N": 0.2377
-     },
-     "unibet_fr": {
-      "1": 0.5993,
-      "2": 0.1741,
-      "N": 0.2266
-     },
-     "betclic_fr": {
-      "1": 0.6016,
-      "2": 0.172,
-      "N": 0.2264
-     },
-     "winamax_fr": {
-      "1": 0.5974,
-      "2": 0.1817,
-      "N": 0.2208
-     },
-     "onexbet": {
-      "1": 0.6117,
-      "2": 0.1665,
-      "N": 0.2218
-     },
-     "marathonbet": {
-      "1": 0.6122,
-      "2": 0.1662,
-      "N": 0.2216
-     },
-     "pinnacle": {
-      "1": 0.6111,
-      "2": 0.1713,
-      "N": 0.2176
-     },
-     "betfair_ex_eu": {
-      "1": 0.615,
-      "2": 0.1547,
-      "N": 0.2303
-     },
-     "netbet_fr": {
-      "1": 0.6127,
-      "2": 0.1642,
-      "N": 0.2231
-     }
-    },
-    "force_p": {
-     "1": 0.675,
-     "N": 0.151,
-     "2": 0.174
-    },
-    "marche_p": {
-     "1": 0.6062,
-     "N": 0.2244,
-     "2": 0.1694
-    },
-    "p_espn_matin": 0.6007,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.47,
-  "proba": 0.6062,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:342640e76c87dd0c75d13f51795d1e30",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "342640e76c87dd0c75d13f51795d1e30",
-    "date": "2026-11-29T21:30:00Z",
-    "domicile": "Mirassol",
-    "exterieur": "Atletico Paranaense",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Mirassol",
-    "cote": 1.8,
-    "proba": 0.4945,
-    "court": "1",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841330"
-    },
-    "bk_p": {
-     "betclic_fr": {
-      "2": 0.2363,
-      "1": 0.4873,
-      "N": 0.2764
-     },
-     "unibet_fr": {
-      "2": 0.2328,
-      "1": 0.4918,
-      "N": 0.2754
-     },
-     "pinnacle": {
-      "2": 0.226,
-      "1": 0.4942,
-      "N": 0.2797
-     },
-     "onexbet": {
-      "2": 0.2351,
-      "1": 0.5022,
-      "N": 0.2628
-     },
-     "marathonbet": {
-      "2": 0.2348,
-      "1": 0.5026,
-      "N": 0.2626
-     },
-     "winamax_fr": {
-      "2": 0.2424,
-      "1": 0.4848,
-      "N": 0.2727
-     },
-     "sport888": {
-      "2": 0.2331,
-      "1": 0.4914,
-      "N": 0.2755
-     },
-     "betfair_ex_eu": {
-      "2": 0.2285,
-      "1": 0.4987,
-      "N": 0.2729
-     }
-    },
-    "force_p": {
-     "1": 0.664,
-     "N": 0.175,
-     "2": 0.161
-    },
-    "marche_p": {
-     "1": 0.4945,
-     "N": 0.2733,
-     "2": 0.2323
-    },
-    "p_espn_matin": 0.4953,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.8,
-  "proba": 0.4945,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:ab6bd8fa92a7a680d328f2a92431b856",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "ab6bd8fa92a7a680d328f2a92431b856",
-    "date": "2026-11-29T21:30:00Z",
-    "domicile": "Internacional",
-    "exterieur": "Bragantino-SP",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Internacional",
-    "cote": 1.86,
-    "proba": 0.4797,
-    "court": "1",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841331"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "2": 0.2634,
-      "1": 0.477,
-      "N": 0.2596
-     },
-     "unibet_fr": {
-      "2": 0.2632,
-      "1": 0.4737,
-      "N": 0.2632
-     },
-     "betclic_fr": {
-      "2": 0.2651,
-      "1": 0.4682,
-      "N": 0.2667
-     },
-     "pinnacle": {
-      "2": 0.2488,
-      "1": 0.495,
-      "N": 0.2561
-     },
-     "betfair_ex_eu": {
-      "2": 0.2552,
-      "1": 0.4863,
-      "N": 0.2585
-     },
-     "onexbet": {
-      "2": 0.2671,
-      "1": 0.4771,
-      "N": 0.2557
-     },
-     "winamax_fr": {
-      "2": 0.2721,
-      "1": 0.4681,
-      "N": 0.2599
-     },
-     "marathonbet": {
-      "2": 0.2673,
-      "1": 0.4771,
-      "N": 0.2556
-     },
-     "sport888": {
-      "2": 0.2615,
-      "1": 0.4693,
-      "N": 0.2692
-     }
-    },
-    "force_p": {
-     "1": 0.352,
-     "N": 0.286,
-     "2": 0.362
-    },
-    "marche_p": {
-     "1": 0.4797,
-     "N": 0.2598,
-     "2": 0.2605
-    },
-    "p_espn_matin": 0.4832,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "piege",
-     "force_contre"
-    ]
-   }
-  ],
-  "cote": 1.86,
-  "proba": 0.4797,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:bef367df5f1268aa54d5028a259f91e5",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "bef367df5f1268aa54d5028a259f91e5",
-    "date": "2026-11-29T21:30:00Z",
-    "domicile": "Corinthians",
-    "exterieur": "Grêmio",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Corinthians",
-    "cote": 1.55,
-    "proba": 0.5768,
-    "court": "1",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841334"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "1": 0.5725,
-      "2": 0.1775,
-      "N": 0.25
-     },
-     "unibet_fr": {
-      "1": 0.5657,
-      "2": 0.1877,
-      "N": 0.2466
-     },
-     "betclic_fr": {
-      "1": 0.5643,
-      "2": 0.1877,
-      "N": 0.2481
-     },
-     "onexbet": {
-      "1": 0.5887,
-      "2": 0.1738,
-      "N": 0.2375
-     },
-     "marathonbet": {
-      "1": 0.5888,
-      "2": 0.1739,
-      "N": 0.2373
-     },
-     "winamax_fr": {
-      "1": 0.565,
-      "2": 0.1933,
-      "N": 0.2417
-     },
-     "sport888": {
-      "1": 0.5691,
-      "2": 0.1833,
-      "N": 0.2476
-     },
-     "pinnacle": {
-      "1": 0.5821,
-      "2": 0.1781,
-      "N": 0.2398
-     },
-     "betfair_ex_eu": {
-      "1": 0.5832,
-      "2": 0.1719,
-      "N": 0.2449
-     }
-    },
-    "force_p": {
-     "1": 0.47,
-     "N": 0.246,
-     "2": 0.284
-    },
-    "marche_p": {
-     "1": 0.5768,
-     "N": 0.2433,
-     "2": 0.1799
-    },
-    "p_espn_matin": 0.5811,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "force_contre"
-    ]
-   }
-  ],
-  "cote": 1.55,
-  "proba": 0.5768,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:c171096dbd17cc792253463f8cf09a6b",
-  "jour": "2026-11-29",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "c171096dbd17cc792253463f8cf09a6b",
-    "date": "2026-11-29T22:30:00Z",
-    "domicile": "Atletico Mineiro",
-    "exterieur": "Vasco da Gama",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Atletico Mineiro",
-    "cote": 2.45,
-    "proba": 0.3739,
-    "court": "1",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841328"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "1": 0.3616,
-      "2": 0.3572,
-      "N": 0.2812
-     },
-     "unibet_fr": {
-      "1": 0.3828,
-      "2": 0.3429,
-      "N": 0.2743
-     },
-     "betclic_fr": {
-      "1": 0.3748,
-      "2": 0.349,
-      "N": 0.2763
-     },
-     "onexbet": {
-      "1": 0.3705,
-      "2": 0.3607,
-      "N": 0.2688
-     },
-     "marathonbet": {
-      "1": 0.3706,
-      "2": 0.3605,
-      "N": 0.2688
-     },
-     "winamax_fr": {
-      "1": 0.3713,
-      "2": 0.3561,
-      "N": 0.2726
-     },
-     "sport888": {
-      "1": 0.3719,
-      "2": 0.3478,
-      "N": 0.2803
-     },
-     "pinnacle": {
-      "1": 0.3777,
-      "2": 0.3462,
-      "N": 0.2762
-     },
-     "betfair_ex_eu": {
-      "1": 0.3777,
-      "2": 0.3457,
-      "N": 0.2766
-     }
-    },
-    "force_p": {
-     "1": 0.289,
-     "N": 0.249,
-     "2": 0.461
-    },
-    "marche_p": {
-     "1": 0.3739,
-     "N": 0.2752,
-     "2": 0.3509
-    },
-    "p_espn_matin": 0.3726,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "piege"
-    ]
-   }
-  ],
-  "cote": 2.45,
-  "proba": 0.3739,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
   "cle": "mixte_gros:2026-11-29",
   "jour": "2026-11-29",
   "cat": "mixte_gros",
@@ -85783,7 +83723,9 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.64,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
    },
    {
     "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
@@ -85849,64 +83791,6 @@
   "gain": 0.0
  },
  {
-  "cle": "equilibre:2026-11-29",
-  "jour": "2026-11-29",
-  "cat": "equilibre",
-  "jambes": [
-   {
-    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
-    "date": "2026-11-29T14:00:00Z",
-    "domicile": "Auxerre",
-    "exterieur": "Marseille",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Marseille",
-    "cote": 1.93,
-    "proba": 0.4859,
-    "court": "2",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876393"
-    },
-    "p_espn_matin": 0.4803,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "doute_ia",
-     "piege",
-     "force_pour"
-    ]
-   },
-   {
-    "id": "3876ad367184af2f8fc04a544fc894aa",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Como",
-    "exterieur": "Juventus",
-    "championnat": "Serie A",
-    "pari": "Victoire Como",
-    "cote": 1.87,
-    "proba": 0.49,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874994"
-    },
-    "p_espn_matin": 0.4845,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 3.61,
-  "proba": 0.2381,
-  "estime": false,
-  "conseille": false,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
   "cle": "mixte:2026-11-29",
   "jour": "2026-11-29",
   "cat": "mixte",
@@ -85932,7 +83816,9 @@
      "favori_net",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.7649,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
    },
    {
     "id": "98dc79e39433bb4c59bf9753e35a5cdf",
@@ -86025,7 +83911,20 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 11-12, cadrés 1-2, possession 65-35 %). Kocaelispor a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "bcf1bfc44adf70bf134bd132c4a5ba87",
@@ -86054,222 +83953,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "gros:2026-11-29:2",
-  "jour": "2026-11-29",
-  "cat": "gros",
-  "jambes": [
-   {
-    "id": "3876ad367184af2f8fc04a544fc894aa",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Como",
-    "exterieur": "Juventus",
-    "championnat": "Serie A",
-    "pari": "Victoire Como",
-    "cote": 1.89,
-    "proba": 0.49,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874994"
-    },
-    "p_espn_matin": 0.4845,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "force_pour"
-    ]
-   },
-   {
-    "id": "ab6bd8fa92a7a680d328f2a92431b856",
-    "date": "2026-11-29T21:30:00Z",
-    "domicile": "Internacional",
-    "exterieur": "Bragantino-SP",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Internacional",
-    "cote": 1.85,
-    "proba": 0.4797,
-    "court": "1",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841331"
-    },
-    "p_espn_matin": 0.4832,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "piege",
-     "force_contre"
-    ]
-   },
-   {
-    "id": "71c08940a73e9f42d503449f052a1bdf",
-    "date": "2026-11-29T16:15:00Z",
-    "domicile": "Toulouse",
-    "exterieur": "Rennes",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Toulouse",
-    "cote": 2.18,
-    "proba": 0.4191,
-    "court": "1",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876386"
-    },
-    "p_espn_matin": 0.4226,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 7.62,
-  "proba": 0.0985,
-  "estime": false,
-  "conseille": false,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "gros:2026-11-29:3",
-  "jour": "2026-11-29",
-  "cat": "gros",
-  "jambes": [
-   {
-    "id": "ca8aa566e27e1d05b47e8151b2066f9a",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Lyon",
-    "exterieur": "AS Monaco",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Lyon",
-    "cote": 2.25,
-    "proba": 0.4125,
-    "court": "1",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876389"
-    },
-    "p_espn_matin": 0.4066,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "doute_ia",
-     "piege",
-     "force_pour"
-    ]
-   },
-   {
-    "id": "342640e76c87dd0c75d13f51795d1e30",
-    "date": "2026-11-29T21:30:00Z",
-    "domicile": "Mirassol",
-    "exterieur": "Atletico Paranaense",
-    "championnat": "Brasileirão",
-    "pari": "Victoire Mirassol",
-    "cote": 1.77,
-    "proba": 0.4945,
-    "court": "1",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841330"
-    },
-    "p_espn_matin": 0.4953,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "force_pour"
-    ]
-   },
-   {
-    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
-    "date": "2026-11-29T14:00:00Z",
-    "domicile": "Auxerre",
-    "exterieur": "Marseille",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Marseille",
-    "cote": 1.93,
-    "proba": 0.4859,
-    "court": "2",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876393"
-    },
-    "p_espn_matin": 0.4803,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "exterieur",
-     "doute_ia",
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 7.69,
-  "proba": 0.0991,
-  "estime": false,
-  "conseille": false,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "prudent:2026-11-29",
-  "jour": "2026-11-29",
-  "cat": "prudent",
-  "jambes": [
-   {
-    "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
-    "date": "2026-11-29T17:00:00Z",
-    "domicile": "AS Roma",
-    "exterieur": "Monza",
-    "championnat": "Serie A",
-    "pari": "Victoire AS Roma",
-    "cote": 1.18,
-    "proba": 0.7975,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874769"
-    },
-    "p_espn_matin": 0.7835,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "doute_ia",
-     "force_pour"
-    ]
-   },
-   {
-    "id": "84823d7f9d7deb307b17327b31aefa51",
-    "date": "2026-11-29T16:00:00Z",
-    "domicile": "Fenerbahce",
-    "exterieur": "Erzurum BB",
-    "championnat": "Süper Lig",
-    "pari": "Victoire Fenerbahce",
-    "cote": 1.2,
-    "proba": 0.7637,
-    "court": "1",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888238"
-    },
-    "p_espn_matin": 0.7679,
-    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.42,
-  "proba": 0.609,
-  "estime": false,
-  "conseille": false,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "verifie:2026-11-29",
@@ -86315,7 +84000,9 @@
     "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.4255,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
    }
   ],
   "cote": 4.51,
@@ -86350,7 +84037,9 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.4499,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
    },
    {
     "id": "3e9a89fc7f5bd95d70e6fd3faaccf5d2",
@@ -86372,7 +84061,20 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 11-12, cadrés 1-2, possession 65-35 %). Kocaelispor a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "bcf1bfc44adf70bf134bd132c4a5ba87",
@@ -86405,109 +84107,6 @@
   "gain": 0.0
  },
  {
-  "cle": "prudence:342640e76c87dd0c75d13f51795d1e30",
-  "jour": "2026-11-29",
-  "cat": "prudence",
-  "jambes": [
-   {
-    "id": "342640e76c87dd0c75d13f51795d1e30",
-    "date": "2026-11-29T21:30:00Z",
-    "domicile": "Mirassol",
-    "exterieur": "Atletico Paranaense",
-    "championnat": "Brasileirão",
-    "pari": "Nul ou Mirassol",
-    "cote": 1.15,
-    "proba": 0.7677,
-    "court": "1N",
-    "espn": {
-     "ligue": "bra.1",
-     "id": "401841330"
-    },
-    "traits": [
-     "petite_cote",
-     "favori_net"
-    ]
-   }
-  ],
-  "cote": 1.15,
-  "proba": 0.7677,
-  "estime": false,
-  "conseille": true,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "note": 7.7
- },
- {
-  "cle": "prudence:3876ad367184af2f8fc04a544fc894aa",
-  "jour": "2026-11-29",
-  "cat": "prudence",
-  "jambes": [
-   {
-    "id": "3876ad367184af2f8fc04a544fc894aa",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Como",
-    "exterieur": "Juventus",
-    "championnat": "Serie A",
-    "pari": "Nul ou Como",
-    "cote": 1.21,
-    "proba": 0.7541,
-    "court": "1N",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874994"
-    },
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "doute_ia"
-    ]
-   }
-  ],
-  "cote": 1.21,
-  "proba": 0.7541,
-  "estime": false,
-  "conseille": true,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "note": 7.5
- },
- {
-  "cle": "prudence:dc63586a1b1d938a461d71bf5b36d982",
-  "jour": "2026-11-29",
-  "cat": "prudence",
-  "jambes": [
-   {
-    "id": "dc63586a1b1d938a461d71bf5b36d982",
-    "date": "2026-11-29T14:00:00Z",
-    "domicile": "Sassuolo",
-    "exterieur": "Napoli",
-    "championnat": "Serie A",
-    "pari": "Nul ou Napoli",
-    "cote": 1.19,
-    "proba": 0.7818,
-    "court": "N2",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874992"
-    },
-    "traits": [
-     "petite_cote",
-     "favori_net"
-    ]
-   }
-  ],
-  "cote": 1.19,
-  "proba": 0.7818,
-  "estime": false,
-  "conseille": true,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "note": 7.3
- },
- {
   "cle": "prudence:d3d47b94324eb7cde85bd93993437d1c",
   "jour": "2026-11-29",
   "cat": "prudence",
@@ -86529,7 +84128,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    }
   ],
   "cote": 1.32,
@@ -86537,8 +84138,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.0
  },
  {
@@ -86564,7 +84165,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false
    }
   ],
   "cote": 1.21,
@@ -86572,62 +84175,9 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.0
- },
- {
-  "cle": "prudence_combi:2026-11-29",
-  "jour": "2026-11-29",
-  "cat": "prudence_combi",
-  "jambes": [
-   {
-    "id": "3876ad367184af2f8fc04a544fc894aa",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Como",
-    "exterieur": "Juventus",
-    "championnat": "Serie A",
-    "pari": "Nul ou Como",
-    "cote": 1.21,
-    "proba": 0.7541,
-    "court": "1N",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874994"
-    },
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "doute_ia"
-    ]
-   },
-   {
-    "id": "dc63586a1b1d938a461d71bf5b36d982",
-    "date": "2026-11-29T14:00:00Z",
-    "domicile": "Sassuolo",
-    "exterieur": "Napoli",
-    "championnat": "Serie A",
-    "pari": "Nul ou Napoli",
-    "cote": 1.19,
-    "proba": 0.7818,
-    "court": "N2",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401874992"
-    },
-    "traits": [
-     "petite_cote",
-     "favori_net"
-    ]
-   }
-  ],
-  "cote": 1.44,
-  "proba": 0.5896,
-  "estime": false,
-  "conseille": true,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
  },
  {
   "cle": "prudence_gros:2026-11-29",
@@ -86709,7 +84259,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    },
    {
     "id": "3e9a89fc7f5bd95d70e6fd3faaccf5d2",
@@ -86729,11 +84281,2673 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false
    }
   ],
   "cote": 2.57,
   "proba": 0.2387,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "perdu",
+  "gain": -10.0
+ },
+ {
+  "cle": "match:dc63586a1b1d938a461d71bf5b36d982",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "dc63586a1b1d938a461d71bf5b36d982",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Sassuolo",
+    "exterieur": "Napoli",
+    "championnat": "Serie A",
+    "pari": "Victoire Napoli",
+    "cote": 1.69,
+    "proba": 0.5526,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874992"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.5496,
+      "1": 0.2239,
+      "N": 0.2265
+     },
+     "winamax_fr": {
+      "2": 0.5402,
+      "1": 0.2299,
+      "N": 0.2299
+     },
+     "unibet_fr": {
+      "2": 0.5476,
+      "1": 0.2204,
+      "N": 0.232
+     },
+     "marathonbet": {
+      "2": 0.5596,
+      "1": 0.2126,
+      "N": 0.2278
+     },
+     "betclic_fr": {
+      "2": 0.5494,
+      "1": 0.2185,
+      "N": 0.2321
+     },
+     "onexbet": {
+      "2": 0.5594,
+      "1": 0.2127,
+      "N": 0.2279
+     },
+     "pmu_fr": {
+      "2": 0.561,
+      "1": 0.2072,
+      "N": 0.2318
+     },
+     "betfair_ex_eu": {
+      "2": 0.5622,
+      "1": 0.2117,
+      "N": 0.2261
+     },
+     "sport888": {
+      "2": 0.5433,
+      "1": 0.2199,
+      "N": 0.2368
+     },
+     "netbet_fr": {
+      "2": 0.551,
+      "1": 0.2217,
+      "N": 0.2273
+     }
+    },
+    "force_p": {
+     "1": 0.242,
+     "N": 0.185,
+     "2": 0.573
+    },
+    "marche_p": {
+     "1": 0.2181,
+     "N": 0.2293,
+     "2": 0.5526
+    },
+    "p_espn_matin": 0.5416,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5545,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.69,
+  "proba": 0.5526,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:a370db12aaff183a94f8e9a6acb6d4c9",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Auxerre",
+    "exterieur": "Marseille",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Marseille",
+    "cote": 1.93,
+    "proba": 0.4859,
+    "court": "2",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876393"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.2618,
+      "2": 0.4819,
+      "N": 0.2563
+     },
+     "winamax_fr": {
+      "1": 0.27,
+      "2": 0.479,
+      "N": 0.251
+     },
+     "onexbet": {
+      "1": 0.2635,
+      "2": 0.4902,
+      "N": 0.2463
+     },
+     "unibet_fr": {
+      "1": 0.2552,
+      "2": 0.4966,
+      "N": 0.2483
+     },
+     "marathonbet": {
+      "1": 0.2632,
+      "2": 0.4912,
+      "N": 0.2456
+     },
+     "pmu_fr": {
+      "1": 0.26,
+      "2": 0.491,
+      "N": 0.249
+     },
+     "betfair_ex_eu": {
+      "1": 0.2536,
+      "2": 0.4896,
+      "N": 0.2569
+     },
+     "sport888": {
+      "1": 0.2711,
+      "2": 0.4728,
+      "N": 0.2561
+     },
+     "betclic_fr": {
+      "1": 0.2647,
+      "2": 0.4801,
+      "N": 0.2552
+     },
+     "netbet_fr": {
+      "1": 0.2588,
+      "2": 0.4896,
+      "N": 0.2516
+     }
+    },
+    "force_p": {
+     "1": 0.308,
+     "N": 0.226,
+     "2": 0.466
+    },
+    "marche_p": {
+     "1": 0.2617,
+     "N": 0.2523,
+     "2": 0.4859
+    },
+    "p_espn_matin": 0.4803,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5212,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.93,
+  "proba": 0.4859,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:2aa9aa95157eb36fed45135c995cdd80",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "2aa9aa95157eb36fed45135c995cdd80",
+    "date": "2026-11-29T14:30:00Z",
+    "domicile": "SC Freiburg",
+    "exterieur": "RB Leipzig",
+    "championnat": "Bundesliga",
+    "pari": "Victoire RB Leipzig",
+    "cote": 2.4,
+    "proba": 0.3908,
+    "court": "2",
+    "espn": {
+     "ligue": "ger.1",
+     "id": "401884724"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.4039,
+      "1": 0.3475,
+      "N": 0.2486
+     },
+     "onexbet": {
+      "2": 0.4005,
+      "1": 0.3481,
+      "N": 0.2513
+     },
+     "winamax_fr": {
+      "2": 0.3879,
+      "1": 0.3642,
+      "N": 0.2479
+     },
+     "unibet_fr": {
+      "2": 0.3933,
+      "1": 0.3539,
+      "N": 0.2528
+     },
+     "marathonbet": {
+      "2": 0.3848,
+      "1": 0.363,
+      "N": 0.2522
+     },
+     "betclic_fr": {
+      "2": 0.3861,
+      "1": 0.3634,
+      "N": 0.2505
+     },
+     "betfair_ex_eu": {
+      "2": 0.3818,
+      "1": 0.357,
+      "N": 0.2612
+     },
+     "pmu_fr": {
+      "2": 0.3873,
+      "1": 0.3604,
+      "N": 0.2523
+     },
+     "sport888": {
+      "2": 0.3863,
+      "1": 0.3509,
+      "N": 0.2627
+     },
+     "netbet_fr": {
+      "2": 0.3837,
+      "1": 0.3637,
+      "N": 0.2526
+     }
+    },
+    "force_p": {
+     "1": 0.373,
+     "N": 0.257,
+     "2": 0.37
+    },
+    "marche_p": {
+     "1": 0.3561,
+     "N": 0.253,
+     "2": 0.3908
+    },
+    "p_espn_matin": 0.3848,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.3786,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.4,
+  "proba": 0.3908,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:f07207aafb2fb29c4a9f5ae9fc52ccd4",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "f07207aafb2fb29c4a9f5ae9fc52ccd4",
+    "date": "2026-11-29T15:00:00Z",
+    "domicile": "Royal Antwerp",
+    "exterieur": "Anderlecht",
+    "championnat": "Pro League",
+    "pari": "Victoire Anderlecht",
+    "cote": 1.82,
+    "proba": 0.4945,
+    "court": "2",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878928"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.5005,
+      "1": 0.2427,
+      "N": 0.2568
+     },
+     "betclic_fr": {
+      "2": 0.482,
+      "1": 0.2674,
+      "N": 0.2506
+     },
+     "unibet_fr": {
+      "2": 0.4831,
+      "1": 0.2665,
+      "N": 0.2504
+     },
+     "winamax_fr": {
+      "2": 0.4784,
+      "1": 0.2764,
+      "N": 0.2452
+     },
+     "onexbet": {
+      "2": 0.4944,
+      "1": 0.2658,
+      "N": 0.2398
+     },
+     "betfair_ex_eu": {
+      "2": 0.5035,
+      "1": 0.2467,
+      "N": 0.2498
+     },
+     "pinnacle": {
+      "2": 0.5024,
+      "1": 0.2545,
+      "N": 0.243
+     },
+     "marathonbet": {
+      "2": 0.4946,
+      "1": 0.2657,
+      "N": 0.2397
+     },
+     "sport888": {
+      "2": 0.4896,
+      "1": 0.2588,
+      "N": 0.2516
+     },
+     "netbet_fr": {
+      "2": 0.4999,
+      "1": 0.2536,
+      "N": 0.2465
+     }
+    },
+    "force_p": {
+     "1": 0.348,
+     "N": 0.242,
+     "2": 0.409
+    },
+    "marche_p": {
+     "1": 0.2586,
+     "N": 0.2469,
+     "2": 0.4945
+    },
+    "p_espn_matin": 0.4953,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.517,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.82,
+  "proba": 0.4945,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:f745c0453880329819da1ecfde118f1c",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "f745c0453880329819da1ecfde118f1c",
+    "date": "2026-11-29T15:15:00Z",
+    "domicile": "Mallorca",
+    "exterieur": "CD Castellón",
+    "championnat": "Liga 2",
+    "pari": "Victoire Mallorca",
+    "cote": 2.3,
+    "proba": 0.3767,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401882295"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.3182,
+      "1": 0.4091,
+      "N": 0.2727
+     },
+     "betclic_fr": {
+      "2": 0.3355,
+      "1": 0.3872,
+      "N": 0.2773
+     },
+     "unibet_fr": {
+      "2": 0.3322,
+      "1": 0.3863,
+      "N": 0.2815
+     },
+     "onexbet": {
+      "2": 0.3334,
+      "1": 0.3765,
+      "N": 0.2901
+     },
+     "pinnacle": {
+      "2": 0.3406,
+      "1": 0.3608,
+      "N": 0.2986
+     },
+     "marathonbet": {
+      "2": 0.3332,
+      "1": 0.3763,
+      "N": 0.2905
+     },
+     "netbet_fr": {
+      "2": 0.3335,
+      "1": 0.3799,
+      "N": 0.2865
+     },
+     "winamax_fr": {
+      "2": 0.3471,
+      "1": 0.3773,
+      "N": 0.2755
+     },
+     "betfair_ex_eu": {
+      "2": 0.3457,
+      "1": 0.3635,
+      "N": 0.2908
+     }
+    },
+    "force_p": {
+     "1": 0.307,
+     "N": 0.228,
+     "2": 0.465
+    },
+    "marche_p": {
+     "1": 0.3767,
+     "N": 0.2868,
+     "2": 0.3365
+    },
+    "p_espn_matin": 0.3704,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.3693,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.3,
+  "proba": 0.3767,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:84823d7f9d7deb307b17327b31aefa51",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "84823d7f9d7deb307b17327b31aefa51",
+    "date": "2026-11-29T16:00:00Z",
+    "domicile": "Fenerbahce",
+    "exterieur": "Erzurum BB",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Fenerbahce",
+    "cote": 1.2,
+    "proba": 0.7637,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888238"
+    },
+    "bk_p": {
+     "unibet_fr": {
+      "2": 0.0997,
+      "1": 0.726,
+      "N": 0.1742
+     },
+     "onexbet": {
+      "2": 0.0729,
+      "1": 0.7877,
+      "N": 0.1394
+     },
+     "betclic_fr": {
+      "2": 0.0918,
+      "1": 0.7456,
+      "N": 0.1627
+     },
+     "pmu_fr": {
+      "2": 0.0844,
+      "1": 0.7574,
+      "N": 0.1582
+     },
+     "pinnacle": {
+      "2": 0.0781,
+      "1": 0.78,
+      "N": 0.1419
+     },
+     "marathonbet": {
+      "2": 0.0791,
+      "1": 0.7684,
+      "N": 0.1524
+     },
+     "sport888": {
+      "2": 0.0914,
+      "1": 0.7495,
+      "N": 0.159
+     },
+     "winamax_fr": {
+      "2": 0.0995,
+      "1": 0.7461,
+      "N": 0.1544
+     },
+     "betfair_ex_eu": {
+      "2": 0.0734,
+      "1": 0.7807,
+      "N": 0.1458
+     },
+     "netbet_fr": {
+      "2": 0.0841,
+      "1": 0.761,
+      "N": 0.1549
+     }
+    },
+    "force_p": {
+     "1": 0.737,
+     "N": 0.138,
+     "2": 0.125
+    },
+    "marche_p": {
+     "1": 0.7637,
+     "N": 0.1524,
+     "2": 0.0839
+    },
+    "p_espn_matin": 0.7679,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.7587,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.2,
+  "proba": 0.7637,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:71c08940a73e9f42d503449f052a1bdf",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "71c08940a73e9f42d503449f052a1bdf",
+    "date": "2026-11-29T16:15:00Z",
+    "domicile": "Toulouse",
+    "exterieur": "Rennes",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Toulouse",
+    "cote": 2.2,
+    "proba": 0.419,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876386"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.3159,
+      "1": 0.4235,
+      "N": 0.2607
+     },
+     "winamax_fr": {
+      "2": 0.3251,
+      "1": 0.4158,
+      "N": 0.2591
+     },
+     "onexbet": {
+      "2": 0.3154,
+      "1": 0.4223,
+      "N": 0.2624
+     },
+     "unibet_fr": {
+      "2": 0.3143,
+      "1": 0.419,
+      "N": 0.2667
+     },
+     "marathonbet": {
+      "2": 0.3153,
+      "1": 0.4222,
+      "N": 0.2626
+     },
+     "betclic_fr": {
+      "2": 0.3163,
+      "1": 0.4212,
+      "N": 0.2625
+     },
+     "betfair_ex_eu": {
+      "2": 0.315,
+      "1": 0.4204,
+      "N": 0.2646
+     },
+     "pmu_fr": {
+      "2": 0.3326,
+      "1": 0.4043,
+      "N": 0.2631
+     },
+     "sport888": {
+      "2": 0.3153,
+      "1": 0.4157,
+      "N": 0.269
+     },
+     "netbet_fr": {
+      "2": 0.317,
+      "1": 0.4193,
+      "N": 0.2637
+     }
+    },
+    "force_p": {
+     "1": 0.407,
+     "N": 0.248,
+     "2": 0.345
+    },
+    "marche_p": {
+     "1": 0.419,
+     "N": 0.2632,
+     "2": 0.3178
+    },
+    "p_espn_matin": 0.4226,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4255,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.2,
+  "proba": 0.419,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:98dc79e39433bb4c59bf9753e35a5cdf",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "98dc79e39433bb4c59bf9753e35a5cdf",
+    "date": "2026-11-29T16:30:00Z",
+    "domicile": "TSG Hoffenheim",
+    "exterieur": "Augsburg",
+    "championnat": "Bundesliga",
+    "pari": "Victoire TSG Hoffenheim",
+    "cote": 1.7,
+    "proba": 0.5417,
+    "court": "1",
+    "espn": {
+     "ligue": "ger.1",
+     "id": "401884725"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.2539,
+      "1": 0.5358,
+      "N": 0.2104
+     },
+     "onexbet": {
+      "2": 0.2439,
+      "1": 0.5474,
+      "N": 0.2087
+     },
+     "winamax_fr": {
+      "2": 0.2634,
+      "1": 0.5331,
+      "N": 0.2035
+     },
+     "unibet_fr": {
+      "2": 0.246,
+      "1": 0.5432,
+      "N": 0.2108
+     },
+     "marathonbet": {
+      "2": 0.2434,
+      "1": 0.5481,
+      "N": 0.2085
+     },
+     "betclic_fr": {
+      "2": 0.2425,
+      "1": 0.5464,
+      "N": 0.2111
+     },
+     "betfair_ex_eu": {
+      "2": 0.2473,
+      "1": 0.5376,
+      "N": 0.2151
+     },
+     "pmu_fr": {
+      "2": 0.2337,
+      "1": 0.5549,
+      "N": 0.2114
+     },
+     "sport888": {
+      "2": 0.2488,
+      "1": 0.5321,
+      "N": 0.2192
+     },
+     "netbet_fr": {
+      "2": 0.2409,
+      "1": 0.5469,
+      "N": 0.2122
+     }
+    },
+    "force_p": {
+     "1": 0.534,
+     "N": 0.197,
+     "2": 0.268
+    },
+    "marche_p": {
+     "1": 0.5417,
+     "N": 0.2112,
+     "2": 0.2471
+    },
+    "p_espn_matin": 0.5314,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5127,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.7,
+  "proba": 0.5417,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:c979bd4559d2d81a8e2fe8f2d4aec376",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
+    "date": "2026-11-29T17:00:00Z",
+    "domicile": "AS Roma",
+    "exterieur": "Monza",
+    "championnat": "Serie A",
+    "pari": "Victoire AS Roma",
+    "cote": 1.18,
+    "proba": 0.7975,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874769"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.793,
+      "2": 0.0802,
+      "N": 0.1268
+     },
+     "winamax_fr": {
+      "1": 0.7884,
+      "2": 0.0907,
+      "N": 0.1209
+     },
+     "unibet_fr": {
+      "1": 0.794,
+      "2": 0.0801,
+      "N": 0.1259
+     },
+     "marathonbet": {
+      "1": 0.8031,
+      "2": 0.0695,
+      "N": 0.1274
+     },
+     "betclic_fr": {
+      "1": 0.7858,
+      "2": 0.0863,
+      "N": 0.1279
+     },
+     "onexbet": {
+      "1": 0.8142,
+      "2": 0.0657,
+      "N": 0.1201
+     },
+     "pmu_fr": {
+      "1": 0.7927,
+      "2": 0.0746,
+      "N": 0.1327
+     },
+     "betfair_ex_eu": {
+      "1": 0.8147,
+      "2": 0.0641,
+      "N": 0.1212
+     },
+     "sport888": {
+      "1": 0.7893,
+      "2": 0.0776,
+      "N": 0.1331
+     },
+     "netbet_fr": {
+      "1": 0.795,
+      "2": 0.0755,
+      "N": 0.1295
+     }
+    },
+    "force_p": {
+     "1": 0.783,
+     "N": 0.108,
+     "2": 0.109
+    },
+    "marche_p": {
+     "1": 0.7975,
+     "N": 0.1263,
+     "2": 0.0761
+    },
+    "p_espn_matin": 0.7835,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.7649,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.18,
+  "proba": 0.7975,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:630736ab8e87597d5ac6e58133d7f7d0",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "630736ab8e87597d5ac6e58133d7f7d0",
+    "date": "2026-11-29T17:30:00Z",
+    "domicile": "Standard Liege",
+    "exterieur": "Club Brugge",
+    "championnat": "Pro League",
+    "pari": "Victoire Club Brugge",
+    "cote": 1.47,
+    "proba": 0.6107,
+    "court": "2",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878927"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.6297,
+      "1": 0.1614,
+      "N": 0.2089
+     },
+     "unibet_fr": {
+      "2": 0.5909,
+      "1": 0.197,
+      "N": 0.2121
+     },
+     "betclic_fr": {
+      "2": 0.5977,
+      "1": 0.1931,
+      "N": 0.2092
+     },
+     "onexbet": {
+      "2": 0.6201,
+      "1": 0.1775,
+      "N": 0.2023
+     },
+     "pinnacle": {
+      "2": 0.6088,
+      "1": 0.1861,
+      "N": 0.2051
+     },
+     "betfair_ex_eu": {
+      "2": 0.6222,
+      "1": 0.1746,
+      "N": 0.2032
+     },
+     "marathonbet": {
+      "2": 0.6204,
+      "1": 0.1773,
+      "N": 0.2023
+     },
+     "sport888": {
+      "2": 0.6026,
+      "1": 0.1844,
+      "N": 0.2129
+     },
+     "winamax_fr": {
+      "2": 0.5899,
+      "1": 0.2051,
+      "N": 0.2051
+     },
+     "netbet_fr": {
+      "2": 0.6173,
+      "1": 0.1789,
+      "N": 0.2038
+     }
+    },
+    "force_p": {
+     "1": 0.212,
+     "N": 0.163,
+     "2": 0.625
+    },
+    "marche_p": {
+     "1": 0.1832,
+     "N": 0.2061,
+     "2": 0.6107
+    },
+    "p_espn_matin": 0.6016,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.6262,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.47,
+  "proba": 0.6107,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:48a0a5242bc33406117258635a4b327f",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "48a0a5242bc33406117258635a4b327f",
+    "date": "2026-11-29T17:30:00Z",
+    "domicile": "Cádiz CF",
+    "exterieur": "Córdoba",
+    "championnat": "Liga 2",
+    "pari": "Victoire Córdoba",
+    "cote": 2.04,
+    "proba": 0.4375,
+    "court": "2",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883105"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.317,
+      "2": 0.4196,
+      "N": 0.2634
+     },
+     "betclic_fr": {
+      "1": 0.3054,
+      "2": 0.4397,
+      "N": 0.2549
+     },
+     "unibet_fr": {
+      "1": 0.3049,
+      "2": 0.4379,
+      "N": 0.2572
+     },
+     "onexbet": {
+      "1": 0.3079,
+      "2": 0.4406,
+      "N": 0.2515
+     },
+     "pinnacle": {
+      "1": 0.3057,
+      "2": 0.4405,
+      "N": 0.2537
+     },
+     "marathonbet": {
+      "1": 0.3079,
+      "2": 0.4407,
+      "N": 0.2513
+     },
+     "winamax_fr": {
+      "1": 0.3152,
+      "2": 0.4335,
+      "N": 0.2513
+     },
+     "netbet_fr": {
+      "1": 0.3088,
+      "2": 0.4312,
+      "N": 0.26
+     },
+     "betfair_ex_eu": {
+      "1": 0.3043,
+      "2": 0.4454,
+      "N": 0.2503
+     }
+    },
+    "force_p": {
+     "1": 0.324,
+     "N": 0.238,
+     "2": 0.438
+    },
+    "marche_p": {
+     "1": 0.308,
+     "N": 0.2545,
+     "2": 0.4375
+    },
+    "p_espn_matin": 0.431,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4309,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.04,
+  "proba": 0.4375,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:adf2cdd99a32b11949f854bb84271604",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "adf2cdd99a32b11949f854bb84271604",
+    "date": "2026-11-29T18:15:00Z",
+    "domicile": "Union Saint-Gilloise",
+    "exterieur": "Gent",
+    "championnat": "Pro League",
+    "pari": "Victoire Union Saint-Gilloise",
+    "cote": 1.4,
+    "proba": 0.6334,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878925"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.1412,
+      "1": 0.6488,
+      "N": 0.2101
+     },
+     "unibet_fr": {
+      "2": 0.1656,
+      "1": 0.6135,
+      "N": 0.2209
+     },
+     "betclic_fr": {
+      "2": 0.164,
+      "1": 0.6151,
+      "N": 0.2208
+     },
+     "betfair_ex_eu": {
+      "2": 0.1403,
+      "1": 0.6462,
+      "N": 0.2135
+     },
+     "onexbet": {
+      "2": 0.1443,
+      "1": 0.6411,
+      "N": 0.2146
+     },
+     "pinnacle": {
+      "2": 0.1516,
+      "1": 0.6331,
+      "N": 0.2153
+     },
+     "marathonbet": {
+      "2": 0.1441,
+      "1": 0.6412,
+      "N": 0.2147
+     },
+     "sport888": {
+      "2": 0.15,
+      "1": 0.625,
+      "N": 0.225
+     },
+     "winamax_fr": {
+      "2": 0.168,
+      "1": 0.624,
+      "N": 0.208
+     },
+     "netbet_fr": {
+      "2": 0.1454,
+      "1": 0.6366,
+      "N": 0.218
+     }
+    },
+    "force_p": {
+     "1": 0.715,
+     "N": 0.13,
+     "2": 0.155
+    },
+    "marche_p": {
+     "1": 0.6334,
+     "N": 0.2159,
+     "2": 0.1508
+    },
+    "p_espn_matin": 0.64,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.64,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.4,
+  "proba": 0.6334,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:98415e21c147d701bd81e70b1af0f3a7",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "98415e21c147d701bd81e70b1af0f3a7",
+    "date": "2026-11-29T18:30:00Z",
+    "domicile": "Borussia Dortmund",
+    "exterieur": "Bayer Leverkusen",
+    "championnat": "Bundesliga",
+    "pari": "Victoire Borussia Dortmund",
+    "cote": 2.07,
+    "proba": 0.4473,
+    "court": "1",
+    "espn": {
+     "ligue": "ger.1",
+     "id": "401884727"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.3142,
+      "1": 0.4473,
+      "N": 0.2385
+     },
+     "onexbet": {
+      "2": 0.3109,
+      "1": 0.45,
+      "N": 0.2392
+     },
+     "winamax_fr": {
+      "2": 0.3188,
+      "1": 0.4463,
+      "N": 0.2349
+     },
+     "unibet_fr": {
+      "2": 0.3116,
+      "1": 0.4485,
+      "N": 0.24
+     },
+     "marathonbet": {
+      "2": 0.3104,
+      "1": 0.4505,
+      "N": 0.2391
+     },
+     "betclic_fr": {
+      "2": 0.3142,
+      "1": 0.4432,
+      "N": 0.2427
+     },
+     "betfair_ex_eu": {
+      "2": 0.3091,
+      "1": 0.4496,
+      "N": 0.2413
+     },
+     "pmu_fr": {
+      "2": 0.2994,
+      "1": 0.4483,
+      "N": 0.2523
+     },
+     "sport888": {
+      "2": 0.3097,
+      "1": 0.4425,
+      "N": 0.2478
+     },
+     "netbet_fr": {
+      "2": 0.3147,
+      "1": 0.4452,
+      "N": 0.2402
+     }
+    },
+    "force_p": {
+     "1": 0.632,
+     "N": 0.161,
+     "2": 0.206
+    },
+    "marche_p": {
+     "1": 0.4473,
+     "N": 0.2413,
+     "2": 0.3114
+    },
+    "p_espn_matin": 0.4499,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4499,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.07,
+  "proba": 0.4473,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:d0b3104f6b235f9a40a98879fffefb93",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "d0b3104f6b235f9a40a98879fffefb93",
+    "date": "2026-11-29T19:00:00Z",
+    "domicile": "Coritiba",
+    "exterieur": "Flamengo",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Flamengo",
+    "cote": 1.61,
+    "proba": 0.5796,
+    "court": "2",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841333"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.2217,
+      "2": 0.5509,
+      "N": 0.2274
+     },
+     "unibet_fr": {
+      "1": 0.2015,
+      "2": 0.5658,
+      "N": 0.2327
+     },
+     "betclic_fr": {
+      "1": 0.2008,
+      "2": 0.5645,
+      "N": 0.2347
+     },
+     "onexbet": {
+      "1": 0.1846,
+      "2": 0.5853,
+      "N": 0.2302
+     },
+     "pinnacle": {
+      "1": 0.1922,
+      "2": 0.597,
+      "N": 0.2108
+     },
+     "winamax_fr": {
+      "1": 0.2075,
+      "2": 0.566,
+      "N": 0.2264
+     },
+     "marathonbet": {
+      "1": 0.1844,
+      "2": 0.5857,
+      "N": 0.2299
+     },
+     "sport888": {
+      "1": 0.199,
+      "2": 0.5721,
+      "N": 0.2289
+     },
+     "betfair_ex_eu": {
+      "1": 0.1834,
+      "2": 0.5966,
+      "N": 0.2201
+     }
+    },
+    "force_p": {
+     "1": 0.107,
+     "N": 0.144,
+     "2": 0.749
+    },
+    "marche_p": {
+     "1": 0.1958,
+     "N": 0.2246,
+     "2": 0.5796
+    },
+    "p_espn_matin": 0.5958,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5734,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.61,
+  "proba": 0.5796,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:195e2c2a346ef3e4fd8abf18706fb982",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "195e2c2a346ef3e4fd8abf18706fb982",
+    "date": "2026-11-29T19:00:00Z",
+    "domicile": "Vitoria",
+    "exterieur": "Santos",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Santos",
+    "cote": 2.15,
+    "proba": 0.4105,
+    "court": "2",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841332"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.4187,
+      "1": 0.3082,
+      "N": 0.2731
+     },
+     "unibet_fr": {
+      "2": 0.4149,
+      "1": 0.3131,
+      "N": 0.272
+     },
+     "pinnacle": {
+      "2": 0.4075,
+      "1": 0.3302,
+      "N": 0.2623
+     },
+     "onexbet": {
+      "2": 0.4226,
+      "1": 0.3145,
+      "N": 0.2628
+     },
+     "betclic_fr": {
+      "2": 0.4061,
+      "1": 0.3189,
+      "N": 0.2751
+     },
+     "winamax_fr": {
+      "2": 0.4044,
+      "1": 0.3281,
+      "N": 0.2675
+     },
+     "marathonbet": {
+      "2": 0.4229,
+      "1": 0.3143,
+      "N": 0.2628
+     },
+     "sport888": {
+      "2": 0.4024,
+      "1": 0.3233,
+      "N": 0.2743
+     },
+     "betfair_ex_eu": {
+      "2": 0.402,
+      "1": 0.3292,
+      "N": 0.2688
+     }
+    },
+    "force_p": {
+     "1": 0.358,
+     "N": 0.287,
+     "2": 0.354
+    },
+    "marche_p": {
+     "1": 0.3215,
+     "N": 0.2679,
+     "2": 0.4105
+    },
+    "p_espn_matin": 0.4097,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4037,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 2.15,
+  "proba": 0.4105,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:3876ad367184af2f8fc04a544fc894aa",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "date": "2026-11-29T19:45:00Z",
+    "domicile": "Como",
+    "exterieur": "Juventus",
+    "championnat": "Serie A",
+    "pari": "Victoire Como",
+    "cote": 1.89,
+    "proba": 0.4899,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874994"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.4971,
+      "2": 0.2359,
+      "N": 0.267
+     },
+     "winamax_fr": {
+      "1": 0.4874,
+      "2": 0.2526,
+      "N": 0.26
+     },
+     "unibet_fr": {
+      "1": 0.4834,
+      "2": 0.2471,
+      "N": 0.2695
+     },
+     "marathonbet": {
+      "1": 0.4923,
+      "2": 0.2539,
+      "N": 0.2539
+     },
+     "betclic_fr": {
+      "1": 0.491,
+      "2": 0.2429,
+      "N": 0.2661
+     },
+     "onexbet": {
+      "1": 0.4924,
+      "2": 0.2538,
+      "N": 0.2538
+     },
+     "pmu_fr": {
+      "1": 0.468,
+      "2": 0.268,
+      "N": 0.264
+     },
+     "betfair_ex_eu": {
+      "1": 0.498,
+      "2": 0.2305,
+      "N": 0.2715
+     },
+     "sport888": {
+      "1": 0.485,
+      "2": 0.2504,
+      "N": 0.2647
+     },
+     "netbet_fr": {
+      "1": 0.4911,
+      "2": 0.2456,
+      "N": 0.2633
+     }
+    },
+    "force_p": {
+     "1": 0.581,
+     "N": 0.182,
+     "2": 0.236
+    },
+    "marche_p": {
+     "1": 0.4899,
+     "N": 0.264,
+     "2": 0.246
+    },
+    "p_espn_matin": 0.4845,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4927,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.89,
+  "proba": 0.4899,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:ca8aa566e27e1d05b47e8151b2066f9a",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "ca8aa566e27e1d05b47e8151b2066f9a",
+    "date": "2026-11-29T19:45:00Z",
+    "domicile": "Lyon",
+    "exterieur": "AS Monaco",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Lyon",
+    "cote": 2.25,
+    "proba": 0.4125,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876389"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.3083,
+      "1": 0.415,
+      "N": 0.2767
+     },
+     "winamax_fr": {
+      "2": 0.3243,
+      "1": 0.4054,
+      "N": 0.2703
+     },
+     "onexbet": {
+      "2": 0.3148,
+      "1": 0.4175,
+      "N": 0.2677
+     },
+     "unibet_fr": {
+      "2": 0.3026,
+      "1": 0.4223,
+      "N": 0.2751
+     },
+     "marathonbet": {
+      "2": 0.3146,
+      "1": 0.4177,
+      "N": 0.2677
+     },
+     "betfair_ex_eu": {
+      "2": 0.309,
+      "1": 0.4086,
+      "N": 0.2825
+     },
+     "pmu_fr": {
+      "2": 0.3117,
+      "1": 0.4151,
+      "N": 0.2733
+     },
+     "betclic_fr": {
+      "2": 0.3165,
+      "1": 0.4079,
+      "N": 0.2756
+     },
+     "sport888": {
+      "2": 0.3185,
+      "1": 0.4016,
+      "N": 0.2799
+     },
+     "netbet_fr": {
+      "2": 0.3163,
+      "1": 0.4127,
+      "N": 0.271
+     }
+    },
+    "force_p": {
+     "1": 0.527,
+     "N": 0.204,
+     "2": 0.269
+    },
+    "marche_p": {
+     "1": 0.4125,
+     "N": 0.2746,
+     "2": 0.3129
+    },
+    "p_espn_matin": 0.4066,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4168,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.25,
+  "proba": 0.4125,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:d12e5cab1c311e27cef5a36e8a545f3b",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "d12e5cab1c311e27cef5a36e8a545f3b",
+    "date": "2026-11-29T20:00:00Z",
+    "domicile": "Almería",
+    "exterieur": "Sporting Gijón",
+    "championnat": "Liga 2",
+    "pari": "Victoire Almería",
+    "cote": 1.47,
+    "proba": 0.6061,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883106"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.5821,
+      "2": 0.1802,
+      "N": 0.2377
+     },
+     "unibet_fr": {
+      "1": 0.5993,
+      "2": 0.1741,
+      "N": 0.2266
+     },
+     "betclic_fr": {
+      "1": 0.6016,
+      "2": 0.172,
+      "N": 0.2264
+     },
+     "winamax_fr": {
+      "1": 0.5974,
+      "2": 0.1817,
+      "N": 0.2208
+     },
+     "onexbet": {
+      "1": 0.6117,
+      "2": 0.1665,
+      "N": 0.2218
+     },
+     "marathonbet": {
+      "1": 0.6122,
+      "2": 0.1662,
+      "N": 0.2216
+     },
+     "pinnacle": {
+      "1": 0.6111,
+      "2": 0.1713,
+      "N": 0.2176
+     },
+     "betfair_ex_eu": {
+      "1": 0.615,
+      "2": 0.1547,
+      "N": 0.2303
+     },
+     "netbet_fr": {
+      "1": 0.6127,
+      "2": 0.1642,
+      "N": 0.2231
+     }
+    },
+    "force_p": {
+     "1": 0.675,
+     "N": 0.151,
+     "2": 0.174
+    },
+    "marche_p": {
+     "1": 0.6061,
+     "N": 0.2245,
+     "2": 0.1694
+    },
+    "p_espn_matin": 0.6007,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5891,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.47,
+  "proba": 0.6061,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:342640e76c87dd0c75d13f51795d1e30",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "342640e76c87dd0c75d13f51795d1e30",
+    "date": "2026-11-29T21:30:00Z",
+    "domicile": "Mirassol",
+    "exterieur": "Atletico Paranaense",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Mirassol",
+    "cote": 1.8,
+    "proba": 0.4945,
+    "court": "1",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841330"
+    },
+    "bk_p": {
+     "betclic_fr": {
+      "2": 0.2363,
+      "1": 0.4873,
+      "N": 0.2764
+     },
+     "unibet_fr": {
+      "2": 0.2328,
+      "1": 0.4918,
+      "N": 0.2754
+     },
+     "pinnacle": {
+      "2": 0.226,
+      "1": 0.4942,
+      "N": 0.2797
+     },
+     "onexbet": {
+      "2": 0.2351,
+      "1": 0.5022,
+      "N": 0.2628
+     },
+     "marathonbet": {
+      "2": 0.2348,
+      "1": 0.5026,
+      "N": 0.2626
+     },
+     "winamax_fr": {
+      "2": 0.2424,
+      "1": 0.4848,
+      "N": 0.2727
+     },
+     "sport888": {
+      "2": 0.2331,
+      "1": 0.4914,
+      "N": 0.2755
+     },
+     "betfair_ex_eu": {
+      "2": 0.2285,
+      "1": 0.4987,
+      "N": 0.2729
+     }
+    },
+    "force_p": {
+     "1": 0.419,
+     "N": 0.265,
+     "2": 0.316
+    },
+    "marche_p": {
+     "1": 0.4945,
+     "N": 0.2731,
+     "2": 0.2323
+    },
+    "p_espn_matin": 0.4953,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4953,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.8,
+  "proba": 0.4945,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:ab6bd8fa92a7a680d328f2a92431b856",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "ab6bd8fa92a7a680d328f2a92431b856",
+    "date": "2026-11-29T21:30:00Z",
+    "domicile": "Internacional",
+    "exterieur": "Bragantino-SP",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Internacional",
+    "cote": 1.86,
+    "proba": 0.4795,
+    "court": "1",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841331"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.2634,
+      "1": 0.477,
+      "N": 0.2596
+     },
+     "unibet_fr": {
+      "2": 0.2632,
+      "1": 0.4737,
+      "N": 0.2632
+     },
+     "betclic_fr": {
+      "2": 0.2651,
+      "1": 0.4682,
+      "N": 0.2667
+     },
+     "pinnacle": {
+      "2": 0.2488,
+      "1": 0.495,
+      "N": 0.2561
+     },
+     "betfair_ex_eu": {
+      "2": 0.2552,
+      "1": 0.4863,
+      "N": 0.2585
+     },
+     "onexbet": {
+      "2": 0.2671,
+      "1": 0.4771,
+      "N": 0.2557
+     },
+     "winamax_fr": {
+      "2": 0.2721,
+      "1": 0.4681,
+      "N": 0.2599
+     },
+     "marathonbet": {
+      "2": 0.2673,
+      "1": 0.4771,
+      "N": 0.2556
+     },
+     "sport888": {
+      "2": 0.2615,
+      "1": 0.4693,
+      "N": 0.2692
+     }
+    },
+    "force_p": {
+     "1": 0.352,
+     "N": 0.286,
+     "2": 0.362
+    },
+    "marche_p": {
+     "1": 0.4795,
+     "N": 0.2598,
+     "2": 0.2606
+    },
+    "p_espn_matin": 0.4832,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4832,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.86,
+  "proba": 0.4795,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:bef367df5f1268aa54d5028a259f91e5",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "bef367df5f1268aa54d5028a259f91e5",
+    "date": "2026-11-29T21:30:00Z",
+    "domicile": "Corinthians",
+    "exterieur": "Grêmio",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Corinthians",
+    "cote": 1.55,
+    "proba": 0.5769,
+    "court": "1",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841334"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.5725,
+      "2": 0.1775,
+      "N": 0.25
+     },
+     "unibet_fr": {
+      "1": 0.5657,
+      "2": 0.1877,
+      "N": 0.2466
+     },
+     "betclic_fr": {
+      "1": 0.5643,
+      "2": 0.1877,
+      "N": 0.2481
+     },
+     "onexbet": {
+      "1": 0.5887,
+      "2": 0.1738,
+      "N": 0.2375
+     },
+     "marathonbet": {
+      "1": 0.5888,
+      "2": 0.1739,
+      "N": 0.2373
+     },
+     "winamax_fr": {
+      "1": 0.565,
+      "2": 0.1933,
+      "N": 0.2417
+     },
+     "sport888": {
+      "1": 0.5691,
+      "2": 0.1833,
+      "N": 0.2476
+     },
+     "pinnacle": {
+      "1": 0.5821,
+      "2": 0.1781,
+      "N": 0.2398
+     },
+     "betfair_ex_eu": {
+      "1": 0.5832,
+      "2": 0.1719,
+      "N": 0.2449
+     }
+    },
+    "force_p": {
+     "1": 0.47,
+     "N": 0.246,
+     "2": 0.284
+    },
+    "marche_p": {
+     "1": 0.5769,
+     "N": 0.2433,
+     "2": 0.1799
+    },
+    "p_espn_matin": 0.5811,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5811,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.55,
+  "proba": 0.5769,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:c171096dbd17cc792253463f8cf09a6b",
+  "jour": "2026-11-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "c171096dbd17cc792253463f8cf09a6b",
+    "date": "2026-11-29T22:30:00Z",
+    "domicile": "Atletico Mineiro",
+    "exterieur": "Vasco da Gama",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Atletico Mineiro",
+    "cote": 2.45,
+    "proba": 0.3738,
+    "court": "1",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841328"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.3616,
+      "2": 0.3572,
+      "N": 0.2812
+     },
+     "unibet_fr": {
+      "1": 0.3828,
+      "2": 0.3429,
+      "N": 0.2743
+     },
+     "betclic_fr": {
+      "1": 0.3748,
+      "2": 0.349,
+      "N": 0.2763
+     },
+     "onexbet": {
+      "1": 0.3705,
+      "2": 0.3607,
+      "N": 0.2688
+     },
+     "marathonbet": {
+      "1": 0.3706,
+      "2": 0.3605,
+      "N": 0.2688
+     },
+     "winamax_fr": {
+      "1": 0.3713,
+      "2": 0.3561,
+      "N": 0.2726
+     },
+     "sport888": {
+      "1": 0.3719,
+      "2": 0.3478,
+      "N": 0.2803
+     },
+     "pinnacle": {
+      "1": 0.3777,
+      "2": 0.3462,
+      "N": 0.2762
+     },
+     "betfair_ex_eu": {
+      "1": 0.3777,
+      "2": 0.3457,
+      "N": 0.2766
+     }
+    },
+    "force_p": {
+     "1": 0.521,
+     "N": 0.228,
+     "2": 0.251
+    },
+    "marche_p": {
+     "1": 0.3738,
+     "N": 0.2752,
+     "2": 0.351
+    },
+    "p_espn_matin": 0.3726,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4088,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.45,
+  "proba": 0.3738,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "mixte_gros:2026-11-29:2",
+  "jour": "2026-11-29",
+  "cat": "mixte_gros",
+  "jambes": [
+   {
+    "id": "d12e5cab1c311e27cef5a36e8a545f3b",
+    "date": "2026-11-29T20:00:00Z",
+    "domicile": "Almería",
+    "exterieur": "Sporting Gijón",
+    "championnat": "Liga 2",
+    "pari": "Victoire Almería",
+    "cote": 1.47,
+    "proba": 0.6061,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883106"
+    },
+    "p_espn_matin": 0.5891,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   },
+   {
+    "id": "d0b3104f6b235f9a40a98879fffefb93",
+    "date": "2026-11-29T19:00:00Z",
+    "domicile": "Coritiba",
+    "exterieur": "Flamengo",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Flamengo",
+    "cote": 1.61,
+    "proba": 0.5796,
+    "court": "2",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841333"
+    },
+    "p_espn_matin": 0.5734,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "2aa9aa95157eb36fed45135c995cdd80",
+    "date": "2026-11-29T14:30:00Z",
+    "domicile": "SC Freiburg",
+    "exterieur": "RB Leipzig",
+    "championnat": "Bundesliga",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.578,
+    "marche": "btts",
+    "espn": {
+     "ligue": "ger.1",
+     "id": "401884724"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   },
+   {
+    "id": "48a0a5242bc33406117258635a4b327f",
+    "date": "2026-11-29T17:30:00Z",
+    "domicile": "Cádiz CF",
+    "exterieur": "Córdoba",
+    "championnat": "Liga 2",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5603,
+    "marche": "btts",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883105"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 9.23,
+  "proba": 0.1138,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "equilibre:2026-11-29",
+  "jour": "2026-11-29",
+  "cat": "equilibre",
+  "jambes": [
+   {
+    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Auxerre",
+    "exterieur": "Marseille",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Marseille",
+    "cote": 1.93,
+    "proba": 0.4859,
+    "court": "2",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876393"
+    },
+    "p_espn_matin": 0.4803,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.5212,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "dc63586a1b1d938a461d71bf5b36d982",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Sassuolo",
+    "exterieur": "Napoli",
+    "championnat": "Serie A",
+    "pari": "Victoire Napoli",
+    "cote": 1.69,
+    "proba": 0.5526,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874992"
+    },
+    "p_espn_matin": 0.5545,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 3.26,
+  "proba": 0.2685,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "gros:2026-11-29:2",
+  "jour": "2026-11-29",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "ca8aa566e27e1d05b47e8151b2066f9a",
+    "date": "2026-11-29T19:45:00Z",
+    "domicile": "Lyon",
+    "exterieur": "AS Monaco",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Lyon",
+    "cote": 2.2,
+    "proba": 0.4125,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876389"
+    },
+    "p_espn_matin": 0.4168,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Auxerre",
+    "exterieur": "Marseille",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Marseille",
+    "cote": 1.85,
+    "proba": 0.4859,
+    "court": "2",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876393"
+    },
+    "p_espn_matin": 0.5212,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "48a0a5242bc33406117258635a4b327f",
+    "date": "2026-11-29T17:30:00Z",
+    "domicile": "Cádiz CF",
+    "exterieur": "Córdoba",
+    "championnat": "Liga 2",
+    "pari": "Victoire Córdoba",
+    "cote": 2.02,
+    "proba": 0.4375,
+    "court": "2",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883105"
+    },
+    "p_espn_matin": 0.4309,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 8.22,
+  "proba": 0.0877,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "gros:2026-11-29:3",
+  "jour": "2026-11-29",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "ab6bd8fa92a7a680d328f2a92431b856",
+    "date": "2026-11-29T21:30:00Z",
+    "domicile": "Internacional",
+    "exterieur": "Bragantino-SP",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Internacional",
+    "cote": 1.86,
+    "proba": 0.4795,
+    "court": "1",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841331"
+    },
+    "p_espn_matin": 0.4832,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege",
+     "force_contre"
+    ]
+   },
+   {
+    "id": "342640e76c87dd0c75d13f51795d1e30",
+    "date": "2026-11-29T21:30:00Z",
+    "domicile": "Mirassol",
+    "exterieur": "Atletico Paranaense",
+    "championnat": "Brasileirão",
+    "pari": "Victoire Mirassol",
+    "cote": 1.8,
+    "proba": 0.4945,
+    "court": "1",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841330"
+    },
+    "p_espn_matin": 0.4953,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.4953,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "piege"
+    ]
+   },
+   {
+    "id": "f07207aafb2fb29c4a9f5ae9fc52ccd4",
+    "date": "2026-11-29T15:00:00Z",
+    "domicile": "Royal Antwerp",
+    "exterieur": "Anderlecht",
+    "championnat": "Pro League",
+    "pari": "Victoire Anderlecht",
+    "cote": 1.82,
+    "proba": 0.4945,
+    "court": "2",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878928"
+    },
+    "p_espn_matin": 0.517,
+    "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 6.09,
+  "proba": 0.1173,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "prudent:2026-11-29",
+  "jour": "2026-11-29",
+  "cat": "prudent",
+  "jambes": [
+   {
+    "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
+    "date": "2026-11-29T17:00:00Z",
+    "domicile": "AS Roma",
+    "exterieur": "Monza",
+    "championnat": "Serie A",
+    "pari": "Victoire AS Roma",
+    "cote": 1.18,
+    "proba": 0.7975,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874769"
+    },
+    "p_espn_matin": 0.7835,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.7649,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "84823d7f9d7deb307b17327b31aefa51",
+    "date": "2026-11-29T16:00:00Z",
+    "domicile": "Fenerbahce",
+    "exterieur": "Erzurum BB",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Fenerbahce",
+    "cote": 1.2,
+    "proba": 0.7637,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888238"
+    },
+    "p_espn_matin": 0.7679,
+    "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
+    "p_espn_tard": 0.7587,
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.42,
+  "proba": 0.609,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "prudence:3876ad367184af2f8fc04a544fc894aa",
+  "jour": "2026-11-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "date": "2026-11-29T19:45:00Z",
+    "domicile": "Como",
+    "exterieur": "Juventus",
+    "championnat": "Serie A",
+    "pari": "Nul ou Como",
+    "cote": 1.21,
+    "proba": 0.754,
+    "court": "1N",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874994"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.21,
+  "proba": 0.754,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.5
+ },
+ {
+  "cle": "prudence:dc63586a1b1d938a461d71bf5b36d982",
+  "jour": "2026-11-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "dc63586a1b1d938a461d71bf5b36d982",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Sassuolo",
+    "exterieur": "Napoli",
+    "championnat": "Serie A",
+    "pari": "Nul ou Napoli",
+    "cote": 1.19,
+    "proba": 0.7819,
+    "court": "N2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874992"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.19,
+  "proba": 0.7819,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.3
+ },
+ {
+  "cle": "prudence:342640e76c87dd0c75d13f51795d1e30",
+  "jour": "2026-11-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "342640e76c87dd0c75d13f51795d1e30",
+    "date": "2026-11-29T21:30:00Z",
+    "domicile": "Mirassol",
+    "exterieur": "Atletico Paranaense",
+    "championnat": "Brasileirão",
+    "pari": "Nul ou Mirassol",
+    "cote": 1.15,
+    "proba": 0.7677,
+    "court": "1N",
+    "espn": {
+     "ligue": "bra.1",
+     "id": "401841330"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.15,
+  "proba": 0.7677,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.2
+ },
+ {
+  "cle": "prudence_combi:2026-11-29",
+  "jour": "2026-11-29",
+  "cat": "prudence_combi",
+  "jambes": [
+   {
+    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "date": "2026-11-29T19:45:00Z",
+    "domicile": "Como",
+    "exterieur": "Juventus",
+    "championnat": "Serie A",
+    "pari": "Nul ou Como",
+    "cote": 1.21,
+    "proba": 0.754,
+    "court": "1N",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874994"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "dc63586a1b1d938a461d71bf5b36d982",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Sassuolo",
+    "exterieur": "Napoli",
+    "championnat": "Serie A",
+    "pari": "Nul ou Napoli",
+    "cote": 1.19,
+    "proba": 0.7819,
+    "court": "N2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874992"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.44,
+  "proba": 0.5895,
   "estime": false,
   "conseille": true,
   "mise": 10.0,

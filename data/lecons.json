@@ -1,38 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "St. Louis CITY SC - San Diego FC",
-  "pari": "Victoire St. Louis CITY SC",
-  "cote": 1.87,
-  "proba": 0.4923,
-  "score": "0-1",
-  "pourquoi": "Score 0-1 (tirs 16-13, cadrés 7-2, possession 50-50 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Chelsea - Tottenham Hotspur",
-  "pari": "Victoire Chelsea",
-  "cote": 1.95,
-  "proba": 0.4916,
-  "score": "0-2",
-  "pourquoi": "Score 0-2 (tirs 7-15, cadrés 4-4, possession 32-68 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "TSG Hoffenheim - Besiktas JK",
   "pari": "Victoire TSG Hoffenheim",
   "cote": 1.91,
@@ -6614,6 +6582,39 @@
    "malchance"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-11-29",
+  "match": "Çorum FK - Kocaelispor",
+  "pari": "Victoire Çorum FK",
+  "cote": 1.92,
+  "proba": 0.4774,
+  "score": "0-1",
+  "pourquoi": "Score 0-1 (tirs 11-12, cadrés 1-2, possession 65-35 %). Kocaelispor a marqué sur penalty.",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "penalty"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-11-29",
+  "match": "Udinese - Fiorentina",
+  "pari": "Victoire Fiorentina",
+  "cote": 2.18,
+  "proba": 0.4273,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 14-7, cadrés 4-3, possession 47-53 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]

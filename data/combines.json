@@ -1619,8 +1619,8 @@
   "proba": 0.3505,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "c836236766f7859e3c1d61caa581abe1",
@@ -1630,7 +1630,10 @@
     "exterieur": "Stoke City",
     "pari": "Victoire West Ham United",
     "court": "1",
-    "cote": 1.64
+    "cote": 1.64,
+    "res": "1",
+    "score": "1-0",
+    "ok": true
    },
    {
     "id": "d2bc2d3b4a81177cb6b86f4add6ff81f",
@@ -1640,15 +1643,18 @@
     "exterieur": "Wolverhampton Wanderers",
     "pari": "Victoire Wolverhampton Wanderers",
     "court": "2",
-    "cote": 1.55
+    "cote": 1.55,
+    "res": "N",
+    "score": "0-0",
+    "ok": false
    }
   ]
  },
  {
   "jour": "2026-11-29",
   "bookmaker": "Betclic (FR)",
-  "cote": 3.61,
-  "proba": 0.2381,
+  "cote": 3.26,
+  "proba": 0.2685,
   "conseille": false,
   "mise": 10,
   "statut": "en attente",
@@ -1665,14 +1671,14 @@
     "cote": 1.93
    },
    {
-    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "id": "dc63586a1b1d938a461d71bf5b36d982",
     "sport_key": "soccer_italy_serie_a",
-    "date": "2026-11-29T19:45:00Z",
-    "domicile": "Como",
-    "exterieur": "Juventus",
-    "pari": "Victoire Como",
-    "court": "1",
-    "cote": 1.87
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Sassuolo",
+    "exterieur": "Napoli",
+    "pari": "Victoire Napoli",
+    "court": "2",
+    "cote": 1.69
    }
   ]
  }
