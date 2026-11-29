@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2343,
+  "fin": "asson suspendu, Cresswell, Camara, Rongier, Samba incertains). Toulouse n'a concédé que 0,8 but par match et reste invaincu à domicile contre Rennes ces dernières années, ce qui justifie le 1 à 2,20.\"}, {\"n\": 6, \"verdict\": \"prudence\", \"pari\": \"1\", \"raison\": \"Je n'ai trouvé aucune actualité fiable (blessés, suspensions) sur ce match ; ma recherche n'a pas couvert cette rencontre. Hoffenheim a le meilleur bilan (VVDVD, 1,0 but encaissé par match) et Augsburg ne gagne presque jamais à l'extérieur, mais Hoffenheim joue un match européen trois jours avant et la cote de 1,70 laisse peu de marge.\"}]}",
+  "usage": {
+   "input_tokens": 61796,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 4904,
+   "output_tokens_details": {
+    "thinking_tokens": 3479
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ },
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2136,
+  "fin": "e) face à un Monaco sans victoire depuis six matchs de Ligue 1 et privé de plusieurs joueurs. Cependant Lyon n'a pas marqué dans trois de ses six derniers matchs et perd Sulc et Morton ; le 1 à 2.25 reste donc incertain.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu trouver l'actu récente (blessés, forme, rotation) de ce match, ma recherche ayant atteint sa limite ; seules les stats sont connues : Internacional a perdu 3 de ses 5 derniers matchs et Bragantino n'a gagné aucun de ses 5 derniers déplacements. Sans information fiable, je ne joue pas ce match.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 56116,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 5615,
+   "output_tokens_details": {
+    "thinking_tokens": 4246
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

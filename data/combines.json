@@ -1643,5 +1643,37 @@
     "cote": 1.55
    }
   ]
+ },
+ {
+  "jour": "2026-11-29",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.61,
+  "proba": 0.2381,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+    "sport_key": "soccer_france_ligue_one",
+    "date": "2026-11-29T14:00:00Z",
+    "domicile": "Auxerre",
+    "exterieur": "Marseille",
+    "pari": "Victoire Marseille",
+    "court": "2",
+    "cote": 1.93
+   },
+   {
+    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-11-29T19:45:00Z",
+    "domicile": "Como",
+    "exterieur": "Juventus",
+    "pari": "Victoire Como",
+    "court": "1",
+    "cote": 1.87
+   }
+  ]
  }
 ]
