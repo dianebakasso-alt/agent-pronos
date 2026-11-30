@@ -1681,5 +1681,37 @@
     "cote": 1.69
    }
   ]
+ },
+ {
+  "jour": "2026-11-30",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.06,
+  "proba": 0.2805,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "pari": "Victoire Atalanta BC",
+    "court": "2",
+    "cote": 1.8
+   },
+   {
+    "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-11-30T19:45:00Z",
+    "domicile": "Cagliari",
+    "exterieur": "AC Milan",
+    "pari": "Victoire AC Milan",
+    "court": "2",
+    "cote": 1.7
+   }
+  ]
  }
 ]

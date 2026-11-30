@@ -83376,7 +83376,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    }
   ],
   "cote": 2.05,
@@ -83384,8 +83386,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 10.5
  },
  {
   "cle": "match:4e79ee7c444dbd58fe111d8f1f69b775",
@@ -83473,7 +83475,20 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "3-3",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 3-3 (tirs 20-10, cadrés 6-4, possession 54-46 %). Sint Truiden a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.33,
@@ -83481,8 +83496,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:c93dfa2135f55e761dc577ae61eca31f",
@@ -83573,7 +83588,9 @@
      "favori_net",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-5",
+    "ok": true
    }
   ],
   "cote": 1.36,
@@ -83581,8 +83598,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 3.6
  },
  {
   "cle": "match:468ebf38336fb839032102bc570787b7",
@@ -83664,7 +83681,9 @@
     "p_espn_matin_quand": "2026-11-29T05:55:38.088322+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.5,
@@ -83672,8 +83691,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 5.0
  },
  {
   "cle": "mixte_gros:2026-11-29",
@@ -83702,7 +83721,9 @@
      "favori_net",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-5",
+    "ok": true
    },
    {
     "id": "adf2cdd99a32b11949f854bb84271604",
@@ -83725,7 +83746,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.64,
-    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "score": "3-1",
+    "ok": true,
+    "clv": 0.0
    },
    {
     "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
@@ -83743,7 +83767,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "4-0",
+    "ok": true
    },
    {
     "id": "98dc79e39433bb4c59bf9753e35a5cdf",
@@ -83761,7 +83787,20 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-4",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-4 (tirs 13-19, cadrés 4-8, possession 47-53 %). 12 tirs cadrés au total, mais peu de buts.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+     "source": "espn"
+    }
    },
    {
     "id": "98415e21c147d701bd81e70b1af0f3a7",
@@ -83779,7 +83818,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-2",
+    "ok": true
    }
   ],
   "cote": 9.57,
@@ -83787,8 +83828,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "mixte:2026-11-29",
@@ -83818,7 +83859,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.7649,
-    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "score": "4-0",
+    "ok": true,
+    "clv": -0.0186
    },
    {
     "id": "98dc79e39433bb4c59bf9753e35a5cdf",
@@ -83836,7 +83880,20 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-4",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-4 (tirs 13-19, cadrés 4-8, possession 47-53 %). 12 tirs cadrés au total, mais peu de buts.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+     "source": "espn"
+    }
    },
    {
     "id": "c93dfa2135f55e761dc577ae61eca31f",
@@ -83854,7 +83911,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-5",
+    "ok": true
    }
   ],
   "cote": 3.5,
@@ -83862,8 +83921,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "gros:2026-11-29",
@@ -83889,7 +83948,17 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 13-25, cadrés 4-7, possession 49-51 %). Bayer Leverkusen a été plus dangereux (7 tirs cadrés contre 4).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "3e9a89fc7f5bd95d70e6fd3faaccf5d2",
@@ -83980,7 +84049,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    },
    {
     "id": "71c08940a73e9f42d503449f052a1bdf",
@@ -84002,7 +84073,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4255,
-    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "score": "3-2",
+    "ok": true,
+    "clv": 0.0029
    }
   ],
   "cote": 4.51,
@@ -84010,8 +84084,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 35.1
  },
  {
   "cle": "systeme:2026-11-29",
@@ -84039,7 +84113,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4499,
-    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00"
+    "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
+    "score": "1-2",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 13-25, cadrés 4-7, possession 49-51 %). Bayer Leverkusen a été plus dangereux (7 tirs cadrés contre 4).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "3e9a89fc7f5bd95d70e6fd3faaccf5d2",
@@ -84095,7 +84182,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    }
   ],
   "cote": 1.92,
@@ -84103,8 +84192,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "prudence:d3d47b94324eb7cde85bd93993437d1c",
@@ -84383,7 +84472,21 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0129,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-21, cadrés 1-8, possession 40-60 %). Napoli a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.69,
@@ -84391,8 +84494,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:a370db12aaff183a94f8e9a6acb6d4c9",
@@ -84484,7 +84587,10 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true,
+    "clv": 0.0409
    }
   ],
   "cote": 1.93,
@@ -84492,8 +84598,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 9.3
  },
  {
   "cle": "match:2aa9aa95157eb36fed45135c995cdd80",
@@ -84583,7 +84689,21 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": -0.0062,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 13-16, cadrés 3-6, possession 47-53 %). SC Freiburg a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.4,
@@ -84591,8 +84711,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:f07207aafb2fb29c4a9f5ae9fc52ccd4",
@@ -84682,7 +84802,10 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true,
+    "clv": 0.0217
    }
   ],
   "cote": 1.82,
@@ -84690,8 +84813,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.2
  },
  {
   "cle": "match:f745c0453880329819da1ecfde118f1c",
@@ -84775,7 +84898,21 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": -0.0011,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 6-15, cadrés 0-3, possession 25-75 %). Mallorca a pris un carton rouge à la 41e; CD Castellón a été plus dangereux (3 tirs cadrés contre 0).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.3,
@@ -84783,8 +84920,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:84823d7f9d7deb307b17327b31aefa51",
@@ -84875,7 +85012,10 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true,
+    "clv": -0.0092
    }
   ],
   "cote": 1.2,
@@ -84883,8 +85023,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 2.0
  },
  {
   "cle": "match:71c08940a73e9f42d503449f052a1bdf",
@@ -84973,7 +85113,10 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-2",
+    "ok": true,
+    "clv": 0.0029
    }
   ],
   "cote": 2.2,
@@ -84981,8 +85124,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 12.0
  },
  {
   "cle": "match:98dc79e39433bb4c59bf9753e35a5cdf",
@@ -85072,7 +85215,21 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-4",
+    "ok": false,
+    "clv": -0.0187,
+    "autopsie": {
+     "pourquoi": "Score 0-4 (tirs 13-19, cadrés 4-8, possession 47-53 %). TSG Hoffenheim a pris un carton rouge à la 20e; Augsburg a été plus dangereux (8 tirs cadrés contre 4).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.7,
@@ -85080,8 +85237,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:c979bd4559d2d81a8e2fe8f2d4aec376",
@@ -85173,7 +85330,10 @@
      "favori_net",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "4-0",
+    "ok": true,
+    "clv": -0.0186
    }
   ],
   "cote": 1.18,
@@ -85181,8 +85341,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 1.8
  },
  {
   "cle": "match:630736ab8e87597d5ac6e58133d7f7d0",
@@ -85272,7 +85432,21 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": false,
+    "clv": 0.0246,
+    "autopsie": {
+     "pourquoi": "Score 3-1 (tirs 13-26, cadrés 6-8, possession 24-76 %). Club Brugge a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.47,
@@ -85280,8 +85454,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:48a0a5242bc33406117258635a4b327f",
@@ -85367,7 +85541,10 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-3",
+    "ok": true,
+    "clv": -0.0001
    }
   ],
   "cote": 2.04,
@@ -85375,8 +85552,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 10.4
  },
  {
   "cle": "match:adf2cdd99a32b11949f854bb84271604",
@@ -85466,7 +85643,10 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.4,
@@ -85474,8 +85654,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.0
  },
  {
   "cle": "match:98415e21c147d701bd81e70b1af0f3a7",
@@ -85565,7 +85745,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 13-25, cadrés 4-7, possession 49-51 %). Bayer Leverkusen a été plus dangereux (7 tirs cadrés contre 4).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.07,
@@ -85573,8 +85766,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:d0b3104f6b235f9a40a98879fffefb93",
@@ -85659,7 +85852,20 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": -0.0224,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 16-20, cadrés 7-7, possession 36-64 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.61,
@@ -85667,8 +85873,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:195e2c2a346ef3e4fd8abf18706fb982",
@@ -85752,7 +85958,10 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "exterieur"
-    ]
+    ],
+    "score": "2-3",
+    "ok": true,
+    "clv": -0.006
    }
   ],
   "cote": 2.15,
@@ -85760,8 +85969,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 11.5
  },
  {
   "cle": "match:3876ad367184af2f8fc04a544fc894aa",
@@ -85851,7 +86060,10 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true,
+    "clv": 0.0082
    }
   ],
   "cote": 1.89,
@@ -85859,8 +86071,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.9
  },
  {
   "cle": "match:ca8aa566e27e1d05b47e8151b2066f9a",
@@ -85951,7 +86163,20 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-3",
+    "ok": false,
+    "clv": 0.0102,
+    "autopsie": {
+     "pourquoi": "Score 1-3 (tirs 13-15, cadrés 2-6, possession 60-40 %). AS Monaco a été plus dangereux (6 tirs cadrés contre 2).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.25,
@@ -85959,8 +86184,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:d12e5cab1c311e27cef5a36e8a545f3b",
@@ -86044,7 +86269,10 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true,
+    "clv": -0.0116
    }
   ],
   "cote": 1.47,
@@ -86052,8 +86280,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.7
  },
  {
   "cle": "match:342640e76c87dd0c75d13f51795d1e30",
@@ -86132,7 +86360,10 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.8,
@@ -86140,8 +86371,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.0
  },
  {
   "cle": "match:ab6bd8fa92a7a680d328f2a92431b856",
@@ -86226,7 +86457,10 @@
     "traits": [
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.86,
@@ -86234,8 +86468,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.6
  },
  {
   "cle": "match:bef367df5f1268aa54d5028a259f91e5",
@@ -86319,7 +86553,10 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "force_contre"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.55,
@@ -86327,8 +86564,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 5.5
  },
  {
   "cle": "match:c171096dbd17cc792253463f8cf09a6b",
@@ -86413,7 +86650,21 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "clv": 0.0362,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 17-7, cadrés 7-2, possession 63-37 %). Atletico Mineiro a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.45,
@@ -86421,8 +86672,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "mixte_gros:2026-11-29:2",
@@ -86447,7 +86698,9 @@
     "p_espn_matin_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true
    },
    {
     "id": "d0b3104f6b235f9a40a98879fffefb93",
@@ -86468,7 +86721,19 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 16-20, cadrés 7-7, possession 36-64 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "2aa9aa95157eb36fed45135c995cdd80",
@@ -86486,7 +86751,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-2",
+    "ok": true
    },
    {
     "id": "48a0a5242bc33406117258635a4b327f",
@@ -86504,7 +86771,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-3",
+    "ok": true
    }
   ],
   "cote": 9.23,
@@ -86512,8 +86781,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "equilibre:2026-11-29",
@@ -86543,7 +86812,10 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true,
+    "clv": 0.0409
    },
    {
     "id": "dc63586a1b1d938a461d71bf5b36d982",
@@ -86565,7 +86837,20 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-21, cadrés 1-8, possession 40-60 %). Napoli a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 3.26,
@@ -86573,8 +86858,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "gros:2026-11-29:2",
@@ -86601,7 +86886,19 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-3",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-3 (tirs 13-15, cadrés 2-6, possession 60-40 %). AS Monaco a été plus dangereux (6 tirs cadrés contre 2).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "a370db12aaff183a94f8e9a6acb6d4c9",
@@ -86624,7 +86921,9 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true
    },
    {
     "id": "48a0a5242bc33406117258635a4b327f",
@@ -86646,7 +86945,9 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-3",
+    "ok": true
    }
   ],
   "cote": 8.22,
@@ -86654,8 +86955,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "gros:2026-11-29:3",
@@ -86681,7 +86982,9 @@
     "traits": [
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true
    },
    {
     "id": "342640e76c87dd0c75d13f51795d1e30",
@@ -86703,7 +87006,10 @@
     "p_espn_tard_quand": "2026-11-29T13:47:42.406856+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true,
+    "clv": 0.0
    },
    {
     "id": "f07207aafb2fb29c4a9f5ae9fc52ccd4",
@@ -86724,7 +87030,9 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 6.09,
@@ -86732,8 +87040,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 50.9
  },
  {
   "cle": "prudent:2026-11-29",
@@ -86763,7 +87071,10 @@
      "favori_net",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "4-0",
+    "ok": true,
+    "clv": -0.0186
    },
    {
     "id": "84823d7f9d7deb307b17327b31aefa51",
@@ -86787,7 +87098,10 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true,
+    "clv": -0.0092
    }
   ],
   "cote": 1.42,
@@ -86795,8 +87109,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.2
  },
  {
   "cle": "prudence:3876ad367184af2f8fc04a544fc894aa",
@@ -86821,7 +87135,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    }
   ],
   "cote": 1.21,
@@ -86829,8 +87145,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.1,
   "note": 7.5
  },
  {
@@ -86855,7 +87171,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-0",
+    "ok": true
    }
   ],
   "cote": 1.19,
@@ -86863,8 +87181,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.9,
   "note": 7.3
  },
  {
@@ -86889,7 +87207,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    }
   ],
   "cote": 1.15,
@@ -86897,8 +87217,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.5,
   "note": 7.2
  },
  {
@@ -86924,7 +87244,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    },
    {
     "id": "dc63586a1b1d938a461d71bf5b36d982",
@@ -86943,11 +87265,1024 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-0",
+    "ok": true
    }
   ],
   "cote": 1.44,
   "proba": 0.5895,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "gagné",
+  "gain": 4.4
+ },
+ {
+  "cle": "match:61e4741f21230122441a7a07f53f4341",
+  "jour": "2026-11-30",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.88,
+    "proba": 0.4821,
+    "court": "2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.2801,
+      "2": 0.4616,
+      "N": 0.2582
+     },
+     "betclic_fr": {
+      "1": 0.275,
+      "2": 0.4754,
+      "N": 0.2496
+     },
+     "onexbet": {
+      "1": 0.2684,
+      "2": 0.4844,
+      "N": 0.2472
+     },
+     "marathonbet": {
+      "1": 0.2687,
+      "2": 0.4841,
+      "N": 0.2472
+     },
+     "pinnacle": {
+      "1": 0.2687,
+      "2": 0.4924,
+      "N": 0.2389
+     },
+     "sport888": {
+      "1": 0.2685,
+      "2": 0.4779,
+      "N": 0.2536
+     },
+     "betfair_ex_eu": {
+      "1": 0.2623,
+      "2": 0.4918,
+      "N": 0.2459
+     },
+     "pmu_fr": {
+      "1": 0.2765,
+      "2": 0.4707,
+      "N": 0.2528
+     },
+     "netbet_fr": {
+      "1": 0.2709,
+      "2": 0.4811,
+      "N": 0.248
+     }
+    },
+    "force_p": {
+     "1": 0.312,
+     "N": 0.247,
+     "2": 0.441
+    },
+    "marche_p": {
+     "1": 0.2703,
+     "N": 0.2477,
+     "2": 0.4821
+    },
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.88,
+  "proba": 0.4821,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:f1d2a6064d1452074570bbc656d36a20",
+  "jour": "2026-11-30",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.8,
+    "proba": 0.5161,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.514,
+      "1": 0.2323,
+      "N": 0.2536
+     },
+     "unibet_fr": {
+      "2": 0.5133,
+      "1": 0.24,
+      "N": 0.2467
+     },
+     "marathonbet": {
+      "2": 0.5222,
+      "1": 0.2389,
+      "N": 0.2389
+     },
+     "betclic_fr": {
+      "2": 0.5144,
+      "1": 0.2387,
+      "N": 0.2469
+     },
+     "onexbet": {
+      "2": 0.5215,
+      "1": 0.2392,
+      "N": 0.2392
+     },
+     "pmu_fr": {
+      "2": 0.5179,
+      "1": 0.2361,
+      "N": 0.246
+     },
+     "sport888": {
+      "2": 0.5119,
+      "1": 0.2425,
+      "N": 0.2457
+     },
+     "betfair_ex_eu": {
+      "2": 0.5145,
+      "1": 0.2309,
+      "N": 0.2546
+     },
+     "netbet_fr": {
+      "2": 0.5183,
+      "1": 0.236,
+      "N": 0.2457
+     }
+    },
+    "force_p": {
+     "1": 0.308,
+     "N": 0.224,
+     "2": 0.468
+    },
+    "marche_p": {
+     "1": 0.2363,
+     "N": 0.2475,
+     "2": 0.5161
+    },
+    "p_espn_matin": 0.5118,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.8,
+  "proba": 0.5161,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:4106cffbfdc215fb99e5a2e60a1f9f80",
+  "jour": "2026-11-30",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "Besiktas JK",
+    "exterieur": "Galatasaray",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Besiktas JK",
+    "cote": 2.0,
+    "proba": 0.4432,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888237"
+    },
+    "bk_p": {
+     "marathonbet": {
+      "1": 0.443,
+      "2": 0.3001,
+      "N": 0.257
+     },
+     "unibet_fr": {
+      "1": 0.4426,
+      "2": 0.3066,
+      "N": 0.2508
+     },
+     "betclic_fr": {
+      "1": 0.4434,
+      "2": 0.309,
+      "N": 0.2477
+     },
+     "onexbet": {
+      "1": 0.4427,
+      "2": 0.3002,
+      "N": 0.2572
+     },
+     "sport888": {
+      "1": 0.4348,
+      "2": 0.3043,
+      "N": 0.2609
+     },
+     "pinnacle": {
+      "1": 0.4425,
+      "2": 0.2968,
+      "N": 0.2607
+     },
+     "betfair_ex_eu": {
+      "1": 0.4424,
+      "2": 0.3003,
+      "N": 0.2574
+     },
+     "pmu_fr": {
+      "1": 0.4508,
+      "2": 0.3084,
+      "N": 0.2408
+     },
+     "netbet_fr": {
+      "1": 0.4476,
+      "2": 0.304,
+      "N": 0.2484
+     }
+    },
+    "force_p": {
+     "1": 0.348,
+     "N": 0.268,
+     "2": 0.384
+    },
+    "marche_p": {
+     "1": 0.4432,
+     "N": 0.2545,
+     "2": 0.3023
+    },
+    "p_espn_matin": 0.4396,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.0,
+  "proba": 0.4432,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:3ea46ab9f2340fd32bced38ba562b5a4",
+  "jour": "2026-11-30",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "3ea46ab9f2340fd32bced38ba562b5a4",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "OB Odense BK",
+    "exterieur": "FC Nordsjaelland",
+    "championnat": "Superliga",
+    "pari": "Victoire FC Nordsjaelland",
+    "cote": 1.8,
+    "proba": 0.5035,
+    "court": "2",
+    "espn": {
+     "ligue": "den.1",
+     "id": "401874578"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.513,
+      "1": 0.2606,
+      "N": 0.2264
+     },
+     "sport888": {
+      "2": 0.4993,
+      "1": 0.2639,
+      "N": 0.2368
+     },
+     "unibet_fr": {
+      "2": 0.5012,
+      "1": 0.2625,
+      "N": 0.2363
+     },
+     "betclic_fr": {
+      "2": 0.5007,
+      "1": 0.2634,
+      "N": 0.2359
+     },
+     "marathonbet": {
+      "2": 0.4973,
+      "1": 0.2672,
+      "N": 0.2354
+     },
+     "onexbet": {
+      "2": 0.4947,
+      "1": 0.2687,
+      "N": 0.2367
+     },
+     "pmu_fr": {
+      "2": 0.4928,
+      "1": 0.2609,
+      "N": 0.2464
+     },
+     "betfair_ex_eu": {
+      "2": 0.5137,
+      "1": 0.2582,
+      "N": 0.2282
+     },
+     "netbet_fr": {
+      "2": 0.5028,
+      "1": 0.2626,
+      "N": 0.2346
+     }
+    },
+    "force_p": {
+     "1": 0.272,
+     "N": 0.23,
+     "2": 0.498
+    },
+    "marche_p": {
+     "1": 0.2626,
+     "N": 0.2338,
+     "2": 0.5035
+    },
+    "p_espn_matin": 0.5062,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.8,
+  "proba": 0.5035,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:8062a6d60846fbc6dd33e70f2eb17163",
+  "jour": "2026-11-30",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "8062a6d60846fbc6dd33e70f2eb17163",
+    "date": "2026-11-30T19:30:00Z",
+    "domicile": "Oviedo",
+    "exterieur": "Celta Fortuna",
+    "championnat": "Liga 2",
+    "pari": "Victoire Oviedo",
+    "cote": 1.41,
+    "proba": 0.6247,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883303"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.1606,
+      "1": 0.6254,
+      "N": 0.2141
+     },
+     "unibet_fr": {
+      "2": 0.1687,
+      "1": 0.6079,
+      "N": 0.2234
+     },
+     "winamax_fr": {
+      "2": 0.175,
+      "1": 0.608,
+      "N": 0.217
+     },
+     "marathonbet": {
+      "2": 0.1476,
+      "1": 0.6411,
+      "N": 0.2113
+     },
+     "onexbet": {
+      "2": 0.1478,
+      "1": 0.6405,
+      "N": 0.2116
+     },
+     "betclic_fr": {
+      "2": 0.1688,
+      "1": 0.6105,
+      "N": 0.2207
+     },
+     "pmu_fr": {
+      "2": 0.1481,
+      "1": 0.6316,
+      "N": 0.2203
+     },
+     "betfair_ex_eu": {
+      "2": 0.1519,
+      "1": 0.6272,
+      "N": 0.2209
+     }
+    },
+    "force_p": {
+     "1": 0.535,
+     "N": 0.202,
+     "2": 0.263
+    },
+    "marche_p": {
+     "1": 0.6247,
+     "N": 0.2171,
+     "2": 0.1582
+    },
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.41,
+  "proba": 0.6247,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:3d57da6bdb20b65145bc2479ee5f2ae7",
+  "jour": "2026-11-30",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "date": "2026-11-30T19:45:00Z",
+    "domicile": "Cagliari",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Victoire AC Milan",
+    "cote": 1.7,
+    "proba": 0.5435,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875019"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.535,
+      "1": 0.2047,
+      "N": 0.2603
+     },
+     "unibet_fr": {
+      "2": 0.5753,
+      "1": 0.1855,
+      "N": 0.2392
+     },
+     "marathonbet": {
+      "2": 0.5416,
+      "1": 0.2085,
+      "N": 0.2499
+     },
+     "betclic_fr": {
+      "2": 0.5385,
+      "1": 0.2057,
+      "N": 0.2557
+     },
+     "onexbet": {
+      "2": 0.5413,
+      "1": 0.2087,
+      "N": 0.25
+     },
+     "pmu_fr": {
+      "2": 0.5501,
+      "1": 0.1968,
+      "N": 0.2531
+     },
+     "betfair_ex_eu": {
+      "2": 0.5484,
+      "1": 0.1957,
+      "N": 0.2559
+     },
+     "sport888": {
+      "2": 0.529,
+      "1": 0.2138,
+      "N": 0.2572
+     },
+     "netbet_fr": {
+      "2": 0.5416,
+      "1": 0.2031,
+      "N": 0.2553
+     }
+    },
+    "force_p": {
+     "1": 0.251,
+     "N": 0.191,
+     "2": 0.558
+    },
+    "marche_p": {
+     "1": 0.2026,
+     "N": 0.254,
+     "2": 0.5435
+    },
+    "p_espn_matin": 0.5321,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.7,
+  "proba": 0.5435,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "equilibre:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "equilibre",
+  "jambes": [
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.8,
+    "proba": 0.5161,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "p_espn_matin": 0.5118,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ]
+   },
+   {
+    "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "date": "2026-11-30T19:45:00Z",
+    "domicile": "Cagliari",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Victoire AC Milan",
+    "cote": 1.7,
+    "proba": 0.5435,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875019"
+    },
+    "p_espn_matin": 0.5321,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 3.06,
+  "proba": 0.2805,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "gros:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "Besiktas JK",
+    "exterieur": "Galatasaray",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Besiktas JK",
+    "cote": 2.0,
+    "proba": 0.4432,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888237"
+    },
+    "p_espn_matin": 0.4396,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "piege"
+    ]
+   },
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.88,
+    "proba": 0.4821,
+    "court": "2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.8,
+    "proba": 0.5161,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "p_espn_matin": 0.5118,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 6.77,
+  "proba": 0.1103,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "mixte:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "mixte",
+  "jambes": [
+   {
+    "id": "8062a6d60846fbc6dd33e70f2eb17163",
+    "date": "2026-11-30T19:30:00Z",
+    "domicile": "Oviedo",
+    "exterieur": "Celta Fortuna",
+    "championnat": "Liga 2",
+    "pari": "Victoire Oviedo",
+    "cote": 1.41,
+    "proba": 0.6247,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883303"
+    },
+    "traits": [
+     "piege"
+    ]
+   },
+   {
+    "id": "3ea46ab9f2340fd32bced38ba562b5a4",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "OB Odense BK",
+    "exterieur": "FC Nordsjaelland",
+    "championnat": "Superliga",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5924,
+    "marche": "btts",
+    "espn": {
+     "ligue": "den.1",
+     "id": "401874578"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 2.84,
+  "proba": 0.3701,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "prudent:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "prudent",
+  "jambes": [
+   {
+    "id": "8062a6d60846fbc6dd33e70f2eb17163",
+    "date": "2026-11-30T19:30:00Z",
+    "domicile": "Oviedo",
+    "exterieur": "Celta Fortuna",
+    "championnat": "Liga 2",
+    "pari": "Victoire Oviedo",
+    "cote": 1.41,
+    "proba": 0.6247,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883303"
+    },
+    "traits": [
+     "piege"
+    ]
+   },
+   {
+    "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "date": "2026-11-30T19:45:00Z",
+    "domicile": "Cagliari",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Victoire AC Milan",
+    "cote": 1.7,
+    "proba": 0.5435,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875019"
+    },
+    "p_espn_matin": 0.5321,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.4,
+  "proba": 0.3395,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "systeme:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "systeme",
+  "jambes": [
+   {
+    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "Besiktas JK",
+    "exterieur": "Galatasaray",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Besiktas JK",
+    "cote": 2.0,
+    "proba": 0.4432,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888237"
+    },
+    "p_espn_matin": 0.4396,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "piege"
+    ]
+   },
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.88,
+    "proba": 0.4821,
+    "court": "2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.8,
+    "proba": 0.5161,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "p_espn_matin": 0.5118,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.75,
+  "proba": 0.4707,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "prudence:3d57da6bdb20b65145bc2479ee5f2ae7",
+  "jour": "2026-11-30",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "date": "2026-11-30T19:45:00Z",
+    "domicile": "Cagliari",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Nul ou AC Milan",
+    "cote": 1.15,
+    "proba": 0.7974,
+    "court": "N2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875019"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.15,
+  "proba": 0.7974,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 8.0
+ },
+ {
+  "cle": "prudence:61e4741f21230122441a7a07f53f4341",
+  "jour": "2026-11-30",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Nul ou Trabzonspor",
+    "cote": 1.23,
+    "proba": 0.7297,
+    "court": "N2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.23,
+  "proba": 0.7297,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.3
+ },
+ {
+  "cle": "prudence:f1d2a6064d1452074570bbc656d36a20",
+  "jour": "2026-11-30",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Nul ou Atalanta BC",
+    "cote": 1.22,
+    "proba": 0.7637,
+    "court": "N2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.22,
+  "proba": 0.7637,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.1
+ },
+ {
+  "cle": "prudence_combi:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "prudence_combi",
+  "jambes": [
+   {
+    "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+    "date": "2026-11-30T19:45:00Z",
+    "domicile": "Cagliari",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Nul ou AC Milan",
+    "cote": 1.15,
+    "proba": 0.7974,
+    "court": "N2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875019"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Nul ou Atalanta BC",
+    "cote": 1.22,
+    "proba": 0.7637,
+    "court": "N2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.4,
+  "proba": 0.609,
   "estime": false,
   "conseille": true,
   "mise": 10.0,

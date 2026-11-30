@@ -3245,5 +3245,90 @@
    "N": 3.35,
    "2": 3.0
   }
+ },
+ "61e4741f21230122441a7a07f53f4341": {
+  "jour": "2026-11-30",
+  "domicile": "Goztepe",
+  "exterieur": "Trabzonspor",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2703,
+   "N": 0.2477,
+   "2": 0.4821
+  },
+  "cotes": {
+   "1": 3.25,
+   "N": 3.58,
+   "2": 1.88
+  }
+ },
+ "f1d2a6064d1452074570bbc656d36a20": {
+  "jour": "2026-11-30",
+  "domicile": "Lecce",
+  "exterieur": "Atalanta BC",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2363,
+   "N": 0.2475,
+   "2": 0.5161
+  },
+  "cotes": {
+   "1": 3.88,
+   "N": 3.75,
+   "2": 1.8
+  }
+ },
+ "4106cffbfdc215fb99e5a2e60a1f9f80": {
+  "jour": "2026-11-30",
+  "domicile": "Besiktas JK",
+  "exterieur": "Galatasaray",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4432,
+   "N": 0.2545,
+   "2": 0.3023
+  },
+  "cotes": {
+   "1": 2.0,
+   "N": 3.65,
+   "2": 2.9
+  }
+ },
+ "3ea46ab9f2340fd32bced38ba562b5a4": {
+  "jour": "2026-11-30",
+  "domicile": "OB Odense BK",
+  "exterieur": "FC Nordsjaelland",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2626,
+   "N": 0.2338,
+   "2": 0.5035
+  },
+  "cotes": {
+   "1": 3.4,
+   "N": 3.75,
+   "2": 1.8
+  }
+ },
+ "8062a6d60846fbc6dd33e70f2eb17163": {
+  "jour": "2026-11-30",
+  "domicile": "Oviedo",
+  "exterieur": "Celta Fortuna",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.6247,
+   "N": 0.2171,
+   "2": 0.1582
+  },
+  "cotes": {
+   "1": 1.41,
+   "N": 3.95,
+   "2": 5.8
+  }
  }
 }
