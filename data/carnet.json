@@ -87369,6 +87369,199 @@
   "gain": 0.0
  },
  {
+  "cle": "gros:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "Besiktas JK",
+    "exterieur": "Galatasaray",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Besiktas JK",
+    "cote": 2.0,
+    "proba": 0.4432,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888237"
+    },
+    "p_espn_matin": 0.4396,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "piege"
+    ],
+    "p_espn_tard": 0.4211,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+   },
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.88,
+    "proba": 0.4821,
+    "court": "2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.8,
+    "proba": 0.5161,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "p_espn_matin": 0.5118,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ],
+    "p_espn_tard": 0.5135,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+   }
+  ],
+  "cote": 6.77,
+  "proba": 0.1103,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "systeme:2026-11-30",
+  "jour": "2026-11-30",
+  "cat": "systeme",
+  "jambes": [
+   {
+    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
+    "date": "2026-11-30T18:00:00Z",
+    "domicile": "Besiktas JK",
+    "exterieur": "Galatasaray",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Besiktas JK",
+    "cote": 2.0,
+    "proba": 0.4432,
+    "court": "1",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888237"
+    },
+    "p_espn_matin": 0.4396,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "piege"
+    ],
+    "p_espn_tard": 0.4211,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+   },
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.88,
+    "proba": 0.4821,
+    "court": "2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "f1d2a6064d1452074570bbc656d36a20",
+    "date": "2026-11-30T17:30:00Z",
+    "domicile": "Lecce",
+    "exterieur": "Atalanta BC",
+    "championnat": "Serie A",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.8,
+    "proba": 0.5161,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875095"
+    },
+    "p_espn_matin": 0.5118,
+    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ],
+    "p_espn_tard": 0.5135,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+   }
+  ],
+  "cote": 1.75,
+  "proba": 0.4707,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "prudence:61e4741f21230122441a7a07f53f4341",
+  "jour": "2026-11-30",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "61e4741f21230122441a7a07f53f4341",
+    "date": "2026-11-30T16:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Trabzonspor",
+    "championnat": "Süper Lig",
+    "pari": "Nul ou Trabzonspor",
+    "cote": 1.23,
+    "proba": 0.7297,
+    "court": "N2",
+    "espn": {
+     "ligue": "tur.1",
+     "id": "401888239"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.23,
+  "proba": 0.7297,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.3
+ },
+ {
   "cle": "match:f1d2a6064d1452074570bbc656d36a20",
   "jour": "2026-11-30",
   "cat": "match",
@@ -87381,7 +87574,7 @@
     "championnat": "Serie A",
     "pari": "Victoire Atalanta BC",
     "cote": 1.8,
-    "proba": 0.5161,
+    "proba": 0.5162,
     "court": "2",
     "espn": {
      "ligue": "ita.1",
@@ -87442,10 +87635,12 @@
     "marche_p": {
      "1": 0.2363,
      "N": 0.2475,
-     "2": 0.5161
+     "2": 0.5162
     },
     "p_espn_matin": 0.5118,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.5135,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -87454,7 +87649,7 @@
    }
   ],
   "cote": 1.8,
-  "proba": 0.5161,
+  "proba": 0.5162,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -87473,8 +87668,8 @@
     "exterieur": "Galatasaray",
     "championnat": "Süper Lig",
     "pari": "Victoire Besiktas JK",
-    "cote": 2.0,
-    "proba": 0.4432,
+    "cote": 2.17,
+    "proba": 0.4226,
     "court": "1",
     "espn": {
      "ligue": "tur.1",
@@ -87482,70 +87677,77 @@
     },
     "bk_p": {
      "marathonbet": {
-      "1": 0.443,
-      "2": 0.3001,
-      "N": 0.257
+      "1": 0.4227,
+      "2": 0.3131,
+      "N": 0.2642
+     },
+     "winamax_fr": {
+      "1": 0.4263,
+      "2": 0.3141,
+      "N": 0.2595
      },
      "unibet_fr": {
-      "1": 0.4426,
-      "2": 0.3066,
-      "N": 0.2508
+      "1": 0.4208,
+      "2": 0.3255,
+      "N": 0.2537
      },
      "betclic_fr": {
-      "1": 0.4434,
-      "2": 0.309,
-      "N": 0.2477
+      "1": 0.4194,
+      "2": 0.3227,
+      "N": 0.2578
      },
      "onexbet": {
-      "1": 0.4427,
-      "2": 0.3002,
-      "N": 0.2572
+      "1": 0.4232,
+      "2": 0.3127,
+      "N": 0.2641
      },
      "sport888": {
-      "1": 0.4348,
-      "2": 0.3043,
-      "N": 0.2609
+      "1": 0.4189,
+      "2": 0.3178,
+      "N": 0.2633
      },
      "pinnacle": {
-      "1": 0.4425,
-      "2": 0.2968,
-      "N": 0.2607
+      "1": 0.4255,
+      "2": 0.3191,
+      "N": 0.2553
      },
      "betfair_ex_eu": {
-      "1": 0.4424,
-      "2": 0.3003,
-      "N": 0.2574
+      "1": 0.4247,
+      "2": 0.3205,
+      "N": 0.2548
      },
      "pmu_fr": {
-      "1": 0.4508,
-      "2": 0.3084,
-      "N": 0.2408
+      "1": 0.4145,
+      "2": 0.3168,
+      "N": 0.2688
      },
      "netbet_fr": {
-      "1": 0.4476,
-      "2": 0.304,
-      "N": 0.2484
+      "1": 0.4244,
+      "2": 0.3172,
+      "N": 0.2584
      }
     },
     "force_p": {
-     "1": 0.348,
-     "N": 0.268,
-     "2": 0.384
+     "1": 0.35,
+     "N": 0.264,
+     "2": 0.386
     },
     "marche_p": {
-     "1": 0.4432,
-     "N": 0.2545,
-     "2": 0.3023
+     "1": 0.4226,
+     "N": 0.2593,
+     "2": 0.3181
     },
     "p_espn_matin": 0.4396,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.4211,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "piege"
     ]
    }
   ],
-  "cote": 2.0,
-  "proba": 0.4432,
+  "cote": 2.17,
+  "proba": 0.4226,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -87624,12 +87826,14 @@
      "2": 0.498
     },
     "marche_p": {
-     "1": 0.2626,
+     "1": 0.2627,
      "N": 0.2338,
      "2": 0.5035
     },
     "p_espn_matin": 0.5062,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.5245,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -87659,7 +87863,7 @@
     "championnat": "Liga 2",
     "pari": "Victoire Oviedo",
     "cote": 1.41,
-    "proba": 0.6247,
+    "proba": 0.6248,
     "court": "1",
     "espn": {
      "ligue": "esp.2",
@@ -87713,8 +87917,8 @@
      "2": 0.263
     },
     "marche_p": {
-     "1": 0.6247,
-     "N": 0.2171,
+     "1": 0.6248,
+     "N": 0.217,
      "2": 0.1582
     },
     "traits": [
@@ -87723,7 +87927,7 @@
    }
   ],
   "cote": 1.41,
-  "proba": 0.6247,
+  "proba": 0.6248,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -87743,7 +87947,7 @@
     "championnat": "Serie A",
     "pari": "Victoire AC Milan",
     "cote": 1.7,
-    "proba": 0.5435,
+    "proba": 0.5434,
     "court": "2",
     "espn": {
      "ligue": "ita.1",
@@ -87804,18 +88008,21 @@
     "marche_p": {
      "1": 0.2026,
      "N": 0.254,
-     "2": 0.5435
+     "2": 0.5434
     },
     "p_espn_matin": 0.5321,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.5302,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "exterieur",
+     "doute_ia",
      "force_pour"
     ]
    }
   ],
   "cote": 1.7,
-  "proba": 0.5435,
+  "proba": 0.5434,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -87835,7 +88042,7 @@
     "championnat": "Serie A",
     "pari": "Victoire Atalanta BC",
     "cote": 1.8,
-    "proba": 0.5161,
+    "proba": 0.5162,
     "court": "2",
     "espn": {
      "ligue": "ita.1",
@@ -87843,6 +88050,8 @@
     },
     "p_espn_matin": 0.5118,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.5135,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -87857,7 +88066,7 @@
     "championnat": "Serie A",
     "pari": "Victoire AC Milan",
     "cote": 1.7,
-    "proba": 0.5435,
+    "proba": 0.5434,
     "court": "2",
     "espn": {
      "ligue": "ita.1",
@@ -87865,8 +88074,11 @@
     },
     "p_espn_matin": 0.5321,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.5302,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "exterieur",
+     "doute_ia",
      "force_pour"
     ]
    }
@@ -87877,82 +88089,8 @@
   "conseille": false,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "gros:2026-11-30",
-  "jour": "2026-11-30",
-  "cat": "gros",
-  "jambes": [
-   {
-    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
-    "date": "2026-11-30T18:00:00Z",
-    "domicile": "Besiktas JK",
-    "exterieur": "Galatasaray",
-    "championnat": "Süper Lig",
-    "pari": "Victoire Besiktas JK",
-    "cote": 2.0,
-    "proba": 0.4432,
-    "court": "1",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888237"
-    },
-    "p_espn_matin": 0.4396,
-    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
-    "traits": [
-     "piege"
-    ]
-   },
-   {
-    "id": "61e4741f21230122441a7a07f53f4341",
-    "date": "2026-11-30T16:00:00Z",
-    "domicile": "Goztepe",
-    "exterieur": "Trabzonspor",
-    "championnat": "Süper Lig",
-    "pari": "Victoire Trabzonspor",
-    "cote": 1.88,
-    "proba": 0.4821,
-    "court": "2",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888239"
-    },
-    "traits": [
-     "exterieur",
-     "doute_ia"
-    ]
-   },
-   {
-    "id": "f1d2a6064d1452074570bbc656d36a20",
-    "date": "2026-11-30T17:30:00Z",
-    "domicile": "Lecce",
-    "exterieur": "Atalanta BC",
-    "championnat": "Serie A",
-    "pari": "Victoire Atalanta BC",
-    "cote": 1.8,
-    "proba": 0.5161,
-    "court": "2",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401875095"
-    },
-    "p_espn_matin": 0.5118,
-    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
-    "traits": [
-     "exterieur",
-     "doute_ia",
-     "piege"
-    ]
-   }
-  ],
-  "cote": 6.77,
-  "proba": 0.1103,
-  "estime": false,
-  "conseille": false,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "analyste": "joue"
  },
  {
   "cle": "mixte:2026-11-30",
@@ -87967,7 +88105,7 @@
     "championnat": "Liga 2",
     "pari": "Victoire Oviedo",
     "cote": 1.41,
-    "proba": 0.6247,
+    "proba": 0.6248,
     "court": "1",
     "espn": {
      "ligue": "esp.2",
@@ -87983,10 +88121,10 @@
     "domicile": "OB Odense BK",
     "exterieur": "FC Nordsjaelland",
     "championnat": "Superliga",
-    "pari": "Les 2 équipes marquent",
+    "pari": "Plus de 2,5 buts",
     "cote": null,
-    "proba": 0.5924,
-    "marche": "btts",
+    "proba": 0.577,
+    "marche": "plus25",
     "espn": {
      "ligue": "den.1",
      "id": "401874578"
@@ -87996,13 +88134,14 @@
     ]
    }
   ],
-  "cote": 2.84,
-  "proba": 0.3701,
+  "cote": 2.91,
+  "proba": 0.3605,
   "estime": true,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "analyste": "passe"
  },
  {
   "cle": "prudent:2026-11-30",
@@ -88017,7 +88156,7 @@
     "championnat": "Liga 2",
     "pari": "Victoire Oviedo",
     "cote": 1.41,
-    "proba": 0.6247,
+    "proba": 0.6248,
     "court": "1",
     "espn": {
      "ligue": "esp.2",
@@ -88035,7 +88174,7 @@
     "championnat": "Serie A",
     "pari": "Victoire AC Milan",
     "cote": 1.7,
-    "proba": 0.5435,
+    "proba": 0.5434,
     "court": "2",
     "espn": {
      "ligue": "ita.1",
@@ -88043,8 +88182,11 @@
     },
     "p_espn_matin": 0.5321,
     "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
+    "p_espn_tard": 0.5302,
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "exterieur",
+     "doute_ia",
      "force_pour"
     ]
    }
@@ -88055,82 +88197,8 @@
   "conseille": false,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "systeme:2026-11-30",
-  "jour": "2026-11-30",
-  "cat": "systeme",
-  "jambes": [
-   {
-    "id": "4106cffbfdc215fb99e5a2e60a1f9f80",
-    "date": "2026-11-30T18:00:00Z",
-    "domicile": "Besiktas JK",
-    "exterieur": "Galatasaray",
-    "championnat": "Süper Lig",
-    "pari": "Victoire Besiktas JK",
-    "cote": 2.0,
-    "proba": 0.4432,
-    "court": "1",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888237"
-    },
-    "p_espn_matin": 0.4396,
-    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
-    "traits": [
-     "piege"
-    ]
-   },
-   {
-    "id": "61e4741f21230122441a7a07f53f4341",
-    "date": "2026-11-30T16:00:00Z",
-    "domicile": "Goztepe",
-    "exterieur": "Trabzonspor",
-    "championnat": "Süper Lig",
-    "pari": "Victoire Trabzonspor",
-    "cote": 1.88,
-    "proba": 0.4821,
-    "court": "2",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888239"
-    },
-    "traits": [
-     "exterieur",
-     "doute_ia"
-    ]
-   },
-   {
-    "id": "f1d2a6064d1452074570bbc656d36a20",
-    "date": "2026-11-30T17:30:00Z",
-    "domicile": "Lecce",
-    "exterieur": "Atalanta BC",
-    "championnat": "Serie A",
-    "pari": "Victoire Atalanta BC",
-    "cote": 1.8,
-    "proba": 0.5161,
-    "court": "2",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401875095"
-    },
-    "p_espn_matin": 0.5118,
-    "p_espn_matin_quand": "2026-11-30T05:56:08.208675+00:00",
-    "traits": [
-     "exterieur",
-     "doute_ia",
-     "piege"
-    ]
-   }
-  ],
-  "cote": 1.75,
-  "proba": 0.4707,
-  "estime": false,
-  "conseille": false,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "analyste": "passe"
  },
  {
   "cle": "prudence:3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -88153,7 +88221,8 @@
     },
     "traits": [
      "petite_cote",
-     "favori_net"
+     "favori_net",
+     "doute_ia"
     ]
    }
   ],
@@ -88165,41 +88234,6 @@
   "statut": "en attente",
   "gain": 0.0,
   "note": 8.0
- },
- {
-  "cle": "prudence:61e4741f21230122441a7a07f53f4341",
-  "jour": "2026-11-30",
-  "cat": "prudence",
-  "jambes": [
-   {
-    "id": "61e4741f21230122441a7a07f53f4341",
-    "date": "2026-11-30T16:00:00Z",
-    "domicile": "Goztepe",
-    "exterieur": "Trabzonspor",
-    "championnat": "Süper Lig",
-    "pari": "Nul ou Trabzonspor",
-    "cote": 1.23,
-    "proba": 0.7297,
-    "court": "N2",
-    "espn": {
-     "ligue": "tur.1",
-     "id": "401888239"
-    },
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "doute_ia"
-    ]
-   }
-  ],
-  "cote": 1.23,
-  "proba": 0.7297,
-  "estime": false,
-  "conseille": true,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "note": 7.3
  },
  {
   "cle": "prudence:f1d2a6064d1452074570bbc656d36a20",
@@ -88257,7 +88291,8 @@
     },
     "traits": [
      "petite_cote",
-     "favori_net"
+     "favori_net",
+     "doute_ia"
     ]
    },
    {
@@ -88282,7 +88317,7 @@
    }
   ],
   "cote": 1.4,
-  "proba": 0.609,
+  "proba": 0.6089,
   "estime": false,
   "conseille": true,
   "mise": 10.0,

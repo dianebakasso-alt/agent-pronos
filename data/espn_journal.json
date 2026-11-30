@@ -1,7 +1,7 @@
 {
  "ligues": {
-  "soccer_turkey_super_league": 11,
   "soccer_italy_serie_a": 12,
+  "soccer_turkey_super_league": 11,
   "soccer_denmark_superliga": 7,
   "soccer_spain_segunda_division": 12,
   "soccer_usa_mls": 8,
@@ -13,9 +13,10 @@
   "soccer_efl_champ": 12,
   "soccer_australia_aleague": 3
  },
- "relies": 93,
+ "relies": 91,
  "manques": [
-  "soccer_usa_mls: Charlotte FC - FC Cincinnati"
+  "soccer_usa_mls: Charlotte FC - FC Cincinnati",
+  "soccer_france_ligue_two: Montpellier - Nantes"
  ],
  "europe": 36,
  "fatigue": 0

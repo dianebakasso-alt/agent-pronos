@@ -1,24 +1,23 @@
 1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…
-    🎟️ Combinés : +30% de rendement sur 42 tickets.
+    🎟️ Combinés : +27% de rendement sur 43 tickets.
 2/4 Recherche des championnats avec des matchs…
-    quota cotes : 12 championnat(s) aujourd'hui (163 crédits restants ce mois-ci)
-    ordre des championnats : Süper Lig +29 %, Serie A +25 %, Ligue 2 +17 %, Saudi Pro League +14 %, Liga 2 +7 %, Ligue des champions +4 %, MLS +4 %, Bundesliga +4 %
-    12 championnats retenus
+    quota cotes : 1 championnat(s) aujourd'hui (152 crédits restants ce mois-ci)
+    ordre des championnats : Süper Lig +29 %, Serie A +24 %, Ligue 2 +17 %, Saudi Pro League +14 %, Liga 2 +9 %, Brasileirão +5 %, Ligue des champions +4 %, MLS +4 %
+    1 championnats retenus
 3/4 Récupération des cotes…
-  ! cotes soccer_spain_segunda_division: HTTP Error 429: Too Many Requests
-    16 matchs repris du cache (cotes d'un passage précédent)
-    101 matchs analysés, 0 value bets
+    93 matchs repris du cache (cotes d'un passage précédent)
+    100 matchs analysés, 2 value bets
     Forme et stats des équipes…
-    direct : 93 matchs reliés aux scores en direct
+    direct : 91 matchs reliés aux scores en direct
     fatigue : 0 matchs avec une équipe qui joue en Europe à 3 jours
-    stats : 163 équipes trouvées, 1 manquées
-    force : 81 matchs notés · pièges : 32 favoris en alerte
-    paris de buts évités : [('plus25', 0.65), ('plus25', 0.7)]
-    calibrage buts : {'moins25': 0.816, 'plus25': 0.893, 'btts': 0.931, 'pas_btts': 1.05} · zones évitées : [] · championnats évités : ['Allsvenskan', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
-    cotes de clôture suivies : 0 paris
+    stats : 161 équipes trouvées, 1 manquées
+    force : 80 matchs notés · pièges : 32 favoris en alerte
+    paris de buts évités : [('btts', 0.6), ('plus25', 0.65), ('plus25', 0.7)]
+    calibrage buts : {'moins25': 0.816, 'plus25': 0.911, 'btts': 0.943, 'pas_btts': 1.05} · zones évitées : [] · championnats évités : ['Allsvenskan', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
+    cotes de clôture suivies : 11 paris
     bookmakers les plus justes (mêmes matchs) : onexbet (-2.2, 251 matchs), marathonbet (-2.0, 243 matchs), pinnacle (-0.9, 252 matchs)
-    autopsies gratuites : 11
+    autopsies gratuites : 0
     tickets par rendement : {'match': 0.009, 'prudent': 0.058, 'equilibre': 0.235, 'gros': 0.155, 'buts': 0.027, 'mixte': 0.149, 'mixte_gros': 0.242, 'jour': 0.034, 'prudence': -0.095} · « à éviter » de l'IA affichés seulement (70 favoris écartés, 64 % gagnés pour 59 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
-    combinés refaits avec 5 avis de l'IA
+    combinés refaits avec 6 avis de l'IA
 Site généré : site/index.html

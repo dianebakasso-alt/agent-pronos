@@ -1657,8 +1657,8 @@
   "proba": 0.2685,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "a370db12aaff183a94f8e9a6acb6d4c9",
@@ -1668,7 +1668,10 @@
     "exterieur": "Marseille",
     "pari": "Victoire Marseille",
     "court": "2",
-    "cote": 1.93
+    "cote": 1.93,
+    "res": "2",
+    "score": "0-2",
+    "ok": true
    },
    {
     "id": "dc63586a1b1d938a461d71bf5b36d982",
@@ -1678,7 +1681,10 @@
     "exterieur": "Napoli",
     "pari": "Victoire Napoli",
     "court": "2",
-    "cote": 1.69
+    "cote": 1.69,
+    "res": "N",
+    "score": "0-0",
+    "ok": false
    }
   ]
  },
