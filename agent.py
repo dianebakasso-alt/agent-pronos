@@ -14,6 +14,7 @@ from pathlib import Path
 
 import memoire
 import expert
+import analyste
 import selection
 import autopsie
 import direct
@@ -1009,6 +1010,9 @@ def main():
     if not demo:
         (DATA / "selection.json").write_text(json.dumps(sel, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # 🧐 l'analyste relit chaque ticket avec du bon sens : je joue / petite mise / je passe
+    for j in jours:
+        analyste.juger(j["combos"], carnet, maintenant)
     # le carnet de l'expert : chaque prono noté puis réglé tout seul (scores ESPN, sans crédit)
     if not demo:
         expert.noter(carnet, auj, jours[0]["analyses"], jours[0]["values"], jours[0]["combos"], maintenant,
@@ -1037,6 +1041,9 @@ def main():
         autopsie.enrichir(carnet, analyses)
         (DATA / "lecons.json").write_text(json.dumps(lecons, ensure_ascii=False, indent=1), encoding="utf-8")
         (DATA / "carnet.json").write_text(json.dumps(carnet, ensure_ascii=False, indent=1), encoding="utf-8")
+    analyste.bilan(carnet)
+    if not demo:
+        analyste.resume(jours[0]["combos"], auj, DATA / "analyste.json")
     # l'expert apprend de ses résultats : un type de ticket qui perd sur la durée n'est plus conseillé
     en_pause = expert.pauses(carnet)
     for j in jours:

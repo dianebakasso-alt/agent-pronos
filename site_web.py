@@ -270,6 +270,20 @@ def avis_jambe(j):
     return f"""<li class="avis-j {cls}"><b>{titre} :</b> {e(a.get("resume", ""))}</li>"""
 
 
+def avis_analyste(c):
+    """🧐 Le deuxième avis : l'analyste relit le ticket (je joue / petite mise / je passe)."""
+    a = c.get("analyste")
+    if not a:
+        return ""
+    import analyste
+    b = analyste.BILAN.get(a["avis"])
+    flair = ""
+    if b and b["n"] >= 10 and b["roi"] is not None:
+        flair = (f'<small class="an-b">Quand il dit « {analyste.AVIS[a["avis"]][1].lower()} » : '
+                 f'{"+" if b["roi"] >= 0 else "−"}{abs(b["roi"]) * 100:.0f} % sur {b["n"]} tickets.</small>')
+    return f'<p class="analyste an-{a["avis"]}">🧐 <b>L\'analyste :</b> {e(analyste.phrase(a))}{flair}</p>'
+
+
 def carte_combine_estime(c, jour):
     style = c["style"]
     jambes = ""
@@ -288,7 +302,7 @@ def carte_combine_estime(c, jour):
     return f"""
     <article class="carte combo st-{style} estime" id="combo-{jour}-{style}{c.get('num', '')}" data-style="{style}" data-nom="{e(c['nom'])}" data-cote="{c['cote_cible']:.4f}" data-pari="{e(json.dumps(pari, ensure_ascii=False))}">
       <div class="combo-t"><span class="ct"><i class="ct-e">{c["emoji"]}</i> <span class="ct-n">{e(c["nom"])}</span></span><span class="badge c-moyenne">À vérifier</span></div>
-      <p class="combo-desc">{e(c["desc"])}</p>
+      <p class="combo-desc">{e(c["desc"])}</p>{avis_analyste(c)}
       <div class="chance"><div class="chance-b"><span style="width:{max(3, round(c["proba"] * 100))}%"></span></div>
         <b>{pct(c["proba"])}</b><small>de chances que ça passe</small></div>
       <ul class="jambes">{jambes}</ul>
@@ -312,7 +326,7 @@ def carte_systeme(c, jour=""):
            if r is not None else "")
     return f"""<article class="carte combo st-systeme" id="combo-{jour}-systeme" data-style="systeme">
       <div class="combo-t"><span class="ct"><i class="ct-e">🎯</i> <span class="ct-n">Système 2 sur 3</span></span><span class="badge c-bonne">Moins risqué</span></div>
-      <p class="combo-desc">{e(c["desc"])}</p>
+      <p class="combo-desc">{e(c["desc"])}</p>{avis_analyste(c)}
       <div class="chance"><div class="chance-b"><span style="width:{max(3, round(c["proba"] * 100))}%"></span></div>
         <b>{pct(c["proba"])}</b><small>de chances qu'au moins 2 matchs sur 3 passent</small></div>{roi}
       <ul class="jambes">{jambes}</ul>
@@ -343,7 +357,7 @@ def carte_combine(c, jour=""):
         return carte_combine_estime(c, jour)
     badge = '<span class="badge c-bonne">Conseillé</span>' if c["conseille"] else '<span class="badge c-risque">Non conseillé</span>'
     entete = f"""<div class="combo-t"><span class="ct"><i class="ct-e">{c.get("emoji", "🎟️")}</i> <span class="ct-n">{e(c.get("nom", "Combiné"))}</span></span>{badge}</div>
-      <p class="combo-desc">{e(c.get("desc", ""))}</p>
+      <p class="combo-desc">{e(c.get("desc", ""))}</p>{avis_analyste(c)}
       <div class="chance"><div class="chance-b"><span style="width:{max(3, round(c["proba"] * 100))}%"></span></div>
         <b>{pct(c["proba"])}</b><small>de chances que ça passe</small></div>"""
     r = ROI_STYLE.get(style)
@@ -1576,6 +1590,11 @@ details {{ border-left:4px solid var(--lig, var(--line)); }}
 .combo.st-prudent .jambes li {{ border-left-color:#3b82f6; }}
 .combo.st-gros .jambes li {{ border-left-color:#f97316; }}
 .combo-desc {{ color:var(--muted); font-size:13px; margin-top:2px; }}
+.analyste {{ font-size:13px; margin:8px 0 2px; padding:7px 10px; border-radius:10px; border-left:3px solid var(--muted); background:rgba(127,127,127,.08); }}
+.analyste.an-joue {{ border-left-color:#22a35a; }}
+.analyste.an-petit {{ border-left-color:#d99a1e; }}
+.analyste.an-passe {{ border-left-color:#d0443e; }}
+.analyste .an-b {{ display:block; color:var(--muted); margin-top:2px; }}
 .chance {{ display:grid; grid-template-columns:1fr auto; grid-template-rows:auto auto; column-gap:10px; align-items:center; margin-top:10px; }}
 .chance-b {{ height:10px; border-radius:99px; background:var(--surface2); overflow:hidden; }}
 .chance-b span {{ display:block; height:100%; border-radius:99px; background:var(--grad-ticket); }}

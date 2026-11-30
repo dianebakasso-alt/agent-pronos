@@ -51,9 +51,12 @@ def _jambe(m, court=None, marche=None, pari="", cote=None, proba=None):
     return j
 
 
-def _prono(cle, jour, cat, jambes, cote, proba, estime=False, conseille=None):
-    return {"cle": cle, "jour": jour, "cat": cat, "jambes": jambes, "cote": round(cote, 2), "proba": round(proba, 4),
-            "estime": estime, "conseille": conseille, "mise": MISE, "statut": "en attente", "gain": 0.0}
+def _prono(cle, jour, cat, jambes, cote, proba, estime=False, conseille=None, analyste=None):
+    p = {"cle": cle, "jour": jour, "cat": cat, "jambes": jambes, "cote": round(cote, 2), "proba": round(proba, 4),
+         "estime": estime, "conseille": conseille, "mise": MISE, "statut": "en attente", "gain": 0.0}
+    if analyste:   # l'avis de l'analyste (joue / petit / passe) : pour mesurer son flair
+        p["analyste"] = analyste
+    return p
 
 
 def noter(carnet, jour, analyses, values, combos, maintenant, semaine=None, analyses_semaine=None):
@@ -87,7 +90,8 @@ def noter(carnet, jour, analyses, values, combos, maintenant, semaine=None, anal
         cote = c["cote_cible"] if c.get("estime") else c["cote"]
         num = f":{c['num']}" if c.get("num", 1) > 1 else ""
         nouveaux.append(_prono(f"{c['style']}:{jour}{num}", jour, c["style"], jb, cote, c["proba"],
-                               estime=bool(c.get("estime")), conseille=c.get("conseille")))
+                               estime=bool(c.get("estime")), conseille=c.get("conseille"),
+                               analyste=(c.get("analyste") or {}).get("avis")))
 
     if semaine:
         sem = maintenant.isocalendar()
