@@ -1,56 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Dijon FCO - Rodez Aveyron",
-  "pari": "Victoire Dijon FCO",
-  "cote": 2.0,
-  "proba": 0.4744,
-  "score": "1-2",
-  "pourquoi": "Score 1-2 (tirs 18-16, cadrés 6-6, possession 73-27 %). but décisif de Rodez Aveyron à la 90e.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "malchance"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "IFK Göteborg - Djurgården",
-  "pari": "Victoire Djurgården",
-  "cote": 2.0,
-  "proba": 0.4744,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 9-11, cadrés 5-2, possession 48-52 %). IFK Göteborg a été plus dangereux (5 tirs cadrés contre 2).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Lille - Brest",
-  "pari": "Victoire Lille",
-  "cote": 1.96,
-  "proba": 0.4742,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 17-8, cadrés 5-2, possession 67-33 %). Lille a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Manchester City - Paris Saint Germain",
   "pari": "Victoire Manchester City",
   "cote": 1.97,
@@ -6618,6 +6568,57 @@
    "malchance"
   ],
   "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-01",
+  "match": "Oviedo - Celta Fortuna",
+  "pari": "Victoire Oviedo",
+  "cote": 1.41,
+  "proba": 0.6248,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 9-19, cadrés 5-10, possession 50-50 %). Celta Fortuna a marqué sur penalty; Celta Fortuna a été plus dangereux (10 tirs cadrés contre 5); but décisif de Celta Fortuna à la 89e.",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "malchance",
+   "penalty"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-01",
+  "match": "OB Odense BK - FC Nordsjaelland",
+  "pari": "Victoire FC Nordsjaelland",
+  "cote": 1.8,
+  "proba": 0.5035,
+  "score": "2-1",
+  "pourquoi": "Score 2-1 (tirs 9-14, cadrés 1-6, possession 41-59 %). FC Nordsjaelland a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-01",
+  "match": "Besiktas JK - Galatasaray",
+  "pari": "Victoire Besiktas JK",
+  "cote": 2.0,
+  "proba": 0.4432,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 12-11, cadrés 5-3, possession 51-49 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]

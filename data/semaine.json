@@ -1,36 +1,5 @@
 [
  {
-  "jour": "2026-11-30",
-  "matchs": 6,
-  "value_bets": 0,
-  "combines": [
-   [
-    "gros",
-    false,
-    6.72,
-    0.11
-   ],
-   [
-    "equilibre",
-    false,
-    3.06,
-    0.281
-   ],
-   [
-    "prudent",
-    false,
-    2.4,
-    0.34
-   ],
-   [
-    "mixte",
-    null,
-    2.91,
-    0.36
-   ]
-  ]
- },
- {
   "jour": "2026-12-01",
   "matchs": 0,
   "value_bets": 0,
@@ -50,197 +19,185 @@
    [
     "mixte_gros",
     null,
-    9.69,
-    0.108
-   ],
-   [
-    "gros",
-    false,
-    5.78,
-    0.125
-   ],
-   [
-    "gros",
-    false,
-    6.12,
-    0.105
-   ],
-   [
-    "gros",
-    false,
-    7.46,
-    0.084
-   ],
-   [
-    "equilibre",
-    false,
-    2.81,
-    0.281
-   ],
-   [
-    "prudent",
-    false,
-    1.63,
-    0.486
-   ],
-   [
-    "mixte",
-    null,
-    3.14,
-    0.334
-   ]
-  ]
- },
- {
-  "jour": "2026-12-04",
-  "matchs": 14,
-  "value_bets": 0,
-  "combines": [
-   [
-    "mixte_gros",
-    null,
-    8.67,
+    8.66,
     0.121
    ],
    [
     "gros",
     false,
-    7.66,
-    0.092
+    6.71,
+    0.111
    ],
    [
     "gros",
     false,
-    6.78,
-    0.102
+    4.91,
+    0.14
    ],
    [
-    "gros",
+    "equilibre",
     false,
-    5.3,
-    0.126
+    2.82,
+    0.306
    ],
    [
     "prudent",
     false,
-    1.4,
-    0.588
+    1.63,
+    0.493
    ],
    [
     "mixte",
     null,
-    2.95,
-    0.356
+    3.09,
+    0.339
+   ]
+  ]
+ },
+ {
+  "jour": "2026-12-04",
+  "matchs": 15,
+  "value_bets": 0,
+  "combines": [
+   [
+    "mixte_gros",
+    null,
+    5.28,
+    0.199
+   ],
+   [
+    "gros",
+    false,
+    7.1,
+    0.095
+   ],
+   [
+    "gros",
+    false,
+    5.44,
+    0.129
+   ],
+   [
+    "equilibre",
+    false,
+    2.33,
+    0.36
+   ],
+   [
+    "prudent",
+    false,
+    1.43,
+    0.578
+   ],
+   [
+    "mixte",
+    null,
+    2.31,
+    0.455
    ]
   ]
  },
  {
   "jour": "2026-12-05",
   "matchs": 38,
-  "value_bets": 0,
+  "value_bets": 1,
   "combines": [
    [
     "mixte_gros",
     null,
-    7.53,
-    0.139
+    6.78,
+    0.155
    ],
    [
     "mixte_gros",
     null,
-    7.11,
-    0.148
+    6.42,
+    0.164
    ],
    [
     "mixte_gros",
     null,
-    9.11,
-    0.115
+    8.29,
+    0.127
    ],
    [
     "gros",
     false,
-    7.92,
-    0.093
-   ],
-   [
-    "gros",
-    false,
-    7.82,
-    0.1
-   ],
-   [
-    "gros",
-    false,
-    8.01,
+    7.8,
     0.096
+   ],
+   [
+    "gros",
+    false,
+    8.29,
+    0.09
+   ],
+   [
+    "gros",
+    false,
+    6.81,
+    0.11
    ],
    [
     "equilibre",
     false,
-    3.76,
-    0.228
+    2.45,
+    0.353
    ],
    [
     "prudent",
     false,
-    1.5,
-    0.556
+    1.45,
+    0.566
    ],
    [
     "mixte",
     null,
-    3.0,
-    0.35
+    2.9,
+    0.362
    ]
   ]
  },
  {
   "jour": "2026-12-06",
-  "matchs": 27,
-  "value_bets": 2,
+  "matchs": 33,
+  "value_bets": 1,
   "combines": [
    [
     "mixte_gros",
     null,
-    9.7,
-    0.108
+    10.67,
+    0.098
    ],
    [
     "mixte_gros",
     null,
-    8.75,
-    0.12
-   ],
-   [
-    "mixte_gros",
-    null,
-    10.14,
-    0.104
-   ],
-   [
-    "gros",
-    false,
-    6.4,
+    8.81,
     0.119
    ],
    [
     "gros",
     false,
-    6.78,
-    0.109
+    7.08,
+    0.103
    ],
    [
     "gros",
     false,
-    5.48,
-    0.133
+    7.36,
+    0.104
+   ],
+   [
+    "gros",
+    false,
+    4.94,
+    0.147
    ],
    [
     "equilibre",
     false,
-    3.39,
-    0.252
+    3.65,
+    0.232
    ],
    [
     "prudent",
@@ -251,7 +208,32 @@
    [
     "mixte",
     null,
-    3.36,
+    3.41,
+    0.308
+   ]
+  ]
+ },
+ {
+  "jour": "2026-12-07",
+  "matchs": 7,
+  "value_bets": 0,
+  "combines": [
+   [
+    "gros",
+    false,
+    7.86,
+    0.093
+   ],
+   [
+    "equilibre",
+    false,
+    2.72,
+    0.301
+   ],
+   [
+    "prudent",
+    false,
+    2.59,
     0.313
    ]
   ]

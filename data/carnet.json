@@ -87357,7 +87357,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.88,
@@ -87365,8 +87367,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.8
  },
  {
   "cle": "gros:2026-11-30",
@@ -87393,7 +87395,20 @@
      "piege"
     ],
     "p_espn_tard": 0.4211,
-    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
+    "score": "1-1",
+    "ok": false,
+    "clv": -0.0185,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 12-11, cadrés 5-3, possession 51-49 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "61e4741f21230122441a7a07f53f4341",
@@ -87412,7 +87427,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    },
    {
     "id": "f1d2a6064d1452074570bbc656d36a20",
@@ -87436,7 +87453,10 @@
      "piege"
     ],
     "p_espn_tard": 0.5135,
-    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
+    "score": "1-2",
+    "ok": true,
+    "clv": 0.0017
    }
   ],
   "cote": 6.77,
@@ -87444,8 +87464,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "systeme:2026-11-30",
@@ -87472,7 +87492,20 @@
      "piege"
     ],
     "p_espn_tard": 0.4211,
-    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
+    "score": "1-1",
+    "ok": false,
+    "clv": -0.0185,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 12-11, cadrés 5-3, possession 51-49 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "61e4741f21230122441a7a07f53f4341",
@@ -87491,7 +87524,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    },
    {
     "id": "f1d2a6064d1452074570bbc656d36a20",
@@ -87515,7 +87550,10 @@
      "piege"
     ],
     "p_espn_tard": 0.5135,
-    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00"
+    "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
+    "score": "1-2",
+    "ok": true,
+    "clv": 0.0017
    }
   ],
   "cote": 1.75,
@@ -87523,8 +87561,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 1.28
  },
  {
   "cle": "prudence:61e4741f21230122441a7a07f53f4341",
@@ -87549,7 +87587,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.23,
@@ -87557,8 +87597,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.3,
   "note": 7.3
  },
  {
@@ -87645,7 +87685,10 @@
      "exterieur",
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "1-2",
+    "ok": true,
+    "clv": 0.0017
    }
   ],
   "cote": 1.8,
@@ -87653,8 +87696,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.0
  },
  {
   "cle": "match:4106cffbfdc215fb99e5a2e60a1f9f80",
@@ -87743,7 +87786,20 @@
     "p_espn_tard_quand": "2026-11-30T16:13:56.048544+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": -0.0185,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 12-11, cadrés 5-3, possession 51-49 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.17,
@@ -87751,8 +87807,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:3ea46ab9f2340fd32bced38ba562b5a4",
@@ -87839,7 +87895,21 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "clv": 0.0183,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 9-14, cadrés 1-6, possession 41-59 %). FC Nordsjaelland a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.8,
@@ -87847,8 +87917,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:8062a6d60846fbc6dd33e70f2eb17163",
@@ -87923,7 +87993,21 @@
     },
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 9-19, cadrés 5-10, possession 50-50 %). Celta Fortuna a marqué sur penalty; Celta Fortuna a été plus dangereux (10 tirs cadrés contre 5); but décisif de Celta Fortuna à la 89e.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.41,
@@ -87931,8 +88015,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -88018,7 +88102,10 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true,
+    "clv": -0.0019
    }
   ],
   "cote": 1.7,
@@ -88026,8 +88113,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.0
  },
  {
   "cle": "equilibre:2026-11-30",
@@ -88056,7 +88143,10 @@
      "exterieur",
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "1-2",
+    "ok": true,
+    "clv": 0.0017
    },
    {
     "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -88080,7 +88170,10 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true,
+    "clv": -0.0019
    }
   ],
   "cote": 3.06,
@@ -88088,8 +88181,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 20.6,
   "analyste": "joue"
  },
  {
@@ -88113,7 +88206,21 @@
     },
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 9-19, cadrés 5-10, possession 50-50 %). Celta Fortuna a marqué sur penalty; Celta Fortuna a été plus dangereux (10 tirs cadrés contre 5); but décisif de Celta Fortuna à la 89e.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "3ea46ab9f2340fd32bced38ba562b5a4",
@@ -88131,7 +88238,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 2.91,
@@ -88139,8 +88248,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -88164,7 +88273,21 @@
     },
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 9-19, cadrés 5-10, possession 50-50 %). Celta Fortuna a marqué sur penalty; Celta Fortuna a été plus dangereux (10 tirs cadrés contre 5); but décisif de Celta Fortuna à la 89e.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -88188,7 +88311,10 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true,
+    "clv": -0.0019
    }
   ],
   "cote": 2.4,
@@ -88196,8 +88322,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -88223,7 +88349,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.15,
@@ -88231,8 +88359,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.5,
   "note": 8.0
  },
  {
@@ -88258,7 +88386,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-2",
+    "ok": true
    }
   ],
   "cote": 1.22,
@@ -88266,8 +88396,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.2,
   "note": 7.1
  },
  {
@@ -88293,7 +88423,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    },
    {
     "id": "f1d2a6064d1452074570bbc656d36a20",
@@ -88313,7 +88445,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-2",
+    "ok": true
    }
   ],
   "cote": 1.4,
@@ -88321,7 +88455,7 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.0
  }
 ]
