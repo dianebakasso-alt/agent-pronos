@@ -1,6 +1,6 @@
 {
  "ligues": {
-  "soccer_usa_mls": 8,
+  "soccer_usa_mls": 12,
   "soccer_brazil_campeonato": 10,
   "soccer_saudi_arabia_pro_league": 10,
   "soccer_turkey_super_league": 9,
@@ -11,12 +11,11 @@
   "soccer_efl_champ": 20,
   "soccer_australia_aleague": 3,
   "soccer_spain_segunda_division": 11,
-  "soccer_denmark_superliga": 6
+  "soccer_denmark_superliga": 6,
+  "soccer_uefa_champs_league": 9
  },
- "relies": 100,
- "manques": [
-  "soccer_usa_mls: Charlotte FC - FC Cincinnati"
- ],
+ "relies": 118,
+ "manques": [],
  "europe": 9,
  "fatigue": 0
 }

@@ -1695,8 +1695,8 @@
   "proba": 0.2805,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "gagné",
+  "gain": 20.6,
   "jambes": [
    {
     "id": "f1d2a6064d1452074570bbc656d36a20",
@@ -1706,7 +1706,10 @@
     "exterieur": "Atalanta BC",
     "pari": "Victoire Atalanta BC",
     "court": "2",
-    "cote": 1.8
+    "cote": 1.8,
+    "res": "2",
+    "score": "1-2",
+    "ok": true
    },
    {
     "id": "3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -1716,7 +1719,10 @@
     "exterieur": "AC Milan",
     "pari": "Victoire AC Milan",
     "court": "2",
-    "cote": 1.7
+    "cote": 1.7,
+    "res": "2",
+    "score": "0-1",
+    "ok": true
    }
   ]
  }
