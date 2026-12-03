@@ -1,6 +1,19 @@
 {
- "jour": "2026-12-02",
- "tickets": [],
+ "jour": "2026-12-03",
+ "tickets": [
+  {
+   "ticket": "Équilibré",
+   "cote": 2.96,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Shabab–Al-Ettifaq ; l'IA voit l'autre issue sur Al-Taawoun–Abha Club."
+  },
+  {
+   "ticket": "Prudent",
+   "cote": 1.92,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Hilal–Diriyah Club ; l'IA voit l'autre issue sur Al-Taawoun–Abha Club."
+  }
+ ],
  "bilan": {
   "joue": {
    "n": 1,

@@ -1725,5 +1725,37 @@
     "ok": true
    }
   ]
+ },
+ {
+  "jour": "2026-12-03",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.96,
+  "proba": 0.2685,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "a8ddd8ea1a2ef2bac6ca6bae934e61a9",
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "date": "2026-12-03T14:40:00Z",
+    "domicile": "Al-Shabab",
+    "exterieur": "Al-Ettifaq",
+    "pari": "Victoire Al-Shabab",
+    "court": "1",
+    "cote": 1.77
+   },
+   {
+    "id": "b830563e091ad5d2e3799ec51202825a",
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "date": "2026-12-03T14:45:00Z",
+    "domicile": "Al-Taawoun",
+    "exterieur": "Abha Club",
+    "pari": "Victoire Al-Taawoun",
+    "court": "1",
+    "cote": 1.67
+   }
+  ]
  }
 ]
