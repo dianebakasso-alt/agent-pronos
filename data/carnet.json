@@ -88913,6 +88913,8 @@
     },
     "p_espn_matin": 0.587,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.587,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": []
    }
   ],
@@ -88937,7 +88939,7 @@
     "championnat": "Saudi Pro League",
     "pari": "Victoire Al-Ittihad",
     "cote": 1.62,
-    "proba": 0.5643,
+    "proba": 0.5644,
     "court": "2",
     "espn": {
      "ligue": "ksa.1",
@@ -88982,6 +88984,8 @@
     },
     "p_espn_matin": 0.5631,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5631,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "doute_ia"
@@ -88989,7 +88993,7 @@
    }
   ],
   "cote": 1.62,
-  "proba": 0.5643,
+  "proba": 0.5644,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -89054,6 +89058,8 @@
     },
     "p_espn_matin": 0.7576,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.7576,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "petite_cote",
      "favori_net"
@@ -89151,6 +89157,8 @@
     },
     "p_espn_matin": 0.6419,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.6477,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "petite_cote",
      "favori_net",
@@ -89225,6 +89233,8 @@
     },
     "p_espn_matin": 0.4029,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4029,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "doute_ia"
     ]
@@ -89316,6 +89326,8 @@
     },
     "p_espn_matin": 0.4281,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4281,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "doute_ia",
      "piege",
@@ -89414,6 +89426,8 @@
     },
     "p_espn_matin": 0.4121,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4121,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "force_pour"
     ]
@@ -89510,6 +89524,8 @@
     },
     "p_espn_matin": 0.4205,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4205,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "piege"
@@ -89602,11 +89618,13 @@
     },
     "marche_p": {
      "1": 0.5024,
-     "N": 0.2583,
+     "N": 0.2582,
      "2": 0.2393
     },
     "p_espn_matin": 0.4971,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5055,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "piege",
      "force_pour"
@@ -89704,6 +89722,8 @@
     },
     "p_espn_matin": 0.4415,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4415,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "piege",
@@ -89802,6 +89822,8 @@
     },
     "p_espn_matin": 0.3619,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.3619,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "force_pour"
     ]
@@ -89898,6 +89920,8 @@
     },
     "p_espn_matin": 0.8194,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.8194,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "petite_cote",
      "favori_net",
@@ -89996,6 +90020,8 @@
     },
     "p_espn_matin": 0.5476,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5476,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -90025,7 +90051,7 @@
     "championnat": "Ligue 1",
     "pari": "Victoire Paris Saint Germain",
     "cote": 1.4,
-    "proba": 0.6606,
+    "proba": 0.6607,
     "court": "2",
     "espn": {
      "ligue": "fra.1",
@@ -90091,10 +90117,12 @@
     "marche_p": {
      "1": 0.1524,
      "N": 0.1869,
-     "2": 0.6606
+     "2": 0.6607
     },
     "p_espn_matin": 0.6693,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.6693,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "favori_net",
@@ -90103,7 +90131,7 @@
    }
   ],
   "cote": 1.4,
-  "proba": 0.6606,
+  "proba": 0.6607,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -90193,6 +90221,8 @@
     },
     "p_espn_matin": 0.3985,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.3985,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur"
     ]
@@ -90227,6 +90257,8 @@
     },
     "p_espn_matin": 0.5476,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5476,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -90250,6 +90282,8 @@
     },
     "p_espn_matin": 0.8194,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.8194,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "petite_cote",
      "favori_net",
@@ -90279,7 +90313,7 @@
     "championnat": "Ligue 1",
     "pari": "Victoire Paris Saint Germain",
     "cote": 1.4,
-    "proba": 0.6606,
+    "proba": 0.6607,
     "court": "2",
     "espn": {
      "ligue": "fra.1",
@@ -90287,6 +90321,8 @@
     },
     "p_espn_matin": 0.6693,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.6693,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "favori_net",
@@ -90309,6 +90345,8 @@
     },
     "p_espn_matin": 0.6419,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.6477,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "petite_cote",
      "favori_net",
@@ -90342,7 +90380,7 @@
     "championnat": "Saudi Pro League",
     "pari": "Les 2 équipes marquent",
     "cote": null,
-    "proba": 0.6208,
+    "proba": 0.6213,
     "marche": "btts",
     "espn": {
      "ligue": "ksa.1",
@@ -90371,8 +90409,8 @@
     ]
    }
   ],
-  "cote": 8.74,
-  "proba": 0.1202,
+  "cote": 8.73,
+  "proba": 0.1203,
   "estime": true,
   "conseille": null,
   "mise": 10.0,
@@ -90401,6 +90439,8 @@
     },
     "p_espn_matin": 0.4121,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4121,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "force_pour"
     ]
@@ -90421,6 +90461,8 @@
     },
     "p_espn_matin": 0.4281,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4281,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "doute_ia",
      "piege",
@@ -90443,6 +90485,8 @@
     },
     "p_espn_matin": 0.4971,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5055,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "piege",
      "force_pour"
@@ -90479,6 +90523,8 @@
     },
     "p_espn_matin": 0.4415,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4415,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "piege",
@@ -90501,6 +90547,8 @@
     },
     "p_espn_matin": 0.4029,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4029,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "doute_ia"
     ]
@@ -90521,6 +90569,8 @@
     },
     "p_espn_matin": 0.4205,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4205,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "piege"
@@ -90557,6 +90607,8 @@
     },
     "p_espn_matin": 0.3985,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.3985,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur"
     ]
@@ -90577,6 +90629,8 @@
     },
     "p_espn_matin": 0.587,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.587,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": []
    },
    {
@@ -90595,6 +90649,8 @@
     },
     "p_espn_matin": 0.5476,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5476,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -90633,6 +90689,8 @@
     },
     "p_espn_matin": 0.8194,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.8194,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "petite_cote",
      "favori_net",
@@ -90647,7 +90705,7 @@
     "championnat": "Saudi Pro League",
     "pari": "Les 2 équipes marquent",
     "cote": null,
-    "proba": 0.6208,
+    "proba": 0.6213,
     "marche": "btts",
     "espn": {
      "ligue": "ksa.1",
@@ -90677,7 +90735,7 @@
    }
   ],
   "cote": 3.55,
-  "proba": 0.2955,
+  "proba": 0.2957,
   "estime": true,
   "conseille": null,
   "mise": 10.0,
@@ -90706,6 +90764,8 @@
     },
     "p_espn_matin": 0.4121,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4121,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "force_pour"
     ]
@@ -90726,6 +90786,8 @@
     },
     "p_espn_matin": 0.4281,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.4281,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "doute_ia",
      "piege",
@@ -90748,6 +90810,8 @@
     },
     "p_espn_matin": 0.4971,
     "p_espn_matin_quand": "2026-12-04T05:35:15.593582+00:00",
+    "p_espn_tard": 0.5055,
+    "p_espn_tard_quand": "2026-12-04T05:55:51.231455+00:00",
     "traits": [
      "piege",
      "force_pour"

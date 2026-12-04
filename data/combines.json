@@ -1733,8 +1733,8 @@
   "proba": 0.2685,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "gagné",
+  "gain": 19.6,
   "jambes": [
    {
     "id": "a8ddd8ea1a2ef2bac6ca6bae934e61a9",
@@ -1744,7 +1744,10 @@
     "exterieur": "Al-Ettifaq",
     "pari": "Victoire Al-Shabab",
     "court": "1",
-    "cote": 1.77
+    "cote": 1.77,
+    "res": "1",
+    "score": "1-0",
+    "ok": true
    },
    {
     "id": "b830563e091ad5d2e3799ec51202825a",
@@ -1754,7 +1757,10 @@
     "exterieur": "Abha Club",
     "pari": "Victoire Al-Taawoun",
     "court": "1",
-    "cote": 1.67
+    "cote": 1.67,
+    "res": "1",
+    "score": "2-1",
+    "ok": true
    }
   ]
  },
