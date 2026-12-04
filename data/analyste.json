@@ -1,17 +1,47 @@
 {
- "jour": "2026-12-03",
+ "jour": "2026-12-04",
  "tickets": [
   {
    "ticket": "Équilibré",
-   "cote": 2.96,
+   "cote": 1.86,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Shabab–Al-Ettifaq ; l'IA voit l'autre issue sur Al-Taawoun–Abha Club."
+   "phrase": "✋ Je passe : l'IA dit d'éviter Bayern Munich–SC Paderborn."
   },
   {
-   "ticket": "Prudent",
-   "cote": 1.92,
+   "ticket": "Mixte gros gain",
+   "cote": 8.74,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Hilal–Diriyah Club ; l'IA voit l'autre issue sur Al-Taawoun–Abha Club."
+   "phrase": "✋ Je passe : l'IA dit d'éviter Bayern Munich–SC Paderborn ; 3 paris « beaucoup de buts » : ils passent 64 % du temps au lieu des 69 % annoncés."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 8.44,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Boulogne–Pau FC."
+  },
+  {
+   "ticket": "Gros gain n°2",
+   "cote": 9.7,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Al-Nassr–Al-Qadsiah."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 5.51,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Mixte",
+   "cote": 3.55,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Bayern Munich–SC Paderborn ; 2 paris « beaucoup de buts » : ils passent 64 % du temps au lieu des 69 % annoncés."
+  },
+  {
+   "ticket": "Système 2 sur 3",
+   "cote": 1.95,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Boulogne–Pau FC."
   }
  ],
  "bilan": {
@@ -21,9 +51,9 @@
    "roi": 2.06
   },
   "passe": {
-   "n": 2,
-   "gagnes": 0,
-   "roi": -1.0
+   "n": 4,
+   "gagnes": 2,
+   "roi": 0.22
   }
  }
 }

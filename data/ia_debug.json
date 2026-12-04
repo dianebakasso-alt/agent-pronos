@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2039,
+  "fin": "son\": \"Pau (6e) sort de deux défaites consécutives et Boulogne (14e) n'a qu'une victoire à domicile sur ses 5 derniers matchs, avec 3 nuls. Le match est équilibré, sans favori net, et les cotes 2.28 / 3.20 / 3.15 n'offrent pas de valeur identifiable.\"}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai trouvé aucune actualité sur Clermont-Metz (blessés, compositions, enjeu), donc aucune base sérieuse de pari. Metz ne gagne presque jamais à l'extérieur (1 victoire sur 5), et les deux équipes encaissent beaucoup (2.0 et 1.8 buts par match), ce qui peut rendre le match ouvert.\"}]}",
+  "usage": {
+   "input_tokens": 57808,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 8173,
+   "output_tokens_details": {
+    "thinking_tokens": 6823
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ },
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2044,
+  "fin": "dence\", \"pari\": \"2\", \"raison\": \"Le PSG, leader avec neuf victoires de suite, est sans Doué, Kvaratskhelia et Fabián Ruiz, mais Nuno Mendes revient. Toulouse perd Messali et Nicolaisen, qui est incertain, en défense. Le PSG mérite de gagner, mais une cote de 1.40 offre un gain très faible pour un risque de surprise existant.\"},\n  {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai trouvé aucune actualité sur les blessés, la forme ou l'enjeu de ce match. Les cotes (2.90 / 3.20 / 2.17) ne montrent pas d'avantage clair, et les statistiques de forme ne tranchent pas non plus.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 54602,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 5632,
+   "output_tokens_details": {
+    "thinking_tokens": 4293
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

@@ -3398,5 +3398,158 @@
    "N": 7.0,
    "2": 10.5
   }
+ },
+ "45622786ca375d98de11e12e76769b21": {
+  "jour": "2026-12-04",
+  "domicile": "Al-Khaleej",
+  "exterieur": "Al-Ittihad",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2114,
+   "N": 0.2243,
+   "2": 0.5643
+  },
+  "cotes": {
+   "1": 4.25,
+   "N": 4.0,
+   "2": 1.62
+  }
+ },
+ "1a0b104e0d1de4302de2ed3be2e8f9af": {
+  "jour": "2026-12-04",
+  "domicile": "Galatasaray",
+  "exterieur": "Çaykur Rizespor",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.6502,
+   "N": 0.1876,
+   "2": 0.1622
+  },
+  "cotes": {
+   "1": 1.39,
+   "N": 4.9,
+   "2": 6.0
+  }
+ },
+ "d133fa5b326e55af1529ff6a397b5e76": {
+  "jour": "2026-12-04",
+  "domicile": "Al-Nassr",
+  "exterieur": "Al-Qadsiah",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.4055,
+   "N": 0.2416,
+   "2": 0.3529
+  },
+  "cotes": {
+   "1": 2.2,
+   "N": 3.8,
+   "2": 2.58
+  }
+ },
+ "950dd1c38709b8c75bc4071a376daf2e": {
+  "jour": "2026-12-04",
+  "domicile": "Annecy FC",
+  "exterieur": "Stade Lavallois",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4251,
+   "N": 0.275,
+   "2": 0.2999
+  },
+  "cotes": {
+   "1": 2.1,
+   "N": 3.3,
+   "2": 3.1
+  }
+ },
+ "97ee81eed3e7940af47b6c7947eeb7fd": {
+  "jour": "2026-12-04",
+  "domicile": "Boulogne",
+  "exterieur": "Pau FC",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4105,
+   "N": 0.2948,
+   "2": 0.2948
+  },
+  "cotes": {
+   "1": 2.28,
+   "N": 3.2,
+   "2": 3.15
+  }
+ },
+ "902e266fedcd47fb454a15f1250d99d8": {
+  "jour": "2026-12-04",
+  "domicile": "Dijon",
+  "exterieur": "Sochaux",
+  "verdict": "jouer",
+  "pari": "1",
+  "marche": {
+   "1": 0.5024,
+   "N": 0.2583,
+   "2": 0.2393
+  },
+  "cotes": {
+   "1": 1.8,
+   "N": 3.5,
+   "2": 3.8
+  }
+ },
+ "4535d59d6670cc8342d5e6b40ce76fb4": {
+  "jour": "2026-12-04",
+  "domicile": "Bayern Munich",
+  "exterieur": "SC Paderborn",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.8324,
+   "N": 0.1008,
+   "2": 0.0668
+  },
+  "cotes": {
+   "1": 1.13,
+   "N": 9.0,
+   "2": 14.0
+  }
+ },
+ "7a3763ed676aa657abff78f841bb851c": {
+  "jour": "2026-12-04",
+  "domicile": "Bologna",
+  "exterieur": "AS Roma",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2004,
+   "N": 0.2468,
+   "2": 0.5528
+  },
+  "cotes": {
+   "1": 4.5,
+   "N": 3.8,
+   "2": 1.65
+  }
+ },
+ "2d7a5b011f0c4376e6b5ecf66eb23c38": {
+  "jour": "2026-12-04",
+  "domicile": "Toulouse",
+  "exterieur": "Paris Saint Germain",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.1524,
+   "N": 0.1869,
+   "2": 0.6606
+  },
+  "cotes": {
+   "1": 5.8,
+   "N": 5.0,
+   "2": 1.4
+  }
  }
 }

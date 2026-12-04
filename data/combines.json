@@ -1757,5 +1757,37 @@
     "cote": 1.67
    }
   ]
+ },
+ {
+  "jour": "2026-12-04",
+  "bookmaker": "Betclic (FR)",
+  "cote": 1.86,
+  "proba": 0.4601,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "7a3763ed676aa657abff78f841bb851c",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-12-04T19:45:00Z",
+    "domicile": "Bologna",
+    "exterieur": "AS Roma",
+    "pari": "Victoire AS Roma",
+    "court": "2",
+    "cote": 1.65
+   },
+   {
+    "id": "4535d59d6670cc8342d5e6b40ce76fb4",
+    "sport_key": "soccer_germany_bundesliga",
+    "date": "2026-12-04T19:30:00Z",
+    "domicile": "Bayern Munich",
+    "exterieur": "SC Paderborn",
+    "pari": "Victoire Bayern Munich",
+    "court": "1",
+    "cote": 1.13
+   }
+  ]
  }
 ]
