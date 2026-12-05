@@ -1795,5 +1795,37 @@
     "cote": 1.13
    }
   ]
+ },
+ {
+  "jour": "2026-12-05",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.93,
+  "proba": 0.3035,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "a57d8cacc423d2a63545b240790dcdba",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-12-05T14:00:00Z",
+    "domicile": "Monza",
+    "exterieur": "Como",
+    "pari": "Victoire Como",
+    "court": "2",
+    "cote": 1.45
+   },
+   {
+    "id": "219b1f7a6a968c14cb9777d7b994cdb9",
+    "sport_key": "soccer_france_ligue_one",
+    "date": "2026-12-05T19:45:00Z",
+    "domicile": "Strasbourg",
+    "exterieur": "Lorient",
+    "pari": "Victoire Strasbourg",
+    "court": "1",
+    "cote": 2.02
+   }
+  ]
  }
 ]
