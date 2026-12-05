@@ -1771,8 +1771,8 @@
   "proba": 0.4601,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "7a3763ed676aa657abff78f841bb851c",
@@ -1782,7 +1782,10 @@
     "exterieur": "AS Roma",
     "pari": "Victoire AS Roma",
     "court": "2",
-    "cote": 1.65
+    "cote": 1.65,
+    "res": "1",
+    "score": "1-0",
+    "ok": false
    },
    {
     "id": "4535d59d6670cc8342d5e6b40ce76fb4",
@@ -1792,7 +1795,10 @@
     "exterieur": "SC Paderborn",
     "pari": "Victoire Bayern Munich",
     "court": "1",
-    "cote": 1.13
+    "cote": 1.13,
+    "res": "1",
+    "score": "1-0",
+    "ok": true
    }
   ]
  },
