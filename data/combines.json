@@ -1833,5 +1833,37 @@
     "cote": 2.02
    }
   ]
+ },
+ {
+  "jour": "2026-12-06",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.9,
+  "proba": 0.2263,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "3160c4ebce077755037d4ff63025fca5",
+    "sport_key": "soccer_france_ligue_one",
+    "date": "2026-12-06T16:15:00Z",
+    "domicile": "Rennes",
+    "exterieur": "Brest",
+    "pari": "Victoire Rennes",
+    "court": "1",
+    "cote": 2.02
+   },
+   {
+    "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
+    "sport_key": "soccer_france_ligue_one",
+    "date": "2026-12-06T14:00:00Z",
+    "domicile": "Troyes",
+    "exterieur": "Lyon",
+    "pari": "Victoire Lyon",
+    "court": "2",
+    "cote": 1.93
+   }
+  ]
  }
 ]
