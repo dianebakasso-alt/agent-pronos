@@ -1,73 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "FC Andorra - Burgos",
-  "pari": "Victoire FC Andorra",
-  "cote": 2.1,
-  "proba": 0.4485,
-  "score": "2-3",
-  "pourquoi": "Score 2-3 (tirs 20-13, cadrés 11-7, possession 74-26 %). Burgos a marqué sur penalty; FC Andorra a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance",
-   "penalty"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "SC Telstar - FC Utrecht",
-  "pari": "Victoire FC Utrecht",
-  "cote": 2.08,
-  "proba": 0.445,
-  "score": "4-2",
-  "pourquoi": "Score 4-2 (tirs 16-15, cadrés 7-5, possession 35-65 %). SC Telstar a été plus dangereux (7 tirs cadrés contre 5).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Levante - Athletic Club",
-  "pari": "Victoire Athletic Club",
-  "cote": 2.15,
-  "proba": 0.443,
-  "score": "3-1",
-  "pourquoi": "Score 3-1 (tirs 12-21, cadrés 7-4, possession 38-62 %). Athletic Club a pris un carton rouge à la 73e; Levante a été plus dangereux (7 tirs cadrés contre 4).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "carton_rouge",
-   "favori_surcote"
-  ],
-  "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Banfield - Lanús",
-  "pari": "Victoire Lanús",
-  "cote": 2.15,
-  "proba": 0.4423,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 13-10, cadrés 1-3, possession 40-60 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Borussia Mönchengladbach - SC Paderborn 07",
   "pari": "Victoire Borussia Mönchengladbach",
   "cote": 2.1,
@@ -6623,6 +6556,74 @@
   "tags": [
    "attaque_inefficace",
    "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-06",
+  "match": "Genoa - Torino",
+  "pari": "Les 2 ne marquent pas",
+  "cote": null,
+  "proba": 0.5864,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 12-15, cadrés 3-4, possession 53-47 %). plus de buts que prévu (7 tirs cadrés au total).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "defense_fragile"
+  ],
+  "lecon": "Le « peu de buts » est risqué : un seul but rapide ouvre le match. À jouer seulement entre deux défenses vraiment solides.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-06",
+  "match": "Genoa - Torino",
+  "pari": "Victoire Genoa",
+  "cote": 2.22,
+  "proba": 0.4194,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 12-15, cadrés 3-4, possession 53-47 %). but décisif de Torino à la 89e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "malchance"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-06",
+  "match": "Sydney FC - Melbourne Victory",
+  "pari": "Victoire Sydney FC",
+  "cote": 2.32,
+  "proba": 0.3806,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 17-9, cadrés 4-3, possession 69-31 %). Sydney FC a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-06",
+  "match": "Erzurum BB - Kocaelispor",
+  "pari": "Victoire Kocaelispor",
+  "cote": 2.63,
+  "proba": 0.3519,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 10-15, cadrés 6-8, possession 58-42 %). Erzurum BB a marqué sur penalty; Kocaelispor a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance",
+   "penalty"
   ],
   "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
   "source": "espn"

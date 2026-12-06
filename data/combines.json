@@ -1809,8 +1809,8 @@
   "proba": 0.3035,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "a57d8cacc423d2a63545b240790dcdba",
@@ -1820,7 +1820,10 @@
     "exterieur": "Como",
     "pari": "Victoire Como",
     "court": "2",
-    "cote": 1.45
+    "cote": 1.45,
+    "res": "1",
+    "score": "2-0",
+    "ok": false
    },
    {
     "id": "219b1f7a6a968c14cb9777d7b994cdb9",
@@ -1830,7 +1833,10 @@
     "exterieur": "Lorient",
     "pari": "Victoire Strasbourg",
     "court": "1",
-    "cote": 2.02
+    "cote": 2.02,
+    "res": "2",
+    "score": "0-2",
+    "ok": false
    }
   ]
  },
@@ -1838,7 +1844,7 @@
   "jour": "2026-12-06",
   "bookmaker": "Betclic (FR)",
   "cote": 3.9,
-  "proba": 0.2263,
+  "proba": 0.2262,
   "conseille": false,
   "mise": 10,
   "statut": "en attente",

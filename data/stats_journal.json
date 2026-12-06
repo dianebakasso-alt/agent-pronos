@@ -1,24 +1,24 @@
 {
  "ligues_ok": [
-  "soccer_turkey_super_league",
   "soccer_italy_serie_a",
-  "soccer_efl_champ",
-  "soccer_spain_segunda_division",
-  "soccer_denmark_superliga",
   "soccer_france_ligue_one",
   "soccer_germany_bundesliga",
+  "soccer_denmark_superliga",
+  "soccer_spain_segunda_division",
+  "soccer_turkey_super_league",
   "soccer_usa_mls",
   "soccer_france_ligue_two",
+  "soccer_efl_champ",
   "soccer_belgium_first_div"
  ],
  "ligues_ko": [
-  "soccer_australia_aleague",
   "soccer_chile_campeonato",
   "soccer_saudi_arabia_pro_league",
   "soccer_uefa_champs_league",
-  "soccer_uefa_europa_conference_league"
+  "soccer_uefa_europa_conference_league",
+  "soccer_australia_aleague"
  ],
- "equipes_trouvees": 169,
+ "equipes_trouvees": 153,
  "equipes_manquees": [
   "soccer_turkey_super_league: Amed SK"
  ]

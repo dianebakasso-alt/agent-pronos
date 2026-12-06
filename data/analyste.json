@@ -15,33 +15,33 @@
   },
   {
    "ticket": "Gros gain n°2",
-   "cote": 7.26,
+   "cote": 7.66,
    "avis": "passe",
    "phrase": "✋ Je passe : l'IA dit d'éviter Troyes–Lyon."
   },
   {
    "ticket": "Gros gain n°3",
-   "cote": 6.78,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Celta Fortuna–Mallorca."
+   "cote": 7.75,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Mixte gros gain",
-   "cote": 10.33,
+   "cote": 10.35,
    "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé) ; 0 sur 13 ces derniers jours, mais à cette cote c'est une série noire normale : pas de panique."
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé) ; 0 sur 14 ces derniers jours, mais à cette cote c'est une série noire normale : pas de panique."
   },
   {
    "ticket": "Mixte",
-   "cote": 3.59,
-   "avis": "passe",
-   "phrase": "✋ Je passe : 2 paris « beaucoup de buts » : ils passent 64 % du temps au lieu des 69 % annoncés."
+   "cote": 3.48,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : 2 paris « beaucoup de buts » : ils passent 64 % du temps au lieu des 69 % annoncés."
   },
   {
    "ticket": "Prudent",
-   "cote": 1.44,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 1.56,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Système 2 sur 3",
@@ -52,9 +52,9 @@
  ],
  "bilan": {
   "joue": {
-   "n": 3,
+   "n": 4,
    "gagnes": 1,
-   "roi": 0.02
+   "roi": -0.235
   },
   "petit": {
    "n": 2,
@@ -62,9 +62,9 @@
    "roi": -1.0
   },
   "passe": {
-   "n": 17,
+   "n": 18,
    "gagnes": 4,
-   "roi": -0.066
+   "roi": -0.117
   }
  }
 }
