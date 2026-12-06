@@ -15,6 +15,9 @@ JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 
 
+# L'utilisatrice veut voir seulement les tickets « Gros gain » sur la page Aujourd'hui.
+# Mettre False pour retrouver tous les tickets (prudent, équilibré, mixte, paris simples…).
+GROS_GAIN_SEUL = True
 NOMS_JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
@@ -1166,6 +1169,8 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
     for k, j in enumerate(jours):
         jv = [m for m in j["values"] if (m.get("avis") or {}).get("avis") != "eviter"]
         jc = [c for c in j["combos"] if c.get("conseille")]
+        if GROS_GAIN_SEUL:   # seuls les tickets Gros gain comptent dans « à jouer »
+            jv, jc = [], [c for c in j["combos"] if c.get("style") == "gros"]
         if not j["analyses"]:
             etat, sous = "vide", "—"
         elif jv or jc:
@@ -1196,6 +1201,13 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
       {f'<div class="avis {AVIS.get(choc["avis"].get("avis"), AVIS["prudence"])[0]}"><div class="avis-t">🤖 L&#39;actu du match</div><p>{e(choc["avis"].get("resume", ""))}</p></div>' if choc.get("avis") else ""}
     </article>"""
         combos_j = "".join(carte_combine(c, j["cle"]) for c in j["combos"]) or carte_combine(None)
+        if GROS_GAIN_SEUL:
+            gros_j = "".join(carte_combine(c, j["cle"]) for c in j["combos"] if c.get("style") == "gros")
+            corps += f"""<div class="jour-corps" data-jour="{j["cle"]}"{'' if k == 0 else ' hidden'}>
+<h2>🚀 Gros gain <small>les tickets à grosse cote du jour</small></h2>
+{gros_j or '<p class="vide">Pas de ticket Gros gain ce jour-là.</p>'}
+</div>"""
+            continue
         tkj = carte_ticket(j["ticket"], "jour", "📌", "Ticket du jour", "Les 2 à 3 matchs les plus solides du jour, vérifiés en profondeur par l'IA.", "Le plus solide") if j.get("ticket") else ""
         corps += f"""<div class="jour-corps" data-jour="{j["cle"]}"{'' if k == 0 else ' hidden'}>
 {tkj}
@@ -1371,6 +1383,7 @@ h2 small {{ font-family:Inter,sans-serif; font-size:12px; color:var(--muted); fo
 .calc {{ margin-top:10px; border:2px dashed var(--accent); border-radius:12px; padding:10px 12px;
   display:flex; justify-content:space-between; align-items:center; gap:8px; }}
 .calc[hidden] {{ display:none; }}
+.mode[hidden] {{ display:none !important; }}
 .mode {{ display:grid; grid-template-columns:1fr 1fr; gap:4px; margin-top:10px; background:var(--surface2); border-radius:12px; padding:4px; }}
 .mode button {{ background:none; border:0; border-radius:9px; padding:9px 0; font:600 14px Inter,sans-serif; color:var(--muted); cursor:pointer; }}
 .mode button.on {{ background:var(--surface); color:var(--text); box-shadow:0 1px 3px rgba(0,0,0,.2); }}
@@ -1969,7 +1982,7 @@ h2 {{ font-size:28px; text-transform:uppercase; letter-spacing:.02em; font-style
 </svg><div><h1>Prono <em>Malin</em></h1><div class="slogan">Parier moins, parier mieux.</div></div></div>
   <div class="resume">
     <div><span>Matchs sur 7 jours</span><b>{len(analyses)}</b></div>
-    <div><span>Value bets</span><b>{len(values)}</b></div>
+    <div><span>{'Gros gain' if GROS_GAIN_SEUL else 'Value bets'}</span><b>{sum(1 for c in (infos.get("jours") or [{"combos": combos}])[0]["combos"] if c.get("style") == "gros") if GROS_GAIN_SEUL else len(values)}</b></div>
     <div><span>Championnats</span><b>{len({m["sport_key"] for m in analyses})}</b></div>
   </div>
   <div class="installer" id="installer"><button onclick="fermer()" aria-label="Fermer">×</button>
@@ -1984,8 +1997,8 @@ h2 {{ font-size:28px; text-transform:uppercase; letter-spacing:.02em; font-style
   <div id="direct-l"></div>
 </section>
 <div class="semaine" id="semaine">{selecteur}</div>
-{mots}
-{section_semaine(infos.get("semaine"))}
+{'' if GROS_GAIN_SEUL else mots}
+{'' if GROS_GAIN_SEUL else section_semaine(infos.get("semaine"))}
 <section class="budget">
   <div class="cagnotte"><label for="cagnotte">💰 Ma cagnotte <small>(l'argent réservé aux paris, pas plus)</small></label>
     <div class="saisie"><input id="cagnotte" type="number" inputmode="decimal" min="0" step="1" placeholder="Ex. 100"><span>€</span></div>
@@ -1993,7 +2006,7 @@ h2 {{ font-size:28px; text-transform:uppercase; letter-spacing:.02em; font-style
   <label for="somme">Ma mise du jour</label>
   <div class="saisie"><input id="somme" type="number" inputmode="decimal" min="0" step="0.5" placeholder="Ex. 6"><span>€</span></div>
   <div class="puces">{''.join(f'<button data-v="{x}">{x} €</button>' for x in (5, 10, 20, 50))}</div>
-  <div class="mode"><button data-m="combine" class="on">🎟️ En combiné</button><button data-m="simples">Paris séparés</button></div>
+  <div class="mode"{' hidden' if GROS_GAIN_SEUL else ''}><button data-m="combine" class="on">🎟️ En combiné</button><button data-m="simples">Paris séparés</button></div>
   <div class="styles" id="styles"><button data-s="prudent">🛡️ Prudent</button><button data-s="equilibre">⚖️ Équilibré</button><button data-s="gros">🚀 Gros gain</button><button data-s="buts">⚽ Buts</button><button data-s="mixte">🔀 Mixte</button><button data-s="mixte_gros">💥 Mixte gros</button><button data-s="verifie">🔎 Vérifié IA</button><button data-s="systeme">🎯 Système</button></div>
   <p class="budget-res" id="budget-res">Tape la somme que tu sors aujourd'hui.</p>
 </section>
@@ -2090,6 +2103,7 @@ function majJour() {{
 }}
 const ticketsCoches = () => {{
   if (!choixPerso && tickets.length) return [tickets.find(t => t.dataset.style === "equilibre") || tickets[0]];
+  if (choixPerso && !tickets.some(t => stylesCoches.has(t.dataset.style))) return tickets.slice(0, 1);
   return tickets.filter(t => stylesCoches.has(t.dataset.style));
 }};
 function choisirJour(cle) {{
@@ -2110,6 +2124,7 @@ function choisirStyle(st) {{
 }}
 let mode = "combine";
 try {{ mode = localStorage.getItem("mode-mise") || "combine"; }} catch (e) {{}}
+{'mode = "combine";' if GROS_GAIN_SEUL else ''}
 function choisirMode(m) {{
   mode = m;
   document.querySelectorAll(".mode button").forEach(b => b.classList.toggle("on", b.dataset.m === m));
@@ -2130,7 +2145,7 @@ function repartir() {{
   if (!total) {{ res.innerHTML = mode === "combine" ? "Coche un ou plusieurs tickets, puis tape la somme que tu sors." : "Tape la somme que tu sors aujourd'hui."; return; }}
   if (mode === "combine") {{
     if (!tickets.length) {{ res.innerHTML = "<b>Pas de combiné ce jour-là.</b> Garde tes " + fmt(total) + " en poche."; return; }}
-    if (!coches.length) {{ res.innerHTML = "👆 <b>Coche au moins un ticket</b> (Prudent, Équilibré, Gros gain, Buts, Mixte) pour répartir ta mise."; return; }}
+    if (!coches.length) {{ res.innerHTML = "👆 <b>Coche au moins un ticket</b> {'(Gros gain)' if GROS_GAIN_SEUL else '(Prudent, Équilibré, Gros gain, Buts, Mixte)'} pour répartir ta mise."; return; }}
     // part égale par ticket, au centime ; le reste va sur le dernier
     const centimes = Math.round(total * 100), part = Math.floor(centimes / coches.length);
     let maxi = 0, risque = 0, estime = 0;
