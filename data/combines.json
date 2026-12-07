@@ -1847,8 +1847,8 @@
   "proba": 0.2262,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "gagné",
+  "gain": 29.0,
   "jambes": [
    {
     "id": "3160c4ebce077755037d4ff63025fca5",
@@ -1858,7 +1858,10 @@
     "exterieur": "Brest",
     "pari": "Victoire Rennes",
     "court": "1",
-    "cote": 2.02
+    "cote": 2.02,
+    "res": "1",
+    "score": "4-3",
+    "ok": true
    },
    {
     "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
@@ -1868,7 +1871,10 @@
     "exterieur": "Lyon",
     "pari": "Victoire Lyon",
     "court": "2",
-    "cote": 1.93
+    "cote": 1.93,
+    "res": "2",
+    "score": "1-2",
+    "ok": true
    }
   ]
  },

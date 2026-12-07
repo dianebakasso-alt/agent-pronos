@@ -2,35 +2,29 @@
  "jour": "2026-12-07",
  "tickets": [
   {
-   "ticket": "Équilibré",
-   "cote": 3.05,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
-  },
-  {
    "ticket": "Gros gain",
-   "cote": 8.18,
+   "cote": 7.75,
    "avis": "joue",
-   "phrase": "👍 Je joue : l'IA confirme 1 match sur 3."
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   },
   {
    "ticket": "Mixte",
    "cote": 3.22,
-   "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Fiorentina–Cagliari."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 1.92,
+   "cote": 1.85,
    "avis": "joue",
-   "phrase": "👍 Je joue : l'IA confirme 1 match sur 3."
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   }
  ],
  "bilan": {
   "joue": {
-   "n": 5,
+   "n": 6,
    "gagnes": 2,
-   "roi": -0.1
+   "roi": -0.25
   },
   "petit": {
    "n": 2,

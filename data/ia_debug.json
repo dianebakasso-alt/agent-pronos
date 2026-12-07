@@ -2,45 +2,19 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 2407,
-  "fin": "par des absences. Avec une cote de 1.64, le pari est peu rémunérateur, et lors du dernier duel Las Palmas avait davantage cadré (8 tirs contre 6).\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai trouvé aucune actu fraîche (blessés, compositions, enjeu) pour ce match, faute de recherche possible. Les stats disponibles sont défavorables au favori : Fiorentina n'a gagné aucun de ses 5 derniers matchs à domicile et encaisse 2 buts par match, alors que sa cote est de 1.66 ; Cagliari, en série noire (4 défaites sur 5), ne justifie pas non plus un pari sur le nul à 3.80.\"}\n]}\n```",
+  "longueur": 424,
+  "fin": "```json\n{\"verdicts\": [{\"n\": 1, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Fiorentina est favorite à 1.66 alors qu'elle est 16e, n'a pas gagné au Franchi depuis avril et est en très mauvaise forme à domicile, avec un doute sur De Gea. Cagliari a perdu 4 de ses 5 derniers matchs et sa défense est décimée (Mina, Kofler, Felici, Liteta absents), mais la cote ne laisse pas de marge suffisante pour un pari 1 sûr.\"}]}\n```",
   "usage": {
-   "input_tokens": 52365,
+   "input_tokens": 28686,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 7251,
+   "output_tokens": 1357,
    "output_tokens_details": {
-    "thinking_tokens": 5731
-   },
-   "service_tier": "standard",
-   "inference_geo": "global",
-   "speed": "standard",
-   "server_tool_use": {
-    "web_search_requests": 5,
-    "web_fetch_requests": 0
-   }
-  }
- },
- {
-  "arret": "end_turn",
-  "pauses": 0,
-  "longueur": 565,
-  "fin": "```json\n{\"verdicts\": [{\"n\": 1, \"verdict\": \"prudence\", \"pari\": \"2\", \"raison\": \"Rodez perd ses deux milieux Jordan Mendes et Mathis Saka, suspendus pour cinq cartons jaunes, mais récupère Steven Luyambula et Marco Essimi, et sort d'une victoire 3-1 à Guingamp. Reims (2 défaites de suite, attaque la plus efficace avec 1,85 but marqué par match, défense la plus solide avec 16 buts encaissés en 13 matchs) est favori à 2,25, soit environ 44 % implicite, pour une probabilité modèle de 45-46 % : l'avantage est mince, donc pari jouable seulement avec prudence.\"}]}\n```",
-  "usage": {
-   "input_tokens": 25364,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "cache_creation": {
-    "ephemeral_5m_input_tokens": 0,
-    "ephemeral_1h_input_tokens": 0
-   },
-   "output_tokens": 1328,
-   "output_tokens_details": {
-    "thinking_tokens": 937
+    "thinking_tokens": 1025
    },
    "service_tier": "standard",
    "inference_geo": "global",
