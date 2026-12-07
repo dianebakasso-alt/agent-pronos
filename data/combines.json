@@ -1871,5 +1871,37 @@
     "cote": 1.93
    }
   ]
+ },
+ {
+  "jour": "2026-12-07",
+  "bookmaker": "Winamax (FR)",
+  "cote": 3.05,
+  "proba": 0.2635,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+    "sport_key": "soccer_spain_segunda_division",
+    "date": "2026-12-07T15:15:00Z",
+    "domicile": "Burgos CF",
+    "exterieur": "Cádiz CF",
+    "pari": "Victoire Burgos CF",
+    "court": "1",
+    "cote": 1.86
+   },
+   {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "sport_key": "soccer_spain_segunda_division",
+    "date": "2026-12-07T17:30:00Z",
+    "domicile": "Córdoba",
+    "exterieur": "Las Palmas",
+    "pari": "Victoire Córdoba",
+    "court": "1",
+    "cote": 1.64
+   }
+  ]
  }
 ]

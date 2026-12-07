@@ -1,22 +1,21 @@
 {
  "ligues": {
-  "soccer_italy_serie_a": 14,
-  "soccer_france_ligue_one": 12,
-  "soccer_germany_bundesliga": 11,
-  "soccer_denmark_superliga": 5,
-  "soccer_spain_segunda_division": 20,
-  "soccer_turkey_super_league": 13,
-  "soccer_usa_mls": 3,
   "soccer_saudi_arabia_pro_league": 10,
-  "soccer_france_ligue_two": 9,
+  "soccer_spain_segunda_division": 16,
+  "soccer_turkey_super_league": 10,
+  "soccer_italy_serie_a": 12,
+  "soccer_france_ligue_two": 10,
   "soccer_uefa_champs_league": 18,
-  "soccer_efl_champ": 25,
+  "soccer_efl_champ": 24,
   "soccer_uefa_europa_conference_league": 18,
-  "soccer_australia_aleague": 7,
-  "soccer_belgium_first_div": 9
+  "soccer_australia_aleague": 6,
+  "soccer_germany_bundesliga": 9,
+  "soccer_belgium_first_div": 9,
+  "soccer_france_ligue_one": 9,
+  "soccer_usa_mls": 2
  },
- "relies": 126,
+ "relies": 144,
  "manques": [],
  "europe": 54,
- "fatigue": 4
+ "fatigue": 14
 }
