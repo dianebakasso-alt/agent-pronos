@@ -1,40 +1,76 @@
 {
- "jour": "2026-12-07",
+ "jour": "2026-12-08",
  "tickets": [
   {
-   "ticket": "Gros gain",
-   "cote": 7.75,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "ticket": "Équilibré",
+   "cote": 3.8,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–RB Leipzig."
   },
   {
    "ticket": "Mixte",
-   "cote": 3.22,
+   "cote": 2.61,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Fiorentina–Cagliari."
+   "phrase": "✋ Je passe : l'IA dit d'éviter Villarreal–Sabah FK ; l'IA dit d'éviter Bayern Munich–Slavia Praha."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 7.71,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–RB Leipzig ; l'IA dit d'éviter Barcelona–Manchester City."
+  },
+  {
+   "ticket": "Gros gain n°2",
+   "cote": 9.06,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Queens Park Rangers–Wolverhampton Wanderers."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 5.17,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Napoli–Club Brugge."
+  },
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 6.93,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Villarreal–Sabah FK ; l'IA dit d'éviter Bayern Munich–Slavia Praha."
+  },
+  {
+   "ticket": "Mixte gros gain n°2",
+   "cote": 9.14,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Napoli–Club Brugge ; l'IA dit d'éviter Manchester United–RB Leipzig."
+  },
+  {
+   "ticket": "Prudent",
+   "cote": 1.28,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Villarreal–Sabah FK ; l'IA dit d'éviter Bayern Munich–Slavia Praha."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 1.85,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 1.89,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–RB Leipzig ; l'IA dit d'éviter Barcelona–Manchester City."
   }
  ],
  "bilan": {
   "joue": {
-   "n": 6,
-   "gagnes": 2,
-   "roi": -0.25
+   "n": 7,
+   "gagnes": 3,
+   "roi": -0.164
   },
   "petit": {
-   "n": 2,
-   "gagnes": 0,
-   "roi": -1.0
+   "n": 3,
+   "gagnes": 1,
+   "roi": 0.017
   },
   "passe": {
-   "n": 22,
-   "gagnes": 6,
-   "roi": -0.041
+   "n": 23,
+   "gagnes": 7,
+   "roi": 0.057
   }
  }
 }

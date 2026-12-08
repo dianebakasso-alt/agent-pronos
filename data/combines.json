@@ -1909,5 +1909,37 @@
     "cote": 1.64
    }
   ]
+ },
+ {
+  "jour": "2026-12-08",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.8,
+  "proba": 0.2191,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "afc6d69dfe736e86d3cab235f91c2c27",
+    "sport_key": "soccer_uefa_champs_league",
+    "date": "2026-12-08T20:00:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "RB Leipzig",
+    "pari": "Victoire Manchester United",
+    "court": "1",
+    "cote": 1.92
+   },
+   {
+    "id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "sport_key": "soccer_efl_champ",
+    "date": "2026-12-08T19:45:00Z",
+    "domicile": "Blackburn Rovers",
+    "exterieur": "Norwich City",
+    "pari": "Victoire Norwich City",
+    "court": "2",
+    "cote": 1.98
+   }
+  ]
  }
 ]
