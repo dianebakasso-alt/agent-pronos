@@ -1885,8 +1885,8 @@
   "proba": 0.2635,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "gagné",
+  "gain": 20.5,
   "jambes": [
    {
     "id": "102c3c9356ec9be6892ac45b6bf1dd84",
@@ -1896,7 +1896,10 @@
     "exterieur": "Cádiz CF",
     "pari": "Victoire Burgos CF",
     "court": "1",
-    "cote": 1.86
+    "cote": 1.86,
+    "res": "1",
+    "score": "4-3",
+    "ok": true
    },
    {
     "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
@@ -1906,7 +1909,10 @@
     "exterieur": "Las Palmas",
     "pari": "Victoire Córdoba",
     "court": "1",
-    "cote": 1.64
+    "cote": 1.64,
+    "res": "1",
+    "score": "4-1",
+    "ok": true
    }
   ]
  },
