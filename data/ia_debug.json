@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2276,
+  "fin": " à domicile, face à un Tenerife sans aucune victoire à l'extérieur sur 5. Les absences de Casadesús, Pampín et Angelo touchent surtout les latéraux, et Tenerife perd aussi Manjam (blessé) et Gallego (suspendu), même si la rotation annoncée par Pacheta reste un bémol.\"}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Ma recherche n'a trouvé aucune actualité fiable (blessés, suspendus, forme, rotations) pour Arsenal - Real Madrid, les résultats obtenus concernant d'anciens matchs. Sans ces éléments, je ne peux pas justifier un pari sur des cotes aussi serrées (2.28 / 4.10 / 2.75).\"}]}",
+  "usage": {
+   "input_tokens": 52029,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 6169,
+   "output_tokens_details": {
+    "thinking_tokens": 4688
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ },
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2353,
+  "fin": "e inviolée en cinq matchs de C1. Porto arrive invaincu depuis neuf matchs mais n'a jamais battu Liverpool en dix confrontations, donc le favori est réel, mais la cote de 1,45 offre très peu de marge.\"}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas trouvé d'actualité (blessés, suspendus, compositions) pour ce match de Championship, donc je m'appuie uniquement sur les stats fournies. Southampton est solide à domicile (quatre victoires sur cinq), mais les deux équipes ont des moyennes de buts proches et la cote de 1,56 ne justifie pas un pari sans information récente.\"}]}",
+  "usage": {
+   "input_tokens": 52339,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 4899,
+   "output_tokens_details": {
+    "thinking_tokens": 3495
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

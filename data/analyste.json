@@ -1,59 +1,47 @@
 {
- "jour": "2026-12-08",
+ "jour": "2026-12-09",
  "tickets": [
   {
    "ticket": "Équilibré",
-   "cote": 3.8,
+   "cote": 3.46,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–RB Leipzig."
-  },
-  {
-   "ticket": "Mixte",
-   "cote": 2.59,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Villarreal–Sabah FK ; l'IA dit d'éviter Bayern Munich–Slavia Praha."
-  },
-  {
-   "ticket": "Gros gain",
-   "cote": 7.71,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–RB Leipzig ; l'IA dit d'éviter Barcelona–Manchester City."
-  },
-  {
-   "ticket": "Gros gain n°2",
-   "cote": 9.06,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Queens Park Rangers–Wolverhampton Wanderers."
-  },
-  {
-   "ticket": "Gros gain n°3",
-   "cote": 5.17,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Napoli–Club Brugge."
+   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
   },
   {
    "ticket": "Mixte gros gain",
-   "cote": 6.84,
+   "cote": 9.76,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Villarreal–Sabah FK ; l'IA dit d'éviter Bayern Munich–Slavia Praha."
+   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
   },
   {
-   "ticket": "Mixte gros gain n°2",
-   "cote": 9.14,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Napoli–Club Brugge ; l'IA dit d'éviter Manchester United–RB Leipzig."
+   "ticket": "Mixte",
+   "cote": 2.76,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
-   "ticket": "Prudent",
-   "cote": 1.28,
+   "ticket": "Gros gain",
+   "cote": 7.59,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Villarreal–Sabah FK ; l'IA dit d'éviter Bayern Munich–Slavia Praha."
+   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
+  },
+  {
+   "ticket": "Buts",
+   "cote": 2.99,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Vérifié",
+   "cote": 4.01,
+   "avis": "joue",
+   "phrase": "👍 Je joue : l'IA confirme 2 matchs sur 2."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 1.89,
+   "cote": 1.87,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–RB Leipzig ; l'IA dit d'éviter Barcelona–Manchester City."
+   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
   }
  ],
  "bilan": {
@@ -68,9 +56,9 @@
    "roi": 0.017
   },
   "passe": {
-   "n": 23,
-   "gagnes": 7,
-   "roi": 0.057
+   "n": 32,
+   "gagnes": 10,
+   "roi": 0.168
   }
  }
 }

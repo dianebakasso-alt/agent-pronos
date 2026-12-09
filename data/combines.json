@@ -1947,5 +1947,37 @@
     "cote": 1.98
    }
   ]
+ },
+ {
+  "jour": "2026-12-09",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.46,
+  "proba": 0.2554,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "30e99708798a975dc6d3c7ae8f72062f",
+    "sport_key": "soccer_uefa_champs_league",
+    "date": "2026-12-09T20:00:00Z",
+    "domicile": "PSV Eindhoven",
+    "exterieur": "Atlético Madrid",
+    "pari": "Victoire Atlético Madrid",
+    "court": "2",
+    "cote": 1.87
+   },
+   {
+    "id": "2de9daab886f1298c62e23c7439b5a81",
+    "sport_key": "soccer_uefa_champs_league",
+    "date": "2026-12-09T20:00:00Z",
+    "domicile": "VfB Stuttgart",
+    "exterieur": "Lille",
+    "pari": "Victoire VfB Stuttgart",
+    "court": "1",
+    "cote": 1.85
+   }
+  ]
  }
 ]
