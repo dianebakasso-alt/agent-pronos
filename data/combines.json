@@ -1923,8 +1923,8 @@
   "proba": 0.2191,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -1934,7 +1934,10 @@
     "exterieur": "RB Leipzig",
     "pari": "Victoire Manchester United",
     "court": "1",
-    "cote": 1.92
+    "cote": 1.92,
+    "res": "N",
+    "score": "1-1",
+    "ok": false
    },
    {
     "id": "efdccc2a1cc95b14be2d59c1097e90e4",
@@ -1944,7 +1947,10 @@
     "exterieur": "Norwich City",
     "pari": "Victoire Norwich City",
     "court": "2",
-    "cote": 1.98
+    "cote": 1.98,
+    "res": "N",
+    "score": "2-2",
+    "ok": false
    }
   ]
  },
