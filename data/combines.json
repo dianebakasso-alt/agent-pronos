@@ -1961,8 +1961,8 @@
   "proba": 0.2554,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "30e99708798a975dc6d3c7ae8f72062f",
@@ -1972,7 +1972,10 @@
     "exterieur": "Atlético Madrid",
     "pari": "Victoire Atlético Madrid",
     "court": "2",
-    "cote": 1.87
+    "cote": 1.87,
+    "res": "N",
+    "score": "1-1",
+    "ok": false
    },
    {
     "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -1982,7 +1985,10 @@
     "exterieur": "Lille",
     "pari": "Victoire VfB Stuttgart",
     "court": "1",
-    "cote": 1.85
+    "cote": 1.85,
+    "res": "2",
+    "score": "0-1",
+    "ok": false
    }
   ]
  },

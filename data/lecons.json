@@ -1,106 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Newcastle United - Aston Villa",
-  "pari": "Victoire Newcastle United",
-  "cote": 2.22,
-  "proba": 0.4222,
-  "score": "0-1",
-  "pourquoi": "Score 0-1 (tirs 16-15, cadrés 1-3, possession 49-51 %). Aston Villa a été plus dangereux (3 tirs cadrés contre 1).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Talleres (Córdoba) - Defensa y Justicia",
-  "pari": "Victoire Talleres (Córdoba)",
-  "cote": 2.25,
-  "proba": 0.4212,
-  "score": "1-2",
-  "pourquoi": "Score 1-2 (tirs 20-12, cadrés 7-6, possession 49-51 %). Talleres (Córdoba) a dominé sans marquer assez; but décisif de Defensa y Justicia à la 88e.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Valencia - Athletic Bilbao",
-  "pari": "Victoire Athletic Bilbao",
-  "cote": 2.27,
-  "proba": 0.4193,
-  "score": "0-0",
-  "pourquoi": "Score 0-0 (tirs 16-9, cadrés 3-2, possession 37-63 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Abha - Al Faisaly",
-  "pari": "Victoire Abha",
-  "cote": 2.25,
-  "proba": 0.4184,
-  "score": "0-1",
-  "pourquoi": "Score 0-1 (tirs 15-7, cadrés 4-3, possession 58-42 %). Abha a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Gillingham - Port Vale",
-  "pari": "Victoire Port Vale",
-  "cote": 2.25,
-  "proba": 0.4173,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 9-11, cadrés 3-3, possession 41-59 %). Gillingham a marqué sur penalty.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "penalty"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Ipswich Town - Nottingham Forest",
-  "pari": "Victoire Nottingham Forest",
-  "cote": 2.3,
-  "proba": 0.4152,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 7-17, cadrés 3-5, possession 49-51 %). Nottingham Forest a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Huracán - Tigre",
   "pari": "Victoire Huracán",
   "cote": 2.3,
@@ -6629,6 +6529,105 @@
    "favori_surcote"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-10",
+  "match": "Trabzonspor - FK Jablonec",
+  "pari": "Les 2 équipes marquent",
+  "cote": null,
+  "proba": 0.5881,
+  "score": "2-0",
+  "pourquoi": "Score 2-0 (tirs 21-10, cadrés 10-2, possession 66-34 %). 12 tirs cadrés au total, mais peu de buts.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-10",
+  "match": "Getafe - Inter Club d'Escaldes",
+  "pari": "Les 2 ne marquent pas",
+  "cote": null,
+  "proba": 0.5631,
+  "score": "4-1",
+  "pourquoi": "Score 4-1 (tirs 40-9, cadrés 17-4, possession 58-42 %). plus de buts que prévu (21 tirs cadrés au total).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "defense_fragile"
+  ],
+  "lecon": "Le « peu de buts » est risqué : un seul but rapide ouvre le match. À jouer seulement entre deux défenses vraiment solides.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-10",
+  "match": "Diriyah Club - Al-Fayha",
+  "pari": "Victoire Diriyah Club",
+  "cote": 1.74,
+  "proba": 0.5276,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 0-0, cadrés 0-0, possession 0-0 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-10",
+  "match": "SK Brann - SC Braga",
+  "pari": "Victoire SC Braga",
+  "cote": 1.79,
+  "proba": 0.5233,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 7-10, cadrés 1-3, possession 53-47 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-10",
+  "match": "FC Copenhagen - FC Lugano",
+  "pari": "Victoire FC Copenhagen",
+  "cote": 1.81,
+  "proba": 0.498,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 17-10, cadrés 6-3, possession 50-50 %). FC Copenhagen a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-10",
+  "match": "Abha Club - Al-Riyadh",
+  "pari": "Victoire Abha Club",
+  "cote": 2.2,
+  "proba": 0.4085,
+  "score": "0-0",
+  "pourquoi": "Score 0-0 (tirs 21-6, cadrés 4-1, possession 68-32 %). Abha Club a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
   "source": "espn"
  }
 ]

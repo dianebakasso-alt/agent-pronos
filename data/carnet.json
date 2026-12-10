@@ -98815,7 +98815,7 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
+  "statut": "annulé",
   "gain": 0.0
  },
  {
@@ -107962,7 +107962,20 @@
     },
     "p_espn_matin": 0.4173,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 21-6, cadrés 4-1, possession 68-32 %). Abha Club a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.2,
@@ -107970,8 +107983,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:23101ed4cd6c3b550acd301eae463335",
@@ -108036,7 +108049,9 @@
     },
     "p_espn_matin": 0.3716,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 2.38,
@@ -108044,8 +108059,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 13.8
  },
  {
   "cle": "match:3c293caf5f59afaaa0c7c75137297798",
@@ -108112,7 +108127,9 @@
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
     "traits": [
      "exterieur"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    }
   ],
   "cote": 2.3,
@@ -108120,8 +108137,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 13.0
  },
  {
   "cle": "match:d115e2ef1c31b1cda93b3381fede1184",
@@ -108186,7 +108203,19 @@
     },
     "p_espn_matin": 0.5278,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 0-0, cadrés 0-0, possession 0-0 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.74,
@@ -108194,8 +108223,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:23d7ab98be2847a627ca6657665ce228",
@@ -108263,7 +108292,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-6",
+    "ok": true
    }
   ],
   "cote": 1.47,
@@ -108271,8 +108302,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.7
  },
  {
   "cle": "match:4458dae1c0484d55d68e30a7c4a3ab2e",
@@ -108337,7 +108368,20 @@
     },
     "p_espn_matin": 0.4915,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 17-10, cadrés 6-3, possession 50-50 %). FC Copenhagen a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.81,
@@ -108345,8 +108389,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:9ed3808ef7c272c73b32dd262d26ce22",
@@ -108413,7 +108457,9 @@
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
     "traits": [
      "exterieur"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.45,
@@ -108421,8 +108467,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.5
  },
  {
   "cle": "match:d7f2662c36686eba478012abd04ebb5d",
@@ -108489,7 +108535,9 @@
      "exterieur",
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    }
   ],
   "cote": 1.26,
@@ -108497,8 +108545,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 2.6
  },
  {
   "cle": "match:161d35ff6d6df7a6b38137769b10291a",
@@ -108567,7 +108615,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    }
   ],
   "cote": 1.39,
@@ -108575,8 +108625,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 3.9
  },
  {
   "cle": "match:e318db33dadbd04eb494dc55eb3b9765",
@@ -108644,7 +108694,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "4-1",
+    "ok": true
    }
   ],
   "cote": 1.15,
@@ -108652,8 +108704,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 1.5
  },
  {
   "cle": "match:5b40390c4ab04aac6ef0c8d56c7ea3e8",
@@ -108720,7 +108772,9 @@
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
     "traits": [
      "exterieur"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.81,
@@ -108728,8 +108782,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.1
  },
  {
   "cle": "match:ff290d105ac20027e8c132d11dda88b3",
@@ -108794,7 +108848,9 @@
     },
     "p_espn_matin": 0.5291,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.72,
@@ -108802,8 +108858,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.2
  },
  {
   "cle": "match:b7d81ec1a9b52d428c59941a59e294de",
@@ -108871,7 +108927,19 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 7-10, cadrés 1-3, possession 53-47 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.79,
@@ -108879,8 +108947,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:53c0f3973337086defe6726f48f1cd98",
@@ -109508,7 +109576,19 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 7-10, cadrés 1-3, possession 53-47 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "4251855bfa310239e70cc7bfd980448e",
@@ -109534,8 +109614,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -109563,7 +109643,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    },
    {
     "id": "01a9f8664d7b121d0754ff42b160d224",
@@ -109601,7 +109683,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    },
    {
     "id": "a2614561a38a29c8859dcae8f942833f",
@@ -109655,7 +109739,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-6",
+    "ok": true
    },
    {
     "id": "4251855bfa310239e70cc7bfd980448e",
@@ -109709,7 +109795,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 7.85,
@@ -109744,7 +109832,9 @@
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
     "traits": [
      "exterieur"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    },
    {
     "id": "c636bad74fdae8e9249d04dff17986f7",
@@ -109780,7 +109870,19 @@
     },
     "traits": [
      "buts_moins"
-    ]
+    ],
+    "score": "4-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 4-1 (tirs 40-9, cadrés 17-4, possession 58-42 %). plus de buts que prévu (21 tirs cadrés au total).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "defense_fragile"
+     ],
+     "lecon": "Le « peu de buts » est risqué : un seul but rapide ouvre le match. À jouer seulement entre deux défenses vraiment solides.",
+     "source": "espn"
+    }
    },
    {
     "id": "23101ed4cd6c3b550acd301eae463335",
@@ -109798,7 +109900,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 9.75,
@@ -109806,8 +109910,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -109834,7 +109938,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "4-1",
+    "ok": true
    },
    {
     "id": "d7f2662c36686eba478012abd04ebb5d",
@@ -109852,7 +109958,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    },
    {
     "id": "161d35ff6d6df7a6b38137769b10291a",
@@ -109870,7 +109978,20 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-0 (tirs 21-10, cadrés 10-2, possession 66-34 %). 12 tirs cadrés au total, mais peu de buts.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 3.7,
@@ -109878,8 +109999,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "petit"
  },
  {
@@ -109903,7 +110024,20 @@
     },
     "p_espn_matin": 0.4915,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 17-10, cadrés 6-3, possession 50-50 %). FC Copenhagen a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "a2614561a38a29c8859dcae8f942833f",
@@ -109950,8 +110084,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -110016,7 +110150,20 @@
     },
     "p_espn_matin": 0.4173,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 21-6, cadrés 4-1, possession 68-32 %). Abha Club a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 8.45,
@@ -110024,8 +110171,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -110067,7 +110214,19 @@
     },
     "p_espn_matin": 0.5278,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 0-0, cadrés 0-0, possession 0-0 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "ff290d105ac20027e8c132d11dda88b3",
@@ -110085,7 +110244,9 @@
     },
     "p_espn_matin": 0.5291,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 5.18,
@@ -110093,8 +110254,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -110121,7 +110282,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "4-1",
+    "ok": true
    },
    {
     "id": "d7f2662c36686eba478012abd04ebb5d",
@@ -110141,7 +110304,9 @@
      "exterieur",
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    }
   ],
   "cote": 1.45,
@@ -110149,8 +110314,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 4.5,
   "analyste": "passe"
  },
  {
@@ -110174,7 +110339,20 @@
     },
     "p_espn_matin": 0.4915,
     "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
-    "traits": []
+    "traits": [],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 17-10, cadrés 6-3, possession 50-50 %). FC Copenhagen a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "a2614561a38a29c8859dcae8f942833f",
@@ -110281,7 +110459,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.17,
@@ -110289,8 +110469,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.7,
   "note": 7.8
  },
  {
@@ -110316,7 +110496,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    }
   ],
   "cote": 1.21,
@@ -110324,8 +110506,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.7
  },
  {
@@ -110350,7 +110532,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.21,
@@ -110358,8 +110542,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.1,
   "note": 7.7
  },
  {
@@ -110384,7 +110568,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 1.18,
@@ -110392,8 +110578,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.8,
   "note": 7.7
  },
  {
@@ -110418,7 +110604,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 1.22,
@@ -110426,8 +110614,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.2,
   "note": 7.6
  },
  {
@@ -110556,7 +110744,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    }
   ],
   "cote": 1.33,
@@ -110564,8 +110754,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 3.3,
   "note": 7.0
  },
  {
@@ -110610,7 +110800,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    }
   ],
   "cote": 1.42,
@@ -110618,8 +110810,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "prudence_gros:2026-12-10",
@@ -110644,7 +110836,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    },
    {
     "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
@@ -110663,7 +110857,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    },
    {
     "id": "a2614561a38a29c8859dcae8f942833f",
@@ -110702,7 +110898,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    }
   ],
   "cote": 2.5,
@@ -110710,7 +110908,7 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  }
 ]
