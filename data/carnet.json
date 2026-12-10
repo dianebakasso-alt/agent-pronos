@@ -95607,7 +95607,7 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
+  "statut": "annulé",
   "gain": 0.0
  },
  {
@@ -95672,7 +95672,7 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
+  "statut": "annulé",
   "gain": 0.0
  },
  {
@@ -105318,7 +105318,19 @@
     },
     "p_espn_matin": 0.3803,
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 10-14, cadrés 0-3, possession 44-56 %). Como a été plus dangereux (3 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.53,
@@ -105326,8 +105338,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:02ef18ded1d7ed2c53c83802f1b260a4",
@@ -105405,7 +105417,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    }
   ],
   "cote": 1.7,
@@ -105413,8 +105427,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.0
  },
  {
   "cle": "semaine:2026-50",
@@ -105440,7 +105454,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    },
    {
     "id": "99d848d898eb91d58263d1667d614bf0",
@@ -105492,7 +105508,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    }
   ],
   "cote": 1.19,
@@ -105500,8 +105518,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.9,
   "note": 8.1
  },
  {
@@ -105527,7 +105545,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    },
    {
     "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -105546,7 +105566,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false
    }
   ],
   "cote": 1.5,
@@ -105554,8 +105576,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "prudence_gros:2026-12-09",
@@ -105580,7 +105602,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    },
    {
     "id": "ee045bffefafab558d9717376f658ba9",
@@ -105599,7 +105623,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false
    },
    {
     "id": "30e99708798a975dc6d3c7ae8f72062f",
@@ -105619,7 +105645,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    },
    {
     "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -105638,7 +105666,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false
    },
    {
     "id": "76c28d54d1a9c7270b272ca9de1889ac",
@@ -105657,7 +105687,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false
    }
   ],
   "cote": 2.8,
@@ -105665,8 +105697,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:bdd5511f130bf459ee4a74d191392b99",
@@ -105755,7 +105787,10 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true,
+    "clv": -0.0173
    }
   ],
   "cote": 2.5,
@@ -105763,8 +105798,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 15.0
  },
  {
   "cle": "match:76c28d54d1a9c7270b272ca9de1889ac",
@@ -105854,7 +105889,20 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false,
+    "clv": 0.0185,
+    "autopsie": {
+     "pourquoi": "Score 2-0 (tirs 15-11, cadrés 8-3, possession 35-65 %). Lincoln City a été plus dangereux (8 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.23,
@@ -105862,8 +105910,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:de1026d5bb95fdd396613d0fd3d06826",
@@ -105955,7 +106003,10 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true,
+    "clv": -0.0373
    }
   ],
   "cote": 2.2,
@@ -105963,8 +106014,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 12.0
  },
  {
   "cle": "match:6ddce5902e5c5ac846dabd4f66559755",
@@ -106048,7 +106099,10 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true,
+    "clv": -0.0386
    }
   ],
   "cote": 2.37,
@@ -106056,8 +106110,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 13.7
  },
  {
   "cle": "match:4b57693f7dc96b6d9400cf9146d085e5",
@@ -106141,7 +106195,10 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true,
+    "clv": 0.0212
    }
   ],
   "cote": 1.52,
@@ -106149,8 +106206,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 5.2
  },
  {
   "cle": "match:ee045bffefafab558d9717376f658ba9",
@@ -106234,7 +106291,20 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "clv": 0.0212,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 20-13, cadrés 5-6, possession 69-31 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.82,
@@ -106242,8 +106312,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:90941f0ac4b961cf3e119d5dce65ccfa",
@@ -106320,7 +106390,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4237,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "2-4",
+    "ok": false,
+    "clv": 0.0005,
+    "autopsie": {
+     "pourquoi": "Score 2-4 (tirs 17-11, cadrés 3-6, possession 50-50 %). Real Madrid a été plus dangereux (6 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.28,
@@ -106328,8 +106411,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:30e99708798a975dc6d3c7ae8f72062f",
@@ -106409,7 +106492,21 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0253,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 9-15, cadrés 2-5, possession 53-47 %). Atlético Madrid a dominé sans marquer assez; but décisif de PSV Eindhoven à la 85e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.87,
@@ -106417,8 +106514,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -106497,7 +106594,10 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "4-0",
+    "ok": true,
+    "clv": 0.0026
    }
   ],
   "cote": 2.4,
@@ -106505,8 +106605,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 14.0
  },
  {
   "cle": "match:035ff956c73ea2a9700fef5aaa880268",
@@ -106583,7 +106683,10 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.3461,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "2-1",
+    "ok": true,
+    "clv": -0.0369
    }
   ],
   "cote": 2.5,
@@ -106591,8 +106694,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 15.0
  },
  {
   "cle": "match:1acb765b628f5ee04071df556d5fe842",
@@ -106672,7 +106775,20 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.009,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 16-23, cadrés 6-5, possession 45-55 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.3,
@@ -106680,8 +106796,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:2de9daab886f1298c62e23c7439b5a81",
@@ -106758,7 +106874,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4643,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "clv": -0.0341,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 12-13, cadrés 0-5, possession 56-44 %). Lille a été plus dangereux (5 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.85,
@@ -106766,8 +106895,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:d4ac366d8f949adc772695474ea5487e",
@@ -106846,7 +106975,21 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "clv": -0.0546,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 21-14, cadrés 7-3, possession 59-41 %). Liverpool a dominé sans marquer assez; but décisif de Porto à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.45,
@@ -106854,8 +106997,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:2135c982bba3ab1c80689ae647fdd117",
@@ -106944,7 +107087,21 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": -0.0134,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 22-15, cadrés 4-6, possession 48-52 %). Burnley a été plus dangereux (6 tirs cadrés contre 4); but décisif de Burnley à la 90e.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.56,
@@ -106952,8 +107109,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "equilibre:2026-12-09",
@@ -106981,7 +107138,21 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0253,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 9-15, cadrés 2-5, possession 53-47 %). Atlético Madrid a dominé sans marquer assez; but décisif de PSV Eindhoven à la 85e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -107001,7 +107172,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4643,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "clv": -0.0341,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 12-13, cadrés 0-5, possession 56-44 %). Lille a été plus dangereux (5 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 3.46,
@@ -107009,8 +107193,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -107038,7 +107222,21 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "clv": -0.0546,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 21-14, cadrés 7-3, possession 59-41 %). Liverpool a dominé sans marquer assez; but décisif de Porto à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "30e99708798a975dc6d3c7ae8f72062f",
@@ -107061,7 +107259,21 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0253,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 9-15, cadrés 2-5, possession 53-47 %). Atlético Madrid a dominé sans marquer assez; but décisif de PSV Eindhoven à la 85e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -107079,7 +107291,19 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "4-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 4-0 (tirs 14-12, cadrés 7-2, possession 50-50 %). match fermé : seulement 9 tirs cadrés au total.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace"
+     ],
+     "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
+     "source": "espn"
+    }
    },
    {
     "id": "90941f0ac4b961cf3e119d5dce65ccfa",
@@ -107097,7 +107321,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-4",
+    "ok": true
    }
   ],
   "cote": 8.16,
@@ -107105,8 +107331,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -107134,7 +107360,21 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "clv": -0.0546,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 21-14, cadrés 7-3, possession 59-41 %). Liverpool a dominé sans marquer assez; but décisif de Porto à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -107152,7 +107392,19 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "4-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 4-0 (tirs 14-12, cadrés 7-2, possession 50-50 %). match fermé : seulement 9 tirs cadrés au total.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace"
+     ],
+     "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
+     "source": "espn"
+    }
    },
    {
     "id": "30e99708798a975dc6d3c7ae8f72062f",
@@ -107170,7 +107422,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 4.12,
@@ -107178,8 +107432,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "petit"
  },
  {
@@ -107205,7 +107459,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4237,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "2-4",
+    "ok": false,
+    "clv": 0.0005,
+    "autopsie": {
+     "pourquoi": "Score 2-4 (tirs 17-11, cadrés 3-6, possession 50-50 %). Real Madrid a été plus dangereux (6 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -107225,7 +107492,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4643,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "clv": -0.0341,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 12-13, cadrés 0-5, possession 56-44 %). Lille a été plus dangereux (5 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "ee045bffefafab558d9717376f658ba9",
@@ -107247,7 +107527,20 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "clv": 0.0212,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 20-13, cadrés 5-6, possession 69-31 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 7.59,
@@ -107255,8 +107548,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -107284,7 +107577,20 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "clv": 0.0212,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 20-13, cadrés 5-6, possession 69-31 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "76c28d54d1a9c7270b272ca9de1889ac",
@@ -107307,7 +107613,20 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false,
+    "clv": 0.0185,
+    "autopsie": {
+     "pourquoi": "Score 2-0 (tirs 15-11, cadrés 8-3, possession 35-65 %). Lincoln City a été plus dangereux (8 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 4.01,
@@ -107315,8 +107634,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -107342,7 +107661,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4237,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "2-4",
+    "ok": false,
+    "clv": 0.0005,
+    "autopsie": {
+     "pourquoi": "Score 2-4 (tirs 17-11, cadrés 3-6, possession 50-50 %). Real Madrid a été plus dangereux (6 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -107362,7 +107694,20 @@
     "p_espn_matin_quand": "2026-12-09T05:55:38.413180+00:00",
     "p_espn_tard": 0.4643,
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "clv": -0.0341,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 12-13, cadrés 0-5, possession 56-44 %). Lille a été plus dangereux (5 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "ee045bffefafab558d9717376f658ba9",
@@ -107384,7 +107729,20 @@
     "p_espn_tard_quand": "2026-12-09T18:28:16.228456+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "clv": 0.0212,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 20-13, cadrés 5-6, possession 69-31 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.87,
@@ -107392,8 +107750,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -107418,7 +107776,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false
    }
   ],
   "cote": 1.15,
@@ -107426,8 +107786,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.7
  },
  {
@@ -107453,7 +107813,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 1.29,
@@ -107461,8 +107823,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.9,
   "note": 7.4
  },
  {
@@ -107487,7 +107849,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false
    }
   ],
   "cote": 1.26,
@@ -107495,8 +107859,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.4
  },
  {
@@ -107521,7 +107885,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false
    }
   ],
   "cote": 1.29,
@@ -107529,8 +107895,2822 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
+  "statut": "perdu",
+  "gain": -10.0,
+  "note": 7.0
+ },
+ {
+  "cle": "match:b3f4039b0bac5f0400daf22d80df8cd6",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+    "date": "2026-12-10T12:30:00Z",
+    "domicile": "Abha Club",
+    "exterieur": "Al-Riyadh",
+    "championnat": "Saudi Pro League",
+    "pari": "Victoire Abha Club",
+    "cote": 2.2,
+    "proba": 0.4085,
+    "court": "1",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900862"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.387,
+      "2": 0.3339,
+      "N": 0.2791
+     },
+     "unibet_fr": {
+      "1": 0.4227,
+      "2": 0.3131,
+      "N": 0.2642
+     },
+     "betclic_fr": {
+      "1": 0.4148,
+      "2": 0.3181,
+      "N": 0.2671
+     },
+     "winamax_fr": {
+      "1": 0.4087,
+      "2": 0.3269,
+      "N": 0.2644
+     },
+     "pinnacle": {
+      "1": 0.4117,
+      "2": 0.3238,
+      "N": 0.2646
+     },
+     "onexbet": {
+      "1": 0.4064,
+      "2": 0.3212,
+      "N": 0.2725
+     },
+     "betfair_ex_eu": {
+      "1": 0.406,
+      "2": 0.3195,
+      "N": 0.2745
+     },
+     "sport888": {
+      "1": 0.4099,
+      "2": 0.3147,
+      "N": 0.2754
+     }
+    },
+    "p_espn_matin": 0.4173,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 2.2,
+  "proba": 0.4085,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:23101ed4cd6c3b550acd301eae463335",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "date": "2026-12-10T14:45:00Z",
+    "domicile": "Al-Faisaly KSA FC",
+    "exterieur": "Al-Khaleej",
+    "championnat": "Saudi Pro League",
+    "pari": "Victoire Al-Faisaly KSA FC",
+    "cote": 2.38,
+    "proba": 0.3702,
+    "court": "1",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900439"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.3642,
+      "2": 0.3642,
+      "N": 0.2717
+     },
+     "betclic_fr": {
+      "1": 0.3789,
+      "2": 0.3536,
+      "N": 0.2676
+     },
+     "unibet_fr": {
+      "1": 0.384,
+      "2": 0.352,
+      "N": 0.264
+     },
+     "winamax_fr": {
+      "1": 0.3716,
+      "2": 0.3638,
+      "N": 0.2646
+     },
+     "pinnacle": {
+      "1": 0.3716,
+      "2": 0.3617,
+      "N": 0.2667
+     },
+     "onexbet": {
+      "1": 0.3696,
+      "2": 0.3624,
+      "N": 0.2679
+     },
+     "betfair_ex_eu": {
+      "1": 0.3627,
+      "2": 0.3654,
+      "N": 0.272
+     },
+     "sport888": {
+      "1": 0.3616,
+      "2": 0.3616,
+      "N": 0.2768
+     }
+    },
+    "p_espn_matin": 0.3716,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 2.38,
+  "proba": 0.3702,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:3c293caf5f59afaaa0c7c75137297798",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "date": "2026-12-10T15:30:00Z",
+    "domicile": "FC Kairat",
+    "exterieur": "Universitatea Craiova",
+    "championnat": "Conference League",
+    "pari": "Victoire Universitatea Craiova",
+    "cote": 2.3,
+    "proba": 0.3983,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915737"
+    },
+    "bk_p": {
+     "onexbet": {
+      "1": 0.3083,
+      "2": 0.3939,
+      "N": 0.2978
+     },
+     "marathonbet": {
+      "1": 0.3079,
+      "2": 0.394,
+      "N": 0.298
+     },
+     "betclic_fr": {
+      "1": 0.3036,
+      "2": 0.4025,
+      "N": 0.2939
+     },
+     "sport888": {
+      "1": 0.3026,
+      "2": 0.3947,
+      "N": 0.3026
+     },
+     "unibet_fr": {
+      "1": 0.2973,
+      "2": 0.4149,
+      "N": 0.2878
+     },
+     "pinnacle": {
+      "1": 0.2952,
+      "2": 0.3973,
+      "N": 0.3075
+     },
+     "netbet_fr": {
+      "1": 0.3056,
+      "2": 0.3939,
+      "N": 0.3004
+     },
+     "betfair_ex_eu": {
+      "1": 0.3035,
+      "2": 0.3977,
+      "N": 0.2989
+     }
+    },
+    "p_espn_matin": 0.3981,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 2.3,
+  "proba": 0.3983,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:d115e2ef1c31b1cda93b3381fede1184",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "date": "2026-12-10T17:30:00Z",
+    "domicile": "Diriyah Club",
+    "exterieur": "Al-Fayha",
+    "championnat": "Saudi Pro League",
+    "pari": "Victoire Diriyah Club",
+    "cote": 1.74,
+    "proba": 0.5276,
+    "court": "1",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900856"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.2044,
+      "1": 0.5503,
+      "N": 0.2453
+     },
+     "unibet_fr": {
+      "2": 0.232,
+      "1": 0.5226,
+      "N": 0.2454
+     },
+     "betclic_fr": {
+      "2": 0.232,
+      "1": 0.5234,
+      "N": 0.2446
+     },
+     "pinnacle": {
+      "2": 0.2356,
+      "1": 0.5288,
+      "N": 0.2356
+     },
+     "winamax_fr": {
+      "2": 0.2423,
+      "1": 0.5153,
+      "N": 0.2423
+     },
+     "onexbet": {
+      "2": 0.2245,
+      "1": 0.5367,
+      "N": 0.2388
+     },
+     "betfair_ex_eu": {
+      "2": 0.2273,
+      "1": 0.5283,
+      "N": 0.2444
+     },
+     "sport888": {
+      "2": 0.2359,
+      "1": 0.5113,
+      "N": 0.2528
+     }
+    },
+    "p_espn_matin": 0.5278,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 1.74,
+  "proba": 0.5276,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:23d7ab98be2847a627ca6657665ce228",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "23d7ab98be2847a627ca6657665ce228",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Riga FC",
+    "exterieur": "Atalanta BC",
+    "championnat": "Conference League",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.47,
+    "proba": 0.6426,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915734"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.6481,
+      "1": 0.1439,
+      "N": 0.208
+     },
+     "unibet_fr": {
+      "2": 0.6358,
+      "1": 0.1618,
+      "N": 0.2023
+     },
+     "sport888": {
+      "2": 0.6276,
+      "1": 0.1572,
+      "N": 0.2152
+     },
+     "onexbet": {
+      "2": 0.6462,
+      "1": 0.1498,
+      "N": 0.204
+     },
+     "betclic_fr": {
+      "2": 0.6293,
+      "1": 0.1652,
+      "N": 0.2056
+     },
+     "marathonbet": {
+      "2": 0.6457,
+      "1": 0.15,
+      "N": 0.2043
+     },
+     "netbet_fr": {
+      "2": 0.6398,
+      "1": 0.1549,
+      "N": 0.2053
+     },
+     "betfair_ex_eu": {
+      "2": 0.656,
+      "1": 0.1376,
+      "N": 0.2064
+     }
+    },
+    "p_espn_matin": 0.6363,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.47,
+  "proba": 0.6426,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:4458dae1c0484d55d68e30a7c4a3ab2e",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Copenhagen",
+    "exterieur": "FC Lugano",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Copenhagen",
+    "cote": 1.81,
+    "proba": 0.498,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915800"
+    },
+    "bk_p": {
+     "onexbet": {
+      "1": 0.4994,
+      "2": 0.2422,
+      "N": 0.2584
+     },
+     "marathonbet": {
+      "1": 0.4997,
+      "2": 0.2421,
+      "N": 0.2582
+     },
+     "betclic_fr": {
+      "1": 0.5114,
+      "2": 0.2417,
+      "N": 0.2469
+     },
+     "sport888": {
+      "1": 0.4812,
+      "2": 0.2484,
+      "N": 0.2703
+     },
+     "unibet_fr": {
+      "1": 0.4965,
+      "2": 0.2482,
+      "N": 0.2553
+     },
+     "pinnacle": {
+      "1": 0.496,
+      "2": 0.2411,
+      "N": 0.2629
+     },
+     "netbet_fr": {
+      "1": 0.4986,
+      "2": 0.2418,
+      "N": 0.2596
+     },
+     "betfair_ex_eu": {
+      "1": 0.5015,
+      "2": 0.2398,
+      "N": 0.2587
+     }
+    },
+    "p_espn_matin": 0.4915,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 1.81,
+  "proba": 0.498,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:9ed3808ef7c272c73b32dd262d26ce22",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "9ed3808ef7c272c73b32dd262d26ce22",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Iberia 1999",
+    "exterieur": "Red Star Belgrade",
+    "championnat": "Conference League",
+    "pari": "Victoire Red Star Belgrade",
+    "cote": 1.45,
+    "proba": 0.6369,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915799"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.1508,
+      "2": 0.6407,
+      "N": 0.2084
+     },
+     "unibet_fr": {
+      "1": 0.1563,
+      "2": 0.6365,
+      "N": 0.2072
+     },
+     "marathonbet": {
+      "1": 0.1563,
+      "2": 0.6325,
+      "N": 0.2113
+     },
+     "onexbet": {
+      "1": 0.1567,
+      "2": 0.6318,
+      "N": 0.2115
+     },
+     "betclic_fr": {
+      "1": 0.1567,
+      "2": 0.6378,
+      "N": 0.2055
+     },
+     "sport888": {
+      "1": 0.1595,
+      "2": 0.6113,
+      "N": 0.2292
+     },
+     "netbet_fr": {
+      "1": 0.158,
+      "2": 0.6363,
+      "N": 0.2057
+     },
+     "betfair_ex_eu": {
+      "1": 0.1416,
+      "2": 0.6562,
+      "N": 0.2022
+     }
+    },
+    "p_espn_matin": 0.6345,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 1.45,
+  "proba": 0.6369,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:d7f2662c36686eba478012abd04ebb5d",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "d7f2662c36686eba478012abd04ebb5d",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Lincoln Red Imps FC",
+    "exterieur": "FC Midtjylland",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Midtjylland",
+    "cote": 1.26,
+    "proba": 0.7402,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915798"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.7345,
+      "1": 0.0993,
+      "N": 0.1662
+     },
+     "unibet_fr": {
+      "2": 0.7388,
+      "1": 0.1016,
+      "N": 0.1596
+     },
+     "sport888": {
+      "2": 0.7273,
+      "1": 0.0909,
+      "N": 0.1818
+     },
+     "onexbet": {
+      "2": 0.757,
+      "1": 0.0843,
+      "N": 0.1586
+     },
+     "betclic_fr": {
+      "2": 0.7336,
+      "1": 0.1056,
+      "N": 0.1608
+     },
+     "marathonbet": {
+      "2": 0.7439,
+      "1": 0.0886,
+      "N": 0.1675
+     },
+     "netbet_fr": {
+      "2": 0.7315,
+      "1": 0.0983,
+      "N": 0.1702
+     },
+     "betfair_ex_eu": {
+      "2": 0.7546,
+      "1": 0.086,
+      "N": 0.1594
+     }
+    },
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.26,
+  "proba": 0.7402,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:161d35ff6d6df7a6b38137769b10291a",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "161d35ff6d6df7a6b38137769b10291a",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Trabzonspor",
+    "exterieur": "FK Jablonec",
+    "championnat": "Conference League",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.39,
+    "proba": 0.6704,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915796"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.1462,
+      "1": 0.6696,
+      "N": 0.1842
+     },
+     "betclic_fr": {
+      "2": 0.154,
+      "1": 0.6648,
+      "N": 0.1812
+     },
+     "unibet_fr": {
+      "2": 0.1413,
+      "1": 0.6693,
+      "N": 0.1894
+     },
+     "onexbet": {
+      "2": 0.136,
+      "1": 0.6754,
+      "N": 0.1886
+     },
+     "marathonbet": {
+      "2": 0.1367,
+      "1": 0.6736,
+      "N": 0.1897
+     },
+     "sport888": {
+      "2": 0.1517,
+      "1": 0.6503,
+      "N": 0.1979
+     },
+     "netbet_fr": {
+      "2": 0.1427,
+      "1": 0.665,
+      "N": 0.1923
+     },
+     "betfair_ex_eu": {
+      "2": 0.133,
+      "1": 0.6881,
+      "N": 0.1789
+     }
+    },
+    "p_espn_matin": 0.6707,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.39,
+  "proba": 0.6704,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:e318db33dadbd04eb494dc55eb3b9765",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "e318db33dadbd04eb494dc55eb3b9765",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Getafe",
+    "exterieur": "Inter Club d'Escaldes",
+    "championnat": "Conference League",
+    "pari": "Victoire Getafe",
+    "cote": 1.15,
+    "proba": 0.7971,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915736"
+    },
+    "bk_p": {
+     "onexbet": {
+      "1": 0.8102,
+      "2": 0.0603,
+      "N": 0.1296
+     },
+     "marathonbet": {
+      "1": 0.7949,
+      "2": 0.0641,
+      "N": 0.1409
+     },
+     "betclic_fr": {
+      "1": 0.8026,
+      "2": 0.0637,
+      "N": 0.1338
+     },
+     "sport888": {
+      "1": 0.7767,
+      "2": 0.0705,
+      "N": 0.1528
+     },
+     "unibet_fr": {
+      "1": 0.7767,
+      "2": 0.0744,
+      "N": 0.1489
+     },
+     "pinnacle": {
+      "1": 0.8009,
+      "2": 0.0647,
+      "N": 0.1344
+     },
+     "netbet_fr": {
+      "1": 0.7894,
+      "2": 0.068,
+      "N": 0.1426
+     },
+     "betfair_ex_eu": {
+      "1": 0.8128,
+      "2": 0.0567,
+      "N": 0.1305
+     }
+    },
+    "p_espn_matin": 0.7955,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.15,
+  "proba": 0.7971,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:5b40390c4ab04aac6ef0c8d56c7ea3e8",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "KuPS Kuopio",
+    "exterieur": "PFC CSKA Sofia",
+    "championnat": "Conference League",
+    "pari": "Victoire PFC CSKA Sofia",
+    "cote": 1.81,
+    "proba": 0.5125,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915735"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.2236,
+      "2": 0.5208,
+      "N": 0.2556
+     },
+     "onexbet": {
+      "1": 0.2411,
+      "2": 0.505,
+      "N": 0.2538
+     },
+     "marathonbet": {
+      "1": 0.2408,
+      "2": 0.5052,
+      "N": 0.254
+     },
+     "sport888": {
+      "1": 0.2337,
+      "2": 0.4981,
+      "N": 0.2681
+     },
+     "unibet_fr": {
+      "1": 0.2335,
+      "2": 0.5129,
+      "N": 0.2535
+     },
+     "betclic_fr": {
+      "1": 0.2345,
+      "2": 0.5117,
+      "N": 0.2538
+     },
+     "netbet_fr": {
+      "1": 0.2297,
+      "2": 0.5141,
+      "N": 0.2563
+     },
+     "betfair_ex_eu": {
+      "1": 0.2237,
+      "2": 0.5207,
+      "N": 0.2556
+     }
+    },
+    "p_espn_matin": 0.5183,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 1.81,
+  "proba": 0.5125,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:ff290d105ac20027e8c132d11dda88b3",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "ff290d105ac20027e8c132d11dda88b3",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SC Freiburg",
+    "exterieur": "Panathinaikos FC",
+    "championnat": "Conference League",
+    "pari": "Victoire SC Freiburg",
+    "cote": 1.72,
+    "proba": 0.5324,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915733"
+    },
+    "bk_p": {
+     "onexbet": {
+      "2": 0.2165,
+      "1": 0.5306,
+      "N": 0.2528
+     },
+     "marathonbet": {
+      "2": 0.2162,
+      "1": 0.5312,
+      "N": 0.2526
+     },
+     "betclic_fr": {
+      "2": 0.2126,
+      "1": 0.5376,
+      "N": 0.2499
+     },
+     "sport888": {
+      "2": 0.2258,
+      "1": 0.5161,
+      "N": 0.2581
+     },
+     "unibet_fr": {
+      "2": 0.2168,
+      "1": 0.5292,
+      "N": 0.254
+     },
+     "pinnacle": {
+      "2": 0.2191,
+      "1": 0.5325,
+      "N": 0.2484
+     },
+     "netbet_fr": {
+      "2": 0.2161,
+      "1": 0.5307,
+      "N": 0.2532
+     },
+     "betfair_ex_eu": {
+      "2": 0.2067,
+      "1": 0.5452,
+      "N": 0.2481
+     }
+    },
+    "p_espn_matin": 0.5291,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 1.72,
+  "proba": 0.5324,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:b7d81ec1a9b52d428c59941a59e294de",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "b7d81ec1a9b52d428c59941a59e294de",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SK Brann",
+    "exterieur": "SC Braga",
+    "championnat": "Conference League",
+    "pari": "Victoire SC Braga",
+    "cote": 1.79,
+    "proba": 0.5233,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915797"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.5293,
+      "1": 0.2244,
+      "N": 0.2463
+     },
+     "unibet_fr": {
+      "2": 0.5291,
+      "1": 0.2293,
+      "N": 0.2417
+     },
+     "marathonbet": {
+      "2": 0.5167,
+      "1": 0.2385,
+      "N": 0.2448
+     },
+     "onexbet": {
+      "2": 0.5161,
+      "1": 0.2389,
+      "N": 0.245
+     },
+     "betclic_fr": {
+      "2": 0.5173,
+      "1": 0.2344,
+      "N": 0.2483
+     },
+     "sport888": {
+      "2": 0.5098,
+      "1": 0.2353,
+      "N": 0.2549
+     },
+     "netbet_fr": {
+      "2": 0.5207,
+      "1": 0.2299,
+      "N": 0.2494
+     },
+     "betfair_ex_eu": {
+      "2": 0.536,
+      "1": 0.2144,
+      "N": 0.2497
+     }
+    },
+    "p_espn_matin": 0.5233,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.79,
+  "proba": 0.5233,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:53c0f3973337086defe6726f48f1cd98",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "AGF Aarhus",
+    "exterieur": "FC Twente Enschede",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Twente Enschede",
+    "cote": 2.05,
+    "proba": 0.4427,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915795"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.2952,
+      "2": 0.442,
+      "N": 0.2628
+     },
+     "unibet_fr": {
+      "1": 0.2979,
+      "2": 0.4468,
+      "N": 0.2553
+     },
+     "sport888": {
+      "1": 0.302,
+      "2": 0.4315,
+      "N": 0.2665
+     },
+     "onexbet": {
+      "1": 0.2878,
+      "2": 0.4443,
+      "N": 0.2678
+     },
+     "marathonbet": {
+      "1": 0.2873,
+      "2": 0.4453,
+      "N": 0.2674
+     },
+     "betclic_fr": {
+      "1": 0.2869,
+      "2": 0.4521,
+      "N": 0.261
+     },
+     "netbet_fr": {
+      "1": 0.2909,
+      "2": 0.4481,
+      "N": 0.261
+     },
+     "betfair_ex_eu": {
+      "1": 0.2963,
+      "2": 0.4354,
+      "N": 0.2683
+     }
+    },
+    "p_espn_matin": 0.4459,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 2.05,
+  "proba": 0.4427,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:4251855bfa310239e70cc7bfd980448e",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Brighton and Hove Albion",
+    "exterieur": "AS Monaco",
+    "championnat": "Conference League",
+    "pari": "Victoire Brighton and Hove Albion",
+    "cote": 1.48,
+    "proba": 0.6406,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915732"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.1508,
+      "1": 0.6376,
+      "N": 0.2116
+     },
+     "betclic_fr": {
+      "2": 0.1659,
+      "1": 0.6277,
+      "N": 0.2064
+     },
+     "unibet_fr": {
+      "2": 0.1626,
+      "1": 0.6342,
+      "N": 0.2032
+     },
+     "onexbet": {
+      "2": 0.15,
+      "1": 0.6506,
+      "N": 0.1994
+     },
+     "marathonbet": {
+      "2": 0.1502,
+      "1": 0.6501,
+      "N": 0.1997
+     },
+     "sport888": {
+      "2": 0.1582,
+      "1": 0.6317,
+      "N": 0.2101
+     },
+     "netbet_fr": {
+      "2": 0.1609,
+      "1": 0.6344,
+      "N": 0.2047
+     },
+     "betfair_ex_eu": {
+      "2": 0.1445,
+      "1": 0.655,
+      "N": 0.2005
+     }
+    },
+    "p_espn_matin": 0.6363,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 1.48,
+  "proba": 0.6406,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:a2614561a38a29c8859dcae8f942833f",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Sint Truiden",
+    "exterieur": "Ajax",
+    "championnat": "Conference League",
+    "pari": "Victoire Ajax",
+    "cote": 1.93,
+    "proba": 0.4739,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915630"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.4791,
+      "1": 0.2746,
+      "N": 0.2463
+     },
+     "onexbet": {
+      "2": 0.47,
+      "1": 0.2785,
+      "N": 0.2516
+     },
+     "marathonbet": {
+      "2": 0.4699,
+      "1": 0.2786,
+      "N": 0.2515
+     },
+     "unibet_fr": {
+      "2": 0.474,
+      "1": 0.2785,
+      "N": 0.2475
+     },
+     "betclic_fr": {
+      "2": 0.4791,
+      "1": 0.2744,
+      "N": 0.2466
+     },
+     "sport888": {
+      "2": 0.4592,
+      "1": 0.2783,
+      "N": 0.2624
+     },
+     "netbet_fr": {
+      "2": 0.4811,
+      "1": 0.2709,
+      "N": 0.248
+     },
+     "betfair_ex_eu": {
+      "2": 0.4737,
+      "1": 0.2737,
+      "N": 0.2526
+     }
+    },
+    "p_espn_matin": 0.4764,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.93,
+  "proba": 0.4739,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:916533f9980236a56456f6d2c6fe7b83",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Hajduk Split",
+    "exterieur": "FC Nordsjaelland",
+    "championnat": "Conference League",
+    "pari": "Victoire Hajduk Split",
+    "cote": 2.23,
+    "proba": 0.4107,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915792"
+    },
+    "bk_p": {
+     "betclic_fr": {
+      "2": 0.3112,
+      "1": 0.4145,
+      "N": 0.2743
+     },
+     "unibet_fr": {
+      "2": 0.3068,
+      "1": 0.4236,
+      "N": 0.2696
+     },
+     "marathonbet": {
+      "2": 0.31,
+      "1": 0.4115,
+      "N": 0.2785
+     },
+     "onexbet": {
+      "2": 0.3103,
+      "1": 0.4107,
+      "N": 0.2789
+     },
+     "sport888": {
+      "2": 0.3157,
+      "1": 0.4069,
+      "N": 0.2774
+     },
+     "pinnacle": {
+      "2": 0.3146,
+      "1": 0.4049,
+      "N": 0.2806
+     },
+     "netbet_fr": {
+      "2": 0.3107,
+      "1": 0.4081,
+      "N": 0.2811
+     },
+     "betfair_ex_eu": {
+      "2": 0.3137,
+      "1": 0.4118,
+      "N": 0.2745
+     }
+    },
+    "p_espn_matin": 0.4079,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 2.23,
+  "proba": 0.4107,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:e0d66b08ece6e41c8f1ee2690db3947f",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "FC Thun",
+    "exterieur": "Gent",
+    "championnat": "Conference League",
+    "pari": "Victoire Gent",
+    "cote": 1.9,
+    "proba": 0.4827,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915794"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.2661,
+      "2": 0.4863,
+      "N": 0.2476
+     },
+     "sport888": {
+      "1": 0.2692,
+      "2": 0.4693,
+      "N": 0.2615
+     },
+     "onexbet": {
+      "1": 0.264,
+      "2": 0.4843,
+      "N": 0.2516
+     },
+     "marathonbet": {
+      "1": 0.2642,
+      "2": 0.4844,
+      "N": 0.2514
+     },
+     "unibet_fr": {
+      "1": 0.2625,
+      "2": 0.4825,
+      "N": 0.255
+     },
+     "betclic_fr": {
+      "1": 0.2645,
+      "2": 0.4873,
+      "N": 0.2482
+     },
+     "netbet_fr": {
+      "1": 0.2633,
+      "2": 0.4847,
+      "N": 0.252
+     },
+     "betfair_ex_eu": {
+      "1": 0.2635,
+      "2": 0.4798,
+      "N": 0.2567
+     }
+    },
+    "p_espn_matin": 0.488,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.9,
+  "proba": 0.4827,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:01a9f8664d7b121d0754ff42b160d224",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "01a9f8664d7b121d0754ff42b160d224",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Hearts",
+    "exterieur": "FK Borac Banja Luka",
+    "championnat": "Conference League",
+    "pari": "Victoire Hearts",
+    "cote": 1.43,
+    "proba": 0.6512,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915793"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.1441,
+      "1": 0.6534,
+      "N": 0.2025
+     },
+     "onexbet": {
+      "2": 0.1429,
+      "1": 0.6508,
+      "N": 0.2063
+     },
+     "sport888": {
+      "2": 0.1531,
+      "1": 0.6381,
+      "N": 0.2088
+     },
+     "unibet_fr": {
+      "2": 0.154,
+      "1": 0.6519,
+      "N": 0.1941
+     },
+     "marathonbet": {
+      "2": 0.1431,
+      "1": 0.6503,
+      "N": 0.2066
+     },
+     "betclic_fr": {
+      "2": 0.1545,
+      "1": 0.6483,
+      "N": 0.1972
+     },
+     "netbet_fr": {
+      "2": 0.1497,
+      "1": 0.6448,
+      "N": 0.2054
+     },
+     "betfair_ex_eu": {
+      "2": 0.1337,
+      "1": 0.6643,
+      "N": 0.202
+     }
+    },
+    "p_espn_matin": 0.6533,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.43,
+  "proba": 0.6512,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:c636bad74fdae8e9249d04dff17986f7",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "KF Egnatia",
+    "exterieur": "FK Kauno Žalgiris",
+    "championnat": "Conference League",
+    "pari": "Victoire KF Egnatia",
+    "cote": 1.75,
+    "proba": 0.5351,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915629"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.2025,
+      "1": 0.5474,
+      "N": 0.2501
+     },
+     "onexbet": {
+      "2": 0.2118,
+      "1": 0.525,
+      "N": 0.2632
+     },
+     "sport888": {
+      "2": 0.2157,
+      "1": 0.5178,
+      "N": 0.2665
+     },
+     "unibet_fr": {
+      "2": 0.2129,
+      "1": 0.5387,
+      "N": 0.2484
+     },
+     "marathonbet": {
+      "2": 0.2115,
+      "1": 0.5257,
+      "N": 0.2628
+     },
+     "betclic_fr": {
+      "2": 0.215,
+      "1": 0.5282,
+      "N": 0.2568
+     },
+     "netbet_fr": {
+      "2": 0.21,
+      "1": 0.5344,
+      "N": 0.2556
+     },
+     "betfair_ex_eu": {
+      "2": 0.2009,
+      "1": 0.5468,
+      "N": 0.2524
+     }
+    },
+    "p_espn_matin": 0.5398,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 1.75,
+  "proba": 0.5351,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:487f146cdc481d4c4c0c0673d4d419a1",
+  "jour": "2026-12-10",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "487f146cdc481d4c4c0c0673d4d419a1",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Mjällby AIF",
+    "exterieur": "Pafos FC",
+    "championnat": "Conference League",
+    "pari": "Victoire Mjällby AIF",
+    "cote": 2.4,
+    "proba": 0.3883,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915628"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.3861,
+      "2": 0.3304,
+      "N": 0.2836
+     },
+     "onexbet": {
+      "1": 0.3891,
+      "2": 0.3271,
+      "N": 0.2838
+     },
+     "sport888": {
+      "1": 0.3855,
+      "2": 0.3186,
+      "N": 0.296
+     },
+     "unibet_fr": {
+      "1": 0.3966,
+      "2": 0.3245,
+      "N": 0.2789
+     },
+     "marathonbet": {
+      "1": 0.3895,
+      "2": 0.3267,
+      "N": 0.2838
+     },
+     "betclic_fr": {
+      "1": 0.3859,
+      "2": 0.3308,
+      "N": 0.2833
+     },
+     "netbet_fr": {
+      "1": 0.3855,
+      "2": 0.3284,
+      "N": 0.286
+     },
+     "betfair_ex_eu": {
+      "1": 0.3903,
+      "2": 0.3305,
+      "N": 0.2793
+     }
+    },
+    "p_espn_matin": 0.3898,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 2.4,
+  "proba": 0.3883,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "equilibre:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "equilibre",
+  "jambes": [
+   {
+    "id": "b7d81ec1a9b52d428c59941a59e294de",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SK Brann",
+    "exterieur": "SC Braga",
+    "championnat": "Conference League",
+    "pari": "Victoire SC Braga",
+    "cote": 1.79,
+    "proba": 0.5233,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915797"
+    },
+    "p_espn_matin": 0.5233,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Brighton and Hove Albion",
+    "exterieur": "AS Monaco",
+    "championnat": "Conference League",
+    "pari": "Victoire Brighton and Hove Albion",
+    "cote": 1.48,
+    "proba": 0.6406,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915732"
+    },
+    "p_espn_matin": 0.6363,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 2.65,
+  "proba": 0.3352,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "mixte_gros:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "mixte_gros",
+  "jambes": [
+   {
+    "id": "161d35ff6d6df7a6b38137769b10291a",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Trabzonspor",
+    "exterieur": "FK Jablonec",
+    "championnat": "Conference League",
+    "pari": "Victoire Trabzonspor",
+    "cote": 1.39,
+    "proba": 0.6704,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915796"
+    },
+    "p_espn_matin": 0.6707,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "01a9f8664d7b121d0754ff42b160d224",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Hearts",
+    "exterieur": "FK Borac Banja Luka",
+    "championnat": "Conference League",
+    "pari": "Victoire Hearts",
+    "cote": 1.43,
+    "proba": 0.6512,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915793"
+    },
+    "p_espn_matin": 0.6533,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "favori_net"
+    ]
+   },
+   {
+    "id": "d7f2662c36686eba478012abd04ebb5d",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Lincoln Red Imps FC",
+    "exterieur": "FC Midtjylland",
+    "championnat": "Conference League",
+    "pari": "Plus de 2,5 buts",
+    "cote": null,
+    "proba": 0.605,
+    "marche": "plus25",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915798"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   },
+   {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Sint Truiden",
+    "exterieur": "Ajax",
+    "championnat": "Conference League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5875,
+    "marche": "btts",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915630"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 6.77,
+  "proba": 0.1551,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "mixte_gros:2026-12-10:2",
+  "jour": "2026-12-10",
+  "cat": "mixte_gros",
+  "jambes": [
+   {
+    "id": "23d7ab98be2847a627ca6657665ce228",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Riga FC",
+    "exterieur": "Atalanta BC",
+    "championnat": "Conference League",
+    "pari": "Victoire Atalanta BC",
+    "cote": 1.47,
+    "proba": 0.6426,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915734"
+    },
+    "p_espn_matin": 0.6363,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Brighton and Hove Albion",
+    "exterieur": "AS Monaco",
+    "championnat": "Conference League",
+    "pari": "Victoire Brighton and Hove Albion",
+    "cote": 1.48,
+    "proba": 0.6406,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915732"
+    },
+    "p_espn_matin": 0.6363,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   },
+   {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "FC Thun",
+    "exterieur": "Gent",
+    "championnat": "Conference League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5724,
+    "marche": "btts",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915794"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   },
+   {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "date": "2026-12-10T17:30:00Z",
+    "domicile": "Diriyah Club",
+    "exterieur": "Al-Fayha",
+    "championnat": "Saudi Pro League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5675,
+    "marche": "btts",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900856"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 7.85,
+  "proba": 0.1337,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "mixte_gros:2026-12-10:3",
+  "jour": "2026-12-10",
+  "cat": "mixte_gros",
+  "jambes": [
+   {
+    "id": "9ed3808ef7c272c73b32dd262d26ce22",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Iberia 1999",
+    "exterieur": "Red Star Belgrade",
+    "championnat": "Conference League",
+    "pari": "Victoire Red Star Belgrade",
+    "cote": 1.45,
+    "proba": 0.6369,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915799"
+    },
+    "p_espn_matin": 0.6345,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   },
+   {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "KF Egnatia",
+    "exterieur": "FK Kauno Žalgiris",
+    "championnat": "Conference League",
+    "pari": "Victoire KF Egnatia",
+    "cote": 1.75,
+    "proba": 0.5351,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915629"
+    },
+    "p_espn_matin": 0.5398,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   },
+   {
+    "id": "e318db33dadbd04eb494dc55eb3b9765",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Getafe",
+    "exterieur": "Inter Club d'Escaldes",
+    "championnat": "Conference League",
+    "pari": "Les 2 ne marquent pas",
+    "cote": null,
+    "proba": 0.5631,
+    "marche": "pas_btts",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915736"
+    },
+    "traits": [
+     "buts_moins"
+    ]
+   },
+   {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "date": "2026-12-10T14:45:00Z",
+    "domicile": "Al-Faisaly KSA FC",
+    "exterieur": "Al-Khaleej",
+    "championnat": "Saudi Pro League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5613,
+    "marche": "btts",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900439"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 9.75,
+  "proba": 0.1077,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "mixte:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "mixte",
+  "jambes": [
+   {
+    "id": "e318db33dadbd04eb494dc55eb3b9765",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Getafe",
+    "exterieur": "Inter Club d'Escaldes",
+    "championnat": "Conference League",
+    "pari": "Victoire Getafe",
+    "cote": 1.15,
+    "proba": 0.7971,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915736"
+    },
+    "p_espn_matin": 0.7955,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "d7f2662c36686eba478012abd04ebb5d",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Lincoln Red Imps FC",
+    "exterieur": "FC Midtjylland",
+    "championnat": "Conference League",
+    "pari": "Plus de 2,5 buts",
+    "cote": null,
+    "proba": 0.605,
+    "marche": "plus25",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915798"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   },
+   {
+    "id": "161d35ff6d6df7a6b38137769b10291a",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Trabzonspor",
+    "exterieur": "FK Jablonec",
+    "championnat": "Conference League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.5881,
+    "marche": "btts",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915796"
+    },
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 3.7,
+  "proba": 0.2836,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "petit"
+ },
+ {
+  "cle": "gros:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Copenhagen",
+    "exterieur": "FC Lugano",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Copenhagen",
+    "cote": 1.81,
+    "proba": 0.498,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915800"
+    },
+    "p_espn_matin": 0.4915,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   },
+   {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Sint Truiden",
+    "exterieur": "Ajax",
+    "championnat": "Conference League",
+    "pari": "Victoire Ajax",
+    "cote": 1.93,
+    "proba": 0.4739,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915630"
+    },
+    "p_espn_matin": 0.4764,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Hajduk Split",
+    "exterieur": "FC Nordsjaelland",
+    "championnat": "Conference League",
+    "pari": "Victoire Hajduk Split",
+    "cote": 2.23,
+    "proba": 0.4107,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915792"
+    },
+    "p_espn_matin": 0.4079,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 7.79,
+  "proba": 0.0969,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "joue"
+ },
+ {
+  "cle": "gros:2026-12-10:2",
+  "jour": "2026-12-10",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "AGF Aarhus",
+    "exterieur": "FC Twente Enschede",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Twente Enschede",
+    "cote": 2.05,
+    "proba": 0.4427,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915795"
+    },
+    "p_espn_matin": 0.4459,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   },
+   {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "FC Thun",
+    "exterieur": "Gent",
+    "championnat": "Conference League",
+    "pari": "Victoire Gent",
+    "cote": 1.9,
+    "proba": 0.4827,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915794"
+    },
+    "p_espn_matin": 0.488,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+    "date": "2026-12-10T12:30:00Z",
+    "domicile": "Abha Club",
+    "exterieur": "Al-Riyadh",
+    "championnat": "Saudi Pro League",
+    "pari": "Victoire Abha Club",
+    "cote": 2.17,
+    "proba": 0.4085,
+    "court": "1",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900862"
+    },
+    "p_espn_matin": 0.4173,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 8.45,
+  "proba": 0.0873,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "joue"
+ },
+ {
+  "cle": "gros:2026-12-10:3",
+  "jour": "2026-12-10",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "KF Egnatia",
+    "exterieur": "FK Kauno Žalgiris",
+    "championnat": "Conference League",
+    "pari": "Victoire KF Egnatia",
+    "cote": 1.75,
+    "proba": 0.5351,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915629"
+    },
+    "p_espn_matin": 0.5398,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   },
+   {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "date": "2026-12-10T17:30:00Z",
+    "domicile": "Diriyah Club",
+    "exterieur": "Al-Fayha",
+    "championnat": "Saudi Pro League",
+    "pari": "Victoire Diriyah Club",
+    "cote": 1.72,
+    "proba": 0.5276,
+    "court": "1",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900856"
+    },
+    "p_espn_matin": 0.5278,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   },
+   {
+    "id": "ff290d105ac20027e8c132d11dda88b3",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SC Freiburg",
+    "exterieur": "Panathinaikos FC",
+    "championnat": "Conference League",
+    "pari": "Victoire SC Freiburg",
+    "cote": 1.72,
+    "proba": 0.5324,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915733"
+    },
+    "p_espn_matin": 0.5291,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 5.18,
+  "proba": 0.1503,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "prudent:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "prudent",
+  "jambes": [
+   {
+    "id": "e318db33dadbd04eb494dc55eb3b9765",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Getafe",
+    "exterieur": "Inter Club d'Escaldes",
+    "championnat": "Conference League",
+    "pari": "Victoire Getafe",
+    "cote": 1.15,
+    "proba": 0.7971,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915736"
+    },
+    "p_espn_matin": 0.7955,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "d7f2662c36686eba478012abd04ebb5d",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "Lincoln Red Imps FC",
+    "exterieur": "FC Midtjylland",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Midtjylland",
+    "cote": 1.26,
+    "proba": 0.7402,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915798"
+    },
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.45,
+  "proba": 0.59,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "systeme:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "systeme",
+  "jambes": [
+   {
+    "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Copenhagen",
+    "exterieur": "FC Lugano",
+    "championnat": "Conference League",
+    "pari": "Victoire FC Copenhagen",
+    "cote": 1.81,
+    "proba": 0.498,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915800"
+    },
+    "p_espn_matin": 0.4915,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   },
+   {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Sint Truiden",
+    "exterieur": "Ajax",
+    "championnat": "Conference League",
+    "pari": "Victoire Ajax",
+    "cote": 1.93,
+    "proba": 0.4739,
+    "court": "2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915630"
+    },
+    "p_espn_matin": 0.4764,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Hajduk Split",
+    "exterieur": "FC Nordsjaelland",
+    "championnat": "Conference League",
+    "pari": "Victoire Hajduk Split",
+    "cote": 2.23,
+    "proba": 0.4107,
+    "court": "1",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915792"
+    },
+    "p_espn_matin": 0.4079,
+    "p_espn_matin_quand": "2026-12-10T05:55:49.818307+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 1.88,
+  "proba": 0.4413,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "joue"
+ },
+ {
+  "cle": "prudence:c636bad74fdae8e9249d04dff17986f7",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "KF Egnatia",
+    "exterieur": "FK Kauno Žalgiris",
+    "championnat": "Conference League",
+    "pari": "Nul ou KF Egnatia",
+    "cote": 1.18,
+    "proba": 0.7912,
+    "court": "1N",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915629"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.18,
+  "proba": 0.7912,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.9
+ },
+ {
+  "cle": "prudence:ff290d105ac20027e8c132d11dda88b3",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "ff290d105ac20027e8c132d11dda88b3",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SC Freiburg",
+    "exterieur": "Panathinaikos FC",
+    "championnat": "Conference League",
+    "pari": "Nul ou SC Freiburg",
+    "cote": 1.17,
+    "proba": 0.7839,
+    "court": "1N",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915733"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.17,
+  "proba": 0.7839,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.8
+ },
+ {
+  "cle": "prudence:b7d81ec1a9b52d428c59941a59e294de",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "b7d81ec1a9b52d428c59941a59e294de",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SK Brann",
+    "exterieur": "SC Braga",
+    "championnat": "Conference League",
+    "pari": "Nul ou SC Braga",
+    "cote": 1.21,
+    "proba": 0.7707,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915797"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.21,
+  "proba": 0.7707,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.7
+ },
+ {
+  "cle": "prudence:5b40390c4ab04aac6ef0c8d56c7ea3e8",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "KuPS Kuopio",
+    "exterieur": "PFC CSKA Sofia",
+    "championnat": "Conference League",
+    "pari": "Nul ou PFC CSKA Sofia",
+    "cote": 1.21,
+    "proba": 0.7688,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915735"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.21,
+  "proba": 0.7688,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.7
+ },
+ {
+  "cle": "prudence:d115e2ef1c31b1cda93b3381fede1184",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "date": "2026-12-10T17:30:00Z",
+    "domicile": "Diriyah Club",
+    "exterieur": "Al-Fayha",
+    "championnat": "Saudi Pro League",
+    "pari": "Nul ou Diriyah Club",
+    "cote": 1.18,
+    "proba": 0.7703,
+    "court": "1N",
+    "espn": {
+     "ligue": "ksa.1",
+     "id": "401900856"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.18,
+  "proba": 0.7703,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.7
+ },
+ {
+  "cle": "prudence:4458dae1c0484d55d68e30a7c4a3ab2e",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Copenhagen",
+    "exterieur": "FC Lugano",
+    "championnat": "Conference League",
+    "pari": "Nul ou FC Copenhagen",
+    "cote": 1.22,
+    "proba": 0.7573,
+    "court": "1N",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915800"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.22,
+  "proba": 0.7573,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.6
+ },
+ {
+  "cle": "prudence:e0d66b08ece6e41c8f1ee2690db3947f",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "FC Thun",
+    "exterieur": "Gent",
+    "championnat": "Conference League",
+    "pari": "Nul ou Gent",
+    "cote": 1.26,
+    "proba": 0.7352,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915794"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.26,
+  "proba": 0.7352,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.4
+ },
+ {
+  "cle": "prudence:a2614561a38a29c8859dcae8f942833f",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Sint Truiden",
+    "exterieur": "Ajax",
+    "championnat": "Conference League",
+    "pari": "Nul ou Ajax",
+    "cote": 1.27,
+    "proba": 0.7243,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915630"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.27,
+  "proba": 0.7243,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.2
+ },
+ {
+  "cle": "prudence:53c0f3973337086defe6726f48f1cd98",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "AGF Aarhus",
+    "exterieur": "FC Twente Enschede",
+    "championnat": "Conference League",
+    "pari": "Nul ou FC Twente Enschede",
+    "cote": 1.3,
+    "proba": 0.7066,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915795"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.3,
+  "proba": 0.7066,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.1
+ },
+ {
+  "cle": "prudence:3c293caf5f59afaaa0c7c75137297798",
+  "jour": "2026-12-10",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "date": "2026-12-10T15:30:00Z",
+    "domicile": "FC Kairat",
+    "exterieur": "Universitatea Craiova",
+    "championnat": "Conference League",
+    "pari": "Nul ou Universitatea Craiova",
+    "cote": 1.33,
+    "proba": 0.6978,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915737"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.33,
+  "proba": 0.6978,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
   "note": 7.0
+ },
+ {
+  "cle": "prudence_combi:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "prudence_combi",
+  "jambes": [
+   {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "KF Egnatia",
+    "exterieur": "FK Kauno Žalgiris",
+    "championnat": "Conference League",
+    "pari": "Nul ou KF Egnatia",
+    "cote": 1.18,
+    "proba": 0.7912,
+    "court": "1N",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915629"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "b7d81ec1a9b52d428c59941a59e294de",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SK Brann",
+    "exterieur": "SC Braga",
+    "championnat": "Conference League",
+    "pari": "Nul ou SC Braga",
+    "cote": 1.21,
+    "proba": 0.7707,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915797"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.42,
+  "proba": 0.6098,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "prudence_gros:2026-12-10",
+  "jour": "2026-12-10",
+  "cat": "prudence_gros",
+  "jambes": [
+   {
+    "id": "b7d81ec1a9b52d428c59941a59e294de",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SK Brann",
+    "exterieur": "SC Braga",
+    "championnat": "Conference League",
+    "pari": "Nul ou SC Braga",
+    "cote": 1.21,
+    "proba": 0.7707,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915797"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "FC Copenhagen",
+    "exterieur": "FC Lugano",
+    "championnat": "Conference League",
+    "pari": "Nul ou FC Copenhagen",
+    "cote": 1.22,
+    "proba": 0.7573,
+    "court": "1N",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915800"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Sint Truiden",
+    "exterieur": "Ajax",
+    "championnat": "Conference League",
+    "pari": "Nul ou Ajax",
+    "cote": 1.27,
+    "proba": 0.7243,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915630"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   },
+   {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "date": "2026-12-10T15:30:00Z",
+    "domicile": "FC Kairat",
+    "exterieur": "Universitatea Craiova",
+    "championnat": "Conference League",
+    "pari": "Nul ou Universitatea Craiova",
+    "cote": 1.33,
+    "proba": 0.6978,
+    "court": "N2",
+    "espn": {
+     "ligue": "uefa.europa.conf",
+     "id": "401915737"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 2.5,
+  "proba": 0.295,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
  }
 ]

@@ -1985,5 +1985,37 @@
     "cote": 1.85
    }
   ]
+ },
+ {
+  "jour": "2026-12-10",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.65,
+  "proba": 0.3352,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "b7d81ec1a9b52d428c59941a59e294de",
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "date": "2026-12-10T17:45:00Z",
+    "domicile": "SK Brann",
+    "exterieur": "SC Braga",
+    "pari": "Victoire SC Braga",
+    "court": "2",
+    "cote": 1.79
+   },
+   {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "date": "2026-12-10T20:00:00Z",
+    "domicile": "Brighton and Hove Albion",
+    "exterieur": "AS Monaco",
+    "pari": "Victoire Brighton and Hove Albion",
+    "court": "1",
+    "cote": 1.48
+   }
+  ]
  }
 ]

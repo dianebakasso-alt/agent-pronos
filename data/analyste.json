@@ -1,58 +1,82 @@
 {
- "jour": "2026-12-09",
+ "jour": "2026-12-10",
  "tickets": [
   {
    "ticket": "Équilibré",
-   "cote": 3.46,
+   "cote": 2.65,
    "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
+   "phrase": "✋ Je passe : l'IA dit d'éviter Brighton and Hove Albion–AS Monaco."
   },
   {
    "ticket": "Mixte gros gain",
-   "cote": 8.16,
-   "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+   "cote": 6.77,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Hearts–FK Borac Banja Luka."
+  },
+  {
+   "ticket": "Mixte gros gain n°2",
+   "cote": 7.85,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Brighton and Hove Albion–AS Monaco ; l'IA dit d'éviter Diriyah Club–Al-Fayha."
+  },
+  {
+   "ticket": "Mixte gros gain n°3",
+   "cote": 9.75,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Getafe–Inter Club d'Escaldes."
   },
   {
    "ticket": "Mixte",
-   "cote": 4.12,
+   "cote": 3.7,
    "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+   "phrase": "🤏 Petite mise : l'IA dit d'éviter Getafe–Inter Club d'Escaldes."
   },
   {
    "ticket": "Gros gain",
-   "cote": 7.59,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
+   "cote": 7.79,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   },
   {
-   "ticket": "Vérifié",
-   "cote": 4.01,
+   "ticket": "Gros gain n°2",
+   "cote": 8.45,
    "avis": "joue",
-   "phrase": "👍 Je joue : l'IA confirme 2 matchs sur 2."
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 5.18,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Diriyah Club–Al-Fayha."
+  },
+  {
+   "ticket": "Prudent",
+   "cote": 1.45,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Getafe–Inter Club d'Escaldes."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 1.87,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter VfB Stuttgart–Lille."
+   "cote": 1.88,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   }
  ],
  "bilan": {
   "joue": {
-   "n": 7,
+   "n": 9,
    "gagnes": 3,
-   "roi": -0.164
+   "roi": -0.35
   },
   "petit": {
-   "n": 3,
+   "n": 4,
    "gagnes": 1,
-   "roi": 0.017
+   "roi": -0.237
   },
   "passe": {
-   "n": 32,
+   "n": 35,
    "gagnes": 10,
-   "roi": 0.168
+   "roi": 0.068
   }
  }
 }
