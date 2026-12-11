@@ -1945,6 +1945,17 @@ h2 {{ font-size:28px; text-transform:uppercase; letter-spacing:.02em; font-style
 .pr-bilan li small {{ grid-column:span 2; color:var(--muted); font-size:12px; }}
 .pr-bil, .pr-al {{ color:var(--muted); font-size:13px; margin-top:10px; }}
 .pr-al {{ color:var(--bad); }}
+.garde-fou {{ margin-bottom:16px; padding-bottom:14px; border-bottom:1px solid var(--line); }}
+.gf-res {{ display:flex; flex-direction:column; gap:8px; margin-top:10px; }}
+.gf-l {{ display:grid; grid-template-columns:1fr auto; column-gap:8px; align-items:baseline; }}
+.gf-l b {{ font:700 22px/1 "Barlow Condensed",sans-serif; }}
+.gf-l small {{ grid-column:span 2; color:var(--muted); font-size:12px; }}
+.gf-bar {{ height:8px; border-radius:99px; background:var(--surface2); overflow:hidden; }}
+.gf-bar span {{ display:block; height:100%; border-radius:99px; }}
+.gf-bar .gf-ok {{ background:var(--ok); }} .gf-bar .gf-warn {{ background:var(--warn); }} .gf-bar .gf-bad {{ background:var(--bad); }}
+b.gf-ok {{ color:var(--ok); }} b.gf-warn {{ color:var(--warn); }} b.gf-bad {{ color:var(--bad); }}
+.gf-stop, .gf-al {{ font-size:13px; padding:10px; border-radius:10px; background:var(--surface2); }}
+.gf-stop {{ color:var(--bad); }}
 </style>
 </head>
 <body>
@@ -2000,6 +2011,11 @@ h2 {{ font-size:28px; text-transform:uppercase; letter-spacing:.02em; font-style
 {'' if GROS_GAIN_SEUL else mots}
 {'' if GROS_GAIN_SEUL else section_semaine(infos.get("semaine"))}
 <section class="budget">
+  <div class="garde-fou" id="garde-fou">
+    <label for="budget-mois">🛡️ Mon budget du mois <small>(ce que j'accepte de perdre ce mois-ci, pas plus)</small></label>
+    <div class="saisie"><input id="budget-mois" type="number" inputmode="decimal" min="0" step="1" placeholder="Ex. 30"><span>€</span></div>
+    <div class="gf-res" id="gf-res"></div>
+  </div>
   <div class="cagnotte"><label for="cagnotte">💰 Ma cagnotte <small>(l'argent réservé aux paris, pas plus)</small></label>
     <div class="saisie"><input id="cagnotte" type="number" inputmode="decimal" min="0" step="1" placeholder="Ex. 100"><span>€</span></div>
     <p class="cag-res" id="cag-res">Indique ta cagnotte : l'expert te dira combien miser sur chaque ticket pour ne jamais tout perdre d'un coup.</p></div>
@@ -2210,15 +2226,63 @@ function perteSemaine() {{
   }});
   return perte;
 }}
+// ---- garde-fou : budget du mois, série de tickets perdus, mise fixe
+const champBud = document.getElementById("budget-mois");
+const lireBudget = () => Math.max(0, parseFloat(String(champBud.value).replace(",", ".")) || 0);
+function etatMois() {{
+  const now = new Date(), debut = new Date(now.getFullYear(), now.getMonth(), 1).getTime();
+  let sorti = 0, revenu = 0, attente = 0;
+  lireMP().filter(p => p.joueLe && Date.parse(p.joueLe) >= debut).forEach(p => {{
+    const s = statutMP(p), m = +p.mise || 0;
+    sorti += m;
+    if (s === "gagné") revenu += m * (+p.cote || 1);
+    if (s === "en attente") attente += m;
+  }});
+  return {{ sorti, revenu, attente, perte: sorti - revenu }};
+}}
+function serie() {{
+  // tickets perdus d'affilée, du plus récent au plus ancien (les paris en attente ne comptent pas)
+  let n = 0, argent = 0;
+  for (const p of lireMP().slice().sort((a, b) => (b.joueLe || "").localeCompare(a.joueLe || ""))) {{
+    const s = statutMP(p);
+    if (s === "en attente") continue;
+    if (s === "gagné") break;
+    n++; argent += +p.mise || 0;
+  }}
+  return {{ n, argent }};
+}}
+const miseFixe = b => Math.max(0.5, Math.floor(b / 30 * 2) / 2);
+function stopMois() {{ const b = lireBudget(); return b > 0 && b - etatMois().perte <= 0; }}
+function gardeFou() {{
+  const z = document.getElementById("gf-res"), b = lireBudget(), m = etatMois(), sr = serie();
+  if (!b) {{ z.innerHTML = '<p class="note">Indique ton budget du mois : l’appli te dit ce qu’il te reste, combien miser par ticket, et quand t’arrêter.</p>'; return; }}
+  const reste = Math.max(0, b - Math.max(0, m.perte)), pc = Math.round(reste / b * 100), mise = miseFixe(b);
+  const cls = reste <= 0 ? "bad" : pc < 35 ? "warn" : "ok";
+  let html = `<div class="gf-l"><span>Il te reste</span><b class="gf-${{cls}}">${{fmt(reste)}}</b><small>sur ${{fmt(b)}} ce mois-ci</small></div>
+    <div class="gf-bar"><span class="gf-${{cls}}" style="width:${{pc}}%"></span></div>`;
+  if (reste <= 0) {{
+    html += `<p class="gf-stop">🛑 <b>Budget du mois épuisé : stop jusqu'au 1er du mois prochain.</b> Ne recharge pas pour te refaire : c'est comme ça qu'on perd le plus.</p>`;
+  }} else {{
+    html += `<div class="gf-l"><span>Mise fixe par ticket</span><b>${{fmt(Math.min(mise, reste))}}</b><small>toujours la même, gagné ou perdu</small></div>`;
+  }}
+  html += `<div class="gf-l"><span>Tickets perdus d'affilée</span><b class="gf-${{sr.n >= 10 ? "bad" : sr.n >= 5 ? "warn" : "ok"}}">${{sr.n}}</b><small>${{sr.n ? fmt(sr.argent) + " perdus pendant la série" : "pas de série en cours"}}</small></div>`;
+  if (sr.n >= 5) html += `<p class="gf-al">⚠️ Après ${{sr.n}} pertes, le prochain ticket n'a <b>pas plus de chances</b> de passer : chaque match repart de zéro. N'augmente surtout pas la mise.</p>`;
+  if (m.attente) html += `<small class="note">${{fmt(m.attente)}} en attente de résultat ce mois-ci.</small>`;
+  z.innerHTML = html;
+}}
+champBud.addEventListener("input", () => {{ try {{ localStorage.setItem("budget-mois", champBud.value); }} catch (e) {{}} gardeFou(); conseilMises(); }});
+try {{ champBud.value = localStorage.getItem("budget-mois") || ""; }} catch (e) {{}}
+
 function conseilMises() {{
+  setTimeout(gardeFou, 0);
   const cag = Math.max(0, parseFloat(String(champCag.value).replace(",", ".")) || 0);
   const res = document.getElementById("cag-res");
   document.querySelectorAll(".mise-c").forEach(x => x.remove());
   if (!cag) {{ res.innerHTML = "Indique ta cagnotte : l'expert te dira combien miser sur chaque ticket pour ne jamais tout perdre d'un coup."; return; }}
-  const perte = perteSemaine(), pause = perte > cag * 0.25;
+  const perte = perteSemaine(), stop = stopMois(), pause = stop || perte > cag * 0.25;
   const arrondi = x => Math.max(0.5, Math.round(x * 2) / 2);
   const jour = pause ? 0 : arrondi(cag * 0.05);
-  res.innerHTML = pause
+  res.innerHTML = stop ? `🛑 <b>Budget du mois épuisé</b> : mise conseillée 0 € jusqu'au mois prochain.` : pause
     ? `🛑 <b>Pause conseillée</b> : tu as perdu ${{fmt(perte)}} cette semaine, plus du quart de ta cagnotte. Ne rejoue pas pour te refaire : reviens dans quelques jours.`
     : `Aujourd'hui, ne sors pas plus de <b>${{fmt(jour)}}</b> (5 % de ta cagnotte), tous tickets confondus.` +
       (perte > 0 ? `<br><small>Cette semaine : −${{fmt(perte)}} sur tes paris notés.</small>` : perte < 0 ? `<br><small>Cette semaine : +${{fmt(-perte)}} sur tes paris notés 👏</small>` : "") +
@@ -2317,7 +2381,7 @@ function bilanToi() {{
     <b class="g ${{c}}">${{n ? f(ben) : "—"}}</b> <span class="note">${{n}} réglé${{n > 1 ? "s" : ""}}, ${{g}} gagné${{g > 1 ? "s" : ""}}${{mises ? " · rendement " + (ben / mises * 100 >= 0 ? "+" : "") + (ben / mises * 100).toFixed(0) + " %" : ""}}${{att ? " · " + att + " en attente" : ""}}</span>${{ecartCote !== null ? `<small class="note">Tes vraies cotes : ${{ecartCote >= 0 ? "+" : "−"}}${{Math.abs(ecartCote * 100).toFixed(1).replace(".", ",")}} % par rapport à celles de l'expert (${{cmp.length}} paris)${{ecartCote < -0.02 ? " : ton bookmaker paie moins, compare avant de jouer." : "."}}</small>` : ""}}</div>`;
 }}
 function afficherMP() {{
-  setTimeout(bilanToi, 0);
+  setTimeout(bilanToi, 0); setTimeout(gardeFou, 0);
   const l = lireMP(), z = document.getElementById("mes-paris");
   if (!l.length) return;
   let mises = 0, gains = 0, n = 0, g = 0, att = 0, engage = 0, lignes = "";
