@@ -1,55 +1,6 @@
 {
  "jour": "2026-12-11",
- "tickets": [
-  {
-   "ticket": "Équilibré",
-   "cote": 2.59,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Auxerre–Toulouse."
-  },
-  {
-   "ticket": "Mixte gros gain",
-   "cote": 6.42,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Qadsiah–Al-Fateh."
-  },
-  {
-   "ticket": "Mixte",
-   "cote": 2.72,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Kholood–Al-Hilal ; l'IA dit d'éviter Al-Qadsiah–Al-Fateh."
-  },
-  {
-   "ticket": "Prudent",
-   "cote": 1.39,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Kholood–Al-Hilal ; l'IA dit d'éviter Al-Qadsiah–Al-Fateh."
-  },
-  {
-   "ticket": "Gros gain",
-   "cote": 9.93,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Guingamp–Dijon."
-  },
-  {
-   "ticket": "Gros gain n°2",
-   "cote": 9.48,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Stade Lavallois–USL Dunkerque."
-  },
-  {
-   "ticket": "Gros gain n°3",
-   "cote": 6.05,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Perth Glory–Melbourne City ; l'IA dit d'éviter Auxerre–Toulouse."
-  },
-  {
-   "ticket": "Système 2 sur 3",
-   "cote": 2.14,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Guingamp–Dijon."
-  }
- ],
+ "tickets": [],
  "bilan": {
   "joue": {
    "n": 12,
@@ -62,9 +13,9 @@
    "roi": -0.39
   },
   "passe": {
-   "n": 41,
+   "n": 47,
    "gagnes": 11,
-   "roi": -0.053
+   "roi": -0.174
   }
  }
 }

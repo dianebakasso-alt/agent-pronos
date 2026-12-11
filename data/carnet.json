@@ -111152,7 +111152,20 @@
     },
     "p_espn_matin": 0.3928,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 23-10, cadrés 4-4, possession 51-49 %). Adelaide United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.28,
@@ -111160,8 +111173,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:5eae2c0be463f641cb0115ba318b21ef",
@@ -111229,7 +111242,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 2.05,
@@ -111237,8 +111252,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 10.5
  },
  {
   "cle": "match:e1af9b3b5a52ad99101fffd9c52da516",
@@ -111306,7 +111321,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.18,
@@ -111314,8 +111331,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 1.8
  },
  {
   "cle": "match:0ff3937768c1ddfcae79630ccd503397",
@@ -111384,7 +111401,20 @@
      "exterieur",
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 7-24, cadrés 2-9, possession 33-67 %). Al-Hilal a dominé sans marquer assez; but décisif de Al-Kholood à la 90e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.18,
@@ -111392,8 +111422,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:7d708975904b236fd85b683792334805",
@@ -111468,7 +111498,20 @@
     },
     "p_espn_matin": 0.3642,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-4",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-4 (tirs 16-13, cadrés 7-6, possession 56-44 %). Çorum FK a pris un carton rouge à la 45e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.48,
@@ -111476,8 +111519,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:ef7eb39e41242319b840bb97a534ef55",
@@ -111545,7 +111588,20 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 19-13, cadrés 5-4, possession 62-38 %). Al-Ittihad a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.1,
@@ -111553,8 +111609,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:ff5743d920fac804832cafec879f75ca",
@@ -111641,7 +111697,21 @@
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
     "traits": [
      "force_contre"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 11-6, cadrés 7-1, possession 50-50 %). Annecy FC a marqué sur penalty; Nantes a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.54,
@@ -111649,8 +111719,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:4485fb89f58d777a63b840352e3c6e46",
@@ -111735,7 +111805,9 @@
     },
     "p_espn_matin": 0.4283,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "3-2",
+    "ok": true
    }
   ],
   "cote": 2.14,
@@ -111743,8 +111815,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 11.4
  },
  {
   "cle": "match:49e1158c46629f14d4db6d6320091bd6",
@@ -111832,7 +111904,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 18-4, cadrés 6-2, possession 62-38 %). Nancy a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.47,
@@ -111840,8 +111925,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:ebc58d214b8abafb9859f08151077fa7",
@@ -111926,7 +112011,19 @@
     },
     "p_espn_matin": 0.4119,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 8-7, cadrés 3-3, possession 44-56 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.15,
@@ -111934,8 +112031,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:55ccb51925e82210374d3489c0ff7685",
@@ -112017,7 +112114,20 @@
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "2-4",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-4 (tirs 14-16, cadrés 7-9, possession 49-51 %). USL Dunkerque a marqué sur penalty; USL Dunkerque a été plus dangereux (9 tirs cadrés contre 7).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.15,
@@ -112025,8 +112135,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:09aa4e210af3ea2998add303d84af93f",
@@ -112653,7 +112763,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 18-4, cadrés 6-2, possession 62-38 %). Nancy a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.59,
@@ -112661,8 +112784,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -112689,7 +112812,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 18-4, cadrés 6-2, possession 62-38 %). Nancy a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "09aa4e210af3ea2998add303d84af93f",
@@ -112728,7 +112864,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "ef7eb39e41242319b840bb97a534ef55",
@@ -112746,7 +112884,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 6.42,
@@ -112754,8 +112894,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -112783,7 +112923,20 @@
      "exterieur",
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 7-24, cadrés 2-9, possession 33-67 %). Al-Hilal a dominé sans marquer assez; but décisif de Al-Kholood à la 90e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "e1af9b3b5a52ad99101fffd9c52da516",
@@ -112801,7 +112954,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "ef7eb39e41242319b840bb97a534ef55",
@@ -112819,7 +112974,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 2.72,
@@ -112827,8 +112984,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -112856,7 +113013,20 @@
      "exterieur",
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 7-24, cadrés 2-9, possession 33-67 %). Al-Hilal a dominé sans marquer assez; but décisif de Al-Kholood à la 90e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "e1af9b3b5a52ad99101fffd9c52da516",
@@ -112877,7 +113047,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.39,
@@ -112885,8 +113057,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -112930,7 +113102,9 @@
     },
     "p_espn_matin": 0.4283,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "3-2",
+    "ok": true
    },
    {
     "id": "ebc58d214b8abafb9859f08151077fa7",
@@ -112948,7 +113122,19 @@
     },
     "p_espn_matin": 0.4119,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 8-7, cadrés 3-3, possession 44-56 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 9.93,
@@ -112956,8 +113142,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -112983,7 +113169,20 @@
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "2-4",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-4 (tirs 14-16, cadrés 7-9, possession 49-51 %). USL Dunkerque a marqué sur penalty; USL Dunkerque a été plus dangereux (9 tirs cadrés contre 7).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "1b63a3566be0565c98f62582f98a34e3",
@@ -113027,7 +113226,20 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 19-13, cadrés 5-4, possession 62-38 %). Al-Ittihad a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 9.48,
@@ -113035,8 +113247,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -113084,7 +113296,9 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    },
    {
     "id": "04006bf5491b1c28063fcc8f2dfeda90",
@@ -113159,7 +113373,9 @@
     },
     "p_espn_matin": 0.4283,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "3-2",
+    "ok": true
    },
    {
     "id": "ebc58d214b8abafb9859f08151077fa7",
@@ -113177,7 +113393,19 @@
     },
     "p_espn_matin": 0.4119,
     "p_espn_matin_quand": "2026-12-11T05:55:47.907928+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 8-7, cadrés 3-3, possession 44-56 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.14,
@@ -113245,7 +113473,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-2",
+    "ok": true
    }
   ],
   "cote": 1.26,
@@ -113253,8 +113483,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.6,
   "note": 7.1
  },
  {
@@ -113280,7 +113510,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 1.27,
@@ -113288,8 +113520,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.7,
   "note": 7.0
  },
  {
@@ -113333,7 +113565,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-2",
+    "ok": true
    }
   ],
   "cote": 1.51,
