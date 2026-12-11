@@ -1999,8 +1999,8 @@
   "proba": 0.3352,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "b7d81ec1a9b52d428c59941a59e294de",
@@ -2010,7 +2010,10 @@
     "exterieur": "SC Braga",
     "pari": "Victoire SC Braga",
     "court": "2",
-    "cote": 1.79
+    "cote": 1.79,
+    "res": "1",
+    "score": "1-0",
+    "ok": false
    },
    {
     "id": "4251855bfa310239e70cc7bfd980448e",
@@ -2021,6 +2024,38 @@
     "pari": "Victoire Brighton and Hove Albion",
     "court": "1",
     "cote": 1.48
+   }
+  ]
+ },
+ {
+  "jour": "2026-12-11",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.59,
+  "proba": 0.3228,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "04006bf5491b1c28063fcc8f2dfeda90",
+    "sport_key": "soccer_france_ligue_one",
+    "date": "2026-12-11T19:45:00Z",
+    "domicile": "Auxerre",
+    "exterieur": "Toulouse",
+    "pari": "Victoire Toulouse",
+    "court": "2",
+    "cote": 1.8
+   },
+   {
+    "id": "49e1158c46629f14d4db6d6320091bd6",
+    "sport_key": "soccer_france_ligue_two",
+    "date": "2026-12-11T19:00:00Z",
+    "domicile": "Nancy",
+    "exterieur": "Clermont",
+    "pari": "Victoire Nancy",
+    "court": "1",
+    "cote": 1.44
    }
   ]
  }

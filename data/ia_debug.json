@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2315,
+  "fin": "hs à domicile), face à un Rodez qui gagne mal à l'extérieur (2 victoires sur 5) et qui a battu Boulogne lors des 2 dernières confrontations. Le pari reste équilibré, donc je reste prudent.\"},\n{\"n\": 6, \"verdict\": \"prudence\", \"pari\": \"1\", \"raison\": \"Je n'ai pas réussi à trouver d'actualité fiable sur ce match (blessés, compositions), donc je m'appuie uniquement sur les stats fournies. Nancy est solide (0,2 but encaissé par match, invaincu sur 5 matchs) et Clermont ne gagne pas à l'extérieur (0 victoire sur 5), mais la cote de 1,47 est courte et sans contrôle de l'actu, je reste prudent.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 53330,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 5395,
+   "output_tokens_details": {
+    "thinking_tokens": 3932
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ },
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2413,
+  "fin": "none n'a toutefois gagné aucun de ses cinq derniers déplacements, et un match attendu à quatre buts en moyenne reste très volatil.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas trouvé d'actualité fiable sur Auxerre-Toulouse (blessés, compositions, rotation), donc l'analyse repose uniquement sur les stats : Auxerre ne marque que 0,6 but par match et a perdu trois de ses cinq derniers matchs. Toulouse, favori à 1.80, ne gagne qu'une fois sur cinq à l'extérieur, et les deux équipes sont trop fragiles offensivement pour qu'un 2 à cette cote soit une valeur sûre.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 55564,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 5741,
+   "output_tokens_details": {
+    "thinking_tokens": 4217
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

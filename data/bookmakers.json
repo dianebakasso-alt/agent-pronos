@@ -1,26 +1,26 @@
 {
- "maj": "2026-12-10T20:15:48.876092+00:00",
+ "maj": "2026-12-11T05:55:47.907928+00:00",
  "bookmakers": {
   "sport888": {
-   "n": 348,
-   "brier": 0.5748,
-   "relatif": -0.00031,
-   "favori_ok": 0.555,
-   "poids_mesure": 1.031
+   "n": 356,
+   "brier": 0.5759,
+   "relatif": -0.00027,
+   "favori_ok": 0.551,
+   "poids_mesure": 1.028
   },
   "betfair_ex_eu": {
-   "n": 391,
-   "brier": 0.5765,
-   "relatif": 0.00162,
-   "favori_ok": 0.545,
-   "poids_mesure": 0.851
+   "n": 399,
+   "brier": 0.5773,
+   "relatif": 0.00153,
+   "favori_ok": 0.541,
+   "poids_mesure": 0.858
   },
   "onexbet": {
-   "n": 389,
-   "brier": 0.5777,
-   "relatif": -0.00104,
-   "favori_ok": 0.555,
-   "poids_mesure": 1.109
+   "n": 397,
+   "brier": 0.5786,
+   "relatif": -0.00093,
+   "favori_ok": 0.552,
+   "poids_mesure": 1.097
   },
   "pmu_fr": {
    "n": 356,
@@ -37,39 +37,39 @@
    "poids_mesure": 0.835
   },
   "marathonbet": {
-   "n": 370,
-   "brier": 0.582,
-   "relatif": -0.00065,
-   "favori_ok": 0.546,
-   "poids_mesure": 1.067
+   "n": 378,
+   "brier": 0.5829,
+   "relatif": -0.00054,
+   "favori_ok": 0.542,
+   "poids_mesure": 1.056
   },
   "betclic_fr": {
-   "n": 375,
-   "brier": 0.5785,
+   "n": 383,
+   "brier": 0.5793,
    "relatif": -0.00034,
-   "favori_ok": 0.555,
+   "favori_ok": 0.551,
    "poids_mesure": 1.035
   },
   "pinnacle": {
-   "n": 390,
-   "brier": 0.5795,
-   "relatif": -0.00032,
-   "favori_ok": 0.546,
-   "poids_mesure": 1.033
+   "n": 398,
+   "brier": 0.5802,
+   "relatif": -0.00047,
+   "favori_ok": 0.543,
+   "poids_mesure": 1.048
   },
   "unibet_fr": {
-   "n": 379,
-   "brier": 0.5824,
-   "relatif": 0.00056,
-   "favori_ok": 0.544,
-   "poids_mesure": 0.946
+   "n": 387,
+   "brier": 0.5832,
+   "relatif": 0.00052,
+   "favori_ok": 0.54,
+   "poids_mesure": 0.949
   },
   "netbet_fr": {
-   "n": 322,
-   "brier": 0.5825,
-   "relatif": -0.00052,
-   "favori_ok": 0.54,
-   "poids_mesure": 1.054
+   "n": 330,
+   "brier": 0.5835,
+   "relatif": -0.00048,
+   "favori_ok": 0.536,
+   "poids_mesure": 1.049
   }
  }
 }
