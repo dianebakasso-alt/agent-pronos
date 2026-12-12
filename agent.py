@@ -600,7 +600,8 @@ def main():
         combines = json.loads(COMBINES.read_text(encoding="utf-8")) if COMBINES.exists() else []
         print("1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…")
         regler_depuis_carnet(historique, combines)
-        appris = memoire.apprendre(historique, combines)
+        carnet_memo = expert.charger(DATA / "carnet.json")
+        appris = memoire.apprendre(historique, combines, carnet_memo, expert.pauses(carnet_memo))
         cfg["ajustements"] = appris["ajustements"]
         (DATA / "memoire.json").write_text(json.dumps(appris, ensure_ascii=False, indent=1), encoding="utf-8")
         print("    " + " | ".join(appris["lecons"]))
@@ -1035,9 +1036,14 @@ def main():
                                 {"jambes": [{"id": a["id"], "debut": a["debut"], "domicile": a["domicile"], "exterieur": a["exterieur"],
                                              "court": f["court"], "issue": f["issue"], "proba": f["proba"], "cote_t": f["cote"]}],
                                  "cote": f["cote"], "proba": f["proba"]}, analyses, maintenant)
-        expert.noter_prudence(carnet, auj, jours[0].get("prudence") or [], analyses, maintenant)
-        expert.noter_ticket(carnet, f"prudence_combi:{auj}", "prudence_combi", auj, jours[0].get("prudence_combi"), analyses, maintenant)
-        expert.noter_ticket(carnet, f"prudence_gros:{auj}", "prudence_gros", auj, jours[0].get("prudence_gros"), analyses, maintenant)
+        # un type de ticket en pause reste noté en fictif, mais n'est plus compté comme « conseillé »
+        pause_avant = expert.pauses(carnet)
+        expert.noter_prudence(carnet, auj, jours[0].get("prudence") or [], analyses, maintenant,
+                              conseille="prudence" not in pause_avant)
+        expert.noter_ticket(carnet, f"prudence_combi:{auj}", "prudence_combi", auj, jours[0].get("prudence_combi"), analyses, maintenant,
+                            conseille="prudence_combi" not in pause_avant)
+        expert.noter_ticket(carnet, f"prudence_gros:{auj}", "prudence_gros", auj, jours[0].get("prudence_gros"), analyses, maintenant,
+                            conseille="prudence_gros" not in pause_avant)
         autopsie.enrichir(carnet, analyses)
         (DATA / "lecons.json").write_text(json.dumps(lecons, ensure_ascii=False, indent=1), encoding="utf-8")
         (DATA / "carnet.json").write_text(json.dumps(carnet, ensure_ascii=False, indent=1), encoding="utf-8")
