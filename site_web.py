@@ -840,6 +840,61 @@ NOMS_BK = {"pinnacle": "Pinnacle", "betfair_ex_eu": "Betfair Exchange", "betclic
            "sport888": "888sport"}
 
 
+PAR_CAT = {}   # résultats du carnet par catégorie (pour afficher le suivi des pistes)
+
+
+def _suivi(cat, debut):
+    sg = PAR_CAT.get(cat) or {}
+    if not sg.get("n"):
+        return f'<p class="note">🧪 Test fictif commencé le {debut} : les résultats s\'afficheront ici au fil des matchs.</p>'
+    r = sg.get("roi") or 0
+    return (f'<p class="note">🧪 Suivi fictif : <b>{sg["n"]}</b> paris réglés, {sg.get("gagnes", 0)} gagnés, '
+            f'rendement <b class="{"vert" if r >= 0 else "rouge"}">{"+" if r >= 0 else "−"}{abs(r) * 100:.0f} %</b>.</p>')
+
+
+def _ligne_simple(x, extra=""):
+    m = x["match"]
+    return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
+            f'<div class="j-txt"><b>{e(x["issue"])}</b><small>{e(m["domicile"])} – {e(m["exterieur"])} · {heure(m["debut"])}'
+            f' · {pct(x["proba"])} de chances{extra}</small></div>'
+            f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
+
+
+def section_pistes(j):
+    """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
+    out = ""
+    mai = j.get("maison") or []
+    out += '<h2>🏠 Le pari maison <small>test fictif, pas d\'argent réel pour l\'instant</small></h2>'
+    out += ('<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 % : la seule piste restée positive avant '
+            'et après le 24 novembre (+5,6 % sur 221 paris). À jouer en simple, petite mise, seulement si le test confirme.</p>')
+    out += _suivi("maison", "12/12")
+    out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x) for x in mai[:8])}</ul>' if mai
+            else '<p class="vide">Pas de pari maison ce jour-là.</p>')
+    bp = j.get("bonprix") or []
+    out += '<h2>💰 Les bons prix <small>un bookmaker paie plus que la cote juste</small></h2>'
+    out += ('<p class="note">Ici on ne devine pas le gagnant : on joue quand un bookmaker français paie nettement plus que '
+            'la cote juste (moyenne des bookmakers, Pinnacle en tête). C\'est la seule méthode avec un avantage mathématique, '
+            'mais il faut des comptes chez plusieurs bookmakers, et les occasions sont rares.</p>')
+    out += _suivi("bonprix", "12/12")
+    lignes_bp = "".join(_ligne_simple(x, f' · cote juste {x["cote_juste"]:.2f} · <b class="vert">+{x["edge"] * 100:.0f} %</b>')
+                        for x in bp[:8])
+    out += (f'<ul class="jambes simples">{lignes_bp}</ul>' if bp
+            else '<p class="vide">Aucun bon prix ce jour-là : aucune cote ne dépasse nettement la cote juste.</p>')
+    bo = j.get("bonus") or {}
+    fb, rb = bo.get("freebet"), bo.get("rembourse")
+    if fb or rb:
+        out += '<h2>🎁 Tes bonus de bienvenue <small>le plus sûr pour gagner un peu</small></h2>'
+        out += ('<p class="note">Chaque bookmaker français offre un bonus à l\'inscription (freebets ou premier pari remboursé). '
+                'Vérifie l\'offre exacte et ses conditions sur le site du bookmaker. Réservé aux majeurs. '
+                'Joue-le sur le bon match pour en garder le maximum :</p><ul class="jambes simples">')
+        if rb:
+            out += _ligne_simple(rb, " · <b>1er pari remboursé</b> : vise ce pari ; s'il perd, tu récupères ta mise en freebet")
+        if fb:
+            out += _ligne_simple(fb, f' · <b>freebet</b> : tu gardes en moyenne <b class="vert">{fb["valeur"] * 100:.0f} %</b> de sa valeur')
+        out += '</ul><p class="note">Un freebet ne rend pas la mise : on le joue sur une cote de 3 à 7, pas sur un favori. Ouvre un compte à la fois, et ne remets jamais plus que le dépôt minimum.</p>'
+    return out
+
+
 def section_bookmakers(f):
     """🏦 Quels bookmakers se trompent le moins ? (mesuré sur les matchs joués)"""
     titre = '<h3 class="sous">🏦 Les bookmakers les plus justes</h3>'
@@ -1117,7 +1172,8 @@ def statut_ia(ia):
 
 
 def generer(chemin, analyses, values, historique, b, infos, combos=None):
-    global DUEL_IA, ROI_STYLE, IA_FIABLE
+    global DUEL_IA, ROI_STYLE, IA_FIABLE, PAR_CAT
+    PAR_CAT = (infos.get("expert") or {}).get("par_cat") or {}
     DUEL_IA = infos.get("duel_ia") or {}
     ROI_STYLE = (infos.get("expert") or {}).get("roi_style") or {}
     IA_FIABLE = bool(infos.get("ia_fiable"))
@@ -1206,6 +1262,8 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
             corps += f"""<div class="jour-corps" data-jour="{j["cle"]}"{'' if k == 0 else ' hidden'}>
 <h2>🚀 Gros gain <small>les tickets à grosse cote du jour</small></h2>
 {gros_j or '<p class="vide">Pas de ticket Gros gain ce jour-là.</p>'}
+<p class="note">🎲 Les Gros gain sont un loisir : sur la durée ils ne rapportent pas (−26 € fictifs sur 77 tickets). Mise fixe et petite.</p>
+{section_pistes(j)}
 </div>"""
             continue
         tkj = carte_ticket(j["ticket"], "jour", "📌", "Ticket du jour", "Les 2 à 3 matchs les plus solides du jour, vérifiés en profondeur par l'IA.", "Le plus solide") if j.get("ticket") else ""
@@ -1661,6 +1719,8 @@ header.reduit h1 {{ font-size:30px; }}
 .compo-l {{ margin:6px 0; padding:8px 10px; border-radius:10px; background:rgba(255,255,255,.04); font:500 12px Inter,sans-serif; }}
 .compo-l div {{ margin-top:4px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
+.jambes.simples li small {{ display:block; }}
+.jambes.simples .j-cote small {{ display:block; font-size:10px; color:var(--muted); font-weight:500; }}
 .duo {{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:8px 0 4px; }}
 .duo div {{ padding:8px 10px; border-radius:10px; background:rgba(255,255,255,.05); font:600 13px Inter,sans-serif; }}
 .duo small {{ display:block; color:var(--muted); font-weight:500; font-size:11px; margin-bottom:2px; }}
@@ -2078,6 +2138,7 @@ b.gf-ok {{ color:var(--ok); }} b.gf-warn {{ color:var(--warn); }} b.gf-bad {{ co
   <b>Forme :</b> V victoire, N nul, D défaite, le match le plus récent à droite (source : football-data.co.uk).</p>
   <p>Aucun pari n'est sûr. Ne mise que ce que tu peux perdre et respecte les mises conseillées.
   Besoin d'aide : <b>Joueurs Info Service, 09 74 75 13 13</b> (appel non surtaxé).</p>
+  <p>🧑‍💻 <a href="projet.html">Présentation du projet</a> (à montrer pour ta reconversion dans l'IA)</p>
   <p>Généré automatiquement{credits}.</p>
   <p>{statut_ia(infos.get("ia"))}</p>
   <p>🔒 Code d'accès : <a href="#" onclick="reglerCode(); return false" id="lien-code">régler</a></p>
@@ -2991,6 +3052,12 @@ document.addEventListener("visibilitychange", () => {{
 </html>"""
     chemin.parent.mkdir(parents=True, exist_ok=True)
     chemin.write_text(html, encoding="utf-8")
+    try:   # la page vitrine du projet (à montrer à un client ou un employeur)
+        import vitrine
+        vitrine.generer(chemin.parent / "projet.html", infos, len(analyses),
+                        len({m.get("sport_key") for m in analyses}), infos.get("auteur", ""))
+    except Exception as ex:
+        print(f"  ! page vitrine : {ex}")
     # fichiers de l'appli (icônes, manifeste, mode hors ligne)
     app = Path(__file__).parent / "app"
     for f in app.glob("*"):

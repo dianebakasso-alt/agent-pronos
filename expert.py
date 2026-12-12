@@ -22,6 +22,8 @@ CATEGORIES = {
     "mixte": ("🔀", "Combiné Mixte"),
     "mixte_gros": ("💥", "Mixte gros gain"),
     "systeme": ("🎯", "Système 2 sur 3"),
+    "maison": ("🏠", "Pari maison (test)"),
+    "bonprix": ("💰", "Bon prix"),
     "verifie": ("🔎", "Vérifié par l'IA"),
     "jour": ("📌", "Ticket du jour"),
     "semaine": ("🔭", "Ticket de la semaine"),
@@ -126,7 +128,8 @@ def noter(carnet, jour, analyses, values, combos, maintenant, semaine=None, anal
         par_cle[n["cle"]] = n
     # un ticket d'expert qui a disparu avant de commencer (plus proposé) n'est plus suivi
     cles_jour = {n["cle"] for n in nouveaux}
-    for p in [p for p in carnet if p["jour"] == jour and p["cle"] not in cles_jour and p["statut"] == "en attente" and p["cat"] != "semaine"]:
+    for p in [p for p in carnet if p["jour"] == jour and p["cle"] not in cles_jour and p["statut"] == "en attente"
+              and p["cat"] not in ("semaine", "maison", "bonprix")]:
         if all(_dt(j["date"]) > maintenant for j in p["jambes"]):
             carnet.remove(p)
     return carnet
@@ -568,3 +571,15 @@ def specialites(carnet, n_min=15):
             elif s["roi"] > 0.05:
                 out[ch] = 0.02
     return out, detail
+
+
+def noter_simples(carnet, cat, jour, paris, maintenant):
+    """Pari maison / bons prix : chaque pari simple noté une fois (gardé même s'il disparaît ensuite)."""
+    cles = {p["cle"] for p in carnet}
+    for x in paris:
+        m = x["match"]
+        cle = f"{cat}:{m['id']}:{x['court']}"
+        if cle in cles or _dt(m["debut"]) <= maintenant:
+            continue
+        carnet.append(_prono(cle, jour, cat, [_jambe(m, court=x["court"], pari=x["issue"], cote=x["cote"], proba=x["proba"])],
+                             x["cote"], x["proba"]))

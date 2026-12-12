@@ -670,3 +670,57 @@ def combines_buts(analyses):
         tickets.append(t)
         pris |= {x["match"]["id"] for x in jg}
     return tickets
+
+
+# ---------------------------------------------------------------- nouvelles pistes (déc. 2026)
+def pari_maison(analyses, p_min=0.45, p_max=0.55):
+    """🏠 Le pari maison : l'équipe à domicile donnée entre 45 et 55 %.
+    Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif."""
+    out = []
+    for m in analyses:
+        if m.get("deja_commence") or _sans_donnees(m):
+            continue
+        i = next((x for x in m["issues"] if x["court"] == "1"), None)
+        if i and p_min <= i["proba"] <= p_max and i.get("cote"):
+            out.append({"match": m, "court": "1", "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
+                        "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1})
+    return sorted(out, key=lambda x: (-x["edge"], x["match"]["debut"]))
+
+
+def bons_prix(analyses, edge_min=0.03, edge_max=0.12, cote_max=6.0, nb_min=5):
+    """💰 Les cotes d'un bookmaker français nettement au-dessus de la cote juste (consensus des bookmakers,
+    Pinnacle en tête). Au-delà de +12 %, c'est presque toujours une cote pas à jour ou une erreur : écarté."""
+    out = []
+    for m in analyses:
+        if m.get("deja_commence") or _sans_donnees(m) or m.get("nb_bookmakers", 0) < nb_min:
+            continue
+        for i in m["issues"]:
+            if i.get("cote") and edge_min <= i["edge"] <= edge_max and i["cote"] <= cote_max:
+                out.append({"match": m, "court": i["court"], "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
+                            "bookmaker": i.get("bookmaker"), "edge": i["edge"], "cote_juste": 1 / i["proba"]})
+    return sorted(out, key=lambda x: -x["edge"])
+
+
+def bonus_conseils(analyses):
+    """🎁 Où jouer un bonus de bienvenue :
+    - freebet (la mise n'est pas rendue) : on garde en moyenne proba × (cote − 1) de sa valeur → viser une cote de 3 à 7 au juste prix ;
+    - premier pari remboursé en freebet si perdu : un pari à cote 2,5 à 4 au juste prix."""
+    opts = []
+    for m in analyses:
+        if m.get("deja_commence") or _sans_donnees(m) or m.get("nb_bookmakers", 0) < 5:
+            continue
+        for i in m["issues"]:
+            if i.get("cote"):
+                opts.append((m, i))
+
+    def choisir(cmin, cmax, valeur):
+        c = [(valeur(i), m, i) for m, i in opts if cmin <= i["cote"] <= cmax and -0.08 < i["edge"] <= 0.12]
+        if not c:
+            return None
+        v, m, i = max(c, key=lambda x: x[0])
+        return {"match": m, "issue": i["issue"], "court": i["court"], "cote": i["cote"], "bookmaker": i.get("bookmaker"),
+                "proba": i["proba"], "valeur": v}
+    freebet = choisir(3.0, 7.0, lambda i: i["proba"] * (i["cote"] - 1))
+    # remboursé en freebet (valeur ~ 70 % de la mise) si perdu
+    rembourse = choisir(2.5, 4.0, lambda i: i["proba"] * (i["cote"] - 1) - (1 - i["proba"]) * 0.30)
+    return {"freebet": freebet, "rembourse": rembourse}

@@ -1004,6 +1004,9 @@ def main():
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]
         j["ticket"] = selection.ticket_du_jour(jj, cfg["bookmakers_jouables"], avis_connus)
         j["pronos"] = {a["id"]: selection.avis_match(a) for a in j["analyses"]}
+        j["maison"] = moteur.pari_maison(j["analyses"])      # 🏠 test fictif
+        j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
+        j["bonus"] = moteur.bonus_conseils(j["analyses"])     # 🎁 où jouer un bonus de bienvenue
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
         j["prudence_combi"] = prudence.combine(j["prudence"])   # 2 doubles chances chez un seul bookmaker
         j["prudence_gros"] = prudence.gros_combine(j["prudence"])   # grosse cote : 3 à 6 doubles chances
@@ -1018,6 +1021,9 @@ def main():
         expert.noter(carnet, auj, jours[0]["analyses"], jours[0]["values"], jours[0]["combos"], maintenant,
                      semaine=ticket_semaine, analyses_semaine=analyses)
         expert.noter_ticket(carnet, f"jour:{auj}", "jour", auj, jours[0].get("ticket"), analyses, maintenant)
+        for j in jours:   # pari maison et bons prix : suivis dans le carnet (fictif)
+            expert.noter_simples(carnet, "maison", j["cle"], j.get("maison") or [], maintenant)
+            expert.noter_simples(carnet, "bonprix", j["cle"], j.get("bonprix") or [], maintenant)
         try:   # 1re lecture des cotes ESPN pour les pronos qu'on vient de noter
             expert.suivre_cotes(carnet, maintenant)
         except Exception as e:
@@ -1068,6 +1074,7 @@ def main():
     infos = {
         "expert": expert.tableau(carnet),
         "ia_fiable": moteur.IA_FIABLE,
+        "auteur": cfg.get("auteur", ""),
         "bookmakers": {k: dict(x, poids=round(bookmakers.poids(k), 2)) for k, x in bookmakers.FIABILITE.items()} if not demo else {},
         "duel_ia": expert.duel_ia(memoire.charger(DATA / "verdicts_hist.json", {}), res_carnet) if not demo else None,
         "lecons": lecons[-8:], "ajust": selection.AJUST, "specialites": spec_detail, "specialite_ajust": selection.SPECIALITE,
