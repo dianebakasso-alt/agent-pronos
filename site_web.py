@@ -855,8 +855,9 @@ def _suivi(cat, debut):
 def _ligne_simple(x, extra=""):
     m = x["match"]
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
-            f'<div class="j-txt"><b>{e(x["issue"])}</b><small>{e(m["domicile"])} – {e(m["exterieur"])} · {heure(m["debut"])}'
-            f' · {pct(x["proba"])} de chances{extra}</small></div>'
+            f'<div class="j-txt"><b>{e(x["issue"])}</b><small>{e(m["domicile"])} – {e(m["exterieur"])}</small>'
+            f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
+            f'<small>{pct(x["proba"])} de chances{extra}</small></div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
@@ -876,7 +877,7 @@ def section_pistes(j):
             'la cote juste (moyenne des bookmakers, Pinnacle en tête). C\'est la seule méthode avec un avantage mathématique, '
             'mais il faut des comptes chez plusieurs bookmakers, et les occasions sont rares.</p>')
     out += _suivi("bonprix", "12/12")
-    lignes_bp = "".join(_ligne_simple(x, f' · cote juste {x["cote_juste"]:.2f} · <b class="vert">+{x["edge"] * 100:.0f} %</b>')
+    lignes_bp = "".join(_ligne_simple(x, f' · cote juste {x["cote_juste"]:.2f} · <strong class="vert">+{x["edge"] * 100:.0f} %</strong>')
                         for x in bp[:8])
     out += (f'<ul class="jambes simples">{lignes_bp}</ul>' if bp
             else '<p class="vide">Aucun bon prix ce jour-là : aucune cote ne dépasse nettement la cote juste.</p>')
@@ -888,9 +889,9 @@ def section_pistes(j):
                 'Vérifie l\'offre exacte et ses conditions sur le site du bookmaker. Réservé aux majeurs. '
                 'Joue-le sur le bon match pour en garder le maximum :</p><ul class="jambes simples">')
         if rb:
-            out += _ligne_simple(rb, " · <b>1er pari remboursé</b> : vise ce pari ; s'il perd, tu récupères ta mise en freebet")
+            out += _ligne_simple(rb, " · <strong>1er pari remboursé</strong> : vise ce pari ; s'il perd, tu récupères ta mise en freebet")
         if fb:
-            out += _ligne_simple(fb, f' · <b>freebet</b> : tu gardes en moyenne <b class="vert">{fb["valeur"] * 100:.0f} %</b> de sa valeur')
+            out += _ligne_simple(fb, f' · <strong>freebet</strong> : tu gardes en moyenne <strong class="vert">{fb["valeur"] * 100:.0f} %</strong> de sa valeur')
         out += '</ul><p class="note">Un freebet ne rend pas la mise : on le joue sur une cote de 3 à 7, pas sur un favori. Ouvre un compte à la fois, et ne remets jamais plus que le dépôt minimum.</p>'
     return out
 
@@ -1719,7 +1720,9 @@ header.reduit h1 {{ font-size:30px; }}
 .compo-l {{ margin:6px 0; padding:8px 10px; border-radius:10px; background:rgba(255,255,255,.04); font:500 12px Inter,sans-serif; }}
 .compo-l div {{ margin-top:4px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
-.jambes.simples li small {{ display:block; }}
+.jambes.simples li small {{ display:block; white-space:normal; }}
+.jambes.simples .j-h {{ display:inline-block; margin:3px 0 2px; padding:2px 8px; border-radius:999px; background:rgba(61,220,132,.14);
+  color:var(--ok); font:700 12px Inter,sans-serif; }}
 .jambes.simples .j-cote small {{ display:block; font-size:10px; color:var(--muted); font-weight:500; }}
 .duo {{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:8px 0 4px; }}
 .duo div {{ padding:8px 10px; border-radius:10px; background:rgba(255,255,255,.05); font:600 13px Inter,sans-serif; }}
