@@ -116317,7 +116317,19 @@
     "p_espn_matin_quand": "2026-12-12T05:56:09.237405+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 13-15, cadrés 5-2, possession 48-52 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.45,
@@ -116325,8 +116337,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:022b0aa470032a22dd22a0c55d67e88a",
@@ -116416,7 +116428,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    }
   ],
   "cote": 1.11,
@@ -116424,8 +116438,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 1.1
  },
  {
   "cle": "match:594824367f303ef0ddd7af574e676c8c",
@@ -116492,7 +116506,9 @@
     "p_espn_matin_quand": "2026-12-12T05:56:09.237405+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.42,
@@ -116500,8 +116516,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.2
  },
  {
   "cle": "match:8355d2b362515c39c6512b7ae68a9ee1",
@@ -116590,7 +116606,9 @@
      "favori_net",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    }
   ],
   "cote": 1.43,
@@ -116598,8 +116616,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.3
  },
  {
   "cle": "match:56d607f7a2c1f59158ac8ebddcad0d49",
@@ -116687,7 +116705,9 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true
    }
   ],
   "cote": 2.55,
@@ -116695,8 +116715,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 15.5
  },
  {
   "cle": "equilibre:2026-12-12",
@@ -116795,7 +116815,9 @@
      "favori_net",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    },
    {
     "id": "84c43a2160635de73e52a0f3e7c9a456",
@@ -116837,7 +116859,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    },
    {
     "id": "594824367f303ef0ddd7af574e676c8c",
@@ -116855,7 +116879,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "3baadc83020fffc88db62884a1069b73",
@@ -116883,8 +116909,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 65.7,
   "analyste": "joue"
  },
  {
@@ -117150,7 +117176,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    },
    {
     "id": "594824367f303ef0ddd7af574e676c8c",
@@ -117168,7 +117196,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "3baadc83020fffc88db62884a1069b73",
@@ -117196,8 +117226,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 19.1,
   "analyste": "petit"
  },
  {
@@ -117226,7 +117256,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    },
    {
     "id": "86f732609723b7b8d7aceda97a57073f",
@@ -117259,8 +117291,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 5.3,
   "analyste": "petit"
  },
  {
@@ -117510,7 +117542,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4324,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00",
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.0039,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 18-23, cadrés 4-7, possession 30-70 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "915b369b1db29a7b9c83e91b29f5b160",
@@ -117540,8 +117585,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -117624,7 +117669,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4492,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00",
+    "score": "2-1",
+    "ok": true,
+    "clv": -0.0244
    }
   ],
   "cote": 1.78,
@@ -117632,8 +117680,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.1,
   "analyste": "joue"
  },
  {
@@ -118184,7 +118232,22 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.0007,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 14-18, cadrés 5-4, possession 32-68 %). Royal Antwerp a marqué sur penalty; but décisif de Royal Antwerp à la 88e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.28,
@@ -118192,8 +118255,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "maison:a8e014bd2e0d084e5f8aacd32f7e046f:1",
@@ -118257,7 +118320,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4492,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00",
+    "score": "2-1",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.84,
@@ -118265,8 +118331,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.4
  },
  {
   "cle": "maison:99d848d898eb91d58263d1667d614bf0:1",
@@ -118325,7 +118391,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5319,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.71,
@@ -118359,7 +118425,7 @@
     "p_espn_matin_quand": "2026-12-12T17:12:40.285499+00:00",
     "traits": [],
     "p_espn_tard": 0.5055,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.81,
@@ -118394,8 +118460,8 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.5102,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard": 0.5148,
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.77,
@@ -118430,8 +118496,8 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.5166,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard": 0.5054,
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.75,
@@ -118467,7 +118533,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5317,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.7,
@@ -118502,8 +118568,8 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.5596,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard": 0.5582,
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.64,
@@ -118539,7 +118605,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4716,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.82,
@@ -118575,7 +118641,7 @@
      "piege"
     ],
     "p_espn_tard": 0.4512,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.97,
@@ -118611,7 +118677,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5118,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.78,
@@ -118645,7 +118711,7 @@
     "p_espn_matin_quand": "2026-12-12T17:12:40.285499+00:00",
     "traits": [],
     "p_espn_tard": 0.4469,
-    "p_espn_tard_quand": "2026-12-12T17:24:37.635907+00:00"
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 2.06,
@@ -118879,7 +118945,11 @@
     },
     "traits": [
      "force_pour"
-    ]
+    ],
+    "p_espn_matin": 0.4681,
+    "p_espn_matin_quand": "2026-12-12T20:08:29.715469+00:00",
+    "p_espn_tard": 0.4681,
+    "p_espn_tard_quand": "2026-12-12T20:08:29.715469+00:00"
    }
   ],
   "cote": 1.85,
@@ -119035,7 +119105,10 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true,
+    "clv": -0.0244
    }
   ],
   "cote": 1.84,
@@ -119043,8 +119116,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.4
  },
  {
   "cle": "match:0ee7d2de961840b4b4d87dbb1ba3655f",
@@ -119135,7 +119208,20 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.0039,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 18-23, cadrés 4-7, possession 30-70 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.18,
@@ -119143,8 +119229,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:af5bdb03790af0c0ac0bb4ea88bedc79",
@@ -120040,7 +120126,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-2",
+    "ok": true
    },
    {
     "id": "bec1ad503aced23244a12656112a1292",
@@ -120160,7 +120248,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.18,
@@ -120168,8 +120258,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.8,
   "note": 7.0
  }
 ]
