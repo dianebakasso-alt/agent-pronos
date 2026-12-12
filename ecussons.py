@@ -273,6 +273,7 @@ def _deco(motif, c1, c2):
 # ---------------------------------------------------------------- championnats
 CHAMPIONNATS = {
     "soccer_france_ligue_one": ("🇫🇷", "Ligue 1"), "soccer_france_ligue_two": ("🇫🇷", "Ligue 2"),
+    "soccer_england_league1": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "League One"), "soccer_england_league2": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "League Two"),
     "soccer_epl": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "Premier League"), "soccer_efl_champ": ("🏴󠁧󠁢󠁥󠁮󠁧󠁿", "Championship"),
     "soccer_spain_la_liga": ("🇪🇸", "Liga"), "soccer_spain_segunda_division": ("🇪🇸", "Liga 2"),
     "soccer_italy_serie_a": ("🇮🇹", "Serie A"), "soccer_italy_serie_b": ("🇮🇹", "Serie B"),

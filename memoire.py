@@ -33,7 +33,55 @@ def _tranche(cote):
     return "cote < 2" if cote < 2 else "cote 2 à 3" if cote < 3 else "cote 3 à 4" if cote < 4 else "cote 4 et +"
 
 
-def apprendre(historique, combines):
+def _sport_key(j):
+    """Retrouve la clé du championnat (ex. soccer_italy_serie_a) d'un match du carnet."""
+    import direct
+    import ecussons
+    ligue = (j.get("espn") or {}).get("ligue")
+    for cle, l in direct.LIGUES_ESPN.items():
+        if ligue and l == ligue:
+            return cle
+    for cle, (_, nom) in ecussons.CHAMPIONNATS.items():
+        if nom == j.get("championnat"):
+            return cle
+    return j.get("championnat") or "inconnu"
+
+
+def paris_du_carnet(carnet, deja=()):
+    """Les pronos de chaque match du carnet (catégorie « match »), réglés, au format de l'historique.
+    Sans eux, la mémoire ne voyait que les rares value bets et n'apprenait presque rien."""
+    out = []
+    for p in carnet or []:
+        if p.get("cat") != "match" or p.get("statut") not in ("gagné", "perdu") or not p.get("jambes"):
+            continue
+        j = p["jambes"][0]
+        if j.get("id") in deja or j.get("court") not in ("1", "N", "2") or not p.get("cote"):
+            continue
+        import ecussons
+        cle = _sport_key(j)
+        nom = ecussons.CHAMPIONNATS.get(cle, ("", j.get("championnat") or cle))[1]
+        out.append({"id": j.get("id"), "statut": p["statut"], "cote": p["cote"],
+                    "proba": p.get("proba") or 1 / p["cote"], "court": j["court"],
+                    "championnat": nom, "sport_key": cle, "avis": None})
+    return out
+
+
+def _bilan_tickets(carnet):
+    """Rendement par type de ticket (Prudence, Gros gain…), avec la mise réelle du carnet."""
+    g = {}
+    for p in carnet or []:
+        if p.get("statut") in ("gagné", "perdu") and p.get("cat") != "match":
+            s = g.setdefault(p["cat"], {"n": 0, "gagnes": 0, "gain": 0.0, "mises": 0.0})
+            s["n"] += 1
+            s["gagnes"] += p["statut"] == "gagné"
+            s["gain"] += p.get("gain") or 0
+            s["mises"] += p.get("mise") or 0
+    return {k: {"n": s["n"], "gagnes": s["gagnes"], "roi": round(s["gain"] / s["mises"], 3) if s["mises"] else None}
+            for k, s in sorted(g.items(), key=lambda kv: -kv[1]["n"])}
+
+
+def apprendre(historique, combines, carnet=None, pauses=None):
+    historique = list(historique) + paris_du_carnet(carnet, {h.get("id") for h in historique})
     regles = [h for h in historique if h["statut"] in ("gagné", "perdu")]
     joues = [h for h in regles if h.get("joue", True)]
 
@@ -75,6 +123,12 @@ def apprendre(historique, combines):
         r = sum((c["cote"] - 1) if c["statut"] == "gagné" else -1 for c in cb) / len(cb)
         lecons.append(f"🎟️ Combinés : {r:+.0%} de rendement sur {len(cb)} tickets.")
 
+    # les types de tickets qui perdent sur la durée ne sont plus conseillés (règle : expert.pauses)
+    from expert import CATEGORIES
+    for cat, s in (pauses or {}).items():
+        nom = CATEGORIES.get(cat, ("", cat))[1]
+        lecons.append(f"⛔ {nom} en pause (plus conseillé) : {s['roi']:+.1%} sur {s['n']} tickets.")
+
     if not lecons:
         lecons.append(f"📒 {len(regles)} paris réglés pour l'instant. L'agent observe : il ne change ses "
                       f"critères qu'après {MIN_DURCIR} paris dans un même championnat.")
@@ -87,6 +141,8 @@ def apprendre(historique, combines):
         "par_cote": grouper(lambda h: _tranche(h["cote"]), joues),
         "par_avis": par_avis,
         "ajustements": ajustements,
+        "par_ticket": _bilan_tickets(carnet),
+        "tickets_en_pause": sorted(pauses or {}),
         "lecons": lecons,
     }
 

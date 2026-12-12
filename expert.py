@@ -406,7 +406,7 @@ def charger(chemin):
         return []
 
 
-def noter_ticket(carnet, cle, cat, jour, tk, analyses, maintenant):
+def noter_ticket(carnet, cle, cat, jour, tk, analyses, maintenant, conseille=True):
     """Note un ticket (du jour) dans le carnet ; remplacé tant qu'aucun match n'a commencé."""
     if not tk:
         return
@@ -418,7 +418,7 @@ def noter_ticket(carnet, cle, cat, jour, tk, analyses, maintenant):
         jb.append(_jambe(m, court=s["court"], pari=s["issue"], cote=s["cote_t"], proba=s["proba"]))
         if s.get("rebond"):
             jb[-1]["rebond"] = True
-    nouveau = _prono(cle, jour, cat, jb, tk["cote"], tk["proba"], conseille=True)
+    nouveau = _prono(cle, jour, cat, jb, tk["cote"], tk["proba"], conseille=conseille)
     ancien = next((p for p in carnet if p["cle"] == cle), None)
     if ancien:
         if ancien["statut"] != "en attente" or any(_dt(j["date"]) <= maintenant for j in ancien["jambes"]):
@@ -427,7 +427,7 @@ def noter_ticket(carnet, cle, cat, jour, tk, analyses, maintenant):
     carnet.append(nouveau)
 
 
-def noter_prudence(carnet, jour, picks, analyses, maintenant):
+def noter_prudence(carnet, jour, picks, analyses, maintenant, conseille=True):
     """Chaque pari de l'IA prudence au-dessus de la note limite : noté puis réglé comme les autres."""
     for r in picks:
         if not r.get("jouable"):
@@ -438,7 +438,7 @@ def noter_prudence(carnet, jour, picks, analyses, maintenant):
                      {"jambes": [{"id": r["id"], "debut": r["debut"], "domicile": r["domicile"], "exterieur": r["exterieur"],
                                   "sport_key": r.get("sport_key"), "championnat": r.get("championnat", ""),
                                   "court": r["court"], "issue": r["issue"], "proba": r["proba"], "cote_t": cote}],
-                      "cote": cote, "proba": r["proba"]}, analyses, maintenant)
+                      "cote": cote, "proba": r["proba"]}, analyses, maintenant, conseille=conseille)
         p = next((p for p in carnet if p["cle"] == cle), None)
         if p and p["statut"] == "en attente" and "note" not in p:
             p["note"] = r["note"]
@@ -459,19 +459,22 @@ def calib_prudence(carnet):
 
 
 MIN_PAUSE, ROI_PAUSE = 15, 0.0
+MIN_PAUSE_GROSSE_PERTE, ROI_PAUSE_GROSSE_PERTE = 10, -0.40
 
 
 def pauses(carnet):
     """Les types de pronos qui perdent : l'expert arrête de les conseiller.
     Règle : à partir de 15 tickets réglés, tout type dont le rendement est négatif est mis en pause
-    (dès 3 tickets s'il n'en a gagné aucun). Ils restent notés en fictif : un type qui repasse
-    en positif est de nouveau conseillé tout seul."""
+    (dès 10 tickets s'il perd plus de 40 % des mises, dès 3 s'il n'en a gagné aucun). Ils restent
+    notés en fictif : un type qui repasse en positif est de nouveau conseillé tout seul."""
     out = {}
     for k in CATEGORIES:
         s = _seg([p for p in carnet if p["cat"] == k])
         if s["roi"] is None:
             continue
-        if (s["n"] >= MIN_PAUSE and s["roi"] < ROI_PAUSE) or (s["n"] >= 3 and s["gagnes"] == 0):
+        if ((s["n"] >= MIN_PAUSE and s["roi"] < ROI_PAUSE)
+                or (s["n"] >= MIN_PAUSE_GROSSE_PERTE and s["roi"] < ROI_PAUSE_GROSSE_PERTE)
+                or (s["n"] >= 3 and s["gagnes"] == 0)):
             out[k] = s
     return out
 
