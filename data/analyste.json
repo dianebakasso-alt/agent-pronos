@@ -9,13 +9,13 @@
   },
   {
    "ticket": "Mixte",
-   "cote": 4.61,
+   "cote": 4.3,
    "avis": "petit",
    "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Buts",
-   "cote": 2.76,
+   "cote": 2.57,
    "avis": "joue",
    "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
@@ -26,12 +26,6 @@
    "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
   },
   {
-   "ticket": "Gros gain n°2",
-   "cote": 7.05,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
-  },
-  {
    "ticket": "Système 2 sur 3",
    "cote": 2.05,
    "avis": "petit",
@@ -40,9 +34,9 @@
  ],
  "bilan": {
   "joue": {
-   "n": 14,
+   "n": 15,
    "gagnes": 3,
-   "roi": -0.582
+   "roi": -0.61
   },
   "petit": {
    "n": 6,
@@ -50,9 +44,9 @@
    "roi": -0.492
   },
   "passe": {
-   "n": 49,
+   "n": 50,
    "gagnes": 11,
-   "roi": -0.207
+   "roi": -0.223
   }
  }
 }

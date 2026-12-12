@@ -2069,8 +2069,8 @@
   "proba": 0.341,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "8355d2b362515c39c6512b7ae68a9ee1",
@@ -2090,7 +2090,10 @@
     "exterieur": "RB Leipzig",
     "pari": "Victoire RB Leipzig",
     "court": "2",
-    "cote": 1.82
+    "cote": 1.82,
+    "res": "1",
+    "score": "4-1",
+    "ok": false
    }
   ]
  }
