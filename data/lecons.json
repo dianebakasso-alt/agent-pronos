@@ -1,86 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Sudtirol - Cesena",
-  "pari": "Victoire Sudtirol",
-  "cote": 2.35,
-  "proba": 0.403,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 16-25, cadrés 5-7, possession 46-54 %). Cesena a été plus dangereux (7 tirs cadrés contre 5).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Red Star - Nancy",
-  "pari": "Victoire Red Star",
-  "cote": 2.3,
-  "proba": 0.4025,
-  "score": "1-4",
-  "pourquoi": "Score 1-4 (tirs 11-12, cadrés 2-6, possession 61-39 %). Nancy a été plus dangereux (6 tirs cadrés contre 2).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Cambridge United - Wycombe Wanderers",
-  "pari": "Victoire Cambridge United",
-  "cote": 2.35,
-  "proba": 0.4022,
-  "score": "2-2",
-  "pourquoi": "Score 2-2 (tirs 12-9, cadrés 6-2, possession 52-48 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Hellas Verona - Pisa",
-  "pari": "Victoire Hellas Verona",
-  "cote": 2.35,
-  "proba": 0.402,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 11-20, cadrés 3-4, possession 42-58 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Getafe - Sevilla",
-  "pari": "Victoire Sevilla",
-  "cote": 2.27,
-  "proba": 0.4019,
-  "score": "3-1",
-  "pourquoi": "Score 3-1 (tirs 11-12, cadrés 5-4, possession 47-53 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Virtus Entella - Mantova",
   "pari": "Victoire Virtus Entella",
   "cote": 2.35,
@@ -6634,6 +6554,90 @@
    "favori_surcote"
   ],
   "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-12",
+  "match": "Genk - Leuven",
+  "pari": "Victoire Genk",
+  "cote": 1.5,
+  "proba": 0.5957,
+  "score": "0-2",
+  "pourquoi": "Score 0-2 (tirs 22-13, cadrés 2-7, possession 59-41 %). Leuven a été plus dangereux (7 tirs cadrés contre 2).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-12",
+  "match": "Almería - Albacete",
+  "pari": "Victoire Almería",
+  "cote": 1.7,
+  "proba": 0.5233,
+  "score": "3-3",
+  "pourquoi": "Score 3-3 (tirs 10-11, cadrés 5-4, possession 58-42 %). Albacete a marqué sur penalty.",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "penalty"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-12",
+  "match": "Auxerre - Toulouse",
+  "pari": "Victoire Toulouse",
+  "cote": 1.8,
+  "proba": 0.5134,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 10-16, cadrés 3-5, possession 46-54 %). Toulouse a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-12",
+  "match": "Hamburger SV - FC Schalke 04",
+  "pari": "Victoire Hamburger SV",
+  "cote": 2.22,
+  "proba": 0.4183,
+  "score": "1-3",
+  "pourquoi": "Score 1-3 (tirs 15-8, cadrés 7-3, possession 65-35 %). Hamburger SV a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-12",
+  "match": "Bolton Wanderers - Wrexham AFC",
+  "pari": "Victoire Wrexham AFC",
+  "cote": 2.42,
+  "proba": 0.3682,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 5-13, cadrés 3-3, possession 43-57 %). Wrexham AFC a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
   "source": "espn"
  }
 ]

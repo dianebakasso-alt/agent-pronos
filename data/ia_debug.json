@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2547,
+  "fin": "e. Augsburg, qui enchaîne cinq victoires et a une attaque parmi les meilleures de la ligue, n'a pas de blessé majeur : le 1 à 1,53 ne laisse aucune marge.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu trouver d'actu fiable sur ce match (limite de recherches atteinte), donc le verdict repose uniquement sur les stats : West Ham marque 0,6 but par match et a des résultats à domicile faibles (DDNVD), et Bristol City, malgré une série noire (4 défaites en 5), reste une équipe qui peut ralentir le jeu. Un 1 à 1,39 pour une équipe qui marque si peu est un piège.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 55159,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 4888,
+   "output_tokens_details": {
+    "thinking_tokens": 3306
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ },
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2242,
+  "fin": "(incertain) et Sangui (blessé). Mais Kvaratskhelia, Doué et Mayulu (suspendu) sont absents, et une rotation avant la finale du 16 décembre reste possible, ce qui limite la confiance à une cote de 1.43.\"}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai trouvé aucune actualité fiable sur les blessés ou la forme récente de ce match, la recherche ayant été interrompue. Sur les stats seules, Gladbach marque 1 but par match et a perdu 3 de ses 5 derniers matchs, tandis que Frankfurt est invaincu mais ne gagne qu'1 fois sur 5 à l'extérieur, donc aucun pari sûr sans information.\"}]}",
+  "usage": {
+   "input_tokens": 57042,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 6309,
+   "output_tokens_details": {
+    "thinking_tokens": 4868
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

@@ -1,6 +1,67 @@
 {
- "jour": "2026-12-11",
- "tickets": [],
+ "jour": "2026-12-12",
+ "tickets": [
+  {
+   "ticket": "Équilibré",
+   "cote": 2.6,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 7.57,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+  },
+  {
+   "ticket": "Mixte gros gain n°2",
+   "cote": 9.5,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Preston North End–Middlesbrough ; l'IA dit d'éviter Borussia Dortmund–Augsburg."
+  },
+  {
+   "ticket": "Mixte gros gain n°3",
+   "cote": 7.74,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+  },
+  {
+   "ticket": "Mixte",
+   "cote": 2.91,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Prudent",
+   "cote": 1.53,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 6.99,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Gros gain n°2",
+   "cote": 9.01,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 8.87,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Système 2 sur 3",
+   "cote": 1.78,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  }
+ ],
  "bilan": {
   "joue": {
    "n": 12,
@@ -13,9 +74,9 @@
    "roi": -0.39
   },
   "passe": {
-   "n": 47,
+   "n": 49,
    "gagnes": 11,
-   "roi": -0.174
+   "roi": -0.207
   }
  }
 }

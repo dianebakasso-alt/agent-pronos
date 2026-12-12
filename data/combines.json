@@ -2034,8 +2034,8 @@
   "proba": 0.3228,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "04006bf5491b1c28063fcc8f2dfeda90",
@@ -2055,7 +2055,42 @@
     "exterieur": "Clermont",
     "pari": "Victoire Nancy",
     "court": "1",
-    "cote": 1.44
+    "cote": 1.44,
+    "res": "N",
+    "score": "1-1",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "jour": "2026-12-12",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.6,
+  "proba": 0.341,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "8355d2b362515c39c6512b7ae68a9ee1",
+    "sport_key": "soccer_france_ligue_one",
+    "date": "2026-12-12T16:15:00Z",
+    "domicile": "Paris Saint Germain",
+    "exterieur": "Paris FC",
+    "pari": "Victoire Paris Saint Germain",
+    "court": "1",
+    "cote": 1.43
+   },
+   {
+    "id": "3baadc83020fffc88db62884a1069b73",
+    "sport_key": "soccer_germany_bundesliga",
+    "date": "2026-12-12T14:30:00Z",
+    "domicile": "1. FC Köln",
+    "exterieur": "RB Leipzig",
+    "pari": "Victoire RB Leipzig",
+    "court": "2",
+    "cote": 1.82
    }
   ]
  }
