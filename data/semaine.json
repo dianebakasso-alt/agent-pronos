@@ -5,58 +5,34 @@
   "value_bets": 0,
   "combines": [
    [
-    "mixte_gros",
-    null,
-    7.57,
-    0.139
-   ],
-   [
-    "mixte_gros",
-    null,
-    9.5,
-    0.11
-   ],
-   [
-    "mixte_gros",
-    null,
-    7.74,
-    0.136
+    "gros",
+    false,
+    9.08,
+    0.085
    ],
    [
     "gros",
     false,
-    6.99,
-    0.106
-   ],
-   [
-    "gros",
-    false,
-    9.01,
-    0.086
-   ],
-   [
-    "gros",
-    false,
-    8.87,
-    0.09
+    7.05,
+    0.107
    ],
    [
     "equilibre",
     false,
-    2.6,
-    0.341
-   ],
-   [
-    "prudent",
-    false,
-    1.53,
-    0.563
+    3.16,
+    0.268
    ],
    [
     "mixte",
     null,
-    2.91,
-    0.361
+    4.61,
+    0.228
+   ],
+   [
+    "buts",
+    null,
+    2.76,
+    0.381
    ]
   ]
  },
@@ -167,7 +143,7 @@
     "buts",
     null,
     2.13,
-    0.494
+    0.493
    ]
   ]
  },
@@ -260,7 +236,7 @@
     "equilibre",
     false,
     2.52,
-    0.33
+    0.329
    ],
    [
     "prudent",

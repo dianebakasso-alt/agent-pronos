@@ -3,75 +3,51 @@
  "tickets": [
   {
    "ticket": "Équilibré",
-   "cote": 2.6,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
-  },
-  {
-   "ticket": "Mixte gros gain",
-   "cote": 7.57,
+   "cote": 3.16,
    "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
-  },
-  {
-   "ticket": "Mixte gros gain n°2",
-   "cote": 9.5,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Preston North End–Middlesbrough ; l'IA dit d'éviter Borussia Dortmund–Augsburg."
-  },
-  {
-   "ticket": "Mixte gros gain n°3",
-   "cote": 7.74,
-   "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   },
   {
    "ticket": "Mixte",
-   "cote": 2.91,
+   "cote": 4.61,
    "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
   },
   {
-   "ticket": "Prudent",
-   "cote": 1.53,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+   "ticket": "Buts",
+   "cote": 2.76,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
    "ticket": "Gros gain",
-   "cote": 6.99,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 9.08,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Gros gain n°2",
-   "cote": 9.01,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
-  },
-  {
-   "ticket": "Gros gain n°3",
-   "cote": 8.87,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 7.05,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 1.78,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 2.05,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
   }
  ],
  "bilan": {
   "joue": {
-   "n": 12,
+   "n": 14,
    "gagnes": 3,
-   "roi": -0.513
+   "roi": -0.582
   },
   "petit": {
-   "n": 5,
+   "n": 6,
    "gagnes": 1,
-   "roi": -0.39
+   "roi": -0.492
   },
   "passe": {
    "n": 49,
