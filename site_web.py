@@ -8,6 +8,7 @@ from html import escape
 from zoneinfo import ZoneInfo
 
 from moteur import LIBELLES_BUTS
+import strategie
 from ecussons import championnat, couleur_ligue, ecusson
 
 PARIS = ZoneInfo("Europe/Paris")
@@ -1261,6 +1262,7 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
         if GROS_GAIN_SEUL:
             gros_j = "".join(carte_combine(c, j["cle"]) for c in j["combos"] if c.get("style") == "gros")
             corps += f"""<div class="jour-corps" data-jour="{j["cle"]}"{'' if k == 0 else ' hidden'}>
+{strategie.html(j.get("strategie"))}
 <h2>🚀 Gros gain <small>les tickets à grosse cote du jour</small></h2>
 {gros_j or '<p class="vide">Pas de ticket Gros gain ce jour-là.</p>'}
 <p class="note">🎲 Les Gros gain sont un loisir : sur la durée ils ne rapportent pas (−26 € fictifs sur 77 tickets). Mise fixe et petite.</p>
@@ -1269,6 +1271,7 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
             continue
         tkj = carte_ticket(j["ticket"], "jour", "📌", "Ticket du jour", "Les 2 à 3 matchs les plus solides du jour, vérifiés en profondeur par l'IA.", "Le plus solide") if j.get("ticket") else ""
         corps += f"""<div class="jour-corps" data-jour="{j["cle"]}"{'' if k == 0 else ' hidden'}>
+{strategie.html(j.get("strategie"))}
 {tkj}
 {section_prudence(j.get("prudence") or [], j["quand"], infos.get("prudence_note_min", 7), infos.get("prudence_calib"), infos.get("prudence_pause"),
                  j.get("prudence_combi"), infos.get("prudence_combi_pause"), ((infos.get("expert") or {}).get("par_cat") or {}).get("prudence_combi"),
@@ -1663,6 +1666,7 @@ details {{ border-left:4px solid var(--lig, var(--line)); }}
 .combo.st-gros .jambes li {{ border-left-color:#f97316; }}
 .combo-desc {{ color:var(--muted); font-size:13px; margin-top:2px; }}
 .analyste {{ font-size:13px; margin:8px 0 2px; padding:7px 10px; border-radius:10px; border-left:3px solid var(--muted); background:rgba(127,127,127,.08); }}
+{strategie.CSS}
 .analyste.an-joue {{ border-left-color:#22a35a; }}
 .analyste.an-petit {{ border-left-color:#d99a1e; }}
 .analyste.an-passe {{ border-left-color:#d0443e; }}

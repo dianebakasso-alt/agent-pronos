@@ -24,6 +24,7 @@ import force
 import pieges
 import prudence
 import stats
+import strategie
 import site_web
 
 ICI = Path(__file__).parent
@@ -1064,6 +1065,14 @@ def main():
             j["ticket"] = None
     if "semaine" in en_pause:
         ticket_semaine = None   # toujours noté en fictif dans le carnet, mais plus affiché
+    # ♟️ le stratège (L'Art de la guerre) : bataille du jour, plan de mises, favoris sûrs. Ne change aucun ticket.
+    try:
+        jours[0]["strategie"] = strategie.preparer(jours[0]["combos"], jours[0].get("prudence"), carnet, auj, maintenant, cfg,
+                                                   None if demo else DATA / "strategie.json",
+                                                   jours_suivants=[(j["cle"], j["combos"]) for j in jours[1:]])
+        print("  " + jours[0]["strategie"]["phrase"])
+    except Exception as ex:
+        print(f"  ! stratège : {ex}")
     res_carnet = {}
     for p in carnet:
         for j in p["jambes"]:
