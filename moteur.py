@@ -673,9 +673,41 @@ def combines_buts(analyses):
 
 
 # ---------------------------------------------------------------- nouvelles pistes (déc. 2026)
-def pari_maison(analyses, p_min=0.45, p_max=0.55):
+MAISON_COTE_MINI = 1.80
+
+
+def maison_reglage(carnet, p_min=0.45, p_max=0.55, n_min=100):
+    """🏠 Le pari maison rejoué sur le carnet : combien de fois l'équipe qui reçoit gagne vraiment.
+    L'avantage de la méthode, c'est qu'elle gagne plus souvent que ce qu'annoncent les bookmakers.
+    Mais il ne paie que si la cote est assez haute : cote minimum = 1 / taux de réussite réel,
+    arrondie aux 5 centimes au-dessus (1,80 en décembre 2026 : +9 % au-dessus, −5 % en dessous)."""
+    from math import ceil
+    rej = [p for p in carnet if p.get("cat") == "match" and p.get("statut") in ("gagné", "perdu") and p.get("jambes")
+           and p["jambes"][0].get("court") == "1" and p_min <= (p.get("proba") or 0) <= p_max]
+
+    def seg(ps):
+        m = sum(p["mise"] for p in ps)
+        return {"n": len(ps), "gagnes": sum(p["statut"] == "gagné" for p in ps),
+                "roi": sum(p["gain"] for p in ps) / m if m else None}
+    r = seg(rej)
+    cote_mini = MAISON_COTE_MINI
+    if r["n"] >= n_min and r["gagnes"]:
+        cote_mini = ceil(round(1 / (r["gagnes"] / r["n"]), 4) / 0.05) * 0.05
+    vrais = [p for p in carnet if p.get("cat") == "maison" and p.get("statut") in ("gagné", "perdu")]
+    bon = lambda p: p.get("prix_ok", p["cote"] >= cote_mini - 1e-9)
+    dernier = max((p["jour"] for p in vrais), default=None)
+    return {"cote_mini": round(cote_mini, 2), "rejoue": r,
+            "rejoue_ok": seg([p for p in rej if p["cote"] >= cote_mini - 1e-9]),
+            "rejoue_bas": seg([p for p in rej if p["cote"] < cote_mini - 1e-9]),
+            "suivi": seg(vrais), "suivi_ok": seg([p for p in vrais if bon(p)]),
+            "dernier_jour": dernier,
+            "dernier": seg([p for p in vrais if p["jour"] == dernier]) if dernier else None}
+
+
+def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None):
     """🏠 Le pari maison : l'équipe à domicile donnée entre 45 et 55 %.
-    Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif."""
+    Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif.
+    Avec cote_mini : chaque pari dit si son prix suffit (prix_ok), les bons prix d'abord."""
     out = []
     for m in analyses:
         if m.get("deja_commence") or _sans_donnees(m):
@@ -683,8 +715,9 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55):
         i = next((x for x in m["issues"] if x["court"] == "1"), None)
         if i and p_min <= i["proba"] <= p_max and i.get("cote"):
             out.append({"match": m, "court": "1", "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
-                        "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1})
-    return sorted(out, key=lambda x: (-x["edge"], x["match"]["debut"]))
+                        "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1,
+                        "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9})
+    return sorted(out, key=lambda x: (not x["prix_ok"], -x["edge"], x["match"]["debut"]))
 
 
 def bons_prix(analyses, edge_min=0.03, edge_max=0.12, cote_max=6.0, nb_min=5):

@@ -583,3 +583,5 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
             continue
         carnet.append(_prono(cle, jour, cat, [_jambe(m, court=x["court"], pari=x["issue"], cote=x["cote"], proba=x["proba"])],
                              x["cote"], x["proba"]))
+        if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
+            carnet[-1]["prix_ok"] = x["prix_ok"]

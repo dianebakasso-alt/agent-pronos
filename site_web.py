@@ -867,11 +867,44 @@ def section_pistes(j):
     out = ""
     mai = j.get("maison") or []
     out += '<h2>🏠 Le pari maison <small>test fictif, pas d\'argent réel pour l\'instant</small></h2>'
+    rg = j.get("maison_reglage")
+    if rg:
+        cm = f'{rg["cote_mini"]:.2f}'.replace(".", ",")
+        r, ok, bas = rg["rejoue"], rg["rejoue_ok"], rg["rejoue_bas"]
+        sg = lambda s: f'{"+" if (s["roi"] or 0) >= 0 else "−"}{abs(s["roi"] or 0) * 100:.0f} %'
+        out += (f'<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 %. Rejoué sur le carnet ({r["n"]} matchs), '
+                f'elle gagne <b>{r["gagnes"] / max(1, r["n"]) * 100:.0f} %</b> du temps, plus que ce qu\'annoncent les bookmakers. '
+                f'Mais ça ne paie que si la cote est assez haute : <b>à {cm} ou plus, {sg(ok)}</b> ({ok["n"]} paris) ; '
+                f'en dessous, {sg(bas)} ({bas["n"]} paris). <b>Règle : ne le joue qu\'à {cm} minimum</b>, '
+                f'en simple et petite mise. Si ton bookmaker paie moins, regarde chez un autre ou passe.</p>')
+        sv, so, dj = rg["suivi"], rg["suivi_ok"], rg.get("dernier")
+        if sv["n"]:
+            out += (f'<p class="note">🧪 Suivi depuis le 12/12 : <b>{sv["gagnes"]} passés sur {sv["n"]}</b> ({sg(sv)})'
+                    + (f' · avec la règle des {cm} : {so["gagnes"]} sur {so["n"]} ({sg(so)})' if so["n"] else "")
+                    + (f' · dernier jour joué ({nom_jour(rg["dernier_jour"])}) : {dj["gagnes"]} sur {dj["n"]}' if dj and dj["n"] else "")
+                    + '.</p>')
+        else:
+            out += _suivi("maison", "12/12")
+        bons = [x for x in mai if x.get("prix_ok", True)]
+        bas_l = [x for x in mai if not x.get("prix_ok", True)]
+        out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · <strong class=vert>✅ bon prix</strong>") for x in bons[:8])}</ul>'
+                if bons else '<p class="vide">Aucun pari maison au bon prix ce jour-là : on passe.</p>')
+        if bas_l:
+            out += (f'<details class="maison-bas"><summary>{len(bas_l)} autre{"s" if len(bas_l) > 1 else ""} à cote trop basse '
+                    f'(à jouer seulement si tu trouves {cm} ou plus)</summary><ul class="jambes simples">'
+                    f'{"".join(_ligne_simple(x, f" · ⚠️ il faudrait {cm}") for x in bas_l[:8])}</ul></details>')
+        return out + _pistes_suite(j)
     out += ('<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 % : la seule piste restée positive avant '
             'et après le 24 novembre (+5,6 % sur 221 paris). À jouer en simple, petite mise, seulement si le test confirme.</p>')
     out += _suivi("maison", "12/12")
     out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x) for x in mai[:8])}</ul>' if mai
             else '<p class="vide">Pas de pari maison ce jour-là.</p>')
+    return out + _pistes_suite(j)
+
+
+def _pistes_suite(j):
+    """💰 bons prix et 🎁 bonus (inchangés)."""
+    out = ""
     bp = j.get("bonprix") or []
     out += '<h2>💰 Les bons prix <small>un bookmaker paie plus que la cote juste</small></h2>'
     out += ('<p class="note">Ici on ne devine pas le gagnant : on joue quand un bookmaker français paie nettement plus que '
@@ -1724,6 +1757,7 @@ header.reduit h1 {{ font-size:30px; }}
 .compo-l {{ margin:6px 0; padding:8px 10px; border-radius:10px; background:rgba(255,255,255,.04); font:500 12px Inter,sans-serif; }}
 .compo-l div {{ margin-top:4px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
+details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
 .jambes.simples .j-h {{ display:inline-block; margin:3px 0 2px; padding:2px 8px; border-radius:999px; background:rgba(61,220,132,.14);
   color:var(--ok); font:700 12px Inter,sans-serif; }}
