@@ -2096,5 +2096,37 @@
     "ok": false
    }
   ]
+ },
+ {
+  "jour": "2026-12-13",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.83,
+  "proba": 0.2276,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "e13b3fcbc90c658c72551d15ac24dbff",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-12-13T11:30:00Z",
+    "domicile": "Lazio",
+    "exterieur": "AS Roma",
+    "pari": "Victoire AS Roma",
+    "court": "2",
+    "cote": 2.05
+   },
+   {
+    "id": "99d848d898eb91d58263d1667d614bf0",
+    "sport_key": "soccer_turkey_super_league",
+    "date": "2026-12-13T13:00:00Z",
+    "domicile": "Goztepe",
+    "exterieur": "Torku Konyaspor",
+    "pari": "Victoire Goztepe",
+    "court": "1",
+    "cote": 1.87
+   }
+  ]
  }
 ]
