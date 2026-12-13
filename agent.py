@@ -1006,7 +1006,9 @@ def main():
         j["ticket"] = selection.ticket_du_jour(jj, cfg["bookmakers_jouables"], avis_connus)
         j["pronos"] = {a["id"]: selection.avis_match(a) for a in j["analyses"]}
         j["maison_reglage"] = moteur.maison_reglage(carnet)   # 🏠 cote minimum mesurée sur le carnet
-        j["maison"] = moteur.pari_maison(j["analyses"], cote_mini=j["maison_reglage"]["cote_mini"])      # 🏠 test fictif
+        j["maison_fautes"] = moteur.maison_fautes(carnet)       # 🕵️ les signaux qui font perdre (appris sur le carnet)
+        j["maison"] = moteur.pari_maison(j["analyses"], cote_mini=j["maison_reglage"]["cote_mini"],
+                                         fautes=j["maison_fautes"])      # 🏠 test fictif
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
         j["bonus"] = moteur.bonus_conseils(j["analyses"])     # 🎁 où jouer un bonus de bienvenue
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10

@@ -704,7 +704,55 @@ def maison_reglage(carnet, p_min=0.45, p_max=0.55, n_min=100):
             "dernier": seg([p for p in vrais if p["jour"] == dernier]) if dernier else None}
 
 
-def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None):
+FAUTES_SURVEILLEES = {
+    "piege": "alerte « match piège »",
+    "force_pour": "favori confirmé par la note de force",
+    "force_contre": "favori contredit par la note de force",
+    "doute_ia": "doute de l'IA sur le match",
+    "petite_cote": "cote trop petite",
+}
+FAUTE_N_MIN, FAUTE_SE = 40, 2.5
+
+
+def maison_fautes(carnet, p_min=0.45, p_max=0.55):
+    """🕵️ Le chasseur de fautes du pari maison : quels signaux d'avant-match font vraiment perdre ?
+    Rejoué sur le carnet, pour chaque signal : rendement des paris AVEC contre SANS.
+    Un signal n'est écarté automatiquement que si la preuve est solide (sinon on écarterait des gagnants) :
+    - au moins 40 paris avec ce signal, et ils perdent de l'argent ;
+    - l'écart avec les autres dépasse 2,5 fois l'erreur due au hasard (plusieurs signaux sont testés à la fois) ;
+    - l'écart se voit sur les deux moitiés de la période (pas un coup de malchance d'une semaine).
+    Sinon il reste « en observation ». La liste est recalculée chaque matin : l'appli apprend toute seule."""
+    rej = sorted((p for p in carnet if p.get("cat") == "match" and p.get("statut") in ("gagné", "perdu") and p.get("jambes")
+                  and p["jambes"][0].get("court") == "1" and p_min <= (p.get("proba") or 0) <= p_max),
+                 key=lambda p: p["jour"])
+
+    def seg(ps):
+        x = [p["gain"] / p["mise"] for p in ps if p.get("mise")]
+        n = len(x)
+        moy = sum(x) / n if n else 0.0
+        var = sum((v - moy) ** 2 for v in x) / (n - 1) if n > 1 else 1.0
+        return {"n": n, "gagnes": sum(p["statut"] == "gagné" for p in ps), "roi": moy, "var": var}
+    moitie = len(rej) // 2
+    out = {}
+    for t, nom in FAUTES_SURVEILLEES.items():
+        a = [p for p in rej if t in p["jambes"][0].get("traits", [])]
+        s = [p for p in rej if t not in p["jambes"][0].get("traits", [])]
+        sa, ss = seg(a), seg(s)
+        if not sa["n"] or not ss["n"]:
+            continue
+        se = (sa["var"] / sa["n"] + ss["var"] / ss["n"]) ** 0.5
+        ecart = ss["roi"] - sa["roi"]
+        deux = all(seg([p for p in h if t in p["jambes"][0].get("traits", [])])["roi"]
+                   < seg([p for p in h if t not in p["jambes"][0].get("traits", [])])["roi"]
+                   for h in (rej[:moitie], rej[moitie:]))
+        actif = sa["n"] >= FAUTE_N_MIN and sa["roi"] < 0 and ecart >= FAUTE_SE * se and deux
+        out[t] = {"nom": nom, "n": sa["n"], "gagnes": sa["gagnes"], "roi": round(sa["roi"], 3),
+                  "roi_sans": round(ss["roi"], 3), "preuve": round(ecart / se, 1) if se else 0.0,
+                  "deux_moities": deux, "actif": actif}
+    return out
+
+
+def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None):
     """🏠 Le pari maison : l'équipe à domicile donnée entre 45 et 55 %.
     Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif.
     Avec cote_mini : chaque pari dit si son prix suffit (prix_ok), les bons prix d'abord."""
@@ -714,9 +762,19 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None):
             continue
         i = next((x for x in m["issues"] if x["court"] == "1"), None)
         if i and p_min <= i["proba"] <= p_max and i.get("cote"):
-            out.append({"match": m, "court": "1", "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
-                        "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1,
-                        "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9})
+            x = {"match": m, "court": "1", "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
+                 "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1,
+                 "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9}
+            if fautes is not None:   # 🕵️ les fautes connues : écarté du « bon prix »
+                import autopsie
+                tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m)
+                f = [fautes[t]["nom"] for t in tr if (fautes.get(t) or {}).get("actif")]
+                if (m.get("verdict_ia") or {}).get("verdict") == "eviter":
+                    f.append("l'IA a lu l'actu et dit d'éviter ce match")
+                if f:
+                    x["faute"] = f
+                    x["prix_ok"] = False
+            out.append(x)
     return sorted(out, key=lambda x: (not x["prix_ok"], -x["edge"], x["match"]["debut"]))
 
 

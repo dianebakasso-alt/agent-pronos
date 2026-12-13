@@ -885,14 +885,25 @@ def section_pistes(j):
                     + '.</p>')
         else:
             out += _suivi("maison", "12/12")
+        fa = j.get("maison_fautes") or {}
+        if fa:
+            act = [f for f in fa.values() if f["actif"]]
+            obs = sorted((f for f in fa.values() if not f["actif"] and f["roi"] < 0 and f["n"] >= 15), key=lambda f: f["roi"])
+            out += ('<p class="note">🕵️ <b>Chasseur de fautes</b> : chaque matin, il vérifie sur le carnet quels signaux font perdre le pari maison. '
+                    + ('Écartés automatiquement : ' + " ; ".join(f'{e(f["nom"])} ({sg(f)} sur {f["n"]})' for f in act) + '. '
+                       if act else "Aucun signal assez prouvé pour être écarté pour l'instant. ")
+                    + ('En observation : ' + " ; ".join(f'{e(f["nom"])} ({sg(f)} sur {f["n"]} paris, '
+                                                        f'les autres {"+" if f["roi_sans"] >= 0 else "−"}{abs(f["roi_sans"]) * 100:.0f} %)' for f in obs[:3])
+                       + " : pas encore assez sûr pour l'écarter." if obs else "")
+                    + ' Le match qu\'une IA dit d\'éviter est toujours écarté.</p>')
         bons = [x for x in mai if x.get("prix_ok", True)]
         bas_l = [x for x in mai if not x.get("prix_ok", True)]
         out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · <strong class=vert>✅ bon prix</strong>") for x in bons[:8])}</ul>'
                 if bons else '<p class="vide">Aucun pari maison au bon prix ce jour-là : on passe.</p>')
         if bas_l:
-            out += (f'<details class="maison-bas"><summary>{len(bas_l)} autre{"s" if len(bas_l) > 1 else ""} à cote trop basse '
-                    f'(à jouer seulement si tu trouves {cm} ou plus)</summary><ul class="jambes simples">'
-                    f'{"".join(_ligne_simple(x, f" · ⚠️ il faudrait {cm}") for x in bas_l[:8])}</ul></details>')
+            out += (f'<details class="maison-bas"><summary>{len(bas_l)} autre{"s" if len(bas_l) > 1 else ""} écarté{"s" if len(bas_l) > 1 else ""} '
+                    f'(cote sous {cm} ou faute connue)</summary><ul class="jambes simples">'
+                    f'{"".join(_ligne_simple(x, " · 🕵️ " + e("; ".join(x["faute"])) if x.get("faute") else f" · ⚠️ il faudrait {cm}") for x in bas_l[:8])}</ul></details>')
         return out + _pistes_suite(j)
     out += ('<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 % : la seule piste restée positive avant '
             'et après le 24 novembre (+5,6 % sur 221 paris). À jouer en simple, petite mise, seulement si le test confirme.</p>')
