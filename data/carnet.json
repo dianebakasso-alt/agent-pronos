@@ -105474,7 +105474,9 @@
     },
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 3.08,
@@ -105482,8 +105484,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 20.8
  },
  {
   "cle": "prudence:02ef18ded1d7ed2c53c83802f1b260a4",
@@ -118380,7 +118382,9 @@
     },
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.85,
@@ -118388,8 +118392,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.5
  },
  {
   "cle": "maison:54b31bc083b69dd4ee852c07153fc05c:1",
@@ -118416,7 +118420,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5402,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00",
+    "score": "2-1",
+    "ok": true,
+    "clv": 0.0083
    }
   ],
   "cote": 1.71,
@@ -118424,8 +118431,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.1
  },
  {
   "cle": "maison:7913ef691a7527e4272843f724b16066:1",
@@ -118450,7 +118457,21 @@
     "p_espn_matin_quand": "2026-12-12T17:12:40.285499+00:00",
     "traits": [],
     "p_espn_tard": 0.5023,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00",
+    "score": "1-6",
+    "ok": false,
+    "clv": -0.0032,
+    "autopsie": {
+     "pourquoi": "Score 1-6 (tirs 11-16, cadrés 2-6, possession 61-39 %). Western Sydney Wanderers a pris un carton rouge à la 41e; Wellington Phoenix FC a été plus dangereux (6 tirs cadrés contre 2).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.81,
@@ -118458,8 +118479,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "maison:c915859ca33b0fcdeab9aaf80d57dff6:1",
@@ -118485,8 +118506,8 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.5148,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard": 0.5314,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.77,
@@ -118522,7 +118543,10 @@
      "piege"
     ],
     "p_espn_tard": 0.4864,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00",
+    "score": "3-0",
+    "ok": true,
+    "clv": -0.0302
    }
   ],
   "cote": 1.75,
@@ -118530,8 +118554,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.5
  },
  {
   "cle": "maison:97e574d368d4ca9ddae197fe07a05e44:1",
@@ -118558,7 +118582,10 @@
      "piege"
     ],
     "p_espn_tard": 0.5505,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00",
+    "score": "3-1",
+    "ok": true,
+    "clv": 0.0188
    }
   ],
   "cote": 1.7,
@@ -118566,8 +118593,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.0
  },
  {
   "cle": "maison:b61f8676b8ef1bb916a6b49e6f6e6c1a:1",
@@ -118630,7 +118657,21 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4716,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00",
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 18-14, cadrés 8-2, possession 62-38 %). SD Eibar a pris un carton rouge à la 75e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.82,
@@ -118638,8 +118679,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "maison:d9795ac995843c6f3604b572a4522468:1",
@@ -118705,7 +118746,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5166,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.78,
@@ -118738,8 +118779,8 @@
     "p_espn_matin": 0.4469,
     "p_espn_matin_quand": "2026-12-12T17:12:40.285499+00:00",
     "traits": [],
-    "p_espn_tard": 0.4469,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard": 0.4344,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 2.06,
@@ -118941,7 +118982,11 @@
      "ligue": "aus.1",
      "id": "401892122"
     },
-    "traits": []
+    "traits": [],
+    "p_espn_matin": 0.5562,
+    "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
+    "p_espn_tard": 0.5562,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.65,
@@ -118977,7 +119022,7 @@
     "p_espn_matin": 0.4681,
     "p_espn_matin_quand": "2026-12-12T20:08:29.715469+00:00",
     "p_espn_tard": 0.5025,
-    "p_espn_tard_quand": "2026-12-13T05:56:12.459034+00:00"
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.85,
@@ -120439,7 +120484,20 @@
     },
     "p_espn_matin": 0.5023,
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
-    "traits": []
+    "traits": [],
+    "score": "1-6",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-6 (tirs 11-16, cadrés 2-6, possession 61-39 %). Western Sydney Wanderers a pris un carton rouge à la 41e; Wellington Phoenix FC a été plus dangereux (6 tirs cadrés contre 2).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.85,
@@ -120447,8 +120505,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:54b31bc083b69dd4ee852c07153fc05c",
@@ -120535,7 +120593,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.71,
@@ -120543,8 +120603,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.1
  },
  {
   "cle": "match:e13b3fcbc90c658c72551d15ac24dbff",
@@ -120632,7 +120692,21 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 6-18, cadrés 2-2, possession 46-54 %). Lazio a marqué sur penalty; AS Roma a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.05,
@@ -120640,8 +120714,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:4e0f105a9b0a1ec0b2f15c0fc07597de",
@@ -120728,7 +120802,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    }
   ],
   "cote": 1.84,
@@ -120736,8 +120812,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.4
  },
  {
   "cle": "match:105017f62df20b24ece1e98dd16f65dc",
@@ -120825,7 +120901,9 @@
     "traits": [
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    }
   ],
   "cote": 2.12,
@@ -120833,8 +120911,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 11.2
  },
  {
   "cle": "match:99d848d898eb91d58263d1667d614bf0",
@@ -120919,7 +120997,9 @@
     },
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.87,
@@ -120927,8 +121007,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.7
  },
  {
   "cle": "match:0b4ddf306f33fb8a847d427dd07b68f0",
@@ -121005,7 +121085,20 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 18-14, cadrés 8-2, possession 62-38 %). SD Eibar a pris un carton rouge à la 75e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.88,
@@ -121013,8 +121106,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:a58eaac8980a07528ed33f8cca1c581b",
@@ -121104,7 +121197,20 @@
      "favori_net",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "3-3",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 3-3 (tirs 24-12, cadrés 7-5, possession 67-33 %). Inter Milan a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.21,
@@ -121112,8 +121218,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:3403ebd7d24ba00a0205b0cca08611cf",
@@ -121201,7 +121307,21 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-0 (tirs 34-7, cadrés 10-2, possession 53-47 %). Lille a pris un carton rouge à la 18e; Lorient a marqué sur penalty; Lorient a été plus dangereux (10 tirs cadrés contre 2).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.47,
@@ -121209,8 +121329,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:b16e0c6ab2e156fd65b3d09740a82282",
@@ -121298,7 +121418,19 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 11-13, cadrés 3-5, possession 37-63 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.92,
@@ -121306,8 +121438,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:dba24353ff38d17b5b91f4394c6fbec9",
@@ -121395,7 +121527,19 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-4",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-4 (tirs 11-13, cadrés 6-9, possession 45-55 %). SC Freiburg a été plus dangereux (9 tirs cadrés contre 6).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.33,
@@ -121403,8 +121547,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:71e8d55ba1d608a285e814bdff609a12",
@@ -121493,7 +121637,9 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.16,
@@ -121501,8 +121647,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 1.6
  },
  {
   "cle": "match:06ba876dba057ab1ae3570bc565b9306",
@@ -121584,7 +121730,19 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "exterieur"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 15-7, cadrés 2-3, possession 45-55 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.28,
@@ -121592,8 +121750,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:97e574d368d4ca9ddae197fe07a05e44",
@@ -121680,7 +121838,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.7,
@@ -121688,8 +121848,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.0
  },
  {
   "cle": "match:1500f530acbfb0418a5b192d23c0fb31",
@@ -121777,7 +121937,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "4-2",
+    "ok": true
    }
   ],
   "cote": 2.32,
@@ -121785,8 +121947,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 13.2
  },
  {
   "cle": "match:5f1e91629baa58dae637cf7083427401",
@@ -121874,7 +122036,20 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 3-1 (tirs 19-8, cadrés 9-2, possession 38-62 %). TSG Hoffenheim a marqué sur penalty; TSG Hoffenheim a été plus dangereux (9 tirs cadrés contre 2).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.72,
@@ -121882,8 +122057,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:f6f4ca507cfce97686f1805091e6e4d2",
@@ -121972,7 +122147,20 @@
      "exterieur",
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 13-21, cadrés 2-3, possession 44-56 %). Fiorentina a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.61,
@@ -121980,8 +122168,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:b61f8676b8ef1bb916a6b49e6f6e6c1a",
@@ -122462,290 +122650,6 @@
   "gain": 0.0
  },
  {
-  "cle": "match:39dfae8b536841370e74bd5579c9808b",
-  "jour": "2026-12-13",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "39dfae8b536841370e74bd5579c9808b",
-    "date": "2026-12-13T19:45:00Z",
-    "domicile": "Napoli",
-    "exterieur": "AC Milan",
-    "championnat": "Serie A",
-    "pari": "Victoire Napoli",
-    "cote": 2.23,
-    "proba": 0.4158,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.1",
-     "id": "401875028"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "2": 0.3022,
-      "1": 0.4199,
-      "N": 0.2779
-     },
-     "marathonbet": {
-      "2": 0.3049,
-      "1": 0.4197,
-      "N": 0.2754
-     },
-     "sport888": {
-      "2": 0.3084,
-      "1": 0.4112,
-      "N": 0.2804
-     },
-     "onexbet": {
-      "2": 0.3052,
-      "1": 0.4195,
-      "N": 0.2753
-     },
-     "betclic_fr": {
-      "2": 0.3066,
-      "1": 0.4153,
-      "N": 0.2781
-     },
-     "unibet_fr": {
-      "2": 0.3101,
-      "1": 0.4088,
-      "N": 0.2811
-     },
-     "winamax_fr": {
-      "2": 0.3136,
-      "1": 0.4156,
-      "N": 0.2708
-     },
-     "pmu_fr": {
-      "2": 0.3115,
-      "1": 0.411,
-      "N": 0.2774
-     },
-     "betfair_ex_eu": {
-      "2": 0.2993,
-      "1": 0.4185,
-      "N": 0.2822
-     },
-     "netbet_fr": {
-      "2": 0.3064,
-      "1": 0.4136,
-      "N": 0.28
-     }
-    },
-    "force_p": {
-     "1": 0.376,
-     "N": 0.258,
-     "2": 0.366
-    },
-    "marche_p": {
-     "1": 0.4158,
-     "N": 0.278,
-     "2": 0.3061
-    },
-    "p_espn_matin": 0.4112,
-    "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
-    "traits": [
-     "piege"
-    ]
-   }
-  ],
-  "cote": 2.23,
-  "proba": 0.4158,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:db66ca98c55cc867b1bec7b9522dd070",
-  "jour": "2026-12-13",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "db66ca98c55cc867b1bec7b9522dd070",
-    "date": "2026-12-13T19:45:00Z",
-    "domicile": "Lyon",
-    "exterieur": "Marseille",
-    "championnat": "Ligue 1",
-    "pari": "Victoire Lyon",
-    "cote": 2.15,
-    "proba": 0.4373,
-    "court": "1",
-    "espn": {
-     "ligue": "fra.1",
-     "id": "401876368"
-    },
-    "bk_p": {
-     "pinnacle": {
-      "1": 0.4372,
-      "2": 0.2846,
-      "N": 0.2781
-     },
-     "onexbet": {
-      "1": 0.4379,
-      "2": 0.2986,
-      "N": 0.2635
-     },
-     "winamax_fr": {
-      "1": 0.4419,
-      "2": 0.2876,
-      "N": 0.2704
-     },
-     "marathonbet": {
-      "1": 0.4385,
-      "2": 0.2982,
-      "N": 0.2633
-     },
-     "sport888": {
-      "1": 0.4357,
-      "2": 0.2952,
-      "N": 0.2691
-     },
-     "unibet_fr": {
-      "1": 0.432,
-      "2": 0.2948,
-      "N": 0.2732
-     },
-     "betclic_fr": {
-      "1": 0.4312,
-      "2": 0.2962,
-      "N": 0.2727
-     },
-     "pmu_fr": {
-      "1": 0.4397,
-      "2": 0.2912,
-      "N": 0.2691
-     },
-     "betfair_ex_eu": {
-      "1": 0.4399,
-      "2": 0.284,
-      "N": 0.2761
-     },
-     "netbet_fr": {
-      "1": 0.4378,
-      "2": 0.2918,
-      "N": 0.2704
-     }
-    },
-    "force_p": {
-     "1": 0.453,
-     "N": 0.227,
-     "2": 0.32
-    },
-    "marche_p": {
-     "1": 0.4373,
-     "N": 0.2713,
-     "2": 0.2914
-    },
-    "p_espn_matin": 0.434,
-    "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
-    "traits": [
-     "piege",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.15,
-  "proba": 0.4373,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "match:c915859ca33b0fcdeab9aaf80d57dff6",
-  "jour": "2026-12-13",
-  "cat": "match",
-  "jambes": [
-   {
-    "id": "c915859ca33b0fcdeab9aaf80d57dff6",
-    "date": "2026-12-13T20:00:00Z",
-    "domicile": "Real Valladolid CF",
-    "exterieur": "Tenerife",
-    "championnat": "Liga 2",
-    "pari": "Victoire Real Valladolid CF",
-    "cote": 1.77,
-    "proba": 0.5134,
-    "court": "1",
-    "espn": {
-     "ligue": "esp.2",
-     "id": "401883087"
-    },
-    "bk_p": {
-     "pmu_fr": {
-      "1": 0.4842,
-      "2": 0.2348,
-      "N": 0.281
-     },
-     "betclic_fr": {
-      "1": 0.5244,
-      "2": 0.2037,
-      "N": 0.272
-     },
-     "unibet_fr": {
-      "1": 0.5091,
-      "2": 0.2178,
-      "N": 0.2731
-     },
-     "onexbet": {
-      "1": 0.521,
-      "2": 0.2164,
-      "N": 0.2626
-     },
-     "winamax_fr": {
-      "1": 0.5046,
-      "2": 0.2284,
-      "N": 0.267
-     },
-     "marathonbet": {
-      "1": 0.5203,
-      "2": 0.2166,
-      "N": 0.2631
-     },
-     "betfair_ex_eu": {
-      "1": 0.5176,
-      "2": 0.2092,
-      "N": 0.2732
-     },
-     "pinnacle": {
-      "1": 0.5194,
-      "2": 0.2076,
-      "N": 0.273
-     },
-     "netbet_fr": {
-      "1": 0.5119,
-      "2": 0.215,
-      "N": 0.273
-     }
-    },
-    "force_p": {
-     "1": 0.377,
-     "N": 0.261,
-     "2": 0.361
-    },
-    "marche_p": {
-     "1": 0.5134,
-     "N": 0.2712,
-     "2": 0.2155
-    },
-    "p_espn_matin": 0.5148,
-    "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
-    "traits": [
-     "force_contre"
-    ]
-   }
-  ],
-  "cote": 1.77,
-  "proba": 0.5134,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
   "cle": "mixte_gros:2026-12-13",
   "jour": "2026-12-13",
   "cat": "mixte_gros",
@@ -122791,7 +122695,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    },
    {
     "id": "71e8d55ba1d608a285e814bdff609a12",
@@ -122809,7 +122715,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "5f1e91629baa58dae637cf7083427401",
@@ -122827,7 +122735,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    },
    {
     "id": "142ab5c4e101ef1b5f5213d6d686ef2e",
@@ -122880,7 +122790,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "c915859ca33b0fcdeab9aaf80d57dff6",
@@ -122918,7 +122830,19 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-0 (tirs 17-6, cadrés 5-0, possession 43-57 %). match fermé : seulement 5 tirs cadrés au total.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace"
+     ],
+     "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
+     "source": "espn"
+    }
    },
    {
     "id": "57010a7edc5451a1d9ec15fc93b19ca4",
@@ -122944,8 +122868,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -122993,7 +122917,9 @@
     "traits": [
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    },
    {
     "id": "e13b3fcbc90c658c72551d15ac24dbff",
@@ -123014,7 +122940,21 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 6-18, cadrés 2-2, possession 46-54 %). Lazio a marqué sur penalty; AS Roma a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 9.34,
@@ -123022,8 +122962,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "petit"
  },
  {
@@ -123049,7 +122989,20 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 18-14, cadrés 8-2, possession 62-38 %). SD Eibar a pris un carton rouge à la 75e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "carton_rouge",
+      "favori_surcote"
+     ],
+     "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+     "source": "espn"
+    }
    },
    {
     "id": "99d848d898eb91d58263d1667d614bf0",
@@ -123067,7 +123020,9 @@
     },
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    },
    {
     "id": "4e0f105a9b0a1ec0b2f15c0fc07597de",
@@ -123087,7 +123042,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "score": "3-0",
+    "ok": true
    }
   ],
   "cote": 6.4,
@@ -123095,8 +123052,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "petit"
  },
  {
@@ -123123,7 +123080,19 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 11-13, cadrés 3-5, possession 37-63 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "39dfae8b536841370e74bd5579c9808b",
@@ -123164,7 +123133,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "4-2",
+    "ok": true
    }
   ],
   "cote": 9.93,
@@ -123172,8 +123143,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -123200,7 +123171,21 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 6-18, cadrés 2-2, possession 46-54 %). Lazio a marqué sur penalty; AS Roma a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "99d848d898eb91d58263d1667d614bf0",
@@ -123218,7 +123203,9 @@
     },
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 3.83,
@@ -123226,8 +123213,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "joue"
  },
  {
@@ -123255,7 +123242,9 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "a58eaac8980a07528ed33f8cca1c581b",
@@ -123278,7 +123267,20 @@
      "favori_net",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "3-3",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 3-3 (tirs 24-12, cadrés 7-5, possession 67-33 %). Inter Milan a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.4,
@@ -123286,8 +123288,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "petit"
  },
  {
@@ -123315,7 +123317,9 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "5f1e91629baa58dae637cf7083427401",
@@ -123333,7 +123337,9 @@
     },
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    },
    {
     "id": "142ab5c4e101ef1b5f5213d6d686ef2e",
@@ -123387,7 +123393,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.4155,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    },
    {
     "id": "105017f62df20b24ece1e98dd16f65dc",
@@ -123408,7 +123416,9 @@
     "traits": [
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    },
    {
     "id": "e13b3fcbc90c658c72551d15ac24dbff",
@@ -123429,7 +123439,21 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 6-18, cadrés 2-2, possession 46-54 %). Lazio a marqué sur penalty; AS Roma a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.1,
@@ -123466,7 +123490,20 @@
      "exterieur",
      "piege",
      "force_contre"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 13-21, cadrés 2-3, possession 44-56 %). Fiorentina a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "e13b3fcbc90c658c72551d15ac24dbff",
@@ -123487,7 +123524,21 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 6-18, cadrés 2-2, possession 46-54 %). Lazio a marqué sur penalty; AS Roma a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance",
+      "penalty"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 3.3,
@@ -123495,8 +123546,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "maison:1ea3b2eb6f0e35a4416f7e2ca2c5bdc5:1",
@@ -123543,7 +123594,11 @@
      "ligue": "ksa.1",
      "id": "401900847"
     },
-    "traits": []
+    "traits": [],
+    "p_espn_matin": 0.4777,
+    "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
+    "p_espn_tard": 0.4777,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.95,
@@ -123603,7 +123658,11 @@
      "ligue": "ksa.1",
      "id": "401900846"
     },
-    "traits": []
+    "traits": [],
+    "p_espn_matin": 0.4727,
+    "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
+    "p_espn_tard": 0.4727,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.87,
@@ -123669,7 +123728,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "piege"
-    ]
+    ],
+    "p_espn_tard": 0.5201,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.71,
@@ -123703,7 +123764,9 @@
     "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.4703,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00"
    }
   ],
   "cote": 1.89,
@@ -123800,7 +123863,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 1.15,
@@ -123808,8 +123873,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.5,
   "note": 7.9
  },
  {
@@ -123834,7 +123899,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    }
   ],
   "cote": 1.15,
@@ -123842,8 +123909,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.7
  },
  {
@@ -123868,7 +123935,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.21,
@@ -123876,8 +123945,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.1,
   "note": 7.6
  },
  {
@@ -123902,7 +123971,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-1",
+    "ok": false
    }
   ],
   "cote": 1.23,
@@ -123910,8 +123981,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.5
  },
  {
@@ -123936,7 +124007,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-6",
+    "ok": false
    }
   ],
   "cote": 1.21,
@@ -123944,8 +124017,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.5
  },
  {
@@ -123970,7 +124043,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-0",
+    "ok": true
    }
   ],
   "cote": 1.19,
@@ -123978,8 +124053,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.9,
   "note": 7.5
  },
  {
@@ -124004,7 +124079,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.19,
@@ -124012,8 +124089,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.9,
   "note": 7.2
  },
  {
@@ -124038,7 +124115,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-2",
+    "ok": true
    }
   ],
   "cote": 1.23,
@@ -124046,8 +124125,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 2.3,
   "note": 7.2
  },
  {
@@ -124072,7 +124151,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    },
    {
     "id": "5f1e91629baa58dae637cf7083427401",
@@ -124091,7 +124172,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-1",
+    "ok": false
    }
   ],
   "cote": 1.41,
@@ -124099,8 +124182,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "prudence_gros:2026-12-13",
@@ -124124,7 +124207,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false
    },
    {
     "id": "99d848d898eb91d58263d1667d614bf0",
@@ -124143,7 +124228,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    },
    {
     "id": "5f1e91629baa58dae637cf7083427401",
@@ -124162,7 +124249,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "3-1",
+    "ok": false
    },
    {
     "id": "0b4ddf306f33fb8a847d427dd07b68f0",
@@ -124181,7 +124270,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "0-0",
+    "ok": true
    },
    {
     "id": "b16e0c6ab2e156fd65b3d09740a82282",
@@ -124200,13 +124291,305 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "2-2",
+    "ok": true
    }
   ],
   "cote": 2.51,
   "proba": 0.2517,
   "estime": false,
   "conseille": true,
+  "mise": 10.0,
+  "statut": "perdu",
+  "gain": -10.0
+ },
+ {
+  "cle": "match:39dfae8b536841370e74bd5579c9808b",
+  "jour": "2026-12-13",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "39dfae8b536841370e74bd5579c9808b",
+    "date": "2026-12-13T19:45:00Z",
+    "domicile": "Napoli",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Victoire Napoli",
+    "cote": 2.23,
+    "proba": 0.4158,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875028"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.3022,
+      "1": 0.4199,
+      "N": 0.2779
+     },
+     "marathonbet": {
+      "2": 0.3049,
+      "1": 0.4197,
+      "N": 0.2754
+     },
+     "sport888": {
+      "2": 0.3084,
+      "1": 0.4112,
+      "N": 0.2804
+     },
+     "onexbet": {
+      "2": 0.3052,
+      "1": 0.4195,
+      "N": 0.2753
+     },
+     "betclic_fr": {
+      "2": 0.3066,
+      "1": 0.4153,
+      "N": 0.2781
+     },
+     "unibet_fr": {
+      "2": 0.3101,
+      "1": 0.4088,
+      "N": 0.2811
+     },
+     "winamax_fr": {
+      "2": 0.3136,
+      "1": 0.4156,
+      "N": 0.2708
+     },
+     "pmu_fr": {
+      "2": 0.3115,
+      "1": 0.411,
+      "N": 0.2774
+     },
+     "betfair_ex_eu": {
+      "2": 0.2993,
+      "1": 0.4185,
+      "N": 0.2822
+     },
+     "netbet_fr": {
+      "2": 0.3064,
+      "1": 0.4136,
+      "N": 0.28
+     }
+    },
+    "force_p": {
+     "1": 0.376,
+     "N": 0.258,
+     "2": 0.366
+    },
+    "marche_p": {
+     "1": 0.4158,
+     "N": 0.278,
+     "2": 0.3061
+    },
+    "p_espn_matin": 0.4112,
+    "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
+    "p_espn_tard": 0.4188,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.23,
+  "proba": 0.4158,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:db66ca98c55cc867b1bec7b9522dd070",
+  "jour": "2026-12-13",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "db66ca98c55cc867b1bec7b9522dd070",
+    "date": "2026-12-13T19:45:00Z",
+    "domicile": "Lyon",
+    "exterieur": "Marseille",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Lyon",
+    "cote": 2.15,
+    "proba": 0.4373,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876368"
+    },
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.4372,
+      "2": 0.2846,
+      "N": 0.2781
+     },
+     "onexbet": {
+      "1": 0.4379,
+      "2": 0.2986,
+      "N": 0.2635
+     },
+     "winamax_fr": {
+      "1": 0.4419,
+      "2": 0.2876,
+      "N": 0.2704
+     },
+     "marathonbet": {
+      "1": 0.4385,
+      "2": 0.2982,
+      "N": 0.2633
+     },
+     "sport888": {
+      "1": 0.4357,
+      "2": 0.2952,
+      "N": 0.2691
+     },
+     "unibet_fr": {
+      "1": 0.432,
+      "2": 0.2948,
+      "N": 0.2732
+     },
+     "betclic_fr": {
+      "1": 0.4312,
+      "2": 0.2962,
+      "N": 0.2727
+     },
+     "pmu_fr": {
+      "1": 0.4397,
+      "2": 0.2912,
+      "N": 0.2691
+     },
+     "betfair_ex_eu": {
+      "1": 0.4399,
+      "2": 0.284,
+      "N": 0.2761
+     },
+     "netbet_fr": {
+      "1": 0.4378,
+      "2": 0.2918,
+      "N": 0.2704
+     }
+    },
+    "force_p": {
+     "1": 0.453,
+     "N": 0.227,
+     "2": 0.32
+    },
+    "marche_p": {
+     "1": 0.4373,
+     "N": 0.2713,
+     "2": 0.2914
+    },
+    "p_espn_matin": 0.434,
+    "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
+    "p_espn_tard": 0.4155,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.15,
+  "proba": 0.4373,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:c915859ca33b0fcdeab9aaf80d57dff6",
+  "jour": "2026-12-13",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "c915859ca33b0fcdeab9aaf80d57dff6",
+    "date": "2026-12-13T20:00:00Z",
+    "domicile": "Real Valladolid CF",
+    "exterieur": "Tenerife",
+    "championnat": "Liga 2",
+    "pari": "Victoire Real Valladolid CF",
+    "cote": 1.77,
+    "proba": 0.5133,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883087"
+    },
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.4842,
+      "2": 0.2348,
+      "N": 0.281
+     },
+     "betclic_fr": {
+      "1": 0.5244,
+      "2": 0.2037,
+      "N": 0.272
+     },
+     "unibet_fr": {
+      "1": 0.5091,
+      "2": 0.2178,
+      "N": 0.2731
+     },
+     "onexbet": {
+      "1": 0.521,
+      "2": 0.2164,
+      "N": 0.2626
+     },
+     "winamax_fr": {
+      "1": 0.5046,
+      "2": 0.2284,
+      "N": 0.267
+     },
+     "marathonbet": {
+      "1": 0.5203,
+      "2": 0.2166,
+      "N": 0.2631
+     },
+     "betfair_ex_eu": {
+      "1": 0.5176,
+      "2": 0.2092,
+      "N": 0.2732
+     },
+     "pinnacle": {
+      "1": 0.5194,
+      "2": 0.2076,
+      "N": 0.273
+     },
+     "netbet_fr": {
+      "1": 0.5119,
+      "2": 0.215,
+      "N": 0.273
+     }
+    },
+    "force_p": {
+     "1": 0.377,
+     "N": 0.261,
+     "2": 0.361
+    },
+    "marche_p": {
+     "1": 0.5133,
+     "N": 0.2712,
+     "2": 0.2155
+    },
+    "p_espn_matin": 0.5148,
+    "p_espn_matin_quand": "2026-12-13T05:56:12.459034+00:00",
+    "p_espn_tard": 0.5314,
+    "p_espn_tard_quand": "2026-12-13T19:31:52.583392+00:00",
+    "traits": [
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.77,
+  "proba": 0.5133,
+  "estime": false,
+  "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0

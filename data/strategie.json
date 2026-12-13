@@ -1,0 +1,212 @@
+{
+ "jour": "2026-12-13",
+ "budget": 10.0,
+ "engage": 0,
+ "reserve": 10.0,
+ "bataille": null,
+ "candidat_bataille": null,
+ "plan": [],
+ "retraite": false,
+ "semaine": 0,
+ "ecartes": [
+  {
+   "nom": "Gros gain",
+   "cote": 8.01,
+   "raison": "ce type de ticket perd sur la durée (-10 %)"
+  },
+  {
+   "nom": "Système 2 sur 3",
+   "cote": 1.9,
+   "raison": "ce type de ticket perd sur la durée (-4 %)"
+  }
+ ],
+ "favoris": [],
+ "avance": [
+  {
+   "jour": "2026-12-14",
+   "nom_jour": "lundi",
+   "coup": {
+    "nom": "Buts",
+    "cote": 2.83,
+    "proba": 0.3713,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Gazişehir Gaziantep–Besiktas JK",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-14T17:00:00Z"
+     },
+     {
+      "nom": "Atalanta BC–Genoa",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-14T17:30:00Z"
+     }
+    ],
+    "debut": "2026-12-14T17:00:00Z"
+   }
+  },
+  {
+   "jour": "2026-12-15",
+   "nom_jour": "mardi",
+   "coup": {
+    "nom": "Buts",
+    "cote": 3.07,
+    "proba": 0.3417,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Manchester City–Bradford City",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-15T20:00:00Z"
+     },
+     {
+      "nom": "Al-Hazem–Al-Qadsiah",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-15T14:50:00Z"
+     },
+     {
+      "nom": "Adelaide United–Brisbane Roar",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-15T08:30:00Z"
+     }
+    ],
+    "debut": "2026-12-15T08:30:00Z"
+   }
+  },
+  {
+   "jour": "2026-12-16",
+   "nom_jour": "mercredi",
+   "coup": {
+    "nom": "Mixte",
+    "cote": 3.39,
+    "proba": 0.3095,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Al-Fayha–Al-Nassr",
+      "pari": "Victoire Al-Nassr",
+      "debut": "2026-12-16T17:30:00Z"
+     },
+     {
+      "nom": "Al-Fateh–Al-Kholood",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-16T14:30:00Z"
+     },
+     {
+      "nom": "Liverpool–Bournemouth",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-16T20:00:00Z"
+     }
+    ],
+    "debut": "2026-12-16T14:30:00Z"
+   }
+  },
+  {
+   "jour": "2026-12-17",
+   "nom_jour": "jeudi",
+   "coup": {
+    "nom": "Mixte",
+    "cote": 2.42,
+    "proba": 0.4333,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "FC Nordsjaelland–KuPS Kuopio",
+      "pari": "Victoire FC Nordsjaelland",
+      "debut": "2026-12-17T20:00:00Z"
+     },
+     {
+      "nom": "AS Monaco–Lincoln Red Imps FC",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-17T20:00:00Z"
+     },
+     {
+      "nom": "Al-Hilal–Abha Club",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-17T17:30:00Z"
+     }
+    ],
+    "debut": "2026-12-17T17:30:00Z"
+   }
+  },
+  {
+   "jour": "2026-12-18",
+   "nom_jour": "vendredi",
+   "coup": {
+    "nom": "Buts",
+    "cote": 3.25,
+    "proba": 0.3227,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Bayern Munich–Werder Bremen",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-18T19:30:00Z"
+     },
+     {
+      "nom": "Frosinone–Lazio",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-18T17:30:00Z"
+     },
+     {
+      "nom": "Royal Antwerp–Leuven",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-18T19:45:00Z"
+     }
+    ],
+    "debut": "2026-12-18T17:30:00Z"
+   }
+  },
+  {
+   "jour": "2026-12-19",
+   "nom_jour": "samedi",
+   "coup": {
+    "nom": "Mixte",
+    "cote": 3.32,
+    "proba": 0.3166,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Galatasaray–Alanyaspor",
+      "pari": "Victoire Galatasaray",
+      "debut": "2026-12-19T16:00:00Z"
+     },
+     {
+      "nom": "Real Sociedad B–Córdoba",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-19T17:30:00Z"
+     },
+     {
+      "nom": "Brisbane Roar–Western Sydney Wanderers",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-19T06:00:00Z"
+     }
+    ],
+    "debut": "2026-12-19T06:00:00Z"
+   }
+  }
+ ],
+ "conseil_avance": "le prochain bon coup est lundi : garde tes munitions pour lui",
+ "reste_semaine": 70.0,
+ "favoris_bilan": {
+  "n": 154,
+  "gagnes": 115,
+  "roi": -0.09
+ },
+ "bilan": {
+  "plan": {
+   "n": 0,
+   "gagnes": 0,
+   "mises": 0,
+   "gains": 0
+  },
+  "bataille": {
+   "n": 0,
+   "gagnes": 0,
+   "mises": 0,
+   "gains": 0
+  }
+ },
+ "historique": [],
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est lundi : garde tes munitions pour lui."
+}
