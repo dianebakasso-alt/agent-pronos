@@ -111,7 +111,9 @@ def du_jour(analyses, cfg):
     """Tous les matchs encore à jouer, du plus sûr au moins sûr."""
     note_min = float(cfg.get("prudence_note_min", NOTE_MIN))
     cote_min = float(cfg.get("prudence_cote_min", COTE_MIN))
-    res = [r for r in (analyser(m, note_min, cote_min) for m in analyses if not m.get("deja_commence")) if r]
+    import regles   # 📏 les leçons apprises s'appliquent aussi aux doubles chances
+    res = [r for m in analyses if not m.get("deja_commence")
+           for r in [analyser(m, note_min, cote_min)] if r and not regles.interdit(m, r["court"])]
     # à note égale, la meilleure cote (celle qui perd le moins de valeur) passe devant
     return sorted(res, key=lambda r: (-r["note"], -(r["edge"] if r["edge"] is not None else -1), r["debut"]))
 

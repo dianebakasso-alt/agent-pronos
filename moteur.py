@@ -11,6 +11,7 @@ Principe :
 NUL = "Nul"
 
 import bookmakers
+import regles
 
 
 def probas_sans_marge(cotes):
@@ -199,6 +200,8 @@ PIEGE_EXCLU = False   # testé sur 2 saisons : les alertes de forme sont déjà 
 
 def _jouable(m, p, court=None):
     """Ce match / cette probabilité peut-il entrer dans un combiné ?"""
+    if court and regles.interdit(m, court):   # 📏 leçon apprise = règle obligatoire
+        return False
     if PIEGE_EXCLU and court and (m.get("pieges") or {}).get(court):
         return False
     if (m.get("desaccord_bk") or 0) > bookmakers.DESACCORD_FORT:   # bookmakers en désaccord : match flou
@@ -301,7 +304,7 @@ def ticket_verifie(analyses, cfg, n_max=4):
         if v.get("verdict") != "jouer" or v.get("pari") not in ("1", "N", "2"):
             continue
         i = next((x for x in m["issues"] if x["court"] == v["pari"]), None)
-        if i and i["proba"] >= 0.30:
+        if i and i["proba"] >= 0.30 and not regles.interdit(m, i["court"]):
             jambes.append({"match": m, "issue": i["issue"], "court": i["court"], "cote": i["cote"],
                            "proba": i["proba"], "edge": i["proba"] * i["cote"] - 1, "bk": i.get("bookmaker")})
     if len(jambes) < 2:
@@ -584,7 +587,7 @@ def _jambe_buts(m):
         return None
     options = [("plus25", b["plus25"]), ("moins25", 1 - b["plus25"]), ("btts", b["btts"]), ("pas_btts", 1 - b["btts"])]
     options = [(k, _cal(k, p)) for k, p in options if _buts_ok(k, p)]
-    options = [(k, p) for k, p in options if 0.56 <= p <= 0.85]
+    options = [(k, p) for k, p in options if 0.56 <= p <= 0.85 and not regles.interdit(m, k)]
     if not options:
         return None
     k, p = max(options, key=lambda o: o[1])
@@ -624,7 +627,7 @@ def combines_buts(analyses):
     favoris = []
     for m in analyses:
         i = max(m["issues"], key=lambda x: x["proba"])
-        if 0.55 <= i["proba"] <= 0.85:
+        if 0.55 <= i["proba"] <= 0.85 and _jouable(m, i["proba"], i["court"]):
             favoris.append({"match": m, "type": "1n2", "court": i["court"], "issue": i["issue"],
                             "proba": i["proba"], "cote": i["cote"], "bk": i["bookmaker"]})
     if favoris:

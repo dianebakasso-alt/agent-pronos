@@ -23,6 +23,8 @@ import bookmakers
 import force
 import pieges
 import prudence
+import regles
+import simulation
 import stats
 import strategie
 import site_web
@@ -718,6 +720,29 @@ def main():
     for a in analyses:
         a["buts"] = moteur.analyser_buts(a)
         a["champ_nom"] = site_web.championnat(a.get("sport_key", ""), a.get("championnat", ""))[1]
+
+    # 📏 les leçons deviennent des règles obligatoires, puis 🎲 chaque match est simulé 10 000 fois
+    try:
+        if not demo:
+            regles.apprendre(expert.charger(DATA / "carnet.json"))
+        for l in regles.ETAT["lecons"]:
+            print("    " + l)
+    except Exception as e:
+        print(f"  ! règles apprises : {e}")
+    ns = 0
+    for a in analyses:
+        try:
+            a["sim"] = simulation.simuler(a, ({} if demo else st.details).get(a.get("sport_key", "")))
+            ns += bool(a["sim"])
+        except Exception as e:
+            print(f"  ! simulation {a['domicile']}: {e}")
+    try:
+        regles.appliquer(analyses)
+        print(f"    simulation : {ns} matchs joués {simulation.N_SIMS} fois · poids du simulateur "
+              f"{regles.ETAT['poids_sim']:.0%} · {len(regles.ETAT['interdits'])} interdictions, "
+              f"{len(regles.ETAT['corrections'])} corrections")
+    except Exception as e:
+        print(f"  ! corrections : {e}")
     if demo and analyses:
         analyses[0]["fatigue"] = {"2": f"{analyses[0]['exterieur']} joue en Ligue des champions il y a 2 jours"}
 
@@ -1064,10 +1089,36 @@ def main():
                 c["desc"] = f"⛔ En pause : ce type de ticket perd sur la durée ({s['roi'] * 100:+.0f} % sur {s['n']} tickets). " + c["desc"]
         expert.trier_conseils(j["combos"], cfg.get("retour_attendu_min", expert.RETOUR_MIN),
                               cfg.get("tickets_conseilles_max", expert.MAX_CONSEILLES))
+        regles.rentabilite(j["combos"], cfg.get("retour_rentable_min", 1.0))   # 💸 seulement les tickets rentables
         if "jour" in en_pause:
             j["ticket"] = None
     if "semaine" in en_pause:
         ticket_semaine = None   # toujours noté en fictif dans le carnet, mais plus affiché
+    # 📏 le verdict final de chaque ticket du jour (après règles, pauses et rentabilité), pour le résumé du matin
+    if not demo:
+        try:
+            def _jb(x):
+                m = x["match"]
+                t = x.get("marche") or x.get("court")
+                sim = m.get("sim") or {}
+                return {"id": m["id"], "match": f"{m['domicile']} - {m['exterieur']}", "debut": m["debut"],
+                        "pari": x.get("issue"), "proba": round(x["proba"], 3),
+                        "proba_marche": next((round(i["proba_marche"], 3) for i in m["issues"]
+                                              if i["court"] == t and i.get("proba_marche")), None),
+                        "pourquoi_perdre": (sim.get("pourquoi") or {}).get(t)}
+            verdicts_tickets = [{"style": c.get("style"), "nom": c.get("nom"), "num": c.get("num", 1),
+                                 "cote": round(c["cote"], 2), "chance": round(c["proba"], 3),
+                                 "retour": round(c["proba"] * c["cote"], 3), "conseille": bool(c.get("conseille")),
+                                 "raison": c.get("desc", ""), "jambes": [_jb(x) for x in c["jambes"]]}
+                                for c in jours[0]["combos"] if c.get("jambes") and c.get("proba") and c.get("cote")]
+            (DATA / "regles.json").write_text(json.dumps(dict(regles.resume(), jour=auj, maj=maintenant.isoformat(),
+                                                              tickets_du_jour=verdicts_tickets),
+                                                         ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+        except Exception as ex:
+            print(f"  ! regles.json : {ex}")
+    if appris is not None:
+        appris.setdefault("lecons", [])
+        appris["lecons"] = list(regles.ETAT["lecons"]) + [l for l in appris["lecons"] if l not in regles.ETAT["lecons"]]
     # ♟️ le stratège (L'Art de la guerre) : bataille du jour, plan de mises, favoris sûrs. Ne change aucun ticket.
     try:
         jours[0]["strategie"] = strategie.preparer(jours[0]["combos"], jours[0].get("prudence"), carnet, auj, maintenant, cfg,

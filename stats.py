@@ -95,6 +95,13 @@ def _telecharger(url):
         return r.read().decode("utf-8-sig", errors="replace")
 
 
+def _int(x):
+    try:
+        return int(float(x))
+    except (TypeError, ValueError):
+        return None
+
+
 def _date(s):
     for f in ("%d/%m/%Y", "%d/%m/%y"):
         try:
@@ -115,12 +122,13 @@ class Stats:
     def __init__(self, maintenant):
         self.maintenant = maintenant
         self.cache = {}
+        self.details = {}   # {sport_key: [{date, dom, ext, bd, be, td, te, rd, re}]} : tirs cadrés et rouges (simulation)
         self.journal = {"ligues_ok": [], "ligues_ko": [], "equipes_trouvees": 0, "equipes_manquees": []}
 
     def resultats(self, sport_key):
         if sport_key in self.cache:
             return self.cache[sport_key]
-        lignes = []
+        lignes, extras = [], {}
         try:
             if sport_key in PRINCIPAUX:
                 code = PRINCIPAUX[sport_key]
@@ -133,6 +141,8 @@ class Stats:
                         if r.get("HomeTeam") and r.get("FTHG") not in (None, ""):
                             lignes.append((_date(r.get("Date", "")), r["HomeTeam"].strip(), r["AwayTeam"].strip(),
                                            int(float(r["FTHG"])), int(float(r["FTAG"]))))
+                            extras[lignes[-1]] = {"td": _int(r.get("HST")), "te": _int(r.get("AST")),
+                                                  "rd": _int(r.get("HR")), "re": _int(r.get("AR"))}
             elif sport_key in EXTRA:
                 texte = _telecharger(f"{BASE}/new/{EXTRA[sport_key]}.csv")
                 for r in csv.DictReader(io.StringIO(texte)):
@@ -143,6 +153,8 @@ class Stats:
             print(f"  ! stats {sport_key}: {e}")
         lignes = [l for l in lignes if l[0] and l[0] < self.maintenant.replace(tzinfo=None)]
         lignes.sort(key=lambda l: l[0])
+        self.details[sport_key] = [dict({"date": l[0], "dom": l[1], "ext": l[2], "bd": l[3], "be": l[4]},
+                                        **extras.get(l, {})) for l in lignes]
         (self.journal["ligues_ok"] if lignes else self.journal["ligues_ko"]).append(sport_key)
         self.cache[sport_key] = lignes
         return lignes

@@ -50,6 +50,24 @@ def _jambe(m, court=None, marche=None, pari="", cote=None, proba=None):
         j["marche"] = marche
     if m.get("espn"):
         j["espn"] = m["espn"]
+    # 📏🎲 pour que l'expert apprenne : probabilité du marché et correction du simulateur pour CE pari
+    try:
+        d1 = (m.get("sim") or {}).get("d1") or {}
+        if court:
+            i = next((x for x in m.get("issues", []) if x["court"] == court), None)
+            if i and i.get("proba_marche"):
+                j["p_marche"] = round(i["proba_marche"], 4)
+            if court in d1:
+                j["sim_d1"] = d1[court]
+        elif marche:
+            b, base = m.get("buts") or {}, {"moins25": "plus25", "pas_btts": "btts", "moins35": "plus35"}.get(marche, marche)
+            signe = -1 if marche in ("moins25", "pas_btts", "moins35") else 1
+            if b.get(base + "_marche") is not None:
+                j["p_marche"] = round(b[base + "_marche"] if signe > 0 else 1 - b[base + "_marche"], 4)
+            if base in d1:
+                j["sim_d1"] = round(signe * d1[base], 4)
+    except Exception:
+        pass
     return j
 
 
