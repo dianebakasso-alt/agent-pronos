@@ -1,146 +1,23 @@
 {
  "jour": "2026-12-14",
  "budget": 10.0,
- "engage": 5.0,
- "reserve": 5.0,
- "bataille": {
-  "cle": "buts:2026-12-14",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 2.9,
-  "proba": 0.3617,
-  "retour": 1.05,
-  "avis": "petit",
-  "eviter": [],
-  "terrain_n": 35,
-  "terrain_roi": 0.07,
-  "ids": [
-   "8d9df539be577e09b30caf4c40cf429b",
-   "782e788027c3b83404872cc28710d661"
-  ],
-  "matchs": [
-   {
-    "nom": "Gazişehir Gaziantep–Besiktas JK",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-14T17:00:00Z"
-   },
-   {
-    "nom": "Atalanta BC–Genoa",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-14T17:30:00Z"
-   }
-  ],
-  "debut": "2026-12-14T17:00:00Z",
-  "refus": null,
-  "role": "bataille",
-  "mise": 5.0
- },
- "candidat_bataille": {
-  "cle": "buts:2026-12-14",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 2.9,
-  "proba": 0.3617,
-  "retour": 1.05,
-  "avis": "petit",
-  "eviter": [],
-  "terrain_n": 35,
-  "terrain_roi": 0.07,
-  "ids": [
-   "8d9df539be577e09b30caf4c40cf429b",
-   "782e788027c3b83404872cc28710d661"
-  ],
-  "matchs": [
-   {
-    "nom": "Gazişehir Gaziantep–Besiktas JK",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-14T17:00:00Z"
-   },
-   {
-    "nom": "Atalanta BC–Genoa",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-14T17:30:00Z"
-   }
-  ],
-  "debut": "2026-12-14T17:00:00Z",
-  "refus": null
- },
- "plan": [
-  {
-   "cle": "buts:2026-12-14",
-   "nom": "Buts",
-   "style": "buts",
-   "cote": 2.9,
-   "proba": 0.3617,
-   "retour": 1.05,
-   "avis": "petit",
-   "eviter": [],
-   "terrain_n": 35,
-   "terrain_roi": 0.07,
-   "ids": [
-    "8d9df539be577e09b30caf4c40cf429b",
-    "782e788027c3b83404872cc28710d661"
-   ],
-   "matchs": [
-    {
-     "nom": "Gazişehir Gaziantep–Besiktas JK",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-14T17:00:00Z"
-    },
-    {
-     "nom": "Atalanta BC–Genoa",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-14T17:30:00Z"
-    }
-   ],
-   "debut": "2026-12-14T17:00:00Z",
-   "refus": null,
-   "role": "bataille",
-   "mise": 5.0
-  }
- ],
+ "engage": 0,
+ "reserve": 10.0,
+ "bataille": null,
+ "candidat_bataille": null,
+ "plan": [],
  "retraite": false,
  "semaine": 0,
- "ecartes": [
-  {
-   "nom": "Équilibré",
-   "cote": 3.38,
-   "raison": "le prix ne paie pas assez le risque (0,84 € rendus pour 1 €)"
-  },
-  {
-   "nom": "Prudent",
-   "cote": 2.01,
-   "raison": "ce type de ticket perd sur la durée (-1 %)"
-  }
- ],
- "favoris": [
-  {
-   "nom": "Atalanta BC–Genoa",
-   "pari": "Nul ou Atalanta BC",
-   "note": 7.7,
-   "cote": 1.22,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.773,
-   "debut": "2026-12-14T17:30:00Z"
-  },
-  {
-   "nom": "Sochaux–Montpellier",
-   "pari": "Nul ou Montpellier",
-   "note": 7.5,
-   "cote": 1.22,
-   "bookmaker": "Winamax (FR)",
-   "proba": 0.749,
-   "debut": "2026-12-14T19:45:00Z"
-  }
- ],
+ "ecartes": [],
+ "favoris": [],
  "avance": [
   {
    "jour": "2026-12-15",
    "nom_jour": "mardi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.78,
-    "proba": 0.3783,
+    "cote": 2.8,
+    "proba": 0.3754,
     "retour": 1.05,
     "matchs": [
      {
@@ -167,8 +44,8 @@
    "nom_jour": "mercredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.52,
-    "proba": 0.2983,
+    "cote": 3.57,
+    "proba": 0.2943,
     "retour": 1.05,
     "matchs": [
      {
@@ -195,8 +72,8 @@
    "nom_jour": "jeudi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.33,
-    "proba": 0.4497,
+    "cote": 2.35,
+    "proba": 0.4467,
     "retour": 1.05,
     "matchs": [
      {
@@ -223,14 +100,14 @@
    "nom_jour": "vendredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.4,
-    "proba": 0.3092,
+    "cote": 3.47,
+    "proba": 0.3026,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Bayern Munich–Werder Bremen",
-      "pari": "Victoire Bayern Munich",
-      "debut": "2026-12-18T19:30:00Z"
+      "nom": "Lecce–Inter Milan",
+      "pari": "Victoire Inter Milan",
+      "debut": "2026-12-18T19:45:00Z"
      },
      {
       "nom": "Frosinone–Lazio",
@@ -238,12 +115,12 @@
       "debut": "2026-12-18T17:30:00Z"
      },
      {
-      "nom": "Royal Antwerp–Leuven",
+      "nom": "Kasimpasa SK–Fenerbahce",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-18T19:45:00Z"
+      "debut": "2026-12-18T17:00:00Z"
      }
     ],
-    "debut": "2026-12-18T17:30:00Z"
+    "debut": "2026-12-18T17:00:00Z"
    }
   },
   {
@@ -251,8 +128,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.26,
-    "proba": 0.3223,
+    "cote": 3.38,
+    "proba": 0.3111,
     "retour": 1.05,
     "matchs": [
      {
@@ -279,8 +156,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.72,
-    "proba": 0.282,
+    "cote": 3.73,
+    "proba": 0.2812,
     "retour": 1.05,
     "matchs": [
      {
@@ -294,34 +171,34 @@
       "debut": "2026-12-20T19:45:00Z"
      },
      {
-      "nom": "Sint Truiden–KV Kortrijk",
+      "nom": "Union Saint-Gilloise–Club Brugge",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T15:00:00Z"
+      "debut": "2026-12-20T17:30:00Z"
      }
     ],
-    "debut": "2026-12-20T15:00:00Z"
+    "debut": "2026-12-20T17:30:00Z"
    }
   }
  ],
- "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
+ "conseil_avance": "le prochain bon coup est mardi : garde tes munitions pour lui",
  "reste_semaine": 70.0,
  "favoris_bilan": {
-  "n": 154,
-  "gagnes": 115,
-  "roi": -0.09
+  "n": 155,
+  "gagnes": 116,
+  "roi": -0.088
  },
  "bilan": {
   "plan": {
-   "n": 0,
+   "n": 1,
    "gagnes": 0,
-   "mises": 0,
-   "gains": 0
+   "mises": 5.0,
+   "gains": -5.0
   },
   "bataille": {
-   "n": 0,
+   "n": 1,
    "gagnes": 0,
-   "mises": 0,
-   "gains": 0
+   "mises": 5.0,
+   "gains": -5.0
   }
  },
  "historique": [
@@ -334,10 +211,12 @@
      "role": "bataille",
      "mise": 5.0,
      "cote": 2.9,
-     "debut": "2026-12-14T17:00:00Z"
+     "debut": "2026-12-14T17:00:00Z",
+     "statut": "perdu",
+     "gain": -5.0
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Buts (cote 2,90 : Gazişehir Gaziantep, Atalanta BC), 5 €, avant 18 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mardi : garde tes munitions pour lui."
 }

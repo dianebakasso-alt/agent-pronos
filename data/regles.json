@@ -1,0 +1,123 @@
+{
+ "interdits": {
+  "type:N2": {
+   "n": 66,
+   "reel": 0.636,
+   "annonce": 0.744,
+   "z": 2.0
+  },
+  "champ:Bundesliga AUT": {
+   "n": 22,
+   "reel": 0.409,
+   "annonce": 0.58,
+   "z": 1.69
+  }
+ },
+ "corrections": {
+  "type_champ:1|Europa League": {
+   "n": 35,
+   "reel": 0.486,
+   "annonce": 0.589,
+   "z": 1.3,
+   "facteur": 0.863
+  }
+ },
+ "poids_sim": 0.25,
+ "seuil_contre": 0.06,
+ "lecons": [
+  "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 66 paris).",
+  "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
+  "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
+  "🎲 Simulateur : poids de départ 25% (0 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
+ ],
+ "ecartes": [
+  {
+   "pari": "Al-Hazem - Al-Qadsiah : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Al-Fateh - Al-Kholood : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Al-Fayha - Al-Nassr : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Al-Riyadh - Al-Ittihad : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Inter Club d'Escaldes - AGF Aarhus : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Panathinaikos FC - Brighton and Hove Albion : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "FK Kauno Žalgiris - SC Freiburg : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Fleetwood Town - Everton : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Al-Khaleej - Diriyah Club : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Kasimpasa SK - Fenerbahce : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Frosinone - Lazio : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Lecce - Inter Milan : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Royal Antwerp - Leuven : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Brisbane Roar - Western Sydney Wanderers : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "AD Ceuta FC - SD Eibar : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Burgos CF - Girona FC : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Real Sociedad B - Córdoba : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Genclerbirligi SK - Çorum FK : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Standard Liege - Anderlecht : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Westerlo - Gent : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  },
+  {
+   "pari": "Atalanta BC - Napoli : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (66 paris)"
+  }
+ ],
+ "n_paris": 1734,
+ "jour": "2026-12-14",
+ "maj": "2026-12-14T21:41:11.715186+00:00",
+ "tickets_du_jour": []
+}

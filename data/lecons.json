@@ -1,22 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Fleetwood Town - Bristol Rovers",
-  "pari": "Victoire Bristol Rovers",
-  "cote": 2.5,
-  "proba": 0.3773,
-  "score": "3-1",
-  "pourquoi": "Score 3-1 (tirs 21-4, cadrés 8-1, possession 49-51 %). Fleetwood Town a été plus dangereux (8 tirs cadrés contre 1).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Willem II - SC Cambuur",
   "pari": "Victoire Willem II",
   "cote": 2.5,
@@ -6649,6 +6633,23 @@
    "favori_surcote"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-14",
+  "match": "Atalanta BC - Genoa",
+  "pari": "Les 2 équipes marquent",
+  "cote": null,
+  "proba": 0.5812,
+  "score": "3-0",
+  "pourquoi": "Score 3-0 (tirs 20-12, cadrés 8-3, possession 49-51 %). 11 tirs cadrés au total, mais peu de buts.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
   "source": "espn"
  }
 ]
