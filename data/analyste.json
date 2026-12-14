@@ -1,29 +1,41 @@
 {
- "jour": "2026-12-13",
+ "jour": "2026-12-14",
  "tickets": [
   {
-   "ticket": "Gros gain",
-   "cote": 8.01,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "ticket": "Équilibré",
+   "cote": 3.38,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
   },
   {
-   "ticket": "Système 2 sur 3",
-   "cote": 1.9,
+   "ticket": "Prudent",
+   "cote": 2.01,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Mixte",
+   "cote": 4.21,
    "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+  },
+  {
+   "ticket": "Buts",
+   "cote": 2.9,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
   }
  ],
  "bilan": {
   "joue": {
-   "n": 21,
+   "n": 22,
    "gagnes": 5,
-   "roi": -0.308
+   "roi": -0.34
   },
   "petit": {
-   "n": 12,
+   "n": 14,
    "gagnes": 4,
-   "roi": -0.165
+   "roi": -0.284
   },
   "passe": {
    "n": 50,

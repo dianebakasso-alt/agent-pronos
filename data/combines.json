@@ -2104,8 +2104,8 @@
   "proba": 0.2276,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "e13b3fcbc90c658c72551d15ac24dbff",
@@ -2115,7 +2115,10 @@
     "exterieur": "AS Roma",
     "pari": "Victoire AS Roma",
     "court": "2",
-    "cote": 2.05
+    "cote": 2.05,
+    "res": "1",
+    "score": "2-1",
+    "ok": false
    },
    {
     "id": "99d848d898eb91d58263d1667d614bf0",
@@ -2125,7 +2128,42 @@
     "exterieur": "Torku Konyaspor",
     "pari": "Victoire Goztepe",
     "court": "1",
-    "cote": 1.87
+    "cote": 1.87,
+    "res": "1",
+    "score": "3-1",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "jour": "2026-12-14",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.38,
+  "proba": 0.2493,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "782e788027c3b83404872cc28710d661",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-12-14T17:30:00Z",
+    "domicile": "Atalanta BC",
+    "exterieur": "Genoa",
+    "pari": "Victoire Atalanta BC",
+    "court": "1",
+    "cote": 1.76
+   },
+   {
+    "id": "eb91e627fd6bc10792ca57add554bf33",
+    "sport_key": "soccer_france_ligue_two",
+    "date": "2026-12-14T19:45:00Z",
+    "domicile": "Sochaux",
+    "exterieur": "Montpellier",
+    "pari": "Victoire Montpellier",
+    "court": "2",
+    "cote": 1.92
    }
   ]
  }
