@@ -957,43 +957,54 @@ def section_pistes(j):
     return out + _pistes_suite(j)
 
 
+SEUIL_SUR = 0.40   # en dessous : coup risqué, rangé à part
+
+
 def section_crible(j):
     """🔎 Tous les matchs du jour au crible Betclic : rien n'est oublié (15/12/2026)."""
-    lignes = []
+    lignes, risques = [], []
     for m in j.get("analyses") or []:
         if m.get("deja_commence"):
             continue
         bc = (m.get("cotes_bk") or {}).get("betclic_fr") or {}
-        best = None
-        for i in m.get("issues") or []:
-            c = bc.get(i["court"])
-            if not c or not i.get("proba"):
-                continue
-            r = c * i["proba"]
-            if best is None or r > best[0]:
-                best = (r, i, c)
-        if best:
+        opts = [(bc[i["court"]] * i["proba"], i, bc[i["court"]]) for i in m.get("issues") or []
+                if bc.get(i["court"]) and i.get("proba")]
+        if not opts:
+            continue
+        surs = [o for o in opts if o[1]["proba"] >= SEUIL_SUR]
+        if surs:   # le pari le plus sûr parmi ceux bien payés, sinon le mieux payé des sûrs
+            bons = [o for o in surs if o[0] >= 0.96]
+            best = max(bons, key=lambda o: o[1]["proba"]) if bons else max(surs, key=lambda o: o[0])
             lignes.append((best[0], m, best[1], best[2]))
-    if not lignes:
+        for o in opts:
+            if o[1]["proba"] < SEUIL_SUR and o[0] >= 1:
+                risques.append((o[0], m, o[1], o[2]))
+    if not lignes and not risques:
         return ""
-    lignes.sort(key=lambda t: -t[0])
+    lignes.sort(key=lambda t: (-(t[0] >= 0.96), -t[2]["proba"] if t[0] >= 0.96 else -t[0]))
 
     def li(t):
         r, m, i, c = t
         x = {"match": m, "issue": i["issue"], "proba": i["proba"], "cote": c, "bookmaker": "Betclic"}
         lab = (f' · cote juste {1 / i["proba"]:.2f} · Betclic paie <strong class="{"vert" if r >= 1 else ""}">{r * 100:.0f} %</strong> du juste prix'
                + (" · <strong class=vert>✅ bon prix</strong>" if r >= 1 else " · 🟡 presque" if r >= 0.96 else "")
-               + (" · ⚠️ coup risqué, gagne rarement" if i["proba"] < 0.2 else ""))
+               + (" · ⚠️ coup risqué, gagne rarement" if i["proba"] < 0.25
+                  else f" · 🟠 risque moyen : gagne environ 1 fois sur {round(1 / i['proba'])}" if i["proba"] < SEUIL_SUR else ""))
         return _ligne_simple(x, lab)
 
     hauts = [t for t in lignes if t[0] >= 0.96]
     reste = [t for t in lignes if t[0] < 0.96]
     out = (f'<h2>🔎 Tous les matchs au crible Betclic <small>{len(lignes)} match{"s" if len(lignes) > 1 else ""}, rien n\'est oublié</small></h2>'
-           '<p class="note">Pour chaque match, l\'appli prend le pari où Betclic paie le mieux par rapport au vrai risque. '
+           '<p class="note">Pour chaque match, l\'appli prend <b>le pari le plus sûr</b> (au moins 40 % de chances) que Betclic paie bien. '
            '<b>100 % ou plus = bon prix</b> (à jouer en simple, petite mise). 96 à 99 % = presque : à surveiller, la cote peut monter. '
            'En dessous, Betclic garde trop de marge : mieux vaut passer.</p>')
     out += (f'<ul class="jambes simples">{"".join(li(t) for t in hauts[:15])}</ul>' if hauts
-            else '<p class="vide">Aucun match à 96 % ou plus ce jour-là : Betclic paie moins que le vrai risque partout.</p>')
+            else '<p class="vide">Aucun pari sûr au bon prix ce jour-là : sur les favoris, Betclic paie moins que le vrai risque. On passe.</p>')
+    if risques:
+        risques.sort(key=lambda t: -t[2]["proba"])
+        out += (f'<details class="maison-bas"><summary>⚠️ {len(risques)} coup{"s" if len(risques) > 1 else ""} risqué{"s" if len(risques) > 1 else ""} au bon prix '
+                f'(moins de 40 % de chances : rentable sur la durée mais perd souvent, mise minuscule ou passe)</summary>'
+                f'<ul class="jambes simples">{"".join(li(t) for t in risques)}</ul></details>')
     if reste:
         out += (f'<details class="maison-bas"><summary>Voir les {len(reste)} autres matchs (Betclic paie moins de 96 %)</summary>'
                 f'<ul class="jambes simples">{"".join(li(t) for t in reste)}</ul></details>')
