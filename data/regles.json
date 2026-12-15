@@ -64,10 +64,6 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Fleetwood Town - Everton : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Al-Khaleej - Diriyah Club : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -108,31 +104,11 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "CA Pontarlier - Saint Etienne : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Brisbane Roar - Western Sydney Wanderers : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Thaon - US Quevilly-Rouen : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "FC Limonest - Annecy FC : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Saint-Pryvé Saint-Hilaire - Orléans : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "AD Ceuta FC - SD Eibar : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Châteaubriant - Brest : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -156,14 +132,6 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "US Castanet - Marseille : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "US Saint-Omer - Racing Besançon : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Westerlo - Gent : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -178,17 +146,17 @@
  ],
  "n_paris": 1743,
  "jour": "2026-12-15",
- "maj": "2026-12-15T10:04:31.626342+00:00",
+ "maj": "2026-12-15T10:39:08.945922+00:00",
  "tickets_du_jour": [
   {
-   "style": "equilibre",
-   "nom": "Équilibré",
+   "style": "prudent",
+   "nom": "Prudent",
    "num": 1,
    "cote": 1.77,
    "chance": 0.481,
    "retour": 0.85,
    "conseille": false,
-   "raison": "Le meilleur rapport valeur / chance du jour.",
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-3 % sur 46 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
    "jambes": [
     {
      "id": "170e32e5c0094c39ceb17301c4b73875",
@@ -219,28 +187,15 @@
    ]
   },
   {
-   "style": "prudent",
-   "nom": "Prudent",
+   "style": "mixte",
+   "nom": "Mixte",
    "num": 1,
-   "cote": 1.4,
-   "chance": 0.6,
-   "retour": 0.842,
+   "cote": 2.37,
+   "chance": 0.444,
+   "retour": 1.05,
    "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-3 % sur 46 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
+   "raison": "Un favori + des paris de buts sur d'autres matchs.",
    "jambes": [
-    {
-     "id": "29491d82c4bf601a7416206316ceb66e",
-     "match": "Manchester City - Bradford City",
-     "debut": "2026-12-15T20:00:00Z",
-     "pari": "Victoire Manchester City",
-     "proba": 0.86,
-     "proba_marche": 0.86,
-     "pourquoi_perdre": {
-      "rouge": 0.107,
-      "penalty": 0.067,
-      "jour_sans": 0.399
-     }
-    },
     {
      "id": "170e32e5c0094c39ceb17301c4b73875",
      "match": "Al-Hazem - Al-Qadsiah",
@@ -253,6 +208,15 @@
       "penalty": 0.097,
       "jour_sans": 0.341
      }
+    },
+    {
+     "id": "b5b06a1d5561eae0f11dbedb71a20bf0",
+     "match": "Al-Ahli - Al-Ettifaq",
+     "debut": "2026-12-15T17:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.637,
+     "proba_marche": null,
+     "pourquoi_perdre": null
     }
    ]
   },
@@ -260,21 +224,12 @@
    "style": "buts",
    "nom": "Buts",
    "num": 1,
-   "cote": 3.08,
-   "chance": 0.341,
+   "cote": 2.46,
+   "chance": 0.427,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 à 3 paris de buts sur des matchs différents.",
    "jambes": [
-    {
-     "id": "29491d82c4bf601a7416206316ceb66e",
-     "match": "Manchester City - Bradford City",
-     "debut": "2026-12-15T20:00:00Z",
-     "pari": "Plus de 2,5 buts",
-     "proba": 0.8,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    },
     {
      "id": "170e32e5c0094c39ceb17301c4b73875",
      "match": "Al-Hazem - Al-Qadsiah",

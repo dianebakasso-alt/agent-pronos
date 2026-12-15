@@ -4,30 +4,24 @@
  "engage": 5.0,
  "reserve": 5.0,
  "bataille": {
-  "cle": "buts:2026-12-15",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 3.08,
-  "proba": 0.3412,
+  "cle": "mixte:2026-12-15",
+  "nom": "Mixte",
+  "style": "mixte",
+  "cote": 2.37,
+  "proba": 0.4439,
   "retour": 1.05,
   "avis": "joue",
   "eviter": [],
-  "terrain_n": 36,
-  "terrain_roi": 0.04,
+  "terrain_n": 54,
+  "terrain_roi": 0.076,
   "ids": [
-   "29491d82c4bf601a7416206316ceb66e",
    "170e32e5c0094c39ceb17301c4b73875",
    "b5b06a1d5561eae0f11dbedb71a20bf0"
   ],
   "matchs": [
    {
-    "nom": "Manchester City–Bradford City",
-    "pari": "Plus de 2,5 buts",
-    "debut": "2026-12-15T20:00:00Z"
-   },
-   {
     "nom": "Al-Hazem–Al-Qadsiah",
-    "pari": "Les 2 équipes marquent",
+    "pari": "Victoire Al-Qadsiah",
     "debut": "2026-12-15T14:50:00Z"
    },
    {
@@ -42,30 +36,24 @@
   "mise": 5.0
  },
  "candidat_bataille": {
-  "cle": "buts:2026-12-15",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 3.08,
-  "proba": 0.3412,
+  "cle": "mixte:2026-12-15",
+  "nom": "Mixte",
+  "style": "mixte",
+  "cote": 2.37,
+  "proba": 0.4439,
   "retour": 1.05,
   "avis": "joue",
   "eviter": [],
-  "terrain_n": 36,
-  "terrain_roi": 0.04,
+  "terrain_n": 54,
+  "terrain_roi": 0.076,
   "ids": [
-   "29491d82c4bf601a7416206316ceb66e",
    "170e32e5c0094c39ceb17301c4b73875",
    "b5b06a1d5561eae0f11dbedb71a20bf0"
   ],
   "matchs": [
    {
-    "nom": "Manchester City–Bradford City",
-    "pari": "Plus de 2,5 buts",
-    "debut": "2026-12-15T20:00:00Z"
-   },
-   {
     "nom": "Al-Hazem–Al-Qadsiah",
-    "pari": "Les 2 équipes marquent",
+    "pari": "Victoire Al-Qadsiah",
     "debut": "2026-12-15T14:50:00Z"
    },
    {
@@ -79,30 +67,24 @@
  },
  "plan": [
   {
-   "cle": "buts:2026-12-15",
-   "nom": "Buts",
-   "style": "buts",
-   "cote": 3.08,
-   "proba": 0.3412,
+   "cle": "mixte:2026-12-15",
+   "nom": "Mixte",
+   "style": "mixte",
+   "cote": 2.37,
+   "proba": 0.4439,
    "retour": 1.05,
    "avis": "joue",
    "eviter": [],
-   "terrain_n": 36,
-   "terrain_roi": 0.04,
+   "terrain_n": 54,
+   "terrain_roi": 0.076,
    "ids": [
-    "29491d82c4bf601a7416206316ceb66e",
     "170e32e5c0094c39ceb17301c4b73875",
     "b5b06a1d5561eae0f11dbedb71a20bf0"
    ],
    "matchs": [
     {
-     "nom": "Manchester City–Bradford City",
-     "pari": "Plus de 2,5 buts",
-     "debut": "2026-12-15T20:00:00Z"
-    },
-    {
      "nom": "Al-Hazem–Al-Qadsiah",
-     "pari": "Les 2 équipes marquent",
+     "pari": "Victoire Al-Qadsiah",
      "debut": "2026-12-15T14:50:00Z"
     },
     {
@@ -121,13 +103,8 @@
  "semaine": -5.0,
  "ecartes": [
   {
-   "nom": "Équilibré",
-   "cote": 1.77,
-   "raison": "le prix ne paie pas assez le risque (0,85 € rendus pour 1 €)"
-  },
-  {
    "nom": "Prudent",
-   "cote": 1.4,
+   "cote": 1.77,
    "raison": "ce type de ticket perd sur la durée (-3 %)"
   }
  ],
@@ -138,8 +115,8 @@
    "nom_jour": "mercredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.55,
-    "proba": 0.2959,
+    "cote": 3.65,
+    "proba": 0.2878,
     "retour": 1.05,
     "matchs": [
      {
@@ -153,9 +130,9 @@
       "debut": "2026-12-16T14:30:00Z"
      },
      {
-      "nom": "Liverpool–Bournemouth",
+      "nom": "Al-Shabab–Neom",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-16T20:00:00Z"
+      "debut": "2026-12-16T14:45:00Z"
      }
     ],
     "debut": "2026-12-16T14:30:00Z"
@@ -193,20 +170,20 @@
    "jour": "2026-12-18",
    "nom_jour": "vendredi",
    "coup": {
-    "nom": "Buts",
-    "cote": 2.24,
-    "proba": 0.4692,
+    "nom": "Mixte",
+    "cote": 2.61,
+    "proba": 0.4024,
     "retour": 1.05,
     "matchs": [
+     {
+      "nom": "Lecce–Inter Milan",
+      "pari": "Victoire Inter Milan",
+      "debut": "2026-12-18T19:45:00Z"
+     },
      {
       "nom": "Stade Bordelais–Lorient",
       "pari": "Plus de 2,5 buts",
       "debut": "2026-12-18T19:45:00Z"
-     },
-     {
-      "nom": "CA Pontarlier–Saint Etienne",
-      "pari": "Plus de 2,5 buts",
-      "debut": "2026-12-18T20:00:00Z"
      },
      {
       "nom": "Frosinone–Lazio",
@@ -250,8 +227,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.45,
-    "proba": 0.4288,
+    "cote": 2.98,
+    "proba": 0.3524,
     "retour": 1.05,
     "matchs": [
      {
@@ -260,17 +237,17 @@
       "debut": "2026-12-20T13:45:00Z"
      },
      {
-      "nom": "US Castanet–Marseille",
-      "pari": "Plus de 2,5 buts",
-      "debut": "2026-12-20T13:45:00Z"
+      "nom": "Atalanta BC–Napoli",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-20T19:45:00Z"
      },
      {
-      "nom": "Adelaide United–Newcastle Jets FC",
+      "nom": "Besiktas JK–Çaykur Rizespor",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T06:00:00Z"
+      "debut": "2026-12-20T16:00:00Z"
      }
     ],
-    "debut": "2026-12-20T06:00:00Z"
+    "debut": "2026-12-20T13:45:00Z"
    }
   },
   {
@@ -278,8 +255,8 @@
    "nom_jour": "lundi",
    "coup": {
     "nom": "Buts",
-    "cote": 2.63,
-    "proba": 0.3996,
+    "cote": 2.72,
+    "proba": 0.3864,
     "retour": 1.05,
     "matchs": [
      {
@@ -288,12 +265,12 @@
       "debut": "2026-12-21T17:00:00Z"
      },
      {
-      "nom": "Macarthur FC–Central Coast Mariners",
+      "nom": "Celta Fortuna–CD Eldense",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-21T08:00:00Z"
+      "debut": "2026-12-21T19:30:00Z"
      }
     ],
-    "debut": "2026-12-21T08:00:00Z"
+    "debut": "2026-12-21T17:00:00Z"
    }
   }
  ],
@@ -338,15 +315,15 @@
    "jour": "2026-12-15",
    "lignes": [
     {
-     "cle": "buts:2026-12-15",
-     "nom": "Buts",
+     "cle": "mixte:2026-12-15",
+     "nom": "Mixte",
      "role": "bataille",
      "mise": 5.0,
-     "cote": 3.08,
+     "cote": 2.37,
      "debut": "2026-12-15T14:50:00Z"
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Buts (cote 3,08 : Manchester City, Al-Hazem, Al-Ahli), 5 €, avant 15 h 50. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Mixte (cote 2,37 : Al-Hazem, Al-Ahli), 5 €, avant 15 h 50. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }

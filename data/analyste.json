@@ -2,22 +2,22 @@
  "jour": "2026-12-15",
  "tickets": [
   {
-   "ticket": "Équilibré",
+   "ticket": "Prudent",
    "cote": 1.77,
    "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
   },
   {
-   "ticket": "Prudent",
-   "cote": 1.4,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
+   "ticket": "Mixte",
+   "cote": 2.37,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
    "ticket": "Buts",
-   "cote": 3.08,
-   "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+   "cote": 2.46,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
   }
  ],
  "bilan": {
