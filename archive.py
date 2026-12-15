@@ -88,15 +88,17 @@ def forme(idx, equipe_id, avant, n=6, n_min=3):
 def sonde():
     """Essaie plusieurs formats de requête ESPN (diagnostic)."""
     import gzip, urllib.request, urllib.error
-    for q in ["dates=20261201-20261214&limit=1000", "dates=20261201-20261214&limit=500", "dates=20261201-20261214&limit=200",
-              "dates=20261201-20261214", "dates=20261101-20261130&limit=300", "dates=20260801-20260831&limit=300",
-              "dates=20261213"]:
-        url = f"{direct.BASE}/fra.1/scoreboard?{q}"
+    for q in ["all/scoreboard?dates=20261213", "all/scoreboard?dates=20261213&limit=900",
+              "fra.1/teams/160/schedule", "fra.1/teams/160/schedule?season=2026",
+              "fra.1/scoreboard?dates=20261213&limit=900"]:
+        url = f"{direct.BASE}/{q}"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 prono-malin", "Accept": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 d = json.loads(r.read().decode("utf-8"))
-                print(q, "OK", len(d.get("events", [])))
+                ev = d.get("events", [])
+                print(q, "OK", len(ev), sorted({(x.get("league") or {}).get("slug", "") for x in ev} | {str(len(d.get("leagues", [])))})[:12],
+                      ev[0].get("date") if ev else "", ev[-1].get("date") if ev else "")
         except urllib.error.HTTPError as e:
             b = e.read()
             try:
