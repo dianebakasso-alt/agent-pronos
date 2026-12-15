@@ -1036,6 +1036,18 @@ def main():
                 except Exception as e:
                     print(f"  ! infos ESPN {a['domicile']}: {e}")
         print(f"    classement et forme ESPN : {n_ie} matchs")
+        try:   # API-Football (clé dans les secrets GitHub) : blessés, suspendus, joueurs clés absents, entraîneurs
+            import apifootball
+            if apifootball.cle():
+                cibles = {a["id"] for a in analyses if a.get("espn_infos")}
+                for j in jours[:2]:
+                    cibles |= {jb["match"]["id"] for c in (j.get("combos") or []) for jb in c["jambes"]}
+                n_af = apifootball.enrichir(analyses, cibles)
+                print(f"    API-Football : {n_af} matchs enrichis, {apifootball.ETAT['faites']} requêtes "
+                      f"(restantes aujourd'hui : {apifootball.ETAT['restantes']})"
+                      + (f" · erreurs : {apifootball.ETAT['erreurs'][:3]}" if apifootball.ETAT["erreurs"] else ""))
+        except Exception as e:
+            print(f"  ! API-Football : {e}")
     for j in jours:
         jj = [a for a in j["analyses"] if not a.get("deja_commence")]
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]

@@ -72,6 +72,8 @@ def traits_jambe(j, m=None):
             if moi.get("rang") and moi.get("nb") and moi["rang"] > moi["nb"] * 2 / 3 \
                     and lui.get("rang") and lui["rang"] <= lui["nb"] / 3:
                 t.append("bas_contre_haut")      # équipe du bas du classement contre une du haut
+        if ((m.get("apif") or {}).get("cles_absents") or {}).get(j.get("court")):
+            t.append("absences_cles")        # un des meilleurs buteurs/passeurs de la ligue est absent
         fo = m.get("force") or {}
         if fo.get("favori") == j.get("court"):
             if fo.get("suspect"):

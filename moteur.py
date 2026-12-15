@@ -716,6 +716,7 @@ FAUTES_SURVEILLEES = {
     "serie_noire": "a perdu 3 de ses 5 derniers matchs",
     "fragile_domicile": "aucune victoire sur ses derniers matchs à domicile",
     "bas_contre_haut": "équipe du bas du classement contre une du haut",
+    "absences_cles": "un joueur clé (meilleur buteur ou passeur) absent",
 }
 FAUTE_N_MIN, FAUTE_SE = 40, 2.5
 

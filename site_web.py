@@ -864,7 +864,7 @@ def _infos_classement(x):
     m = x["match"]
     ie = m.get("espn_infos") or {}
     moi, lui = ie.get(x.get("court")) or {}, ie.get("2" if x.get("court") == "1" else "1") or {}
-    if not moi:
+    if not moi and not m.get("apif"):
         return ""
     nom = m["domicile"] if x.get("court") == "1" else m["exterieur"]
     adv = m["exterieur"] if x.get("court") == "1" else m["domicile"]
@@ -876,6 +876,15 @@ def _infos_classement(x):
     import autopsie
     al = [ALERTES_FORME[k] for k in autopsie.traits_jambe({"court": x.get("court"), "cote": x.get("cote"), "proba": x.get("proba")}, m)
           if k in ALERTES_FORME]
+    af = m.get("apif") or {}
+    if af:
+        bl = (af.get("blesses") or {}).get(x.get("court")) or []
+        co = (af.get("coach") or {}).get(x.get("court"))
+        ca = (af.get("cles_absents") or {}).get(x.get("court")) or []
+        t += (f'<br>🩹 {len(bl)} absent{"s" if len(bl) > 1 else ""}' + (f' ({e(", ".join(b["nom"] for b in bl[:4]))})' if bl else "")
+              + (f' · 🧑‍💼 entraîneur : {e(co)}' if co else ""))
+        if ca:
+            al.append("joueur clé absent : " + ", ".join(ca))
     return (f'<small>{t}</small>' if t else "") + "".join(f'<small class="rouge">⚠️ {e(a)}</small>' for a in al)
 
 
