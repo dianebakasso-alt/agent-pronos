@@ -118789,7 +118789,21 @@
     "p_espn_matin_quand": "2026-12-12T17:12:40.285499+00:00",
     "traits": [],
     "p_espn_tard": 0.4027,
-    "p_espn_tard_quand": "2026-12-15T05:55:55.511723+00:00"
+    "p_espn_tard_quand": "2026-12-15T05:55:55.511723+00:00",
+    "score": "0-1",
+    "ok": false,
+    "clv": -0.0442,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 20-11, cadrés 11-7, possession 61-39 %). Adelaide United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.06,
@@ -118797,8 +118811,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "maison:74cf1b24b3733833e8559ceb41ad061f:1",
@@ -118875,7 +118889,7 @@
     "p_espn_matin": 0.5796,
     "p_espn_matin_quand": "2026-12-14T05:55:44.992438+00:00",
     "p_espn_tard": 0.5739,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.69,
@@ -118939,7 +118953,7 @@
     "p_espn_matin": 0.5532,
     "p_espn_matin_quand": "2026-12-14T05:55:44.992438+00:00",
     "p_espn_tard": 0.5709,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.78,
@@ -118973,7 +118987,7 @@
     "p_espn_matin": 0.4302,
     "p_espn_matin_quand": "2026-12-14T05:55:44.992438+00:00",
     "p_espn_tard": 0.4121,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.81,
@@ -119007,7 +119021,7 @@
     "p_espn_matin": 0.5562,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
     "p_espn_tard": 0.5545,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.65,
@@ -119043,7 +119057,7 @@
     "p_espn_matin": 0.4681,
     "p_espn_matin_quand": "2026-12-12T20:08:29.715469+00:00",
     "p_espn_tard": 0.4963,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.85,
@@ -123702,7 +123716,7 @@
     "p_espn_matin": 0.4777,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
     "p_espn_tard": 0.4561,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.95,
@@ -123736,7 +123750,7 @@
     "p_espn_matin": 0.4603,
     "p_espn_matin_quand": "2026-12-14T05:55:44.992438+00:00",
     "p_espn_tard": 0.4636,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.9,
@@ -123770,7 +123784,7 @@
     "p_espn_matin": 0.4727,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
     "p_espn_tard": 0.4649,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.87,
@@ -123806,7 +123820,7 @@
     "p_espn_matin": 0.4871,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.4871,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.83,
@@ -123842,7 +123856,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5157,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.71,
@@ -123878,7 +123892,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4881,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.89,
@@ -123914,7 +123928,7 @@
     "p_espn_matin": 0.5967,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.5967,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.6,
@@ -123950,7 +123964,7 @@
     "p_espn_matin": 0.5166,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.5072,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.64,
@@ -125596,7 +125610,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4869,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.0,
@@ -125634,7 +125648,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4694,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.02,
@@ -125672,7 +125686,7 @@
     "p_espn_matin": 0.4735,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.4735,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.83,
@@ -125707,7 +125721,7 @@
     "p_espn_matin": 0.2371,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2371,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 3.65,
@@ -125741,7 +125755,7 @@
     "p_espn_matin": 0.1773,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.1773,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 5.25,
@@ -125905,7 +125919,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4212,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    },
    {
     "id": "7bcc2e2904ac67074348683ae376805b",
@@ -125927,7 +125941,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4407,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 4.28,
@@ -125963,7 +125977,7 @@
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "traits": [],
     "p_espn_tard": 0.1656,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 6.0,
@@ -126002,7 +126016,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3462,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.7,
@@ -126040,7 +126054,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4212,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.06,
@@ -126079,7 +126093,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4212,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.06,
@@ -126117,7 +126131,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4282,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.12,
@@ -126156,7 +126170,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4407,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 2.08,
@@ -126233,7 +126247,20 @@
     },
     "p_espn_matin": 0.4027,
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
-    "traits": []
+    "traits": [],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 20-11, cadrés 11-7, possession 61-39 %). Adelaide United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.2,
@@ -126241,8 +126268,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "maison:3add2b0849d274730c90f9efa0dbbfcb:1",
@@ -126298,7 +126325,7 @@
     "p_espn_matin": 0.2594,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2594,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 3.55,
@@ -126337,7 +126364,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2309,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 4.0,
@@ -126408,11 +126435,157 @@
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "traits": [],
     "p_espn_tard": 0.5305,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00"
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
    }
   ],
   "cote": 1.64,
   "proba": 0.5339,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false
+ },
+ {
+  "cle": "maison:9048f063907ae1419d234874d8a3c76c:1",
+  "jour": "2026-12-16",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "9048f063907ae1419d234874d8a3c76c",
+    "date": "2026-12-16T19:00:00Z",
+    "domicile": "Jagiellonia Białystok",
+    "exterieur": "Pogoń Szczecin",
+    "championnat": "Ekstraklasa",
+    "pari": "Victoire Jagiellonia Białystok",
+    "cote": 1.89,
+    "proba": 0.4779,
+    "court": "1",
+    "p_marche": 0.4763,
+    "sim_d1": 0.0063,
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.89,
+  "proba": 0.4779,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true
+ },
+ {
+  "cle": "maison:76c434b093cf6163bba4f0ae684cf239:1",
+  "jour": "2026-12-19",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "76c434b093cf6163bba4f0ae684cf239",
+    "date": "2026-12-19T18:00:00Z",
+    "domicile": "AE Kifisia FC",
+    "exterieur": "Atromitos Athens",
+    "championnat": "Super League GRE",
+    "pari": "Victoire AE Kifisia FC",
+    "cote": 2.0,
+    "proba": 0.4588,
+    "court": "1",
+    "espn": {
+     "ligue": "gre.1",
+     "id": "401896705"
+    },
+    "p_marche": 0.4121,
+    "sim_d1": 0.1867,
+    "traits": [
+     "fragile_domicile",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.0,
+  "proba": 0.4588,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true
+ },
+ {
+  "cle": "maison:355d1ad6db6267612a0c0d5e4c55351d:1",
+  "jour": "2026-12-19",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "355d1ad6db6267612a0c0d5e4c55351d",
+    "date": "2026-12-19T06:00:00Z",
+    "domicile": "Vissel Kobe",
+    "exterieur": "Yokohama F Marinos",
+    "championnat": "J1 League",
+    "pari": "Victoire Vissel Kobe",
+    "cote": 1.75,
+    "proba": 0.4802,
+    "court": "1",
+    "espn": {
+     "ligue": "jpn.1",
+     "id": "401877493"
+    },
+    "p_marche": 0.4821,
+    "sim_d1": -0.0078,
+    "p_espn_matin": 0.4744,
+    "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
+    "traits": [
+     "force_pour"
+    ],
+    "p_espn_tard": 0.4744,
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
+   }
+  ],
+  "cote": 1.75,
+  "proba": 0.4802,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false
+ },
+ {
+  "cle": "maison:2d570c6c039c264ed8f61c929c0d1788:1",
+  "jour": "2026-12-20",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "2d570c6c039c264ed8f61c929c0d1788",
+    "date": "2026-12-20T16:30:00Z",
+    "domicile": "OFI Crete",
+    "exterieur": "Kalamata FC",
+    "championnat": "Super League GRE",
+    "pari": "Victoire OFI Crete",
+    "cote": 1.58,
+    "proba": 0.514,
+    "court": "1",
+    "espn": {
+     "ligue": "gre.1",
+     "id": "401896802"
+    },
+    "p_marche": 0.5298,
+    "sim_d1": -0.0633,
+    "atouts": [
+     "forteresse"
+    ],
+    "p_espn_matin": 0.536,
+    "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
+    "traits": [],
+    "p_espn_tard": 0.536,
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00"
+   }
+  ],
+  "cote": 1.58,
+  "proba": 0.514,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -126486,7 +126659,7 @@
     "p_espn_matin": 0.7012,
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "p_espn_tard": 0.6626,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00",
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -126568,7 +126741,7 @@
     "p_espn_matin": 0.7023,
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "p_espn_tard": 0.6513,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00",
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00",
     "traits": [
      "petite_cote",
      "favori_net"
@@ -126672,7 +126845,7 @@
     "p_espn_matin": 0.7012,
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "p_espn_tard": 0.6626,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00",
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -126698,7 +126871,7 @@
     "p_espn_matin": 0.6513,
     "p_espn_matin_quand": "2026-12-15T10:39:08.945922+00:00",
     "p_espn_tard": 0.6513,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00",
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00",
     "traits": [
      "petite_cote",
      "favori_net"
@@ -126738,7 +126911,7 @@
     "p_espn_matin": 0.6626,
     "p_espn_matin_quand": "2026-12-15T10:39:08.945922+00:00",
     "p_espn_tard": 0.6626,
-    "p_espn_tard_quand": "2026-12-15T10:42:55.774529+00:00",
+    "p_espn_tard_quand": "2026-12-15T10:48:52.182852+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -126831,140 +127004,34 @@
   "analyste": "petit"
  },
  {
-  "cle": "maison:9048f063907ae1419d234874d8a3c76c:1",
-  "jour": "2026-12-16",
-  "cat": "maison",
-  "jambes": [
-   {
-    "id": "9048f063907ae1419d234874d8a3c76c",
-    "date": "2026-12-16T19:00:00Z",
-    "domicile": "Jagiellonia Białystok",
-    "exterieur": "Pogoń Szczecin",
-    "championnat": "Ekstraklasa",
-    "pari": "Victoire Jagiellonia Białystok",
-    "cote": 1.89,
-    "proba": 0.4779,
-    "court": "1",
-    "p_marche": 0.4763,
-    "sim_d1": 0.0063,
-    "traits": [
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 1.89,
-  "proba": 0.4779,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": true
- },
- {
-  "cle": "maison:76c434b093cf6163bba4f0ae684cf239:1",
+  "cle": "maison:48d2b1af534ebfc20c250fda88abd2dd:1",
   "jour": "2026-12-19",
   "cat": "maison",
   "jambes": [
    {
-    "id": "76c434b093cf6163bba4f0ae684cf239",
-    "date": "2026-12-19T18:00:00Z",
-    "domicile": "AE Kifisia FC",
-    "exterieur": "Atromitos Athens",
-    "championnat": "Super League GRE",
-    "pari": "Victoire AE Kifisia FC",
-    "cote": 2.0,
-    "proba": 0.4588,
-    "court": "1",
-    "espn": {
-     "ligue": "gre.1",
-     "id": "401896705"
-    },
-    "p_marche": 0.4121,
-    "sim_d1": 0.1867,
-    "traits": [
-     "fragile_domicile",
-     "force_pour"
-    ]
-   }
-  ],
-  "cote": 2.0,
-  "proba": 0.4588,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": true
- },
- {
-  "cle": "maison:355d1ad6db6267612a0c0d5e4c55351d:1",
-  "jour": "2026-12-19",
-  "cat": "maison",
-  "jambes": [
-   {
-    "id": "355d1ad6db6267612a0c0d5e4c55351d",
+    "id": "48d2b1af534ebfc20c250fda88abd2dd",
     "date": "2026-12-19T06:00:00Z",
-    "domicile": "Vissel Kobe",
-    "exterieur": "Yokohama F Marinos",
+    "domicile": "Kashima Antlers",
+    "exterieur": "Tokyo Verdy",
     "championnat": "J1 League",
-    "pari": "Victoire Vissel Kobe",
-    "cote": 1.75,
-    "proba": 0.4802,
+    "pari": "Victoire Kashima Antlers",
+    "cote": 1.41,
+    "proba": 0.4927,
     "court": "1",
     "espn": {
      "ligue": "jpn.1",
-     "id": "401877493"
+     "id": "401877503"
     },
-    "p_marche": 0.4821,
-    "sim_d1": -0.0078,
-    "p_espn_matin": 0.4744,
-    "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
+    "p_marche": 0.6032,
+    "sim_d1": -0.4421,
     "traits": [
-     "force_pour"
+     "piege",
+     "force_contre"
     ]
    }
   ],
-  "cote": 1.75,
-  "proba": 0.4802,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false
- },
- {
-  "cle": "maison:2d570c6c039c264ed8f61c929c0d1788:1",
-  "jour": "2026-12-20",
-  "cat": "maison",
-  "jambes": [
-   {
-    "id": "2d570c6c039c264ed8f61c929c0d1788",
-    "date": "2026-12-20T16:30:00Z",
-    "domicile": "OFI Crete",
-    "exterieur": "Kalamata FC",
-    "championnat": "Super League GRE",
-    "pari": "Victoire OFI Crete",
-    "cote": 1.58,
-    "proba": 0.514,
-    "court": "1",
-    "espn": {
-     "ligue": "gre.1",
-     "id": "401896802"
-    },
-    "p_marche": 0.5298,
-    "sim_d1": -0.0633,
-    "atouts": [
-     "forteresse"
-    ],
-    "p_espn_matin": 0.536,
-    "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
-    "traits": []
-   }
-  ],
-  "cote": 1.58,
-  "proba": 0.514,
+  "cote": 1.41,
+  "proba": 0.4927,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
