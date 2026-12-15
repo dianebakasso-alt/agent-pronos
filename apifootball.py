@@ -15,6 +15,8 @@ BASE = "https://v3.football.api-sports.io"
 MAX_PAR_JOUR = 90            # on garde 10 requêtes de marge
 CACHE = Path(__file__).parent / "data" / "apifootball_cache.json"
 ETAT = {"restantes": None, "faites": 0, "erreurs": []}
+PAUSE = 6.5                  # formule gratuite : 10 requêtes par minute au plus
+_DERNIER = [0.0]
 
 
 def cle():
@@ -40,11 +42,25 @@ def _get(chemin, **params):
         compte.update({"jour": jour, "n": 0})
     if compte["n"] >= MAX_PAR_JOUR:
         raise RuntimeError("quota API-Football du jour atteint")
+    import time
+    import urllib.error
     url = f"{BASE}/{chemin}?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"x-apisports-key": cle(), "User-Agent": "prono-malin"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        data = json.loads(r.read().decode("utf-8"))
-        ETAT["restantes"] = r.headers.get("x-ratelimit-requests-remaining")
+    for essai in range(2):
+        attente = PAUSE - (time.time() - _DERNIER[0])
+        if attente > 0:
+            time.sleep(attente)
+        try:
+            _DERNIER[0] = time.time()
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8"))
+                ETAT["restantes"] = r.headers.get("x-ratelimit-requests-remaining")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and essai == 0:   # trop vite : on attend une minute et on réessaie une fois
+                time.sleep(61)
+                continue
+            raise
     compte["n"] += 1
     ETAT["faites"] += 1
     _sauver(c)
