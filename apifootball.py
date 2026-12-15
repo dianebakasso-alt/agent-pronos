@@ -156,6 +156,9 @@ def enrichir(analyses, cibles, max_matchs=25):
         try:
             jour = datetime.fromisoformat(m["debut"].replace("Z", "+00:00")).astimezone(
                 timezone(timedelta(hours=1))).strftime("%Y-%m-%d")
+            auj = datetime.now(timezone(timedelta(hours=1))).date()
+            if jour not in (auj.isoformat(), (auj + timedelta(days=1)).isoformat()):
+                continue   # la formule gratuite ne donne que d'hier à demain
             if jour not in par_jour:
                 par_jour[jour] = fixtures(jour)
             fx = next((f for f in par_jour[jour] if _meme(f["dom"], m["domicile"]) and _meme(f["ext"], m["exterieur"])), None)
