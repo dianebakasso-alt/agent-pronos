@@ -1,7 +1,7 @@
 """📚 Archive des résultats : tous les matchs des championnats suivis (ESPN, gratuit), pas seulement ceux du carnet.
 
 Sert à mesurer la forme récente de chaque équipe sur ses vrais derniers matchs (toutes compétitions),
-même quand l'appli n'a jamais parié sur ces matchs. Une requête par championnat et par mois, tout est gardé
+même quand l'appli n'a jamais parié sur ces matchs. Une requête par jour (tous championnats), tout est gardé
 dans data/resultats.json ; ensuite seuls les derniers jours sont relus.
 """
 import json
@@ -34,34 +34,37 @@ def _lire(ev, slug):
 
 
 def maj(maintenant=None, jours_avant=8):
-    """Relit ESPN : depuis le début de saison la première fois, puis les 5 derniers jours ; et la semaine à venir
-    (pour connaître les équipes des prochains matchs). Ne plante jamais l'appli."""
+    """Relit ESPN (tous championnats, un jour par requête) : chaque jour depuis le début de saison une seule fois,
+    les 4 derniers jours et la semaine à venir à chaque passage (scores tardifs, équipes des prochains matchs).
+    Ne plante jamais l'appli."""
     maintenant = maintenant or datetime.utcnow()
     arch = charger()
-    if arch.get("maj"):
-        d0 = datetime.strptime(arch["maj"][:10], "%Y-%m-%d") - timedelta(days=5)
-    else:
-        d0 = datetime.strptime(DEBUT_SAISON, "%Y-%m-%d")
-    fin = maintenant + timedelta(days=jours_avant)
+    lus = set(arch.get("jours_lus") or [])
     arch["erreurs"] = {}
     nb = 0
-    for slug in sorted(set(direct.LIGUES_ESPN.values())):
-        a = d0
-        while a <= fin:
-            b = min(a + timedelta(days=30), fin)
-            try:
-                evs = direct._get(f"{direct.BASE}/{slug}/scoreboard?dates={a:%Y%m%d}-{b:%Y%m%d}&limit=1000").get("events", [])
-                for ev in evs:
-                    x = _lire(ev, slug)
-                    if x:
-                        arch["matchs"][str(ev["id"])] = x
-                        nb += 1
-            except Exception as e:
-                arch["erreurs"][slug] = str(e)[:120]
-            a = b + timedelta(days=1)
+    d = datetime.strptime(DEBUT_SAISON, "%Y-%m-%d")
+    fin = maintenant + timedelta(days=jours_avant)
+    recent = (maintenant - timedelta(days=4)).strftime("%Y%m%d")
+    while d <= fin:
+        j = d.strftime("%Y%m%d")
+        d += timedelta(days=1)
+        if j in lus and j < recent:
+            continue
+        try:
+            for ev in direct._get(f"{direct.BASE}/all/scoreboard?dates={j}&limit=900").get("events", []):
+                x = _lire(ev, ((ev.get("season") or {}).get("slug") or ""))
+                if x:
+                    arch["matchs"][str(ev["id"])] = x
+                    nb += 1
+            if j < recent:
+                lus.add(j)
+        except Exception as e:
+            arch["erreurs"][j] = str(e)[:120]
+    arch["jours_lus"] = sorted(lus)
     arch["maj"] = maintenant.strftime("%Y-%m-%d %H:%M")
     FICHIER.write_text(json.dumps(arch, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    return {"lus": nb, "total": len(arch["matchs"]), "erreurs": len(arch["erreurs"])}
+    return {"lus": nb, "total": len(arch["matchs"]), "joues": sum(1 for x in arch["matchs"].values() if x.get("s")),
+            "erreurs": len(arch["erreurs"])}
 
 
 def index(arch=None):
@@ -85,29 +88,5 @@ def forme(idx, equipe_id, avant, n=6, n_min=3):
     return {"pts": round(sum(pts) / len(pts), 2), "n": len(pts)} if len(pts) >= n_min else None
 
 
-def sonde():
-    """Essaie plusieurs formats de requête ESPN (diagnostic)."""
-    import gzip, urllib.request, urllib.error
-    for q in ["all/scoreboard?dates=20261213", "all/scoreboard?dates=20261213&limit=900",
-              "fra.1/teams/160/schedule", "fra.1/teams/160/schedule?season=2026",
-              "fra.1/scoreboard?dates=20261213&limit=900"]:
-        url = f"{direct.BASE}/{q}"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 prono-malin", "Accept": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                d = json.loads(r.read().decode("utf-8"))
-                ev = d.get("events", [])
-                print(q, "OK", len(ev), sorted({(x.get("league") or {}).get("slug", "") for x in ev} | {str(len(d.get("leagues", [])))})[:12],
-                      ev[0].get("date") if ev else "", ev[-1].get("date") if ev else "")
-        except urllib.error.HTTPError as e:
-            b = e.read()
-            try:
-                b = gzip.decompress(b)
-            except Exception:
-                pass
-            print(q, "HTTP", e.code, b[:200])
-
-
 if __name__ == "__main__":
-    import sys
-    print(sonde() if "sonde" in sys.argv else maj())
+    print(maj())
