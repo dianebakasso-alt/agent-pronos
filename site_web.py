@@ -983,6 +983,28 @@ def _pistes_suite(j):
     return out
 
 
+def section_comparatif(c):
+    """🏆 Mon appli contre le pari le plus simple : toujours le favori des bookmakers."""
+    if not c or not c.get("semaines"):
+        return ""
+    f = lambda s: ("—" if not s or s.get("roi") is None else
+                   f'<b class="{"vert" if s["roi"] >= 0 else "rouge"}">{"+" if s["roi"] >= 0 else "−"}{abs(s["roi"]) * 100:.0f} %</b>'
+                   f'<small>{s["n"]} paris</small>')
+    lignes = "".join(f'<tr><td>sem. du {l["semaine"][8:10]}/{l["semaine"][5:7]}</td><td class="r">{f(l["favori"])}</td>'
+                     f'<td class="r">{f(l["appli"])}</td><td class="r">{f(l.get("maison"))}</td></tr>' for l in c["semaines"])
+    t = c["total"]
+    ra, rf = (t.get("appli") or {}).get("roi"), (t.get("favori") or {}).get("roi")
+    verdict = ("" if ra is None or rf is None else
+               "✅ <b>Ton appli fait mieux que le pari favori</b> sur ces semaines." if ra > rf else
+               "Pour l'instant, <b>le pari favori fait mieux</b> que ton appli sur ces semaines : elle doit encore progresser.")
+    return f"""<h3 class="sous">🏆 Mon appli contre le pari favori</h3>
+    <p class="note">Le test le plus simple : est-ce que l'appli fait mieux que de jouer à chaque fois le favori des bookmakers ?
+      (rendement : ce que rapporte 1 € misé, en fictif)</p>
+    <table class="hist"><tr><th></th><th class="r">🏦 Favori</th><th class="r">📱 Mon appli</th><th class="r">🏠 Maison</th></tr>
+    {lignes}<tr><td><b>Total</b></td><td class="r">{f(t.get("favori"))}</td><td class="r">{f(t.get("appli"))}</td><td class="r">{f(t.get("maison"))}</td></tr></table>
+    <p class="note">{verdict}</p>"""
+
+
 def section_bookmakers(f):
     """🏦 Quels bookmakers se trompent le moins ? (mesuré sur les matchs joués)"""
     titre = '<h3 class="sous">🏦 Les bookmakers les plus justes</h3>'
@@ -2213,6 +2235,7 @@ b.gf-ok {{ color:var(--ok); }} b.gf-warn {{ color:var(--warn); }} b.gf-bad {{ co
 <div class="onglet" id="t-bilan" hidden>
 <h2>📊 Bilan de l'expert</h2>
 {section_expert(infos.get("expert"))}
+{section_comparatif((infos.get("expert") or {}).get("comparatif"))}
 {section_duel_ia(infos.get("duel_ia"))}
 {section_bookmakers(infos.get("bookmakers"))}
 {section_clv((infos.get("expert") or {}).get("clv"))}

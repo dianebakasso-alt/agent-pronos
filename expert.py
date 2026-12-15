@@ -417,6 +417,7 @@ def tableau(carnet):
         "clv": clv_stats(carnet),
         "roi_style": roi_par_style(carnet),
         "maison_atouts": maison_par_atout(carnet),
+        "comparatif": comparatif(carnet),
         "derniers": [p for p in reversed(regles)][:12],
     }
 
@@ -621,3 +622,31 @@ def maison_par_atout(carnet):
             s[1] += p["statut"] == "gagné"
             s[2] += p["gain"]
     return {k: {"n": n, "gagnes": ok, "roi": round(gain / (10 * n), 3)} for k, (n, ok, gain) in g.items()}
+
+
+def comparatif(carnet, semaines=6):
+    """Mon appli contre le pari le plus simple (toujours le favori des bookmakers), semaine par semaine."""
+    from datetime import date, timedelta as td
+    regles = [p for p in carnet if p.get("statut") in ("gagné", "perdu")]
+    groupes = {"favori": lambda p: p["cat"] == "match",
+               "appli": lambda p: p["cat"] not in ("match", "value", "foule", "rebond"),
+               "maison": lambda p: p["cat"] == "maison"}
+    auj = date.today()
+    debut_sem = auj - td(days=auj.weekday())
+    lignes = []
+    for k in range(semaines):
+        d0 = debut_sem - td(weeks=k)
+        d1 = d0 + td(days=7)
+        ps = [p for p in regles if d0.isoformat() <= p["jour"] < d1.isoformat()]
+        if not ps:
+            continue
+        lig = {"semaine": d0.isoformat()}
+        for g, f in groupes.items():
+            s = [p for p in ps if f(p)]
+            lig[g] = {"n": len(s), "roi": round(sum(p["gain"] for p in s) / sum(p["mise"] for p in s), 3) if s else None}
+        lignes.append(lig)
+    total = {}
+    for g, f in groupes.items():
+        s = [p for p in regles if f(p) and p["jour"] >= (debut_sem - td(weeks=semaines - 1)).isoformat()]
+        total[g] = {"n": len(s), "roi": round(sum(p["gain"] for p in s) / sum(p["mise"] for p in s), 3) if s else None}
+    return {"semaines": lignes, "total": total}
