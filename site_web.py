@@ -903,7 +903,7 @@ def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
     out = ""
     mai = j.get("maison") or []
-    out += '<h2>🏠 Le pari maison <small>test fictif, pas d\'argent réel pour l\'instant</small></h2>'
+    out += '<h2>🏠 Le pari maison <small>en simple, au bon prix Betclic, sans alerte rouge</small></h2>'
     rg = j.get("maison_reglage")
     if rg:
         cm = f'{rg["cote_mini"]:.2f}'.replace(".", ",")
@@ -1336,8 +1336,8 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
     for k, j in enumerate(jours):
         jv = [m for m in j["values"] if (m.get("avis") or {}).get("avis") != "eviter"]
         jc = [c for c in j["combos"] if c.get("conseille")]
-        if GROS_GAIN_SEUL:   # seuls les tickets Gros gain comptent dans « à jouer »
-            jv, jc = [], [c for c in j["combos"] if c.get("style") == "gros"]
+        if GROS_GAIN_SEUL:   # le plus rentable seulement : paris maison au bon prix, sans alerte, et bons prix
+            jv, jc = [], [x for x in (j.get("maison") or []) if x.get("prix_ok", True)] + list(j.get("bonprix") or [])
         if not j["analyses"]:
             etat, sous = "vide", "—"
         elif jv or jc:
@@ -1369,12 +1369,13 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
     </article>"""
         combos_j = "".join(carte_combine(c, j["cle"]) for c in j["combos"]) or carte_combine(None)
         if GROS_GAIN_SEUL:
-            gros_j = "".join(carte_combine(c, j["cle"]) for c in j["combos"] if c.get("style") == "gros")
             corps += f"""<div class="jour-corps" data-jour="{j["cle"]}"{'' if k == 0 else ' hidden'}>
+<div class="carte rentable"><b>💎 Mode « le plus rentable »</b>
+<p>Ici, seulement ce qui a le plus de chances de rapporter sur la durée : des <b>paris simples</b> au <b>bon prix chez Betclic</b>,
+sans alerte rouge, et tes <b>bonus</b>. Les gros combinés, Gros gain et tickets à 4 ou 5 matchs sont retirés : ils font perdre sur la durée
+(la marge du bookmaker se multiplie à chaque match ajouté). Ils restent suivis en fictif dans le Bilan.</p>
+<p class="note">Règles : un pari simple à la fois, mise fixe et petite, jamais sous la cote minimum, et « J'ai joué ce pari » pour suivre ton vrai bilan.</p></div>
 {strategie.html(j.get("strategie"))}
-<h2>🚀 Gros gain <small>les tickets à grosse cote du jour</small></h2>
-{gros_j or '<p class="vide">Pas de ticket Gros gain ce jour-là.</p>'}
-<p class="note">🎲 Les Gros gain sont un loisir : sur la durée ils ne rapportent pas (−26 € fictifs sur 77 tickets). Mise fixe et petite.</p>
 {section_pistes(j)}
 </div>"""
             continue
@@ -1833,6 +1834,8 @@ header.reduit h1 {{ font-size:30px; }}
 .compo-l {{ margin:6px 0; padding:8px 10px; border-radius:10px; background:rgba(255,255,255,.04); font:500 12px Inter,sans-serif; }}
 .compo-l div {{ margin-top:4px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
+.carte.rentable {{ border:1px solid var(--ok); padding:14px 16px; margin:12px 0; }}
+.carte.rentable p {{ margin:6px 0 0; font:500 13.5px Inter,sans-serif; }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
 .jambes.simples small.atout {{ color:#f5b942; font-weight:600; }}
@@ -2171,7 +2174,7 @@ b.gf-ok {{ color:var(--ok); }} b.gf-warn {{ color:var(--warn); }} b.gf-bad {{ co
 </svg><div><h1>Prono <em>Malin</em></h1><div class="slogan">Parier moins, parier mieux.</div></div></div>
   <div class="resume">
     <div><span>Matchs sur 7 jours</span><b>{len(analyses)}</b></div>
-    <div><span>{'Gros gain' if GROS_GAIN_SEUL else 'Value bets'}</span><b>{sum(1 for c in (infos.get("jours") or [{"combos": combos}])[0]["combos"] if c.get("style") == "gros") if GROS_GAIN_SEUL else len(values)}</b></div>
+    <div><span>{'À jouer aujourd’hui' if GROS_GAIN_SEUL else 'Value bets'}</span><b>{(sum(1 for x in ((infos.get("jours") or [{}])[0].get("maison") or []) if x.get("prix_ok", True)) + len((infos.get("jours") or [{}])[0].get("bonprix") or [])) if GROS_GAIN_SEUL else len(values)}</b></div>
     <div><span>Championnats</span><b>{len({m["sport_key"] for m in analyses})}</b></div>
   </div>
   <div class="installer" id="installer"><button onclick="fermer()" aria-label="Fermer">×</button>

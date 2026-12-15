@@ -358,6 +358,10 @@ Réponds UNIQUEMENT avec ce JSON, en français :
 Sois sévère : les favoris à petite cote perdent souvent, ne dis « jouer » que si tu y crois vraiment."""
 
 
+ALERTES_ROUGES = {"serie_noire": "série noire (3 défaites sur 5)", "fragile_domicile": "aucune victoire récente à domicile",
+                  "bas_contre_haut": "bas du classement contre haut", "absences_cles": "joueur clé absent"}
+
+
 def _resultats_carnet(carnet):
     res = {}
     for p in carnet:
@@ -1086,6 +1090,14 @@ def main():
         j["maison_fautes"] = moteur.maison_fautes(carnet)       # 🕵️ les signaux qui font perdre (appris sur le carnet)
         j["maison"] = moteur.pari_maison(j["analyses"], cote_mini=j["maison_reglage"]["cote_mini"],
                                          fautes=j["maison_fautes"])      # 🏠 test fictif
+        # 🛑 le plus rentable seulement : un pari maison avec une alerte rouge (série noire, aucune victoire
+        # à domicile, bas contre haut, joueur clé absent) n'est plus « à jouer » ; il reste suivi en fictif
+        for x in j["maison"]:
+            al = [ALERTES_ROUGES[t] for t in autopsie.traits_jambe({"court": "1", "cote": x["cote"], "proba": x["proba"]}, x["match"])
+                  if t in ALERTES_ROUGES]
+            if al and x.get("prix_ok", True):
+                x["prix_ok"] = False
+                x["faute"] = (x.get("faute") or []) + al
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
         j["bonus"] = moteur.bonus_conseils(j["analyses"])     # 🎁 où jouer un bonus de bienvenue
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
