@@ -85,5 +85,27 @@ def forme(idx, equipe_id, avant, n=6, n_min=3):
     return {"pts": round(sum(pts) / len(pts), 2), "n": len(pts)} if len(pts) >= n_min else None
 
 
+def sonde():
+    """Essaie plusieurs formats de requête ESPN (diagnostic)."""
+    import gzip, urllib.request, urllib.error
+    for q in ["dates=20261201-20261214&limit=1000", "dates=20261201-20261214&limit=500", "dates=20261201-20261214&limit=200",
+              "dates=20261201-20261214", "dates=20261101-20261130&limit=300", "dates=20260801-20260831&limit=300",
+              "dates=20261213"]:
+        url = f"{direct.BASE}/fra.1/scoreboard?{q}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 prono-malin", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                d = json.loads(r.read().decode("utf-8"))
+                print(q, "OK", len(d.get("events", [])))
+        except urllib.error.HTTPError as e:
+            b = e.read()
+            try:
+                b = gzip.decompress(b)
+            except Exception:
+                pass
+            print(q, "HTTP", e.code, b[:200])
+
+
 if __name__ == "__main__":
-    print(maj())
+    import sys
+    print(sonde() if "sonde" in sys.argv else maj())
