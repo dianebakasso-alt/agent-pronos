@@ -1,9 +1,47 @@
 {
- "quand": "2026-12-15T09:47:34.994702+00:00",
- "cle_presente": false,
+ "quand": "2026-12-15T09:52:14.420259+00:00",
+ "cle_presente": true,
+ "compte": {
+  "plan": "Free",
+  "requetes": {
+   "current": 0,
+   "limit_day": 100
+  }
+ },
+ "fixtures_du_jour": 150,
+ "exemple": {
+  "id": 1593685,
+  "date": "2026-12-15T09:30:00+01:00",
+  "ligue": 188,
+  "saison": 2026,
+  "dom": "Adelaide United",
+  "dom_id": 948,
+  "ext": "Brisbane Roar",
+  "ext_id": 947
+ },
+ "blesses_exemple": [
+  [
+   "Adelaide United",
+   "J. Najdovski",
+   "Knee Injury"
+  ],
+  [
+   "Adelaide United",
+   "R. White",
+   "Injury"
+  ],
+  [
+   "Brisbane Roar",
+   "D. Valkanis",
+   "Leg Injury"
+  ]
+ ],
+ "joueurs_cles_err": "API-Football : {'plan': 'Free plans do not have access to this season, try from 2022 to 2024.'}",
  "etat": {
   "restantes": null,
-  "faites": 0,
-  "erreurs": []
+  "faites": 4,
+  "erreurs": [
+   "{'plan': 'Free plans do not have access to this season, try from 2022 to 2024.'}"
+  ]
  }
 }
