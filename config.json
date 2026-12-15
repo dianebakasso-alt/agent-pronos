@@ -22,11 +22,7 @@
     "sport888"
   ],
   "bookmakers_jouables": [
-    "betclic_fr",
-    "winamax_fr",
-    "unibet_fr",
-    "pmu_fr",
-    "netbet_fr"
+    "betclic_fr"
   ],
   "bookmaker_reference": "pinnacle",
   "references": {
@@ -70,5 +66,6 @@
     "sortie_million": 5.0,
     "recherche": 0.01
   },
-  "auteur": "Bakasso Diané"
+  "auteur": "Bakasso Diané",
+  "bookmakers_jouables_note": "Le joueur n'a qu'un compte Betclic : toutes les cotes, cotes minimum et combinés sont calculés au prix Betclic. Ajouter d'autres comptes ici (winamax_fr, unibet_fr, pmu_fr, netbet_fr) pour prendre la meilleure cote."
 }
