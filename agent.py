@@ -211,7 +211,7 @@ def choisir_championnats(api, cfg, maintenant):
         candidats.append((palier, rang, cle, n48, len(evts)))
     candidats.sort()
     retenus = [c[2] for c in candidats[:cap]]
-    print("    crédits malins : " + ", ".join(f"{site_web.championnat(c[2], '')[1]} (palier {c[0]}, {c[3]} matchs sous 48 h)"
+    print("    crédits malins : " + ", ".join(f"{site_web.championnat(c[2], '')[1] or c[2]} (palier {c[0]}, {c[3]} matchs sous 48 h)"
                                            for c in candidats[:cap]))
     return retenus
 
@@ -219,7 +219,9 @@ def choisir_championnats(api, cfg, maintenant):
 def recuperer_matchs(api, cfg, championnats, maintenant):
     fin = fin_fenetre(maintenant)
     matchs = []
+    import time
     for cle in championnats:
+        time.sleep(1.2)   # la source des cotes refuse les appels trop rapprochés (erreur 429)
         try:
             matchs += api.get(f"/sports/{cle}/odds",
                               bookmakers=",".join(cfg["bookmakers_interroges"][:10]),
