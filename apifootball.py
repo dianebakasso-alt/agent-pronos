@@ -146,19 +146,22 @@ def enrichir(analyses, cibles, max_matchs=25):
             if not fx:
                 continue
             bl = _get("injuries", fixture=fx["id"])
-            cles_l = {}
-            try:
-                cles_l = joueurs_cles(fx["ligue"], fx["saison"])
-            except Exception as e:
-                ETAT["erreurs"].append(f"joueurs clés : {e}"[:200])
+            # joueurs clés : la formule gratuite n'ouvre pas les classements de buteurs de la saison en cours,
+            # on prend donc les meilleurs buteurs / passeurs de l'équipe donnés par ESPN (gratuit)
+            ie = m.get("espn_infos") or {}
             out = {"fixture": fx["id"], "blesses": {"1": [], "2": []}, "cles_absents": {"1": [], "2": []}, "coach": {}}
             for b in bl:
                 court = "1" if b["team"]["id"] == fx["dom_id"] else "2"
                 p = b["player"]
                 out["blesses"][court].append({"nom": p.get("name"), "type": p.get("type"), "raison": p.get("reason")})
-                k = cles_l.get(str(p.get("id")))
-                if k:
-                    out["cles_absents"][court].append(f"{k['nom']} ({k['buts'] or 0} buts, {k['passes'] or 0} passes déc.)")
+                nom_f = _norm(p.get("name") or "").split()
+                for ld in (ie.get(court) or {}).get("leaders") or []:
+                    nom_l = _norm(ld["nom"]).split()
+                    if nom_f and nom_l and nom_f[-1] == nom_l[-1] and (len(nom_f[0]) <= 2 or nom_f[0][0] == nom_l[0][0]):
+                        txt = f"{ld['nom']} ({ld.get('stat') or 'leader'} : {ld.get('valeur') or '?'})"
+                        if txt not in out["cles_absents"][court]:
+                            out["cles_absents"][court].append(txt)
+                        break
             for court, tid in (("1", fx["dom_id"]), ("2", fx["ext_id"])):
                 try:
                     out["coach"][court] = entraineur(tid)

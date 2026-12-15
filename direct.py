@@ -301,6 +301,16 @@ def infos_match(m):
             if str(en.get("id")) == tid:
                 st = {s_.get("name"): s_.get("value") for s_ in en.get("stats", [])}
                 x.update({"rang": r + 1, "nb": len(entrees), "pts": st.get("points"), "mj": st.get("gamesPlayed")})
+        # meilleurs buteurs / passeurs de l'équipe (ESPN « leaders ») : pour repérer un joueur clé absent
+        for ld in sm.get("leaders") or []:
+            if str((ld.get("team") or {}).get("id")) == tid:
+                noms = []
+                for cat in ld.get("leaders") or []:
+                    for l_ in (cat.get("leaders") or [])[:2]:
+                        nm = ((l_.get("athlete") or {}).get("displayName") or "").strip()
+                        if nm:
+                            noms.append({"nom": nm, "stat": cat.get("displayName") or cat.get("name"), "valeur": l_.get("displayValue")})
+                x["leaders"] = noms
         for g in sm.get("lastFiveGames") or []:
             if str((g.get("team") or {}).get("id")) == tid:
                 evs = sorted(g.get("events") or [], key=lambda ev: ev.get("gameDate", ""), reverse=True)
