@@ -2153,7 +2153,10 @@
     "exterieur": "Genoa",
     "pari": "Victoire Atalanta BC",
     "court": "1",
-    "cote": 1.76
+    "cote": 1.76,
+    "res": "1",
+    "score": "3-0",
+    "ok": true
    },
    {
     "id": "eb91e627fd6bc10792ca57add554bf33",
@@ -2164,6 +2167,38 @@
     "pari": "Victoire Montpellier",
     "court": "2",
     "cote": 1.92
+   }
+  ]
+ },
+ {
+  "jour": "2026-12-15",
+  "bookmaker": "Betclic (FR)",
+  "cote": 1.77,
+  "proba": 0.4806,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "170e32e5c0094c39ceb17301c4b73875",
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "date": "2026-12-15T14:50:00Z",
+    "domicile": "Al-Hazem",
+    "exterieur": "Al-Qadsiah",
+    "pari": "Victoire Al-Qadsiah",
+    "court": "2",
+    "cote": 1.33
+   },
+   {
+    "id": "b5b06a1d5561eae0f11dbedb71a20bf0",
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "date": "2026-12-15T17:00:00Z",
+    "domicile": "Al-Ahli",
+    "exterieur": "Al-Ettifaq",
+    "pari": "Victoire Al-Ahli",
+    "court": "1",
+    "cote": 1.33
    }
   ]
  }

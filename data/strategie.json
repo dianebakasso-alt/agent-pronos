@@ -1,51 +1,145 @@
 {
- "jour": "2026-12-14",
+ "jour": "2026-12-15",
  "budget": 10.0,
- "engage": 0,
- "reserve": 10.0,
- "bataille": null,
- "candidat_bataille": null,
- "plan": [],
+ "engage": 5.0,
+ "reserve": 5.0,
+ "bataille": {
+  "cle": "buts:2026-12-15",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 3.08,
+  "proba": 0.341,
+  "retour": 1.05,
+  "avis": "joue",
+  "eviter": [],
+  "terrain_n": 36,
+  "terrain_roi": 0.04,
+  "ids": [
+   "29491d82c4bf601a7416206316ceb66e",
+   "170e32e5c0094c39ceb17301c4b73875",
+   "b5b06a1d5561eae0f11dbedb71a20bf0"
+  ],
+  "matchs": [
+   {
+    "nom": "Manchester City–Bradford City",
+    "pari": "Plus de 2,5 buts",
+    "debut": "2026-12-15T20:00:00Z"
+   },
+   {
+    "nom": "Al-Hazem–Al-Qadsiah",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-15T14:50:00Z"
+   },
+   {
+    "nom": "Al-Ahli–Al-Ettifaq",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-15T17:00:00Z"
+   }
+  ],
+  "debut": "2026-12-15T14:50:00Z",
+  "refus": null,
+  "role": "bataille",
+  "mise": 5.0
+ },
+ "candidat_bataille": {
+  "cle": "buts:2026-12-15",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 3.08,
+  "proba": 0.341,
+  "retour": 1.05,
+  "avis": "joue",
+  "eviter": [],
+  "terrain_n": 36,
+  "terrain_roi": 0.04,
+  "ids": [
+   "29491d82c4bf601a7416206316ceb66e",
+   "170e32e5c0094c39ceb17301c4b73875",
+   "b5b06a1d5561eae0f11dbedb71a20bf0"
+  ],
+  "matchs": [
+   {
+    "nom": "Manchester City–Bradford City",
+    "pari": "Plus de 2,5 buts",
+    "debut": "2026-12-15T20:00:00Z"
+   },
+   {
+    "nom": "Al-Hazem–Al-Qadsiah",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-15T14:50:00Z"
+   },
+   {
+    "nom": "Al-Ahli–Al-Ettifaq",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-15T17:00:00Z"
+   }
+  ],
+  "debut": "2026-12-15T14:50:00Z",
+  "refus": null
+ },
+ "plan": [
+  {
+   "cle": "buts:2026-12-15",
+   "nom": "Buts",
+   "style": "buts",
+   "cote": 3.08,
+   "proba": 0.341,
+   "retour": 1.05,
+   "avis": "joue",
+   "eviter": [],
+   "terrain_n": 36,
+   "terrain_roi": 0.04,
+   "ids": [
+    "29491d82c4bf601a7416206316ceb66e",
+    "170e32e5c0094c39ceb17301c4b73875",
+    "b5b06a1d5561eae0f11dbedb71a20bf0"
+   ],
+   "matchs": [
+    {
+     "nom": "Manchester City–Bradford City",
+     "pari": "Plus de 2,5 buts",
+     "debut": "2026-12-15T20:00:00Z"
+    },
+    {
+     "nom": "Al-Hazem–Al-Qadsiah",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-15T14:50:00Z"
+    },
+    {
+     "nom": "Al-Ahli–Al-Ettifaq",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-15T17:00:00Z"
+    }
+   ],
+   "debut": "2026-12-15T14:50:00Z",
+   "refus": null,
+   "role": "bataille",
+   "mise": 5.0
+  }
+ ],
  "retraite": false,
- "semaine": 0,
- "ecartes": [],
+ "semaine": -5.0,
+ "ecartes": [
+  {
+   "nom": "Équilibré",
+   "cote": 1.77,
+   "raison": "le prix ne paie pas assez le risque (0,85 € rendus pour 1 €)"
+  },
+  {
+   "nom": "Prudent",
+   "cote": 1.4,
+   "raison": "ce type de ticket perd sur la durée (-3 %)"
+  }
+ ],
  "favoris": [],
  "avance": [
-  {
-   "jour": "2026-12-15",
-   "nom_jour": "mardi",
-   "coup": {
-    "nom": "Mixte",
-    "cote": 2.8,
-    "proba": 0.3754,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Al-Ahli–Al-Ettifaq",
-      "pari": "Victoire Al-Ahli",
-      "debut": "2026-12-15T17:30:00Z"
-     },
-     {
-      "nom": "Manchester City–Bradford City",
-      "pari": "Plus de 2,5 buts",
-      "debut": "2026-12-15T20:00:00Z"
-     },
-     {
-      "nom": "Al-Hazem–Al-Qadsiah",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-15T14:50:00Z"
-     }
-    ],
-    "debut": "2026-12-15T14:50:00Z"
-   }
-  },
   {
    "jour": "2026-12-16",
    "nom_jour": "mercredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.57,
-    "proba": 0.2943,
+    "cote": 3.55,
+    "proba": 0.2959,
     "retour": 1.05,
     "matchs": [
      {
@@ -72,8 +166,8 @@
    "nom_jour": "jeudi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.35,
-    "proba": 0.4467,
+    "cote": 2.21,
+    "proba": 0.4759,
     "retour": 1.05,
     "matchs": [
      {
@@ -99,28 +193,28 @@
    "jour": "2026-12-18",
    "nom_jour": "vendredi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.47,
-    "proba": 0.3026,
+    "nom": "Buts",
+    "cote": 2.24,
+    "proba": 0.4692,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Lecce–Inter Milan",
-      "pari": "Victoire Inter Milan",
+      "nom": "Stade Bordelais–Lorient",
+      "pari": "Plus de 2,5 buts",
       "debut": "2026-12-18T19:45:00Z"
+     },
+     {
+      "nom": "CA Pontarlier–Saint Etienne",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-18T20:00:00Z"
      },
      {
       "nom": "Frosinone–Lazio",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-18T17:30:00Z"
-     },
-     {
-      "nom": "Kasimpasa SK–Fenerbahce",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-18T17:00:00Z"
      }
     ],
-    "debut": "2026-12-18T17:00:00Z"
+    "debut": "2026-12-18T17:30:00Z"
    }
   },
   {
@@ -128,19 +222,19 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.38,
-    "proba": 0.3111,
+    "cote": 2.94,
+    "proba": 0.3571,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Galatasaray–Alanyaspor",
-      "pari": "Victoire Galatasaray",
-      "debut": "2026-12-19T16:00:00Z"
+      "nom": "Torku Konyaspor–Eyüpspor",
+      "pari": "Victoire Torku Konyaspor",
+      "debut": "2026-12-19T10:30:00Z"
      },
      {
-      "nom": "Brisbane Roar–Western Sydney Wanderers",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-19T06:00:00Z"
+      "nom": "La Saint-Pierre Milizac–Paris Saint Germain",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-19T20:00:00Z"
      },
      {
       "nom": "Real Sociedad B–Córdoba",
@@ -148,7 +242,7 @@
       "debut": "2026-12-19T17:30:00Z"
      }
     ],
-    "debut": "2026-12-19T06:00:00Z"
+    "debut": "2026-12-19T10:30:00Z"
    }
   },
   {
@@ -156,36 +250,59 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.73,
-    "proba": 0.2812,
+    "cote": 2.45,
+    "proba": 0.4285,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "CD Castellón–Granada CF",
-      "pari": "Victoire CD Castellón",
-      "debut": "2026-12-20T20:00:00Z"
+      "nom": "Paris FC–Sochaux",
+      "pari": "Victoire Paris FC",
+      "debut": "2026-12-20T13:45:00Z"
      },
      {
-      "nom": "Atalanta BC–Napoli",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T19:45:00Z"
+      "nom": "US Castanet–Marseille",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-20T13:45:00Z"
      },
      {
-      "nom": "Union Saint-Gilloise–Club Brugge",
+      "nom": "Adelaide United–Newcastle Jets FC",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T17:30:00Z"
+      "debut": "2026-12-20T06:00:00Z"
      }
     ],
-    "debut": "2026-12-20T17:30:00Z"
+    "debut": "2026-12-20T06:00:00Z"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "nom_jour": "lundi",
+   "coup": {
+    "nom": "Buts",
+    "cote": 2.62,
+    "proba": 0.4002,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Trabzonspor–Kocaelispor",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-21T17:00:00Z"
+     },
+     {
+      "nom": "Macarthur FC–Central Coast Mariners",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-21T08:00:00Z"
+     }
+    ],
+    "debut": "2026-12-21T08:00:00Z"
    }
   }
  ],
- "conseil_avance": "le prochain bon coup est mardi : garde tes munitions pour lui",
- "reste_semaine": 70.0,
+ "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
+ "reste_semaine": 65.0,
  "favoris_bilan": {
-  "n": 155,
-  "gagnes": 116,
-  "roi": -0.088
+  "n": 156,
+  "gagnes": 117,
+  "roi": -0.086
  },
  "bilan": {
   "plan": {
@@ -216,7 +333,20 @@
      "gain": -5.0
     }
    ]
+  },
+  {
+   "jour": "2026-12-15",
+   "lignes": [
+    {
+     "cle": "buts:2026-12-15",
+     "nom": "Buts",
+     "role": "bataille",
+     "mise": 5.0,
+     "cote": 3.08,
+     "debut": "2026-12-15T14:50:00Z"
+    }
+   ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mardi : garde tes munitions pour lui."
+ "phrase": "⚔️ Bataille du jour : Buts (cote 3,08 : Manchester City, Al-Hazem, Al-Ahli), 5 €, avant 15 h 50. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }

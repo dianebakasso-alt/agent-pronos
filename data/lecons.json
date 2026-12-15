@@ -1,55 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Willem II - SC Cambuur",
-  "pari": "Victoire Willem II",
-  "cote": 2.5,
-  "proba": 0.3765,
-  "score": "1-6",
-  "pourquoi": "Score 1-6 (tirs 11-19, cadrés 2-11, possession 52-48 %). SC Cambuur a été plus dangereux (11 tirs cadrés contre 2).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "St Johnstone - Motherwell",
-  "pari": "Victoire St Johnstone",
-  "cote": 2.5,
-  "proba": 0.3758,
-  "score": "2-2",
-  "pourquoi": "Score 2-2 (tirs 15-17, cadrés 3-9, possession 56-44 %). Motherwell a été plus dangereux (9 tirs cadrés contre 3).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "RC Lens - Sporting Lisbon",
-  "pari": "Victoire RC Lens",
-  "cote": 2.5,
-  "proba": 0.3748,
-  "score": "0-2",
-  "pourquoi": "Score 0-2 (tirs 21-11, cadrés 6-5, possession 56-44 %). RC Lens a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Hull City - Ipswich Town",
   "pari": "Victoire Ipswich Town",
   "cote": 2.55,
@@ -6650,6 +6601,56 @@
    "malchance"
   ],
   "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-15",
+  "match": "Juventus - Monza",
+  "pari": "Victoire Juventus",
+  "cote": 1.35,
+  "proba": 0.6891,
+  "score": "1-2",
+  "pourquoi": "Score 1-2 (tirs 13-5, cadrés 3-2, possession 55-45 %). Juventus a dominé sans marquer assez; but décisif de Monza à la 87e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-15",
+  "match": "Sochaux - Montpellier",
+  "pari": "Victoire Montpellier",
+  "cote": 1.92,
+  "proba": 0.475,
+  "score": "0-0",
+  "pourquoi": "Score 0-0 (tirs 11-8, cadrés 4-5, possession 35-65 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-15",
+  "match": "CD Eldense - Andorra CF",
+  "pari": "Victoire CD Eldense",
+  "cote": 2.38,
+  "proba": 0.3723,
+  "score": "1-2",
+  "pourquoi": "Score 1-2 (tirs 26-6, cadrés 7-2, possession 67-33 %). CD Eldense a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
   "source": "espn"
  }
 ]
