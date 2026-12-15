@@ -767,7 +767,7 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None):
         if i and p_min <= i["proba"] <= p_max and i.get("cote"):
             x = {"match": m, "court": "1", "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
                  "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1,
-                 "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9}
+                 "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9, "atouts": atouts_maison(m)}
             if fautes is not None:   # 🕵️ les fautes connues : écarté du « bon prix »
                 import autopsie
                 tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m)
@@ -778,7 +778,22 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None):
                     x["faute"] = f
                     x["prix_ok"] = False
             out.append(x)
-    return sorted(out, key=lambda x: (not x["prix_ok"], -x["edge"], x["match"]["debut"]))
+    return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
+
+
+def atouts_maison(m):
+    """🏰 forteresse : invaincue à domicile sur ses derniers matchs (sa « dignité » chez elle).
+    🎯 bête noire : elle bat toujours cet adversaire (face-à-face récents, jamais perdu)."""
+    st = m.get("stats") or {}
+    out = {}
+    fl = (st.get("domicile") or {}).get("forme_lieu") or []
+    if len(fl) >= 4 and "D" not in fl:
+        out["forteresse"] = f"invaincu à domicile sur ses {len(fl)} derniers matchs ({''.join(fl)})"
+    fa = st.get("face") or {}
+    if fa.get("n", 0) >= 3 and fa.get("v_ext", 0) == 0 and fa.get("v_dom", 0) >= fa["n"] - 1:
+        out["bete_noire"] = (f"{m['exterieur']} est sa bête noire : {fa['v_dom']} victoire(s) et {fa.get('nuls', 0)} nul(s) "
+                             f"sur les {fa['n']} derniers face-à-face")
+    return out
 
 
 def bons_prix(analyses, edge_min=0.03, edge_max=0.12, cote_max=6.0, nb_min=5):

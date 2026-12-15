@@ -841,6 +841,7 @@ NOMS_BK = {"pinnacle": "Pinnacle", "betfair_ex_eu": "Betfair Exchange", "betclic
            "sport888": "888sport"}
 
 
+MAISON_ATOUTS = {}
 PAR_CAT = {}   # résultats du carnet par catégorie (pour afficher le suivi des pistes)
 
 
@@ -858,7 +859,9 @@ def _ligne_simple(x, extra=""):
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
             f'<div class="j-txt"><b>{e(x["issue"])}</b><small>{e(m["domicile"])} – {e(m["exterieur"])}</small>'
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
-            f'<small>{pct(x["proba"])} de chances{extra}</small></div>'
+            f'<small>{pct(x["proba"])} de chances{extra}</small>'
+            + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
+                      for k, v in (x.get("atouts") or {}).items()) + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
@@ -896,6 +899,11 @@ def section_pistes(j):
                                                         f'les autres {"+" if f["roi_sans"] >= 0 else "−"}{abs(f["roi_sans"]) * 100:.0f} %)' for f in obs[:3])
                        + " : pas encore assez sûr pour l'écarter." if obs else "")
                     + ' Le match qu\'une IA dit d\'éviter est toujours écarté.</p>')
+        ma = MAISON_ATOUTS
+        if ma.get("avec_atout") or ma.get("sans_atout"):
+            fa_ = lambda k: (f'{ma[k]["gagnes"]} passés sur {ma[k]["n"]} ({sg(ma[k])})' if ma.get(k) else "pas encore de résultat")
+            out += (f'<p class="note">🏰🎯 Avec un atout (forteresse à domicile ou bête noire) : {fa_("avec_atout")} · '
+                    f'sans atout : {fa_("sans_atout")}.</p>')
         bons = [x for x in mai if x.get("prix_ok", True)]
         bas_l = [x for x in mai if not x.get("prix_ok", True)]
         out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · <strong class=vert>✅ bon prix</strong>") for x in bons[:8])}</ul>'
@@ -1218,7 +1226,8 @@ def statut_ia(ia):
 
 
 def generer(chemin, analyses, values, historique, b, infos, combos=None):
-    global DUEL_IA, ROI_STYLE, IA_FIABLE, PAR_CAT
+    global DUEL_IA, ROI_STYLE, IA_FIABLE, PAR_CAT, MAISON_ATOUTS
+    MAISON_ATOUTS = (infos.get("expert") or {}).get("maison_atouts") or {}
     PAR_CAT = (infos.get("expert") or {}).get("par_cat") or {}
     DUEL_IA = infos.get("duel_ia") or {}
     ROI_STYLE = (infos.get("expert") or {}).get("roi_style") or {}
@@ -1770,6 +1779,7 @@ header.reduit h1 {{ font-size:30px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
+.jambes.simples small.atout {{ color:#f5b942; font-weight:600; }}
 .jambes.simples .j-h {{ display:inline-block; margin:3px 0 2px; padding:2px 8px; border-radius:999px; background:rgba(61,220,132,.14);
   color:var(--ok); font:700 12px Inter,sans-serif; }}
 .jambes.simples .j-cote small {{ display:block; font-size:10px; color:var(--muted); font-weight:500; }}

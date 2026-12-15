@@ -416,6 +416,7 @@ def tableau(carnet):
         "duel": duel(carnet),
         "clv": clv_stats(carnet),
         "roi_style": roi_par_style(carnet),
+        "maison_atouts": maison_par_atout(carnet),
         "derniers": [p for p in reversed(regles)][:12],
     }
 
@@ -599,7 +600,24 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         cle = f"{cat}:{m['id']}:{x['court']}"
         if cle in cles or _dt(m["debut"]) <= maintenant:
             continue
-        carnet.append(_prono(cle, jour, cat, [_jambe(m, court=x["court"], pari=x["issue"], cote=x["cote"], proba=x["proba"])],
-                             x["cote"], x["proba"]))
+        jb = _jambe(m, court=x["court"], pari=x["issue"], cote=x["cote"], proba=x["proba"])
+        if x.get("atouts"):   # 🏰 forteresse / 🎯 bête noire : suivis pour savoir s'ils comptent vraiment
+            jb["atouts"] = sorted(x["atouts"])
+        carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
         if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
             carnet[-1]["prix_ok"] = x["prix_ok"]
+
+
+def maison_par_atout(carnet):
+    """Pari maison : résultats avec et sans forteresse / bête noire."""
+    g = {}
+    for p in carnet:
+        if p["cat"] != "maison" or p["statut"] not in ("gagné", "perdu"):
+            continue
+        at = p["jambes"][0].get("atouts") or []
+        for k in (["avec_atout"] if at else ["sans_atout"]) + at:
+            s = g.setdefault(k, [0, 0, 0.0])
+            s[0] += 1
+            s[1] += p["statut"] == "gagné"
+            s[2] += p["gain"]
+    return {k: {"n": n, "gagnes": ok, "roi": round(gain / (10 * n), 3)} for k, (n, ok, gain) in g.items()}
