@@ -1,0 +1,127 @@
+{
+ "au_moins_un": {
+  "n": 831,
+  "reussite": 0.505,
+  "roi": -0.054
+ },
+ "domine_h2h": {
+  "n": 138,
+  "reussite": 0.486,
+  "roi": -0.091
+ },
+ "forteresse": {
+  "n": 722,
+  "reussite": 0.51,
+  "roi": -0.046
+ },
+ "les_deux": {
+  "n": 29,
+  "reussite": 0.517,
+  "roi": -0.033
+ },
+ "ligue_B1": {
+  "n": 165,
+  "reussite": 0.491,
+  "roi": -0.084
+ },
+ "ligue_D1": {
+  "n": 140,
+  "reussite": 0.493,
+  "roi": -0.058
+ },
+ "ligue_D2": {
+  "n": 200,
+  "reussite": 0.51,
+  "roi": -0.048
+ },
+ "ligue_E0": {
+  "n": 156,
+  "reussite": 0.481,
+  "roi": -0.083
+ },
+ "ligue_E1": {
+  "n": 335,
+  "reussite": 0.484,
+  "roi": -0.081
+ },
+ "ligue_E2": {
+  "n": 350,
+  "reussite": 0.551,
+  "roi": 0.033
+ },
+ "ligue_F1": {
+  "n": 140,
+  "reussite": 0.493,
+  "roi": -0.066
+ },
+ "ligue_F2": {
+  "n": 188,
+  "reussite": 0.5,
+  "roi": -0.065
+ },
+ "ligue_G1": {
+  "n": 97,
+  "reussite": 0.423,
+  "roi": -0.218
+ },
+ "ligue_I1": {
+  "n": 140,
+  "reussite": 0.45,
+  "roi": -0.148
+ },
+ "ligue_I2": {
+  "n": 230,
+  "reussite": 0.539,
+  "roi": 0.014
+ },
+ "ligue_N1": {
+  "n": 106,
+  "reussite": 0.528,
+  "roi": 0.004
+ },
+ "ligue_P1": {
+  "n": 119,
+  "reussite": 0.445,
+  "roi": -0.15
+ },
+ "ligue_SC0": {
+  "n": 87,
+  "reussite": 0.471,
+  "roi": -0.123
+ },
+ "ligue_SP1": {
+  "n": 187,
+  "reussite": 0.481,
+  "roi": -0.076
+ },
+ "ligue_SP2": {
+  "n": 374,
+  "reussite": 0.505,
+  "roi": -0.057
+ },
+ "ligue_T1": {
+  "n": 189,
+  "reussite": 0.529,
+  "roi": -0.009
+ },
+ "pas_domine": {
+  "n": 3065,
+  "reussite": 0.501,
+  "roi": -0.056
+ },
+ "pas_forteresse": {
+  "n": 2481,
+  "reussite": 0.497,
+  "roi": -0.061
+ },
+ "tous": {
+  "n": 3203,
+  "reussite": 0.5,
+  "roi": -0.058
+ },
+ "tous_meilleure_cote": {
+  "n": 3203,
+  "reussite": 0.5,
+  "roi": -0.028
+ }
+}
