@@ -2142,8 +2142,8 @@
   "proba": 0.2493,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "782e788027c3b83404872cc28710d661",
@@ -2166,7 +2166,10 @@
     "exterieur": "Montpellier",
     "pari": "Victoire Montpellier",
     "court": "2",
-    "cote": 1.92
+    "cote": 1.92,
+    "res": "N",
+    "score": "0-0",
+    "ok": false
    }
   ]
  },
@@ -2174,7 +2177,7 @@
   "jour": "2026-12-15",
   "bookmaker": "Betclic (FR)",
   "cote": 1.77,
-  "proba": 0.4806,
+  "proba": 0.4805,
   "conseille": false,
   "mise": 10,
   "statut": "en attente",
