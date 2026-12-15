@@ -955,6 +955,49 @@ def section_pistes(j):
     return out + _pistes_suite(j)
 
 
+def section_crible(j):
+    """🔎 Tous les matchs du jour au crible Betclic : rien n'est oublié (15/12/2026)."""
+    lignes = []
+    for m in j.get("analyses") or []:
+        if m.get("deja_commence"):
+            continue
+        bc = (m.get("cotes_bk") or {}).get("betclic_fr") or {}
+        best = None
+        for i in m.get("issues") or []:
+            c = bc.get(i["court"])
+            if not c or not i.get("proba"):
+                continue
+            r = c * i["proba"]
+            if best is None or r > best[0]:
+                best = (r, i, c)
+        if best:
+            lignes.append((best[0], m, best[1], best[2]))
+    if not lignes:
+        return ""
+    lignes.sort(key=lambda t: -t[0])
+
+    def li(t):
+        r, m, i, c = t
+        x = {"match": m, "issue": i["issue"], "proba": i["proba"], "cote": c, "bookmaker": "Betclic"}
+        lab = (f' · cote juste {1 / i["proba"]:.2f} · Betclic paie <strong class="{"vert" if r >= 1 else ""}">{r * 100:.0f} %</strong> du juste prix'
+               + (" · <strong class=vert>✅ bon prix</strong>" if r >= 1 else " · 🟡 presque" if r >= 0.96 else "")
+               + (" · ⚠️ coup risqué, gagne rarement" if i["proba"] < 0.2 else ""))
+        return _ligne_simple(x, lab)
+
+    hauts = [t for t in lignes if t[0] >= 0.96]
+    reste = [t for t in lignes if t[0] < 0.96]
+    out = (f'<h2>🔎 Tous les matchs au crible Betclic <small>{len(lignes)} match{"s" if len(lignes) > 1 else ""}, rien n\'est oublié</small></h2>'
+           '<p class="note">Pour chaque match, l\'appli prend le pari où Betclic paie le mieux par rapport au vrai risque. '
+           '<b>100 % ou plus = bon prix</b> (à jouer en simple, petite mise). 96 à 99 % = presque : à surveiller, la cote peut monter. '
+           'En dessous, Betclic garde trop de marge : mieux vaut passer.</p>')
+    out += (f'<ul class="jambes simples">{"".join(li(t) for t in hauts[:15])}</ul>' if hauts
+            else '<p class="vide">Aucun match à 96 % ou plus ce jour-là : Betclic paie moins que le vrai risque partout.</p>')
+    if reste:
+        out += (f'<details class="maison-bas"><summary>Voir les {len(reste)} autres matchs (Betclic paie moins de 96 %)</summary>'
+                f'<ul class="jambes simples">{"".join(li(t) for t in reste)}</ul></details>')
+    return out
+
+
 def _pistes_suite(j):
     """💰 bons prix et 🎁 bonus (inchangés)."""
     out = ""
@@ -1377,6 +1420,7 @@ sans alerte rouge, et tes <b>bonus</b>. Les gros combinés, Gros gain et tickets
 <p class="note">Règles : un pari simple à la fois, mise fixe et petite, jamais sous la cote minimum, et « J'ai joué ce pari » pour suivre ton vrai bilan.</p></div>
 {strategie.html(j.get("strategie"))}
 {section_pistes(j)}
+{section_crible(j)}
 </div>"""
             continue
         tkj = carte_ticket(j["ticket"], "jour", "📌", "Ticket du jour", "Les 2 à 3 matchs les plus solides du jour, vérifiés en profondeur par l'IA.", "Le plus solide") if j.get("ticket") else ""
