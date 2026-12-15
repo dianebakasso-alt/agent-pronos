@@ -831,7 +831,9 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
     """🏠 Le pari maison : l'équipe à domicile donnée entre 45 et 55 %.
     Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif.
     Avec cote_mini : chaque pari dit si son prix suffit (prix_ok), les bons prix d'abord.
-    Avec hist (historique_scores du carnet) : la forme récente des deux équipes ; meilleure forme à domicile d'abord."""
+    Avec hist : la forme récente des deux équipes, pour information. Testée le 15/12 sur les 236 paris rejoués
+    (archive ESPN de 20 000 matchs) : elle ne départage pas les paris (déjà comptée dans les cotes), donc pas de tri ;
+    le chasseur de fautes la surveille quand même."""
     out = []
     for m in analyses:
         if m.get("deja_commence") or _sans_donnees(m):
@@ -853,8 +855,7 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                     x["faute"] = f
                     x["prix_ok"] = False
             out.append(x)
-    return sorted(out, key=lambda x: (not x["prix_ok"], (x.get("forme") or {}).get("trait") != "forme_pour",
-                                      -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
+    return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
 
 
 def atouts_maison(m):

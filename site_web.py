@@ -891,16 +891,15 @@ def _infos_classement(x):
 
 
 def _forme_maison(x):
-    """📈 Forme récente des deux équipes (points par match sur leurs derniers matchs du carnet)."""
+    """📈 Forme récente des deux équipes (points par match sur leurs 6 derniers matchs, toutes compétitions).
+    Pour information : rejouée sur le carnet, elle ne départage pas les paris maison (les cotes en tiennent déjà compte)."""
     fo = x.get("forme")
     if not fo:
         return ""
     m = x["match"]
     pts = lambda v: f'{v:.1f}'.replace(".", ",")
-    bon = fo["trait"] == "forme_pour"
-    return (f'<small class="{"atout" if bon else "rouge"}">📈 Forme récente : {e(m["domicile"])} {pts(fo["dom"]["pts"])} pt/match · '
-            f'{e(m["exterieur"])} {pts(fo["ext"]["pts"])} pt/match'
-            + (' : l\'équipe qui reçoit est en meilleure forme</small>' if bon else ' : l\'équipe qui reçoit n\'est pas en meilleure forme</small>'))
+    return (f'<small>📈 Forme récente : {e(m["domicile"])} {pts(fo["dom"]["pts"])} pt/match · '
+            f'{e(m["exterieur"])} {pts(fo["ext"]["pts"])} pt/match</small>')
 
 
 def _ligne_simple(x, extra=""):
