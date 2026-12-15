@@ -28,16 +28,12 @@
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids de départ 25% (0 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
+  "🎲 Simulateur : poids de départ 25% (1 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
  ],
  "ecartes": [
   {
    "pari": "Kasimpasa SK - Fenerbahce : Victoire à l'extérieur",
    "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
-  },
-  {
-   "pari": "Kashima Antlers - Tokyo Verdy : Victoire à domicile",
-   "raison": "la simulation le voit 11 points sous la cote (favori surcoté)"
   },
   {
    "pari": "V-Varen Nagasaki - Urawa Red Diamonds : Victoire à l'extérieur",
@@ -200,9 +196,9 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 1743,
+ "n_paris": 1744,
  "jour": "2026-12-15",
- "maj": "2026-12-15T10:48:52.182852+00:00",
+ "maj": "2026-12-15T10:58:08.158830+00:00",
  "tickets_du_jour": [
   {
    "style": "prudent",
@@ -270,7 +266,7 @@
      "match": "Al-Ahli - Al-Ettifaq",
      "debut": "2026-12-15T17:00:00Z",
      "pari": "Plus de 2,5 buts",
-     "proba": 0.622,
+     "proba": 0.621,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
@@ -281,7 +277,7 @@
    "nom": "Buts",
    "num": 1,
    "cote": 2.43,
-   "chance": 0.432,
+   "chance": 0.431,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 à 3 paris de buts sur des matchs différents.",
@@ -300,7 +296,7 @@
      "match": "Al-Ahli - Al-Ettifaq",
      "debut": "2026-12-15T17:00:00Z",
      "pari": "Plus de 2,5 buts",
-     "proba": 0.622,
+     "proba": 0.621,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
