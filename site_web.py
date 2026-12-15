@@ -881,8 +881,10 @@ def _infos_classement(x):
         bl = (af.get("blesses") or {}).get(x.get("court")) or []
         co = (af.get("coach") or {}).get(x.get("court"))
         ca = (af.get("cles_absents") or {}).get(x.get("court")) or []
-        t += (f'<br>🩹 {len(bl)} absent{"s" if len(bl) > 1 else ""}' + (f' ({e(", ".join(b["nom"] for b in bl[:4]))})' if bl else "")
-              + (f' · 🧑‍💼 entraîneur : {e(co)}' if co else ""))
+        pa = ([f'🩹 {len(bl)} absent{"s" if len(bl) > 1 else ""} ({e(", ".join(b["nom"] for b in bl[:4]))})'] if bl else []) \
+            + ([f'🧑‍💼 entraîneur : {e(co)}'] if co else [])
+        if pa:
+            t += "<br>" + " · ".join(pa)
         if ca:
             al.append("joueur clé absent : " + ", ".join(ca))
     return (f'<small>{t}</small>' if t else "") + "".join(f'<small class="rouge">⚠️ {e(a)}</small>' for a in al)
