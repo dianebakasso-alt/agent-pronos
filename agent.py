@@ -25,6 +25,7 @@ import pieges
 import prudence
 import regles
 import simulation
+import crible
 import stats
 import strategie
 import site_web
@@ -1081,6 +1082,7 @@ def main():
                       + (f" · erreurs : {apifootball.ETAT['erreurs'][:3]}" if apifootball.ETAT["erreurs"] else ""))
         except Exception as e:
             print(f"  ! API-Football : {e}")
+    MEMOIRE_CRIBLE = site_web.MEMOIRE_CRIBLE = crible.memoire(carnet)   # 📚 les leçons du carnet pour le crible
     for j in jours:
         jj = [a for a in j["analyses"] if not a.get("deja_commence")]
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]
@@ -1099,6 +1101,13 @@ def main():
                 x["prix_ok"] = False
                 x["faute"] = (x.get("faute") or []) + al
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
+        # 🔎 crible Betclic branché sur la mémoire du carnet + les mêmes alertes que le pari maison
+        try:
+            j["crible"] = crible.calculer(j["analyses"], MEMOIRE_CRIBLE, ALERTES_ROUGES, j.get("maison_fautes"), j.get("maison"))
+            j["crible_jouer"] = crible.a_jouer(j["crible"])
+        except Exception as ex:
+            print(f"  ! crible : {ex}")
+            j["crible"], j["crible_jouer"] = [], []
         j["bonus"] = moteur.bonus_conseils(j["analyses"])     # 🎁 où jouer un bonus de bienvenue
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
         j["prudence_combi"] = prudence.combine(j["prudence"])   # 2 doubles chances chez un seul bookmaker
@@ -1117,6 +1126,7 @@ def main():
         for j in jours:   # pari maison et bons prix : suivis dans le carnet (fictif)
             expert.noter_simples(carnet, "maison", j["cle"], j.get("maison") or [], maintenant)
             expert.noter_simples(carnet, "bonprix", j["cle"], j.get("bonprix") or [], maintenant)
+            expert.noter_simples(carnet, "crible", j["cle"], j.get("crible_jouer") or [], maintenant)
         try:   # 1re lecture des cotes ESPN pour les pronos qu'on vient de noter
             expert.suivre_cotes(carnet, maintenant)
         except Exception as e:

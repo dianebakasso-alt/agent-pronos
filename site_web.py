@@ -957,59 +957,74 @@ def section_pistes(j):
     return out + _pistes_suite(j)
 
 
-SEUIL_SUR = 0.40   # en dessous : coup risqué, rangé à part
+MEMOIRE_CRIBLE = {}   # 📚 les leçons du carnet (posées par agent.py)
+
+
+def _lecons_crible():
+    """Ce que la mémoire a appris : les championnats et les genres de paris qui passent (ou pas)."""
+    mem = MEMOIRE_CRIBLE or {}
+    ch = [(k, v) for k, v in (mem.get("champ") or {}).items() if v["n"] >= 25]
+    if not ch:
+        return ""
+    bons = sorted((x for x in ch if x[1]["roi"] > 0), key=lambda x: -x[1]["roi"])[:4]
+    mauvais = sorted((x for x in ch if x[1]["roi"] <= -0.12), key=lambda x: x[1]["roi"])[:4]
+    f = lambda k, v: f'{e(k)} {v["roi"] * 100:+.0f} %'
+    return (f'<p class="note">📚 <b>Ce que la mémoire a appris</b> ({mem.get("n", 0)} paris simples réglés) : '
+            + ("ça passe bien en " + ", ".join(f(k, v) for k, v in bons) + ". " if bons else "")
+            + ("Ça perd en " + ", ".join(f(k, v) for k, v in mauvais) + " : écartés. " if mauvais else "")
+            + 'Chaque pari ci-dessous est jugé avec ces leçons, le consensus des bookmakers et la cote Betclic.</p>')
+
+
+def _ligne_crible(x):
+    mt, mc = x.get("mem_type"), x.get("mem_champ")
+    mem = " · ".join(f'{e(v["lib"])} : passé {v["reel"] * 100:.0f} % ({v["n"]} paris, {v["roi"] * 100:+.0f} %)'
+                     for v in (mt, mc) if v)
+    lab = (f' · 📚 {mem}' if mem else "") + f' · {"rapporte" if round((x["retour"] - 1) * 100) >= 0 else "perd"} <strong class="{"vert" if x["retour"] >= 1 else ""}">{abs(round((x["retour"] - 1) * 100))} %</strong> en moyenne à cette cote'
+    if x["jouer"]:
+        lab += " · <strong class=vert>✅ à jouer</strong>" + (" (🏠 pari maison)" if x.get("maison") else "")
+    elif x["alertes"]:
+        lab += " · " + " · ".join(f'<span class="rouge">⚠️ {e(a)}</span>' for a in x["alertes"][:2])
+    if x["proba"] < 0.25:
+        lab += " · ⚠️ coup risqué, gagne rarement"
+    elif x["risque"]:
+        lab += f" · 🟠 risque moyen : gagne environ 1 fois sur {round(1 / x['proba'])}"
+    return _ligne_simple(dict(x, atouts=None), lab)
 
 
 def section_crible(j):
-    """🔎 Tous les matchs du jour au crible Betclic : rien n'est oublié (15/12/2026)."""
-    lignes, risques = [], []
-    for m in j.get("analyses") or []:
-        if m.get("deja_commence"):
-            continue
-        bc = (m.get("cotes_bk") or {}).get("betclic_fr") or {}
-        opts = [(bc[i["court"]] * i["proba"], i, bc[i["court"]]) for i in m.get("issues") or []
-                if bc.get(i["court"]) and i.get("proba")]
-        if not opts:
-            continue
-        surs = [o for o in opts if o[1]["proba"] >= SEUIL_SUR]
-        if surs:   # le pari le plus sûr parmi ceux bien payés, sinon le mieux payé des sûrs
-            bons = [o for o in surs if o[0] >= 0.96]
-            best = max(bons, key=lambda o: o[1]["proba"]) if bons else max(surs, key=lambda o: o[0])
-            lignes.append((best[0], m, best[1], best[2]))
-        for o in opts:
-            if o[1]["proba"] < SEUIL_SUR and o[0] >= 1:
-                risques.append((o[0], m, o[1], o[2]))
-    if not lignes and not risques:
+    """🔎 Tous les matchs du jour au crible Betclic, jugés par la mémoire du carnet (15/12/2026)."""
+    cr = j.get("crible") or []
+    if not cr:
         return ""
-    lignes.sort(key=lambda t: (-(t[0] >= 0.96), -t[2]["proba"] if t[0] >= 0.96 else -t[0]))
-
-    def li(t):
-        r, m, i, c = t
-        x = {"match": m, "issue": i["issue"], "proba": i["proba"], "cote": c, "bookmaker": "Betclic"}
-        lab = (f' · cote juste {1 / i["proba"]:.2f} · Betclic paie <strong class="{"vert" if r >= 1 else ""}">{r * 100:.0f} %</strong> du juste prix'
-               + (" · <strong class=vert>✅ bon prix</strong>" if r >= 1 else " · 🟡 presque" if r >= 0.96 else "")
-               + (" · ⚠️ coup risqué, gagne rarement" if i["proba"] < 0.25
-                  else f" · 🟠 risque moyen : gagne environ 1 fois sur {round(1 / i['proba'])}" if i["proba"] < SEUIL_SUR else ""))
-        return _ligne_simple(x, lab)
-
-    hauts = [t for t in lignes if t[0] >= 0.96]
-    reste = [t for t in lignes if t[0] < 0.96]
-    out = (f'<h2>🔎 Tous les matchs au crible Betclic <small>{len(lignes)} match{"s" if len(lignes) > 1 else ""}, rien n\'est oublié</small></h2>'
-           '<p class="note">Pour chaque match, l\'appli prend <b>le pari le plus sûr</b> (au moins 40 % de chances) que Betclic paie bien. '
-           '<b>100 % ou plus = bon prix</b> (à jouer en simple, petite mise). 96 à 99 % = presque : à surveiller, la cote peut monter. '
-           'En dessous, Betclic garde trop de marge : mieux vaut passer.</p>')
-    out += (f'<ul class="jambes simples">{"".join(li(t) for t in hauts[:15])}</ul>' if hauts
-            else '<p class="vide">Aucun pari sûr au bon prix ce jour-là : sur les favoris, Betclic paie moins que le vrai risque. On passe.</p>')
+    jouer = j.get("crible_jouer") or []
+    ids_j = {(x["match"]["id"], x["court"]) for x in jouer}
+    # un pari par match pour le reste : le plus sûr sans alerte, sinon le plus sûr
+    par_match = {}
+    for x in sorted(cr, key=lambda x: (bool(x["alertes"]), -x["proba"])):
+        if (x["match"]["id"], x["court"]) not in ids_j and x["match"]["id"] not in {y["match"]["id"] for y in jouer}:
+            par_match.setdefault(x["match"]["id"], x)
+    reste = sorted(par_match.values(), key=lambda x: -x["retour"])
+    presque = [x for x in reste if x["retour"] >= 0.97 and not x["alertes"] and not x["risque"]]
+    risques = [x for x in cr if x["risque"] and x["retour"] >= 1 and not x["alertes"]]
+    autres = [x for x in reste if x not in presque]
+    nm = len({x["match"]["id"] for x in cr})
+    out = (f'<h2>🔎 Tous les matchs au crible Betclic <small>{nm} match{"s" if nm > 1 else ""}, jugés par la mémoire</small></h2>'
+           + _lecons_crible()
+           + '<p class="note"><b>✅ À jouer</b> = au moins 40 % de chances, et d\'après ce qui est vraiment passé dans le carnet, '
+             'la cote Betclic rapporte sur la durée, sans alerte rouge (mêmes règles que le pari maison). En simple, petite mise.</p>' + _suivi("crible", "15/12"))
+    out += (f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in jouer[:12])}</ul>' if jouer
+            else '<p class="vide">Aucun pari sûr et rentable d\'après la mémoire ce jour-là : on passe.</p>')
+    if presque:
+        out += (f'<details class="maison-bas" open><summary>🟡 {len(presque)} presque (la cote Betclic doit monter un peu)</summary>'
+                f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in presque[:10])}</ul></details>')
     if risques:
-        risques.sort(key=lambda t: -t[2]["proba"])
-        out += (f'<details class="maison-bas"><summary>⚠️ {len(risques)} coup{"s" if len(risques) > 1 else ""} risqué{"s" if len(risques) > 1 else ""} au bon prix '
-                f'(moins de 40 % de chances : rentable sur la durée mais perd souvent, mise minuscule ou passe)</summary>'
-                f'<ul class="jambes simples">{"".join(li(t) for t in risques)}</ul></details>')
-    if reste:
-        out += (f'<details class="maison-bas"><summary>Voir les {len(reste)} autres matchs (Betclic paie moins de 96 %)</summary>'
-                f'<ul class="jambes simples">{"".join(li(t) for t in reste)}</ul></details>')
+        out += (f'<details class="maison-bas"><summary>⚠️ {len(risques)} coup{"s" if len(risques) > 1 else ""} risqué{"s" if len(risques) > 1 else ""} '
+                f'rentable{"s" if len(risques) > 1 else ""} (moins de 40 % de chances : perd souvent, mise minuscule ou passe)</summary>'
+                f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in risques[:10])}</ul></details>')
+    if autres:
+        out += (f'<details class="maison-bas"><summary>Voir les {len(autres)} autres matchs (pas rentables ou alerte)</summary>'
+                f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in autres)}</ul></details>')
     return out
-
 
 def _pistes_suite(j):
     """💰 bons prix et 🎁 bonus (inchangés)."""
@@ -1393,7 +1408,8 @@ def generer(chemin, analyses, values, historique, b, infos, combos=None):
         jv = [m for m in j["values"] if (m.get("avis") or {}).get("avis") != "eviter"]
         jc = [c for c in j["combos"] if c.get("conseille")]
         if GROS_GAIN_SEUL:   # le plus rentable seulement : paris maison au bon prix, sans alerte, et bons prix
-            jv, jc = [], [x for x in (j.get("maison") or []) if x.get("prix_ok", True)] + list(j.get("bonprix") or [])
+            jv, jc = [], list(j.get("crible_jouer") or [x for x in (j.get("maison") or []) if x.get("prix_ok", True)]) \
+                + list(j.get("bonprix") or [])
         if not j["analyses"]:
             etat, sous = "vide", "—"
         elif jv or jc:
@@ -2231,7 +2247,7 @@ b.gf-ok {{ color:var(--ok); }} b.gf-warn {{ color:var(--warn); }} b.gf-bad {{ co
 </svg><div><h1>Prono <em>Malin</em></h1><div class="slogan">Parier moins, parier mieux.</div></div></div>
   <div class="resume">
     <div><span>Matchs sur 7 jours</span><b>{len(analyses)}</b></div>
-    <div><span>{'À jouer aujourd’hui' if GROS_GAIN_SEUL else 'Value bets'}</span><b>{(sum(1 for x in ((infos.get("jours") or [{}])[0].get("maison") or []) if x.get("prix_ok", True)) + len((infos.get("jours") or [{}])[0].get("bonprix") or [])) if GROS_GAIN_SEUL else len(values)}</b></div>
+    <div><span>{'À jouer aujourd’hui' if GROS_GAIN_SEUL else 'Value bets'}</span><b>{(len((infos.get("jours") or [{}])[0].get("crible_jouer") or []) + len((infos.get("jours") or [{}])[0].get("bonprix") or [])) if GROS_GAIN_SEUL else len(values)}</b></div>
     <div><span>Championnats</span><b>{len({m["sport_key"] for m in analyses})}</b></div>
   </div>
   <div class="installer" id="installer"><button onclick="fermer()" aria-label="Fermer">×</button>
