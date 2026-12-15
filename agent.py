@@ -179,19 +179,40 @@ def choisir_championnats(api, cfg, maintenant):
     foot.sort(key=lambda k: (-interet(k), prio.index(k) if k in prio else len(prio), k))
     print("    ordre des championnats : " + ", ".join(f"{site_web.championnat(k, '')[1]} {interet(k) * 100:+.0f} %" for k in foot[:8]))
 
+    # 💡 crédits malins : la liste des matchs est gratuite, seules les cotes coûtent.
+    # On paie d'abord les championnats qui jouent dans les 48 h et dont les cotes sont vieilles,
+    # puis ceux qu'on n'a encore jamais lus ; les cotes encore fraîches restent en cache.
     fin = fin_fenetre(maintenant)
-    retenus = []
-    for cle in foot:
-        if len(retenus) >= cap:
-            break
+    cache = memoire.charger(DATA / "cotes_cache.json", {})
+    par_ligue = cache.get("par_ligue") or {}
+    candidats = []
+    for rang, cle in enumerate(foot[:45]):
         try:
-            evts = api.get(f"/sports/{cle}/events",
-                           commenceTimeFrom=iso(maintenant), commenceTimeTo=iso(fin))
+            evts = api.get(f"/sports/{cle}/events", commenceTimeFrom=iso(maintenant), commenceTimeTo=iso(fin))
         except Exception as e:
             print(f"  ! {cle}: {e}")
             continue
-        if evts:
-            retenus.append(cle)
+        if not evts:
+            continue
+        debuts = [datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")) for ev in evts]
+        n48 = sum(d <= maintenant + timedelta(hours=48) for d in debuts)
+        info = par_ligue.get(cle) or {}
+        age = ((maintenant - datetime.fromisoformat(info["maj"])).total_seconds() / 3600) if info.get("maj") else 1e9
+        if info.get("betclic") == 0 and info.get("n", 0) >= 3:
+            continue   # aucun match proposé chez ton bookmaker la dernière fois : inutile de payer
+        if n48 and age > 20:
+            palier = 0   # matchs bientôt, cotes vieilles d'hier : à rafraîchir
+        elif age > 1e8:
+            palier = 1   # jamais lu : nouveaux matchs à découvrir
+        elif age > 72:
+            palier = 2   # matchs plus tard, cotes vieilles de 3 jours
+        else:
+            continue     # cotes encore fraîches : on garde le cache, crédit économisé
+        candidats.append((palier, rang, cle, n48, len(evts)))
+    candidats.sort()
+    retenus = [c[2] for c in candidats[:cap]]
+    print("    crédits malins : " + ", ".join(f"{site_web.championnat(c[2], '')[1]} (palier {c[0]}, {c[3]} matchs sous 48 h)"
+                                           for c in candidats[:cap]))
     return retenus
 
 
@@ -634,7 +655,13 @@ def main():
                 cfg["bookmakers_jouables"] = list(cfg["bookmakers_jouables"]) + ["espn"]
             print(f"    {len(matchs)} matchs avec cotes ESPN")
         if not SECOURS["actif"]:
-            (DATA / "cotes_cache.json").write_text(json.dumps({"maj": maintenant.isoformat(), "matchs": matchs}, ensure_ascii=False), encoding="utf-8")
+            pl = cache.get("par_ligue") or {}
+            for cle in frais:   # date de lecture et présence de ton bookmaker, par championnat
+                ms = [m for m in matchs if m.get("sport_key") == cle]
+                pl[cle] = {"maj": maintenant.isoformat(), "n": len(ms),
+                           "betclic": sum(1 for m in ms if any(b.get("key") in cfg["bookmakers_jouables"] for b in m.get("bookmakers", [])))}
+            (DATA / "cotes_cache.json").write_text(json.dumps({"maj": maintenant.isoformat(), "matchs": matchs, "par_ligue": pl},
+                                                              ensure_ascii=False), encoding="utf-8")
 
     if not demo:   # justesse mesurée de chaque bookmaker (passages précédents) : poids du consensus
         bookmakers.charger(DATA / "bookmakers.json")
