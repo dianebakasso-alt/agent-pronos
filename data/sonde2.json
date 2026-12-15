@@ -1,111 +1,283 @@
 {
- "20261107": [
-  [
-   "401880170",
-   "Norwich City at Bristol City",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    0,
-    5
-   ]
-  ],
-  [
-   "401880166",
-   "Stoke City at Portsmouth",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    1,
-    2
-   ]
-  ],
-  [
-   "401880161",
-   "Wolverhampton Wanderers at Wrexham",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    1,
-    1
-   ]
-  ],
-  [
-   "401880172",
-   "Swansea City at Birmingham City",
-   false,
-   "STATUS_SECOND_HALF",
-   null
-  ],
-  [
-   "401880171",
-   "West Ham United at Blackburn Rovers",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    2,
-    1
-   ]
-  ],
-  [
-   "401880169",
-   "Burnley at Cardiff City",
-   false,
-   "STATUS_SECOND_HALF",
-   null
-  ],
-  [
-   "401880168",
-   "Sheffield United at Charlton Athletic",
-   false,
-   "STATUS_SECOND_HALF",
-   null
-  ],
-  [
-   "401880165",
-   "Southampton at Preston North End",
-   false,
-   "STATUS_SECOND_HALF",
-   null
-  ],
-  [
-   "401880164",
-   "Lincoln City at Queens Park Rangers",
-   false,
-   "STATUS_SECOND_HALF",
-   null
-  ],
-  [
-   "401880163",
-   "Middlesbrough at Watford",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    0,
-    0
-   ]
-  ],
-  [
-   "401880162",
-   "Millwall at West Bromwich Albion",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    3,
-    0
-   ]
-  ]
+ "espn": {
+  "ligue": "aus.1",
+  "id": "401892157"
+ },
+ "cles": [
+  "boxscore",
+  "format",
+  "gameInfo",
+  "lastFiveGames",
+  "leaders",
+  "broadcasts",
+  "pickcenter",
+  "odds",
+  "hasOdds",
+  "rosters",
+  "videos",
+  "news",
+  "seasonseries",
+  "header",
+  "keyEvents",
+  "commentary",
+  "wallclockAvailable",
+  "meta",
+  "standings"
  ],
- "20261106": [
-  [
-   "401880167",
-   "Bolton Wanderers at Derby County",
-   true,
-   "STATUS_FULL_TIME",
-   [
-    3,
-    1
+ "l5": [
+  {
+   "team": "Adelaide United FC",
+   "ev": [
+    {
+     "id": "401892138",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401892138/adelaide-united-fc-western-sydney-wanderers-fc",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-20T08:40Z",
+     "score": "4-2",
+     "homeTeamId": "13696",
+     "awayTeamId": "5321",
+     "homeTeamScore": "4",
+     "awayTeamScore": "2",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "L",
+     "competitionName": "2026-27 Australian A-League Men",
+     "roundName": "Regular Season",
+     "leagueName": "Australian A-League Men",
+     "leagueAbbreviation": "A-League Men",
+     "opponent": {
+      "id": "13696",
+      "uid": "s:600~t:13696",
+      "displayName": "Western Sydney Wanderers FC",
+      "abbreviation": "WSW",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/13696/western-sydney-wanderers-fc",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/13696/western-sydney-wanderers-fc",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-10-08T14:23Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/13696.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png"
+    },
+    {
+     "id": "401912741",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401912741/adelaide-united-fc-tai-po-fc",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-26T12:15Z",
+     "score": "7-1",
+     "homeTeamId": "131377",
+     "awayTeamId": "5321",
+     "homeTeamScore": "1",
+     "awayTeamScore": "7",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 AFC Champions League Two",
+     "roundName": "Group Stage",
+     "opponent": {
+      "id": "131377",
+      "uid": "s:600~t:131377",
+      "displayName": "Tai Po FC",
+      "abbreviation": "TPO",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/131377/tai-po-fc",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/131377/tai-po-fc",
+        "text": "Fixtures"
+       }
+      ],
+      "logos": []
+     },
+     "leagueName": "AFC Champions League Two",
+     "leagueAbbreviation": "AFC Champions League Two"
+    }
    ]
-  ]
- ]
+  },
+  {
+   "team": "Brisbane Roar FC",
+   "ev": [
+    {
+     "id": "401892156",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401892156/perth-glory-fc-brisbane-roar-fc",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-10-23T09:00Z",
+     "score": "2-1",
+     "homeTeamId": "5326",
+     "awayTeamId": "5322",
+     "homeTeamScore": "2",
+     "awayTeamScore": "1",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 Australian A-League Men",
+     "roundName": "Regular Season",
+     "leagueName": "Australian A-League Men",
+     "leagueAbbreviation": "A-League Men",
+     "opponent": {
+      "id": "5322",
+      "uid": "s:600~t:5322",
+      "displayName": "Perth Glory FC",
+      "abbreviation": "PER",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/5322/perth-glory-fc",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/5322/perth-glory-fc",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/5322.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png"
+    },
+    {
+     "id": "401892150",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401892150/auckland-fc-brisbane-roar-fc",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-10-30T09:00Z",
+     "score": "1-1",
+     "homeTeamId": "5326",
+     "awayTeamId": "22344",
+     "homeTeamScore": "1",
+     "awayTeamScore": "1",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "D",
+     "competitionName": "2026-27 Australian A-League Men",
+     "roundName": "Regular Season",
+     "leagueName": "Australian A-League Men",
+     "leagueAbbreviation": "A-League Men",
+     "opponent": {
+      "id": "22344",
+      "uid": "s:600~t:22344",
+      "displayName": "Auckland FC",
+      "abbreviation": "AUC",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/22344/auckland-fc",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/22344/auckland-fc",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2024-09-24T15:16Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/22344.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2024-09-24T15:09Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png"
+    }
+   ]
+  }
+ ],
+ "standings": "{\"fullViewLink\": {\"text\": \"Full Table\", \"href\": \"https://www.espn.com/soccer/table/_/league/aus.1\"}, \"header\": \"Australian A-League Men Standings\", \"groups\": [{\"standings\": {\"entries\": [{\"team\": \"Wellington Phoenix\", \"link\": \"https://www.espn.com/soccer/club/_/id/8352/wellington-phoenix\", \"id\": \"8352\", \"uid\": \"s:600~t:8352\", \"stats\": [{\"name\": \"gamesPlayed\", \"displayName\": \"Games Played\", \"shortDisplayName\": \"GP\", \"description\": \"Number of Games Played\", \"abbreviation\": \"GP\", \"type\": \"gamesplayed\", \"value\": 7.0, \"displayValue\": \"7\"}, {\"name\": \"losses\", \"displayName\": \"Losses\", \"shortDisplayName\": \"L\", \"description\": \"Losses\", \"abbreviation\": \"L\", \"type\": \"losses\", \"value\": 1.0, \"displayValue\": \"1\"}, {\"name\": \"pointDifferential\", \"displayName\": \"Goal Difference\", \"shortDisplayName\": \"GD\", \"description\": \"Goal Difference\", \"abbreviation\": \"GD\", \"type\": \"pointdifferential\", \"value\": 11.0, \"displayValue\": \"+11\"}, {\"name\": \"points\", \"displayName\": \"Points\", \"shortDisplayName\": \"P\", \"description\": \"Points\", \"abbreviation\": \"P\", \"type\": \"points\", \"value\": 16.0, \"displayValue\": \"16\"}, {\"name\": \"ties\", \"displayName\": \"Draws\", \"shortDisplayName\": \"D\", \"description\": \"Draws\", \"abbreviation\": \"D\", \"type\": \"ties\", \"value\": 1.0, \"displayValue\": \"1\"}, {\"name\": \"wins\", \"displayName\": \"Wins\", \"shortDisplayName\": \"W\", \"description\": \"Wins\", \"abbreviation\": \"W\", \"type\": \"wins\", \"value\": 5.0, \"displayValue\": \"5\"}, {\"name\": \"rank\", \"displayName\": \"Rank\", \"shortDisplayName\": \"Rank\", \"description\":"
 }
