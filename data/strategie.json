@@ -4,16 +4,16 @@
  "engage": 5.0,
  "reserve": 5.0,
  "bataille": {
-  "cle": "mixte:2026-12-15",
-  "nom": "Mixte",
-  "style": "mixte",
-  "cote": 2.37,
-  "proba": 0.4439,
+  "cle": "buts:2026-12-15",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 2.43,
+  "proba": 0.4319,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
-  "terrain_n": 54,
-  "terrain_roi": 0.076,
+  "terrain_n": 36,
+  "terrain_roi": 0.04,
   "ids": [
    "170e32e5c0094c39ceb17301c4b73875",
    "b5b06a1d5561eae0f11dbedb71a20bf0"
@@ -21,12 +21,12 @@
   "matchs": [
    {
     "nom": "Al-Hazem–Al-Qadsiah",
-    "pari": "Victoire Al-Qadsiah",
+    "pari": "Les 2 équipes marquent",
     "debut": "2026-12-15T14:50:00Z"
    },
    {
     "nom": "Al-Ahli–Al-Ettifaq",
-    "pari": "Les 2 équipes marquent",
+    "pari": "Plus de 2,5 buts",
     "debut": "2026-12-15T17:00:00Z"
    }
   ],
@@ -36,16 +36,16 @@
   "mise": 5.0
  },
  "candidat_bataille": {
-  "cle": "mixte:2026-12-15",
-  "nom": "Mixte",
-  "style": "mixte",
-  "cote": 2.37,
-  "proba": 0.4439,
+  "cle": "buts:2026-12-15",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 2.43,
+  "proba": 0.4319,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
-  "terrain_n": 54,
-  "terrain_roi": 0.076,
+  "terrain_n": 36,
+  "terrain_roi": 0.04,
   "ids": [
    "170e32e5c0094c39ceb17301c4b73875",
    "b5b06a1d5561eae0f11dbedb71a20bf0"
@@ -53,12 +53,12 @@
   "matchs": [
    {
     "nom": "Al-Hazem–Al-Qadsiah",
-    "pari": "Victoire Al-Qadsiah",
+    "pari": "Les 2 équipes marquent",
     "debut": "2026-12-15T14:50:00Z"
    },
    {
     "nom": "Al-Ahli–Al-Ettifaq",
-    "pari": "Les 2 équipes marquent",
+    "pari": "Plus de 2,5 buts",
     "debut": "2026-12-15T17:00:00Z"
    }
   ],
@@ -67,16 +67,16 @@
  },
  "plan": [
   {
-   "cle": "mixte:2026-12-15",
-   "nom": "Mixte",
-   "style": "mixte",
-   "cote": 2.37,
-   "proba": 0.4439,
+   "cle": "buts:2026-12-15",
+   "nom": "Buts",
+   "style": "buts",
+   "cote": 2.43,
+   "proba": 0.4319,
    "retour": 1.05,
-   "avis": "joue",
+   "avis": "petit",
    "eviter": [],
-   "terrain_n": 54,
-   "terrain_roi": 0.076,
+   "terrain_n": 36,
+   "terrain_roi": 0.04,
    "ids": [
     "170e32e5c0094c39ceb17301c4b73875",
     "b5b06a1d5561eae0f11dbedb71a20bf0"
@@ -84,12 +84,12 @@
    "matchs": [
     {
      "nom": "Al-Hazem–Al-Qadsiah",
-     "pari": "Victoire Al-Qadsiah",
+     "pari": "Les 2 équipes marquent",
      "debut": "2026-12-15T14:50:00Z"
     },
     {
      "nom": "Al-Ahli–Al-Ettifaq",
-     "pari": "Les 2 équipes marquent",
+     "pari": "Plus de 2,5 buts",
      "debut": "2026-12-15T17:00:00Z"
     }
    ],
@@ -104,7 +104,7 @@
  "ecartes": [
   {
    "nom": "Prudent",
-   "cote": 1.77,
+   "cote": 1.93,
    "raison": "ce type de ticket perd sur la durée (-3 %)"
   }
  ],
@@ -115,14 +115,14 @@
    "nom_jour": "mercredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.65,
-    "proba": 0.2878,
+    "cote": 3.64,
+    "proba": 0.2885,
     "retour": 1.05,
     "matchs": [
      {
       "nom": "Al-Fayha–Al-Nassr",
       "pari": "Victoire Al-Nassr",
-      "debut": "2026-12-16T17:30:00Z"
+      "debut": "2026-12-16T16:00:00Z"
      },
      {
       "nom": "Al-Fateh–Al-Kholood",
@@ -143,8 +143,8 @@
    "nom_jour": "jeudi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.2,
-    "proba": 0.4763,
+    "cote": 1.85,
+    "proba": 0.5683,
     "retour": 1.05,
     "matchs": [
      {
@@ -153,17 +153,17 @@
       "debut": "2026-12-17T20:00:00Z"
      },
      {
+      "nom": "Al-Hilal–Abha Club",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-17T16:00:00Z"
+     },
+     {
       "nom": "AS Monaco–Lincoln Red Imps FC",
       "pari": "Plus de 2,5 buts",
       "debut": "2026-12-17T20:00:00Z"
-     },
-     {
-      "nom": "Al-Hilal–Abha Club",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-17T17:30:00Z"
      }
     ],
-    "debut": "2026-12-17T17:30:00Z"
+    "debut": "2026-12-17T16:00:00Z"
    }
   },
   {
@@ -200,13 +200,13 @@
    "coup": {
     "nom": "Mixte",
     "cote": 2.94,
-    "proba": 0.3571,
+    "proba": 0.3575,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Torku Konyaspor–Eyüpspor",
-      "pari": "Victoire Torku Konyaspor",
-      "debut": "2026-12-19T10:30:00Z"
+      "nom": "Mito HollyHock–FC Tokyo",
+      "pari": "Victoire FC Tokyo",
+      "debut": "2026-12-19T05:00:00Z"
      },
      {
       "nom": "La Saint-Pierre Milizac–Paris Saint Germain",
@@ -219,7 +219,7 @@
       "debut": "2026-12-19T17:30:00Z"
      }
     ],
-    "debut": "2026-12-19T10:30:00Z"
+    "debut": "2026-12-19T05:00:00Z"
    }
   },
   {
@@ -227,14 +227,14 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.98,
-    "proba": 0.3524,
+    "cote": 2.75,
+    "proba": 0.3825,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Paris FC–Sochaux",
-      "pari": "Victoire Paris FC",
-      "debut": "2026-12-20T13:45:00Z"
+      "nom": "Olympiakos Piraeus–Panetolikos Agrinio",
+      "pari": "Victoire Olympiakos Piraeus",
+      "debut": "2026-12-20T15:00:00Z"
      },
      {
       "nom": "Atalanta BC–Napoli",
@@ -247,7 +247,7 @@
       "debut": "2026-12-20T16:00:00Z"
      }
     ],
-    "debut": "2026-12-20T13:45:00Z"
+    "debut": "2026-12-20T15:00:00Z"
    }
   },
   {
@@ -315,15 +315,15 @@
    "jour": "2026-12-15",
    "lignes": [
     {
-     "cle": "mixte:2026-12-15",
-     "nom": "Mixte",
+     "cle": "buts:2026-12-15",
+     "nom": "Buts",
      "role": "bataille",
      "mise": 5.0,
-     "cote": 2.37,
+     "cote": 2.43,
      "debut": "2026-12-15T14:50:00Z"
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 2,37 : Al-Hazem, Al-Ahli), 5 €, avant 15 h 50. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Buts (cote 2,43 : Al-Hazem, Al-Ahli), 5 €, avant 15 h 50. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }

@@ -36,7 +36,19 @@
    "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
   },
   {
+   "pari": "V-Varen Nagasaki - Urawa Red Diamonds : Victoire à l'extérieur",
+   "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
+  },
+  {
    "pari": "Al-Hazem - Al-Qadsiah : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Kashima Antlers - FC Machida Zelvia : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Gamba Osaka - Kashiwa Reysol : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -48,7 +60,15 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Atromitos Athens - AEK Athens : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Al-Riyadh - Al-Ittihad : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Wisła Płock - Lech Poznań : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -104,11 +124,39 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Mito HollyHock - FC Tokyo : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Nagoya Grampus - Hiroshima Sanfrecce FC : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "V-Varen Nagasaki - Urawa Red Diamonds : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Gamba Osaka - FC Machida Zelvia : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Kawasaki Frontale - Kashiwa Reysol : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Saint-Pryvé Saint-Hilaire - Orléans : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Volos FC - Levadiakos : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "AD Ceuta FC - SD Eibar : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Asteras Tripolis - PAOK Thessaloniki : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -132,6 +180,10 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Aris Thessaloniki - AEK Athens : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Westerlo - Gent : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -146,15 +198,15 @@
  ],
  "n_paris": 1743,
  "jour": "2026-12-15",
- "maj": "2026-12-15T10:39:08.945922+00:00",
+ "maj": "2026-12-15T10:42:55.774529+00:00",
  "tickets_du_jour": [
   {
    "style": "prudent",
    "nom": "Prudent",
    "num": 1,
-   "cote": 1.77,
-   "chance": 0.481,
-   "retour": 0.85,
+   "cote": 1.93,
+   "chance": 0.438,
+   "retour": 0.846,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-3 % sur 46 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
    "jambes": [
@@ -163,12 +215,12 @@
      "match": "Al-Hazem - Al-Qadsiah",
      "debut": "2026-12-15T14:50:00Z",
      "pari": "Victoire Al-Qadsiah",
-     "proba": 0.697,
-     "proba_marche": 0.697,
+     "proba": 0.668,
+     "proba_marche": 0.668,
      "pourquoi_perdre": {
-      "rouge": 0.099,
-      "penalty": 0.097,
-      "jour_sans": 0.341
+      "rouge": 0.093,
+      "penalty": 0.106,
+      "jour_sans": 0.332
      }
     },
     {
@@ -176,12 +228,12 @@
      "match": "Al-Ahli - Al-Ettifaq",
      "debut": "2026-12-15T17:00:00Z",
      "pari": "Victoire Al-Ahli",
-     "proba": 0.689,
-     "proba_marche": 0.689,
+     "proba": 0.655,
+     "proba_marche": 0.655,
      "pourquoi_perdre": {
-      "rouge": 0.095,
-      "penalty": 0.098,
-      "jour_sans": 0.334
+      "rouge": 0.093,
+      "penalty": 0.093,
+      "jour_sans": 0.326
      }
     }
    ]
@@ -190,8 +242,8 @@
    "style": "mixte",
    "nom": "Mixte",
    "num": 1,
-   "cote": 2.37,
-   "chance": 0.444,
+   "cote": 2.53,
+   "chance": 0.415,
    "retour": 1.05,
    "conseille": false,
    "raison": "Un favori + des paris de buts sur d'autres matchs.",
@@ -201,20 +253,20 @@
      "match": "Al-Hazem - Al-Qadsiah",
      "debut": "2026-12-15T14:50:00Z",
      "pari": "Victoire Al-Qadsiah",
-     "proba": 0.697,
-     "proba_marche": 0.697,
+     "proba": 0.668,
+     "proba_marche": 0.668,
      "pourquoi_perdre": {
-      "rouge": 0.099,
-      "penalty": 0.097,
-      "jour_sans": 0.341
+      "rouge": 0.093,
+      "penalty": 0.106,
+      "jour_sans": 0.332
      }
     },
     {
      "id": "b5b06a1d5561eae0f11dbedb71a20bf0",
      "match": "Al-Ahli - Al-Ettifaq",
      "debut": "2026-12-15T17:00:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.637,
+     "pari": "Plus de 2,5 buts",
+     "proba": 0.622,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
@@ -224,8 +276,8 @@
    "style": "buts",
    "nom": "Buts",
    "num": 1,
-   "cote": 2.46,
-   "chance": 0.427,
+   "cote": 2.43,
+   "chance": 0.432,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 à 3 paris de buts sur des matchs différents.",
@@ -235,7 +287,7 @@
      "match": "Al-Hazem - Al-Qadsiah",
      "debut": "2026-12-15T14:50:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.67,
+     "proba": 0.695,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -243,8 +295,8 @@
      "id": "b5b06a1d5561eae0f11dbedb71a20bf0",
      "match": "Al-Ahli - Al-Ettifaq",
      "debut": "2026-12-15T17:00:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.637,
+     "pari": "Plus de 2,5 buts",
+     "proba": 0.622,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
