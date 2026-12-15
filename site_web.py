@@ -890,6 +890,19 @@ def _infos_classement(x):
     return (f'<small>{t}</small>' if t else "") + "".join(f'<small class="rouge">⚠️ {e(a)}</small>' for a in al)
 
 
+def _forme_maison(x):
+    """📈 Forme récente des deux équipes (points par match sur leurs derniers matchs du carnet)."""
+    fo = x.get("forme")
+    if not fo:
+        return ""
+    m = x["match"]
+    pts = lambda v: f'{v:.1f}'.replace(".", ",")
+    bon = fo["trait"] == "forme_pour"
+    return (f'<small class="{"atout" if bon else "rouge"}">📈 Forme récente : {e(m["domicile"])} {pts(fo["dom"]["pts"])} pt/match · '
+            f'{e(m["exterieur"])} {pts(fo["ext"]["pts"])} pt/match'
+            + (' : l\'équipe qui reçoit est en meilleure forme</small>' if bon else ' : l\'équipe qui reçoit n\'est pas en meilleure forme</small>'))
+
+
 def _ligne_simple(x, extra=""):
     m = x["match"]
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
@@ -897,7 +910,7 @@ def _ligne_simple(x, extra=""):
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
             f'<small>{pct(x["proba"])} de chances{extra}</small>'
             + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
-                      for k, v in (x.get("atouts") or {}).items()) + _infos_classement(x) + '</div>'
+                      for k, v in (x.get("atouts") or {}).items()) + _forme_maison(x) + _infos_classement(x) + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 

@@ -26,6 +26,7 @@ import prudence
 import regles
 import simulation
 import crible
+import archive
 import stats
 import strategie
 import site_web
@@ -1083,6 +1084,12 @@ def main():
         except Exception as e:
             print(f"  ! API-Football : {e}")
     MEMOIRE_CRIBLE = site_web.MEMOIRE_CRIBLE = crible.memoire(carnet)   # 📚 les leçons du carnet pour le crible
+    if not demo:   # 📚 archive ESPN de tous les matchs joués : la forme récente des équipes (gratuit)
+        try:
+            print(f"  Archive des résultats : {archive.maj()}")
+            moteur._ARCHIVE.clear()
+        except Exception as e:
+            print(f"  ! Archive des résultats : {e}")
     for j in jours:
         jj = [a for a in j["analyses"] if not a.get("deja_commence")]
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]
@@ -1091,7 +1098,8 @@ def main():
         j["maison_reglage"] = moteur.maison_reglage(carnet)   # 🏠 cote minimum mesurée sur le carnet
         j["maison_fautes"] = moteur.maison_fautes(carnet)       # 🕵️ les signaux qui font perdre (appris sur le carnet)
         j["maison"] = moteur.pari_maison(j["analyses"], cote_mini=j["maison_reglage"]["cote_mini"],
-                                         fautes=j["maison_fautes"])      # 🏠 test fictif
+                                         fautes=j["maison_fautes"],
+                                         hist=moteur.historique_scores(carnet))      # 🏠 test fictif
         # 🛑 le plus rentable seulement : un pari maison avec une alerte rouge (série noire, aucune victoire
         # à domicile, bas contre haut, joueur clé absent) n'est plus « à jouer » ; il reste suivi en fictif
         for x in j["maison"]:

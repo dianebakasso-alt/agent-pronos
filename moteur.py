@@ -717,8 +717,70 @@ FAUTES_SURVEILLEES = {
     "fragile_domicile": "aucune victoire sur ses derniers matchs à domicile",
     "bas_contre_haut": "équipe du bas du classement contre une du haut",
     "absences_cles": "un joueur clé (meilleur buteur ou passeur) absent",
+    "forme_contre": "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire",
 }
 FAUTE_N_MIN, FAUTE_SE = 40, 2.5
+
+
+def historique_scores(carnet):
+    """📈 Tous les matchs joués du carnet (une seule fois chacun), du plus ancien au plus récent."""
+    vus = {}
+    for p in carnet:
+        for j in p.get("jambes") or []:
+            s = str(j.get("score") or "")
+            if j.get("id") and j.get("date") and j.get("domicile") and len(s.split("-")) == 2 \
+                    and all(x.isdigit() for x in s.split("-")):
+                vus[j["id"]] = j
+    return sorted(vus.values(), key=lambda j: j["date"][:16])
+
+
+def forme_carnet(hist, equipe, avant, n=6, n_min=3):
+    """📈 Points par match (3 victoire, 1 nul) de l'équipe sur ses n derniers matchs du carnet avant la date."""
+    pts = []
+    for j in hist:
+        if j["date"][:16] >= avant[:16]:
+            break
+        a, b = map(int, j["score"].split("-"))
+        if j["domicile"] == equipe:
+            pts.append(3 if a > b else 1 if a == b else 0)
+        elif j["exterieur"] == equipe:
+            pts.append(3 if b > a else 1 if a == b else 0)
+    pts = pts[-n:]
+    return {"pts": round(sum(pts) / len(pts), 2), "n": len(pts)} if len(pts) >= n_min else None
+
+
+_ARCHIVE = {}
+
+
+def archive_index():
+    """📚 L'archive ESPN de tous les matchs joués (chargée une fois)."""
+    if "idx" not in _ARCHIVE:
+        try:
+            import archive
+            _ARCHIVE["idx"] = archive.index()
+        except Exception:
+            _ARCHIVE["idx"] = {"equipes": {}, "matchs": {}}
+    return _ARCHIVE["idx"]
+
+
+def forme_comparee(hist, dom, ext, avant, espn=None):
+    """📈 Qui est en meilleure forme récente ? « forme_pour » si l'équipe qui reçoit a pris plus de points par match.
+    D'abord sur l'archive ESPN (tous les vrais matchs des deux équipes, toutes compétitions) ;
+    sinon sur les seuls matchs du carnet."""
+    if not avant:
+        return None
+    fd = fe = None
+    src = "carnet"
+    ev = archive_index()["matchs"].get(str((espn or {}).get("id"))) if espn else None
+    if ev:
+        import archive
+        idx = archive_index()
+        fd, fe, src = archive.forme(idx, ev["h"], avant), archive.forme(idx, ev["a"], avant), "espn"
+    if (not fd or not fe) and hist:
+        fd, fe, src = forme_carnet(hist, dom, avant), forme_carnet(hist, ext, avant), "carnet"
+    if not fd or not fe:
+        return None
+    return {"dom": fd, "ext": fe, "source": src, "trait": "forme_pour" if fd["pts"] > fe["pts"] else "forme_contre"}
 
 
 def maison_fautes(carnet, p_min=0.45, p_max=0.55):
@@ -732,6 +794,12 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     rej = sorted((p for p in carnet if p.get("cat") == "match" and p.get("statut") in ("gagné", "perdu") and p.get("jambes")
                   and p["jambes"][0].get("court") == "1" and p_min <= (p.get("proba") or 0) <= p_max),
                  key=lambda p: p["jour"])
+    hist = historique_scores(carnet)
+    traits = {}
+    for p in rej:   # 📈 la forme récente se recalcule sur le carnet : elle compte aussi pour les anciens paris
+        j = p["jambes"][0]
+        fc = forme_comparee(hist, j["domicile"], j["exterieur"], j["date"], j.get("espn"))
+        traits[id(p)] = list(j.get("traits") or []) + ([fc["trait"]] if fc else [])
 
     def seg(ps):
         x = [p["gain"] / p["mise"] for p in ps if p.get("mise")]
@@ -742,15 +810,15 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     moitie = len(rej) // 2
     out = {}
     for t, nom in FAUTES_SURVEILLEES.items():
-        a = [p for p in rej if t in p["jambes"][0].get("traits", [])]
-        s = [p for p in rej if t not in p["jambes"][0].get("traits", [])]
+        a = [p for p in rej if t in traits[id(p)]]
+        s = [p for p in rej if t not in traits[id(p)]]
         sa, ss = seg(a), seg(s)
         if not sa["n"] or not ss["n"]:
             continue
         se = (sa["var"] / sa["n"] + ss["var"] / ss["n"]) ** 0.5
         ecart = ss["roi"] - sa["roi"]
-        deux = all(seg([p for p in h if t in p["jambes"][0].get("traits", [])])["roi"]
-                   < seg([p for p in h if t not in p["jambes"][0].get("traits", [])])["roi"]
+        deux = all(seg([p for p in h if t in traits[id(p)]])["roi"]
+                   < seg([p for p in h if t not in traits[id(p)]])["roi"]
                    for h in (rej[:moitie], rej[moitie:]))
         actif = sa["n"] >= FAUTE_N_MIN and sa["roi"] < 0 and ecart >= FAUTE_SE * se and deux
         out[t] = {"nom": nom, "n": sa["n"], "gagnes": sa["gagnes"], "roi": round(sa["roi"], 3),
@@ -759,10 +827,11 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     return out
 
 
-def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None):
+def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, hist=None):
     """🏠 Le pari maison : l'équipe à domicile donnée entre 45 et 55 %.
     Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif.
-    Avec cote_mini : chaque pari dit si son prix suffit (prix_ok), les bons prix d'abord."""
+    Avec cote_mini : chaque pari dit si son prix suffit (prix_ok), les bons prix d'abord.
+    Avec hist (historique_scores du carnet) : la forme récente des deux équipes ; meilleure forme à domicile d'abord."""
     out = []
     for m in analyses:
         if m.get("deja_commence") or _sans_donnees(m):
@@ -771,10 +840,12 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None):
         if i and p_min <= i["proba"] <= p_max and i.get("cote"):
             x = {"match": m, "court": "1", "issue": i["issue"], "cote": i["cote"], "proba": i["proba"],
                  "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1,
-                 "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9, "atouts": atouts_maison(m)}
+                 "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9, "atouts": atouts_maison(m),
+                 "forme": forme_comparee(hist, m["domicile"], m["exterieur"], m.get("debut"), m.get("espn"))}
             if fautes is not None:   # 🕵️ les fautes connues : écarté du « bon prix »
                 import autopsie
-                tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m)
+                tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m) \
+                    + ([x["forme"]["trait"]] if x["forme"] else [])
                 f = [fautes[t]["nom"] for t in tr if (fautes.get(t) or {}).get("actif")]
                 if (m.get("verdict_ia") or {}).get("verdict") == "eviter":
                     f.append("l'IA a lu l'actu et dit d'éviter ce match")
@@ -782,7 +853,8 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None):
                     x["faute"] = f
                     x["prix_ok"] = False
             out.append(x)
-    return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
+    return sorted(out, key=lambda x: (not x["prix_ok"], (x.get("forme") or {}).get("trait") != "forme_pour",
+                                      -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
 
 
 def atouts_maison(m):
