@@ -62,6 +62,16 @@ def traits_jambe(j, m=None):
             t.append("doute_ia")
         if (m.get("pieges") or {}).get(j.get("court")):
             t.append("piege")
+        ie = (m.get("espn_infos") or {})
+        moi, lui = ie.get(j.get("court")) or {}, ie.get("2" if j.get("court") == "1" else "1") or {}
+        if j.get("court") in ("1", "2"):
+            if len(moi.get("forme") or []) >= 4 and (moi["forme"][:5].count("D") >= 3):
+                t.append("serie_noire")          # a perdu au moins 3 de ses 5 derniers matchs
+            if j.get("court") == "1" and len(moi.get("forme_dom") or []) >= 2 and "V" not in moi["forme_dom"][:3]:
+                t.append("fragile_domicile")     # aucune victoire sur ses derniers matchs à domicile
+            if moi.get("rang") and moi.get("nb") and moi["rang"] > moi["nb"] * 2 / 3 \
+                    and lui.get("rang") and lui["rang"] <= lui["nb"] / 3:
+                t.append("bas_contre_haut")      # équipe du bas du classement contre une du haut
         fo = m.get("force") or {}
         if fo.get("favori") == j.get("court"):
             if fo.get("suspect"):

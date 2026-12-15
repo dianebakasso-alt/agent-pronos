@@ -1025,6 +1025,17 @@ def main():
         if sy:
             jours[0]["combos"].append(sy)
         print(f"    combinés refaits avec {len(verdicts)} avis de l'IA")
+    if not demo:   # classement + derniers matchs (ESPN, gratuit) pour les paris maison possibles
+        n_ie = 0
+        for a in analyses:
+            i1 = next((x for x in a["issues"] if x["court"] == "1"), None)
+            if a.get("espn") and not a.get("deja_commence") and i1 and 0.43 <= i1["proba"] <= 0.57 and n_ie < 60:
+                try:
+                    a["espn_infos"] = direct.infos_match(a)
+                    n_ie += 1
+                except Exception as e:
+                    print(f"  ! infos ESPN {a['domicile']}: {e}")
+        print(f"    classement et forme ESPN : {n_ie} matchs")
     for j in jours:
         jj = [a for a in j["analyses"] if not a.get("deja_commence")]
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]

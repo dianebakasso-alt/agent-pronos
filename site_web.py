@@ -854,6 +854,31 @@ def _suivi(cat, debut):
             f'rendement <b class="{"vert" if r >= 0 else "rouge"}">{"+" if r >= 0 else "−"}{abs(r) * 100:.0f} %</b>.</p>')
 
 
+ALERTES_FORME = {"serie_noire": "a perdu au moins 3 de ses 5 derniers matchs",
+                 "fragile_domicile": "aucune victoire sur ses derniers matchs à domicile",
+                 "bas_contre_haut": "équipe du bas du classement contre une du haut"}
+
+
+def _infos_classement(x):
+    """📊 Classement et forme (ESPN) de l'équipe jouée, avec les alertes que le chasseur de fautes surveille."""
+    m = x["match"]
+    ie = m.get("espn_infos") or {}
+    moi, lui = ie.get(x.get("court")) or {}, ie.get("2" if x.get("court") == "1" else "1") or {}
+    if not moi:
+        return ""
+    nom = m["domicile"] if x.get("court") == "1" else m["exterieur"]
+    adv = m["exterieur"] if x.get("court") == "1" else m["domicile"]
+    t = ""
+    if moi.get("rang"):
+        t += f'📊 {e(nom)} {moi["rang"]}<sup>e</sup>' + (f' · {e(adv)} {lui["rang"]}<sup>e</sup>' if lui.get("rang") else "") + f' sur {moi["nb"]}'
+    if moi.get("forme"):
+        t += f' · forme {"".join(moi["forme"][:5])}' + (f' (à domicile : {"".join(moi["forme_dom"])})' if moi.get("forme_dom") and x.get("court") == "1" else "")
+    import autopsie
+    al = [ALERTES_FORME[k] for k in autopsie.traits_jambe({"court": x.get("court"), "cote": x.get("cote"), "proba": x.get("proba")}, m)
+          if k in ALERTES_FORME]
+    return (f'<small>{t}</small>' if t else "") + "".join(f'<small class="rouge">⚠️ {e(a)}</small>' for a in al)
+
+
 def _ligne_simple(x, extra=""):
     m = x["match"]
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
@@ -861,7 +886,7 @@ def _ligne_simple(x, extra=""):
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
             f'<small>{pct(x["proba"])} de chances{extra}</small>'
             + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
-                      for k, v in (x.get("atouts") or {}).items()) + '</div>'
+                      for k, v in (x.get("atouts") or {}).items()) + _infos_classement(x) + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 

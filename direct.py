@@ -276,3 +276,36 @@ def cotes_espn(maintenant, nb_jours=7, journal=None):
             journal[slug] = {"matchs": len(evs), "avec_cotes": avec, "erreur": err,
                              "exemple": json.dumps(ex, ensure_ascii=False)[:600] if ex and not avec else None}
     return matchs
+
+
+
+def infos_match(m):
+    """Classement et derniers matchs des deux équipes (ESPN, gratuit, 1 appel par match).
+    {"1"/"2": {"rang", "nb", "pts", "mj", "forme": [V/N/D du plus récent], "forme_dom": [...à domicile...]}}"""
+    esp = m.get("espn") or {}
+    if not esp.get("id"):
+        return None
+    sm = _get(f"{BASE}/{esp['ligue']}/summary?event={esp['id']}")
+    comp = ((sm.get("header") or {}).get("competitions") or [{}])[0].get("competitors") or []
+    ids = {c.get("homeAway"): str(c.get("id")) for c in comp}
+    out = {}
+    entrees = []
+    for g in (sm.get("standings") or {}).get("groups") or []:
+        entrees += ((g.get("standings") or {}).get("entries") or [])
+    for court, cote in (("1", "home"), ("2", "away")):
+        tid = ids.get(cote)
+        if not tid:
+            continue
+        x = {}
+        for r, en in enumerate(entrees):
+            if str(en.get("id")) == tid:
+                st = {s_.get("name"): s_.get("value") for s_ in en.get("stats", [])}
+                x.update({"rang": r + 1, "nb": len(entrees), "pts": st.get("points"), "mj": st.get("gamesPlayed")})
+        for g in sm.get("lastFiveGames") or []:
+            if str((g.get("team") or {}).get("id")) == tid:
+                evs = sorted(g.get("events") or [], key=lambda ev: ev.get("gameDate", ""), reverse=True)
+                conv = {"W": "V", "D": "N", "L": "D"}
+                x["forme"] = [conv.get(ev.get("gameResult"), "?") for ev in evs]
+                x["forme_dom"] = [conv.get(ev.get("gameResult"), "?") for ev in evs if ev.get("atVs") == "vs"]
+        out[court] = x
+    return out

@@ -713,6 +713,9 @@ FAUTES_SURVEILLEES = {
     "force_contre": "favori contredit par la note de force",
     "doute_ia": "doute de l'IA sur le match",
     "petite_cote": "cote trop petite",
+    "serie_noire": "a perdu 3 de ses 5 derniers matchs",
+    "fragile_domicile": "aucune victoire sur ses derniers matchs à domicile",
+    "bas_contre_haut": "équipe du bas du classement contre une du haut",
 }
 FAUTE_N_MIN, FAUTE_SE = 40, 2.5
 
@@ -787,6 +790,9 @@ def atouts_maison(m):
     st = m.get("stats") or {}
     out = {}
     fl = (st.get("domicile") or {}).get("forme_lieu") or []
+    ie = (m.get("espn_infos") or {}).get("1") or {}
+    if not fl and len(ie.get("forme_dom") or []) >= 3:
+        fl = ie["forme_dom"]
     if len(fl) >= 4 and "D" not in fl:
         out["forteresse"] = f"invaincu à domicile sur ses {len(fl)} derniers matchs ({''.join(fl)})"
     fa = st.get("face") or {}
