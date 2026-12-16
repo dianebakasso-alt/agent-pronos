@@ -24,7 +24,9 @@ LIGUES_ESPN = {
     "soccer_argentina_primera_division": "arg.1", "soccer_usa_mls": "usa.1", "soccer_japan_j_league": "jpn.1",
     "soccer_mexico_ligamx": "mex.1", "soccer_austria_bundesliga": "aut.1", "soccer_denmark_superliga": "den.1",
     "soccer_norway_eliteserien": "nor.1", "soccer_sweden_allsvenskan": "swe.1", "soccer_switzerland_superleague": "sui.1",
-    "soccer_saudi_arabia_pro_league": "ksa.1", "soccer_australia_aleague": "aus.1",
+    "soccer_saudi_arabia_pro_league": "ksa.1", "soccer_poland_ekstraklasa": "pol.1", "soccer_germany_liga3": "ger.3",
+    "soccer_england_efl_cup": "eng.league_cup", "soccer_italy_coppa_italia": "ita.coppa_italia",
+    "soccer_spain_copa_del_rey": "esp.copa_del_rey", "soccer_france_coupe_de_france": "fra.coupe_de_france", "soccer_australia_aleague": "aus.1",
     "soccer_uefa_nations_league": "uefa.nations", "soccer_uefa_champs_league_women": "uefa.wchampions",
     "soccer_fifa_world_cup_qualifiers_europe": "fifa.worldq.uefa", "soccer_conmebol_copa_libertadores": "conmebol.libertadores",
 }

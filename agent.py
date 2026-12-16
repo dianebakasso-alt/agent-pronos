@@ -1098,7 +1098,7 @@ def main():
     for j in jours:
         for a in j["analyses"]:
             try:
-                a["caractere"] = caractere.pour_match(moteur.archive_index(), a.get("espn"), a.get("debut"))
+                a["caractere"] = caractere.pour_match(moteur.archive_index(), caractere.trouver(moteur.archive_index(), a), a.get("debut"))
             except Exception:
                 a["caractere"] = None
     for j in jours:

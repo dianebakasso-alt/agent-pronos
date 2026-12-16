@@ -139,6 +139,37 @@ def derniers(par, tid, avant, n=N_MATCHS):
     return [(eid, x) for d, eid, x in par.get(str(tid), []) if d[:16] < avant[:16]][:n]
 
 
+def trouver(idx, m):
+    """Le match ESPN d'une analyse : son lien ESPN, sinon on le cherche dans l'archive (tous championnats et coupes)
+    par la date (±3 h) et le nom des deux équipes. Sert quand la compétition n'est pas reliée (coupes, etc.)."""
+    esp = m.get("espn") or {}
+    if esp.get("id") and str(esp["id"]) in idx["matchs"]:
+        return esp
+    debut = (m.get("debut") or "")[:16]
+    if not debut:
+        return None
+    from datetime import datetime
+    from stats import _ressemblance
+    try:
+        t0 = datetime.fromisoformat(debut.replace("Z", ""))
+    except ValueError:
+        return None
+    meilleur, score = None, 0.0
+    for eid, x in idx["matchs"].items():
+        d = (x.get("d") or "")[:16]
+        if d[:10] not in (debut[:10], (t0.date().isoformat())):
+            continue
+        try:
+            if abs((datetime.fromisoformat(d.replace("Z", "")) - t0).total_seconds()) > 3 * 3600:
+                continue
+        except ValueError:
+            continue
+        sc = min(_ressemblance(m.get("domicile", ""), x.get("hn") or ""), _ressemblance(m.get("exterieur", ""), x.get("an") or ""))
+        if sc > score:
+            meilleur, score = eid, sc
+    return {"ligue": "all", "id": meilleur} if meilleur and score >= 0.6 else None
+
+
 def maj(analyses, carnet, idx, get=None, pause=0.05):
     """Lit les fiches ESPN qui manquent : d'abord les 8 derniers matchs des équipes du jour,
     puis ceux des équipes des anciens paris du carnet (pour le test). Ne plante jamais l'appli."""
@@ -164,12 +195,13 @@ def maj(analyses, carnet, idx, get=None, pause=0.05):
 
     journal["lues_auj"] = 0
     for m in analyses:
-        ev = idx["matchs"].get(str((m.get("espn") or {}).get("id")))
+        esp = trouver(idx, m) or {}
+        ev = idx["matchs"].get(str(esp.get("id")))
         if not ev or m.get("deja_commence"):
             continue
         for tid in (ev["h"], ev["a"]):
             for eid, x in derniers(par, tid, m.get("debut") or ev["d"]):
-                lire(eid, x, (m.get("espn") or {}).get("ligue"), "lues_auj", MAX_AUJ)
+                lire(eid, x, esp.get("ligue"), "lues_auj", MAX_AUJ)
     # les anciens paris, du plus récent au plus ancien : de quoi tester les signaux
     vus = set()
     for p in sorted(carnet or [], key=lambda p: p.get("jour") or "", reverse=True):
