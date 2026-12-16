@@ -126,6 +126,20 @@ for d in desc.values():
 
 out = {"paris_testes": len(jambes), "fiches": len(fiches), "n_tests": n_tests, "seuil": seuil,
        "signaux": res, "matchs": dict(sorted(desc.items(), key=lambda kv: -kv[1]["n"]))}
+# 📈 suivi nuit après nuit : chaque signal se rapproche-t-il d'une preuve ?
+from datetime import datetime, timezone  # noqa: E402
+try:
+    hist = json.loads((DATA / "caractere_historique.json").read_text(encoding="utf-8"))
+except Exception:
+    hist = []
+jour = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+hist = [h for h in hist if h.get("jour") != jour] + [{
+    "jour": jour, "paris": len(jambes), "fiches": len(fiches),
+    "signaux": {f'{r["type"]} | {r["qui"]} | {r["signal"]}': [r["n"], r["reussite"], r["annoncee"],
+                min(r["hasard_aussi_bien"], r["hasard_aussi_mal"]), r["prouve"]] for r in res if r["signal"]}}]
+(DATA / "caractere_historique.json").write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+out["prouves"] = [f'{r["type"]} | {r["qui"]} {r["nom"]} : {r["reussite"]:.0%} gagnés pour {r["annoncee"]:.0%} prévus ({r["n"]} paris)'
+                  for r in res if r["prouve"]]
 (DATA / "caractere_bilan.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 lignes = [f"{len(jambes)} paris testés, {len(fiches)} fiches de match, {n_tests} signaux testés (seuil {seuil:.4f})", ""]

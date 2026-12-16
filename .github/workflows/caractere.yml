@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "agent-pronos"
           git config user.email "agent-pronos@users.noreply.github.com"
-          git add data/fiches.json data/caractere_bilan.json data/caractere_bilan.txt
+          git add data/fiches.json data/caractere_bilan.json data/caractere_bilan.txt data/caractere_historique.json
           git commit -m "Caractère : bilan" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
