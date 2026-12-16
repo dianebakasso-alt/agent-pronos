@@ -1,16 +1,18 @@
 1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…
     🎟️ Combinés : +21% de rendement sur 56 tickets.
 2/4 Recherche des championnats avec des matchs…
-    quota cotes : 0 championnat(s) aujourd'hui (312 crédits restants ce mois-ci)
-    0 championnats retenus
+    quota cotes : 12 championnat(s) aujourd'hui (312 crédits restants ce mois-ci)
+    ordre des championnats : Süper Lig +14 %, Serie A +13 %, Saudi Pro League +6 %, MLS +5 %, Liga 2 +3 %, Pro League +2 %, Conference League -1 %, Ligue des champions -2 %
+    crédits malins : Conference League (palier 0, 18 matchs sous 48 h), soccer_spain_copa_del_rey (palier 0, 7 matchs sous 48 h), Süper Lig (palier 1, 0 matchs sous 48 h), Serie A (palier 1, 0 matchs sous 48 h), MLS (palier 1, 0 matchs sous 48 h), Liga 2 (palier 1, 0 matchs sous 48 h), Pro League (palier 1, 0 matchs sous 48 h), A-League (palier 1, 0 matchs sous 48 h), soccer_france_coupe_de_france (palier 1, 0 matchs sous 48 h), 2. Bundesliga (palier 1, 0 matchs sous 48 h), soccer_germany_liga3 (palier 1, 0 matchs sous 48 h), Premiership (palier 1, 0 matchs sous 48 h)
+    12 championnats retenus
 3/4 Récupération des cotes…
-    156 matchs repris du cache (cotes d'un passage précédent)
+    61 matchs repris du cache (cotes d'un passage précédent)
     106 matchs analysés, 0 value bets
     Forme et stats des équipes…
-    direct : 89 matchs reliés aux scores en direct
-    fatigue : 4 matchs avec une équipe qui joue en Europe à 3 jours
-    stats : 127 équipes trouvées, 1 manquées
-    force : 63 matchs notés · pièges : 21 favoris en alerte
+    direct : 96 matchs reliés aux scores en direct
+    fatigue : 3 matchs avec une équipe qui joue en Europe à 3 jours
+    stats : 145 équipes trouvées, 1 manquées
+    force : 72 matchs notés · pièges : 29 favoris en alerte
     paris de buts évités : [('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.957, 'btts': 1.038, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
@@ -18,13 +20,14 @@
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
     🎲 Simulateur : poids de départ 25% (1 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul).
     simulation : 106 matchs joués 10000 fois · poids du simulateur 25% · 2 interdictions, 1 corrections
-    cotes de clôture suivies : 36 paris
-    bookmakers les plus justes (mêmes matchs) : onexbet (-1.0, 481 matchs), marathonbet (-0.8, 462 matchs), pmu_fr (-0.6, 446 matchs)
+    cotes de clôture suivies : 44 paris
+    bookmakers les plus justes (mêmes matchs) : onexbet (-1.0, 483 matchs), marathonbet (-0.8, 462 matchs), pmu_fr (-0.6, 448 matchs)
     autopsies gratuites : 0
-    tickets par rendement : {'match': -0.021, 'prudent': -0.034, 'equilibre': 0.178, 'gros': -0.104, 'buts': 0.04, 'mixte': 0.076, 'mixte_gros': 0.158, 'systeme': -0.086, 'jour': -0.02, 'prudence': -0.086, 'prudence_combi': -0.222} · « à éviter » de l'IA affichés seulement (102 favoris écartés, 61 % gagnés pour 58 % prévus)
+    tickets par rendement : {'match': -0.02, 'prudent': -0.014, 'equilibre': 0.178, 'gros': -0.104, 'buts': 0.078, 'mixte': 0.103, 'mixte_gros': 0.158, 'systeme': -0.086, 'jour': -0.02, 'prudence': -0.086, 'prudence_combi': -0.222} · « à éviter » de l'IA affichés seulement (102 favoris écartés, 61 % gagnés pour 58 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
   ! IA verdicts (paquet 1) : plafond IA du mois atteint (1.00 €)
-    classement et forme ESPN : 26 matchs
-    API-Football : 0 matchs enrichis, 0 requêtes (restantes aujourd'hui : None) · erreurs : ['quota API-Football du jour atteint']
-  ⚔️ Bataille du jour : Buts (cote 2,43 : Al-Hazem, Al-Ahli), 5 €, avant 15 h 50. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
+    classement et forme ESPN : 30 matchs
+    API-Football : 20 matchs enrichis, 49 requêtes (restantes aujourd'hui : 60)
+  Archive des résultats : {'lus': 785, 'total': 20654, 'joues': 20087, 'erreurs': 0}
+  ⚔️ Bataille du jour : Mixte (cote 2,98 : Arosa, Al-Fateh, Al-Fayha), 5 €, avant 15 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
 Site généré : site/index.html

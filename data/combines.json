@@ -2204,5 +2204,37 @@
     "cote": 1.39
    }
   ]
+ },
+ {
+  "jour": "2026-12-16",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.53,
+  "proba": 0.2367,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "9048f063907ae1419d234874d8a3c76c",
+    "sport_key": "soccer_poland_ekstraklasa",
+    "date": "2026-12-16T19:00:00Z",
+    "domicile": "Jagiellonia Białystok",
+    "exterieur": "Pogoń Szczecin",
+    "pari": "Victoire Jagiellonia Białystok",
+    "court": "1",
+    "cote": 1.89
+   },
+   {
+    "id": "856902312f0ebee237f30b6d052f1de8",
+    "sport_key": "soccer_spain_copa_del_rey",
+    "date": "2026-12-16T20:00:00Z",
+    "domicile": "CD Mirandés",
+    "exterieur": "Deportivo La Coruña",
+    "pari": "Victoire Deportivo La Coruña",
+    "court": "2",
+    "cote": 1.87
+   }
+  ]
  }
 ]
