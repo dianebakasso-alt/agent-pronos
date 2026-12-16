@@ -918,9 +918,44 @@ def bloc_caractere(m, classe="car"):
     except Exception:
         cc = None
     if cc:
-        lignes.append(f'<small class="{classe} car-concl">🧠 <span class="car-n">En clair</span> : {e(cc)} '
-                      f'<i>(lecture des derniers matchs, pas encore une preuve)</i></small>')
+        lignes.append(f'<small class="{classe} car-concl">🧠 <span class="car-n">En clair</span> : {e(cc)}</small>')
+    for b in _bilan_caractere(car):
+        lignes.append(f'<small class="{classe} car-bilan">📊 {e(b)}</small>')
     return "".join(lignes)
+
+
+_BILAN_CAR = {}
+
+
+def _bilan_caractere(car):
+    """📊 Le bilan de tes paris pour les signaux de ce match (data/caractere_bilan.json, 10 000 simulations) :
+    les 2 signaux les plus parlants, avec la réussite réelle contre la réussite annoncée par les cotes."""
+    if "b" not in _BILAN_CAR:
+        try:
+            _BILAN_CAR["b"] = json.loads((Path(__file__).parent / "data" / "caractere_bilan.json").read_text(encoding="utf-8"))
+        except Exception:
+            _BILAN_CAR["b"] = {}
+    sig = {(r["qui"], r["signal"]): r for r in (_BILAN_CAR["b"].get("signaux") or []) if r.get("type") == "victoire"}
+    vus = []
+    for cote in ("dom", "ext"):
+        for k, _ in ((car.get(cote) or {}).get("etiquettes") or []):
+            for qui, txt in (("équipe jouée", "SUR une équipe qui"), ("adversaire", "CONTRE une équipe qui")):
+                r = sig.get((qui, k))
+                if r:
+                    vus.append((min(r["hasard_aussi_bien"], r["hasard_aussi_mal"]), txt, r))
+    out, deja = [], set()
+    for _, txt, r in sorted(vus, key=lambda v: v[0]):
+        if (txt, r["signal"]) in deja:
+            continue
+        deja.add((txt, r["signal"]))
+        verdict = ("✅ signal confirmé" if r.get("prouve") else
+                   "plutôt bon signe" if r["reussite"] - r["annoncee"] >= 0.04 else
+                   "plutôt mauvais signe" if r["annoncee"] - r["reussite"] >= 0.04 else "ne change rien")
+        out.append(f'Tes paris {txt} {r["nom"]} : {r["reussite"] * 100:.0f} % gagnés pour '
+                   f'{r["annoncee"] * 100:.0f} % prévus par les cotes, sur {r["n"]} paris ({verdict})')
+        if len(out) == 2:
+            break
+    return out
 
 
 def _ligne_simple(x, extra=""):
@@ -1942,7 +1977,7 @@ header.reduit h1 {{ font-size:30px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
 .carte.rentable {{ border:1px solid var(--ok); padding:14px 16px; margin:12px 0; }}
 .carte.rentable p {{ margin:6px 0 0; font:500 13.5px Inter,sans-serif; }}
-.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.car-concl {{ color:var(--text); margin-top:2px; }} small.car-concl i {{ color:var(--muted); font-style:normal; font-size:12px; }}
+.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.car-concl {{ color:var(--text); margin-top:2px; }} small.car-bilan {{ font-size:12px; }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
 .jambes.simples small.atout {{ color:#f5b942; font-weight:600; }}

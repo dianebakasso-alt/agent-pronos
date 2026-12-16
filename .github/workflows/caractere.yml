@@ -1,6 +1,8 @@
-name: Caractère (essai gratuit)
+name: Caractère des équipes (bilan gratuit)
 
 on:
+  schedule:
+    - cron: "13 3 * * *"   # chaque nuit, avant la mise à jour du matin
   workflow_dispatch:
 
 permissions:
@@ -11,19 +13,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  essai:
+  bilan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: python outils/test_caractere.py
+      - run: pip install numpy
+      - name: Lire les fiches ESPN qui manquent (gratuit)
+        run: python outils/caractere_rattrapage.py 2700
+      - name: Bilan des paris avec 10 000 simulations
+        run: python outils/caractere_bilan.py
       - name: Sauvegarder
         run: |
           git config user.name "agent-pronos"
           git config user.email "agent-pronos@users.noreply.github.com"
-          git add data/fiches.json data/caractere_test.json
-          git commit -m "Caractère : essai" || exit 0
+          git add data/fiches.json data/caractere_bilan.json data/caractere_bilan.txt
+          git commit -m "Caractère : bilan" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
