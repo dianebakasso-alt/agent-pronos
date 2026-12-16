@@ -36,16 +36,8 @@
    "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
   },
   {
-   "pari": "Kashima Antlers - Tokyo Verdy : Victoire à domicile",
-   "raison": "la simulation le voit 12 points sous la cote (favori surcoté)"
-  },
-  {
    "pari": "V-Varen Nagasaki - Urawa Red Diamonds : Victoire à l'extérieur",
    "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
-  },
-  {
-   "pari": "Al-Fateh - Al-Kholood : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "Al-Fayha - Al-Nassr : Double chance extérieur (nul ou victoire)",
@@ -198,14 +190,14 @@
  ],
  "n_paris": 1750,
  "jour": "2026-12-16",
- "maj": "2026-12-16T13:05:32.480535+00:00",
+ "maj": "2026-12-16T15:39:12.907074+00:00",
  "tickets_du_jour": [
   {
    "style": "mixte_gros",
    "nom": "Mixte gros gain",
    "num": 1,
-   "cote": 8.64,
-   "chance": 0.122,
+   "cote": 9.53,
+   "chance": 0.11,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
@@ -246,20 +238,20 @@
      "pourquoi_perdre": null
     },
     {
-     "id": "f83e7ae648d3630d3faf7754b8928b19",
-     "match": "Al-Fateh - Al-Kholood",
-     "debut": "2026-12-16T14:30:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.661,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    },
-    {
      "id": "f5a85fcc3536fea2e496c940c45b775b",
      "match": "Al-Fayha - Al-Nassr",
      "debut": "2026-12-16T16:00:00Z",
      "pari": "Les 2 équipes marquent",
      "proba": 0.638,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "d13f28ebaf146721743051a28a78e84e",
+     "match": "Napoli - Fiorentina",
+     "debut": "2026-12-16T20:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.599,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
@@ -269,25 +261,12 @@
    "style": "gros",
    "nom": "Gros gain",
    "num": 1,
-   "cote": 6.68,
-   "chance": 0.108,
-   "retour": 0.723,
+   "cote": 6.43,
+   "chance": 0.116,
+   "retour": 0.749,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-11 % sur 84 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
    "jambes": [
-    {
-     "id": "3d7902323a983254952cd6eb8ea963f6",
-     "match": "Al-Shabab - Neom",
-     "debut": "2026-12-16T14:45:00Z",
-     "pari": "Victoire Al-Shabab",
-     "proba": 0.457,
-     "proba_marche": 0.457,
-     "pourquoi_perdre": {
-      "rouge": 0.088,
-      "penalty": 0.115,
-      "jour_sans": 0.289
-     }
-    },
     {
      "id": "9048f063907ae1419d234874d8a3c76c",
      "match": "Jagiellonia Białystok - Pogoń Szczecin",
@@ -313,19 +292,7 @@
       "penalty": 0.116,
       "jour_sans": 0.282
      }
-    }
-   ]
-  },
-  {
-   "style": "gros",
-   "nom": "Gros gain n°2",
-   "num": 2,
-   "cote": 6.75,
-   "chance": 0.104,
-   "retour": 0.699,
-   "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-11 % sur 84 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
-   "jambes": [
+    },
     {
      "id": "a23ab2df6f8cb0197a261ad4d3d5d9a6",
      "match": "UE Sant Andreu - Valencia",
@@ -337,32 +304,6 @@
       "rouge": 0.097,
       "penalty": 0.115,
       "jour_sans": 0.3
-     }
-    },
-    {
-     "id": "f639a408825a6c9a3649f0f59a154166",
-     "match": "Rayo Majadahonda - CA Osasuna",
-     "debut": "2026-12-16T20:00:00Z",
-     "pari": "Victoire CA Osasuna",
-     "proba": 0.52,
-     "proba_marche": 0.52,
-     "pourquoi_perdre": {
-      "rouge": 0.089,
-      "penalty": 0.109,
-      "jour_sans": 0.298
-     }
-    },
-    {
-     "id": "f83e7ae648d3630d3faf7754b8928b19",
-     "match": "Al-Fateh - Al-Kholood",
-     "debut": "2026-12-16T14:30:00Z",
-     "pari": "Victoire Al-Kholood",
-     "proba": 0.406,
-     "proba_marche": 0.406,
-     "pourquoi_perdre": {
-      "rouge": 0.099,
-      "penalty": 0.127,
-      "jour_sans": 0.267
      }
     }
    ]
@@ -447,8 +388,8 @@
    "style": "mixte",
    "nom": "Mixte",
    "num": 1,
-   "cote": 2.94,
-   "chance": 0.357,
+   "cote": 3.25,
+   "chance": 0.323,
    "retour": 1.05,
    "conseille": false,
    "raison": "Un favori + des paris de buts sur d'autres matchs.",
@@ -467,20 +408,20 @@
      }
     },
     {
-     "id": "f83e7ae648d3630d3faf7754b8928b19",
-     "match": "Al-Fateh - Al-Kholood",
-     "debut": "2026-12-16T14:30:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.661,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    },
-    {
      "id": "f5a85fcc3536fea2e496c940c45b775b",
      "match": "Al-Fayha - Al-Nassr",
      "debut": "2026-12-16T16:00:00Z",
      "pari": "Les 2 équipes marquent",
      "proba": 0.638,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "d13f28ebaf146721743051a28a78e84e",
+     "match": "Napoli - Fiorentina",
+     "debut": "2026-12-16T20:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.599,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
@@ -490,25 +431,12 @@
    "style": "systeme",
    "nom": "Système 2 sur 3",
    "num": 1,
-   "cote": 1.73,
-   "chance": 0.465,
-   "retour": 0.806,
+   "cote": 1.71,
+   "chance": 0.482,
+   "retour": 0.825,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-9 % sur 21 tickets). Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
    "jambes": [
-    {
-     "id": "3d7902323a983254952cd6eb8ea963f6",
-     "match": "Al-Shabab - Neom",
-     "debut": "2026-12-16T14:45:00Z",
-     "pari": "Victoire Al-Shabab",
-     "proba": 0.457,
-     "proba_marche": 0.457,
-     "pourquoi_perdre": {
-      "rouge": 0.088,
-      "penalty": 0.115,
-      "jour_sans": 0.289
-     }
-    },
     {
      "id": "9048f063907ae1419d234874d8a3c76c",
      "match": "Jagiellonia Białystok - Pogoń Szczecin",
@@ -533,6 +461,19 @@
       "rouge": 0.092,
       "penalty": 0.116,
       "jour_sans": 0.282
+     }
+    },
+    {
+     "id": "a23ab2df6f8cb0197a261ad4d3d5d9a6",
+     "match": "UE Sant Andreu - Valencia",
+     "debut": "2026-12-16T20:00:00Z",
+     "pari": "Victoire Valencia",
+     "proba": 0.492,
+     "proba_marche": 0.492,
+     "pourquoi_perdre": {
+      "rouge": 0.097,
+      "penalty": 0.115,
+      "jour_sans": 0.3
      }
     }
    ]
