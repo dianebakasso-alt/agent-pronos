@@ -44,10 +44,6 @@
    "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
   },
   {
-   "pari": "Al-Fayha - Al-Nassr : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Atromitos Athens - AEK Athens : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -194,14 +190,14 @@
  ],
  "n_paris": 1750,
  "jour": "2026-12-16",
- "maj": "2026-12-16T15:41:21.394164+00:00",
+ "maj": "2026-12-16T16:19:25.543027+00:00",
  "tickets_du_jour": [
   {
    "style": "mixte_gros",
    "nom": "Mixte gros gain",
    "num": 1,
-   "cote": 9.53,
-   "chance": 0.11,
+   "cote": 10.15,
+   "chance": 0.103,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
@@ -242,18 +238,18 @@
      "pourquoi_perdre": null
     },
     {
-     "id": "f5a85fcc3536fea2e496c940c45b775b",
-     "match": "Al-Fayha - Al-Nassr",
-     "debut": "2026-12-16T16:00:00Z",
+     "id": "d13f28ebaf146721743051a28a78e84e",
+     "match": "Napoli - Fiorentina",
+     "debut": "2026-12-16T20:00:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.638,
+     "proba": 0.599,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
     {
-     "id": "d13f28ebaf146721743051a28a78e84e",
-     "match": "Napoli - Fiorentina",
-     "debut": "2026-12-16T20:00:00Z",
+     "id": "fb79a90fb9fd381a5d8d65c8b5f23925",
+     "match": "Reus FC Reddis - Real Sociedad",
+     "debut": "2026-12-16T18:00:00Z",
      "pari": "Les 2 équipes marquent",
      "proba": 0.599,
      "proba_marche": null,
@@ -392,8 +388,8 @@
    "style": "mixte",
    "nom": "Mixte",
    "num": 1,
-   "cote": 3.25,
-   "chance": 0.323,
+   "cote": 3.46,
+   "chance": 0.303,
    "retour": 1.05,
    "conseille": false,
    "raison": "Un favori + des paris de buts sur d'autres matchs.",
@@ -412,18 +408,18 @@
      }
     },
     {
-     "id": "f5a85fcc3536fea2e496c940c45b775b",
-     "match": "Al-Fayha - Al-Nassr",
-     "debut": "2026-12-16T16:00:00Z",
+     "id": "d13f28ebaf146721743051a28a78e84e",
+     "match": "Napoli - Fiorentina",
+     "debut": "2026-12-16T20:00:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.638,
+     "proba": 0.599,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
     {
-     "id": "d13f28ebaf146721743051a28a78e84e",
-     "match": "Napoli - Fiorentina",
-     "debut": "2026-12-16T20:00:00Z",
+     "id": "fb79a90fb9fd381a5d8d65c8b5f23925",
+     "match": "Reus FC Reddis - Real Sociedad",
+     "debut": "2026-12-16T18:00:00Z",
      "pari": "Les 2 équipes marquent",
      "proba": 0.599,
      "proba_marche": null,
