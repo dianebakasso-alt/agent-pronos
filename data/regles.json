@@ -44,14 +44,6 @@
    "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
   },
   {
-   "pari": "Kashima Antlers - FC Machida Zelvia : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Gamba Osaka - Kashiwa Reysol : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Al-Fateh - Al-Kholood : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -206,7 +198,7 @@
  ],
  "n_paris": 1748,
  "jour": "2026-12-16",
- "maj": "2026-12-16T05:55:55.837671+00:00",
+ "maj": "2026-12-16T12:05:18.420087+00:00",
  "tickets_du_jour": [
   {
    "style": "mixte_gros",
@@ -328,9 +320,9 @@
    "style": "gros",
    "nom": "Gros gain n°2",
    "num": 2,
-   "cote": 5.61,
-   "chance": 0.123,
-   "retour": 0.688,
+   "cote": 6.75,
+   "chance": 0.104,
+   "retour": 0.699,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-10 % sur 83 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
    "jambes": [
@@ -348,19 +340,6 @@
      }
     },
     {
-     "id": "658c3c746551c326fdfd7dedeaa2928e",
-     "match": "Gamba Osaka - Kashiwa Reysol",
-     "debut": "2026-12-16T10:00:00Z",
-     "pari": "Victoire Kashiwa Reysol",
-     "proba": 0.48,
-     "proba_marche": 0.491,
-     "pourquoi_perdre": {
-      "rouge": 0.086,
-      "penalty": 0.121,
-      "jour_sans": 0.28
-     }
-    },
-    {
      "id": "f639a408825a6c9a3649f0f59a154166",
      "match": "Rayo Majadahonda - CA Osasuna",
      "debut": "2026-12-16T20:00:00Z",
@@ -371,6 +350,19 @@
       "rouge": 0.089,
       "penalty": 0.109,
       "jour_sans": 0.298
+     }
+    },
+    {
+     "id": "f83e7ae648d3630d3faf7754b8928b19",
+     "match": "Al-Fateh - Al-Kholood",
+     "debut": "2026-12-16T14:30:00Z",
+     "pari": "Victoire Al-Kholood",
+     "proba": 0.406,
+     "proba_marche": 0.406,
+     "pourquoi_perdre": {
+      "rouge": 0.099,
+      "penalty": 0.127,
+      "jour_sans": 0.267
      }
     }
    ]

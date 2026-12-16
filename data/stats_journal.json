@@ -1,6 +1,5 @@
 {
  "ligues_ok": [
-  "soccer_japan_j_league",
   "soccer_greece_super_league",
   "soccer_poland_ekstraklasa",
   "soccer_turkey_super_league",
@@ -10,6 +9,7 @@
   "soccer_belgium_first_div",
   "soccer_efl_champ",
   "soccer_usa_mls",
+  "soccer_japan_j_league",
   "soccer_spain_segunda_division"
  ],
  "ligues_ko": [
@@ -18,7 +18,7 @@
   "soccer_italy_coppa_italia",
   "soccer_uefa_europa_conference_league"
  ],
- "equipes_trouvees": 145,
+ "equipes_trouvees": 141,
  "equipes_manquees": [
   "soccer_turkey_super_league: Amed SK"
  ]
