@@ -259,6 +259,7 @@ def ligne_match(m):
         {affiche(m)}
         {barre_probas(m, vcourt)}
         {bloc_stats(m, compact=True)}
+        {pin_match(m)}
         {'<div class="car-bloc">' + bloc_caractere(m) + '</div>' if bloc_caractere(m) else ''}
         {bloc_alertes(m)}
         {bloc_buts(m, compact=True)}
@@ -287,6 +288,37 @@ def avis_analyste(c):
         flair = (f'<small class="an-b">Quand il dit « {analyste.AVIS[a["avis"]][1].lower()} » : '
                  f'{"+" if b["roi"] >= 0 else "−"}{abs(b["roi"]) * 100:.0f} % sur {b["n"]} tickets.</small>')
     return f'<p class="analyste an-{a["avis"]}">🧐 <b>L\'analyste :</b> {e(analyste.phrase(a))}{flair}</p>'
+
+
+PAR_ID = {}   # 📌 les matchs analysés par id (posé par generer) : pour l'avis de Pinnacle sur chaque pari
+
+
+def _pin_probas(m):
+    return ((m or {}).get("probas_bk") or {}).get("pinnacle") or {}
+
+
+def pin_jambe(m, court, cote=None):
+    """📌 L'avis de Pinnacle (le bookmaker le plus fiable, marge retirée) sur un pari : ses chances et sa cote juste."""
+    if isinstance(m, str):
+        m = PAR_ID.get(m)
+    pp = _pin_probas(m)
+    if not pp or not court:
+        return ""
+    p = sum(pp.get(k, 0) for k in court) if all(k in pp for k in court) else None
+    if not p:
+        return ""
+    txt = f"📌 Pinnacle : {p * 100:.0f} % de chances, cote juste {1 / p:.2f}"
+    if cote:
+        txt += f" · à {cote:.2f} : {(p * cote - 1) * 100:+.0f} %"
+    return f'<small class="pin">{e(txt.replace(".", ","))}</small>'
+
+
+def pin_match(m):
+    pp = _pin_probas(m)
+    if not all(k in pp for k in ("1", "N", "2")):
+        return ""
+    return (f'<small class="pin pin-m">📌 Pinnacle (le plus fiable) : {e(m["domicile"])} {pp["1"] * 100:.0f} % · '
+            f'nul {pp["N"] * 100:.0f} % · {e(m["exterieur"])} {pp["2"] * 100:.0f} %</small>')
 
 
 def carte_combine_estime(c, jour):
@@ -324,7 +356,7 @@ def carte_combine_estime(c, jour):
 
 def carte_systeme(c, jour=""):
     jambes = "".join(f"""<li>{ecusson(j["match"]["domicile"], 26)}{ecusson(j["match"]["exterieur"], 26)}
-          <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(j["match"]["domicile"])} – {e(j["match"]["exterieur"])} · {heure(j["match"]["debut"])}</small></div>
+          <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(j["match"]["domicile"])} – {e(j["match"]["exterieur"])} · {heure(j["match"]["debut"])}</small>{pin_jambe(j["match"], j.get("court"), j.get("cote"))}</div>
           <span class="j-cote">{j["cote"]:.2f}</span></li>""" for j in c["jambes"])
     r = ROI_STYLE.get("systeme")
     roi = (f'<p class="roi-l {"vert" if r >= 0 else "rouge"}">📈 Sur le carnet : <b>{"+" if r >= 0 else "−"}{abs(r) * 100:.0f} %</b></p>'
@@ -355,7 +387,7 @@ def carte_combine(c, jour=""):
         m = j["match"]
         jambes += f"""<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}
           <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(m["domicile"])} – {e(m["exterieur"])} · {heure(m["debut"])}</small>
-          <small class="pq-j">💡 {e(pourquoi_1n2(m, j["court"], j["cote"], None, valeur=j.get("edge", 0) > 0))}</small></div>
+          <small class="pq-j">💡 {e(pourquoi_1n2(m, j["court"], j["cote"], None, valeur=j.get("edge", 0) > 0))}</small>{pin_jambe(m, j["court"], j["cote"])}</div>
           <span class="j-cote">{j["cote"]:.2f}</span></li>{avis_jambe(j)}"""
     style = c.get("style", "equilibre")
     if c.get("estime"):
@@ -627,7 +659,7 @@ def carte_ticket(tk, style, emoji, nom, desc, badge):
         cls, titre = AVIS.get(a.get("avis"), ("att", "Analyse IA à venir"))
         jambes += f"""<li>{ecusson(j["domicile"], 26)}{ecusson(j["exterieur"], 26)}
           <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(j["domicile"])} – {e(j["exterieur"])} · {_quand(j["debut"])}</small>
-          <small class="pq-j">🤖 <b class="sm-{cls}">{titre}</b>{' : ' + e(a.get("resume", "")) if a.get("resume") else ''}</small></div>
+          <small class="pq-j">🤖 <b class="sm-{cls}">{titre}</b>{' : ' + e(a.get("resume", "")) if a.get("resume") else ''}</small>{pin_jambe(j.get("id"), j.get("court"), j.get("cote_t"))}</div>
           <span class="j-cote">{j["cote_t"]:.2f}</span></li>"""
     pari = {"type": "combine", "id": f"{style}-" + "-".join(j["id"][:6] for j in tk["jambes"]), "date": tk["jambes"][0]["debut"],
             "match": " + ".join(j["domicile"] + " – " + j["exterieur"] for j in tk["jambes"]),
@@ -674,7 +706,7 @@ def carte_prudence_combi(c, pause=None, bilan=None, titre="🧱 Le combiné prud
     if not c:
         return ""
     jambes = "".join(f"""<li>{ecusson(j["domicile"], 26)}{ecusson(j["exterieur"], 26)}
-          <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(j["domicile"])} – {e(j["exterieur"])} · {_quand(j["debut"])} · note {str(j["note"]).replace(".", ",")}/10</small></div>
+          <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(j["domicile"])} – {e(j["exterieur"])} · {_quand(j["debut"])} · note {str(j["note"]).replace(".", ",")}/10</small>{pin_jambe(j.get("id"), j.get("court"), j.get("cote_t"))}</div>
           <span class="j-cote">{j["cote_t"]:.2f}</span></li>""" for j in c["jambes"])
     b = bilan or {}
     bil = (f'<small class="pr-s">📒 Bilan réel : {b["gagnes"]} tickets gagnés sur {b["n"]}'
@@ -977,7 +1009,7 @@ def _ligne_simple(x, extra=""):
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
             f'<small>{pct(x["proba"])} de chances{extra}</small>'
             + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
-                      for k, v in (x.get("atouts") or {}).items()) + _analyse_pari(x) + _forme_maison(x) + bloc_caractere(m) + _infos_classement(x) + '</div>'
+                      for k, v in (x.get("atouts") or {}).items()) + (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) + bloc_caractere(m) + _infos_classement(x) + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
@@ -1284,7 +1316,7 @@ def section_semaine(s):
             cls, titre = AVIS.get(a.get("avis"), ("att", "Analyse en cours"))
             jambes += f"""<li>{ecusson(j["domicile"], 26)}{ecusson(j["exterieur"], 26)}
           <div class="j-txt"><b>{e(j["issue"])}</b><small>{e(j["domicile"])} – {e(j["exterieur"])} · {quand(j["debut"])}</small>
-          <small class="pq-j">🤖 <b class="sm-{cls}">{titre}</b>{' : ' + e(a.get("resume", "")) if a.get("resume") else ''}</small></div>
+          <small class="pq-j">🤖 <b class="sm-{cls}">{titre}</b>{' : ' + e(a.get("resume", "")) if a.get("resume") else ''}</small>{pin_jambe(j.get("id"), j.get("court"), j.get("cote_t"))}</div>
           <span class="j-cote">{j["cote_t"]:.2f}</span></li>"""
         pari = {"type": "combine", "id": "semaine-" + "-".join(j["id"][:6] for j in tk["jambes"]), "date": tk["jambes"][0]["debut"],
                 "match": " + ".join(j["domicile"] + " – " + j["exterieur"] for j in tk["jambes"]),
@@ -1434,6 +1466,10 @@ def statut_ia(ia):
 
 def generer(chemin, analyses, values, historique, b, infos, combos=None):
     global DUEL_IA, ROI_STYLE, IA_FIABLE, PAR_CAT, MAISON_ATOUTS
+    PAR_ID.clear()
+    PAR_ID.update({m["id"]: m for m in analyses if m.get("id")})
+    for jr in (infos.get("jours") or []):
+        PAR_ID.update({m["id"]: m for m in (jr.get("analyses") or []) if m.get("id") and m["id"] not in PAR_ID})
     MAISON_ATOUTS = (infos.get("expert") or {}).get("maison_atouts") or {}
     PAR_CAT = (infos.get("expert") or {}).get("par_cat") or {}
     DUEL_IA = infos.get("duel_ia") or {}
@@ -1989,7 +2025,8 @@ header.reduit h1 {{ font-size:30px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
 .carte.rentable {{ border:1px solid var(--ok); padding:14px 16px; margin:12px 0; }}
 .carte.rentable p {{ margin:6px 0 0; font:500 13.5px Inter,sans-serif; }}
-.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.car-concl {{ color:var(--text); margin-top:2px; }} small.car-bilan {{ font-size:12px; }}
+.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.pin {{ display:block; color:var(--muted); font-size:12px; }} small.pin-m {{ margin:4px 0 2px; }}
+small.car-concl {{ color:var(--text); margin-top:2px; }} small.car-bilan {{ font-size:12px; }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
 .jambes.simples small.atout {{ color:#f5b942; font-weight:600; }}
