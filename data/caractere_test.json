@@ -1,0 +1,559 @@
+{
+ "journal": {
+  "lues": 691,
+  "vides": 23,
+  "erreurs": 0,
+  "passe": 600,
+  "lues_auj": 91,
+  "total": 691
+ },
+ "matchs": [
+  {
+   "match": "Kashima Antlers - FC Machida Zelvia",
+   "espn": {
+    "ligue": "jpn.1",
+    "id": "401877544"
+   },
+   "caractere": {
+    "dom": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "accuse",
+       "😶 accuse le coup : n'a répondu vite que 0 fois sur 7 après avoir encaissé"
+      ],
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 3 fois sur 4 matchs où elle menait"
+      ],
+      [
+       "revient",
+       "🔄 revient au score : au moins le nul 2 fois sur 3 après avoir encaissé en premier"
+      ]
+     ],
+     "tirs": 16.8,
+     "cadres": 4.5,
+     "buts": 1.1,
+     "part_tirs": 0.59,
+     "possession": 56,
+     "conversion": 0.25,
+     "encaisses": 7,
+     "repond": 0,
+     "mene": 4,
+     "tue": 1,
+     "rattrapee": 3,
+     "encaisse_1er": 3,
+     "revient": 2
+    },
+    "ext": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "revient",
+       "🔄 revient au score : au moins le nul 3 fois sur 4 après avoir encaissé en premier"
+      ]
+     ],
+     "tirs": 18.6,
+     "cadres": 5.1,
+     "buts": 1.4,
+     "part_tirs": 0.62,
+     "possession": 61,
+     "conversion": 0.27,
+     "encaisses": 6,
+     "repond": 1,
+     "mene": 4,
+     "tue": 1,
+     "rattrapee": 1,
+     "encaisse_1er": 4,
+     "revient": 3
+    }
+   }
+  },
+  {
+   "match": "Gamba Osaka - Kashiwa Reysol",
+   "espn": {
+    "ligue": "jpn.1",
+    "id": "401877526"
+   },
+   "caractere": {
+    "dom": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "repond",
+       "💪 répond vite : a remarqué dans le quart d'heure 4 fois sur 8 après avoir encaissé"
+      ]
+     ],
+     "tirs": 14.8,
+     "cadres": 4.1,
+     "buts": 1.2,
+     "part_tirs": 0.57,
+     "possession": 56,
+     "conversion": 0.3,
+     "encaisses": 8,
+     "repond": 4,
+     "mene": 4,
+     "tue": 1,
+     "rattrapee": 1,
+     "encaisse_1er": 4,
+     "revient": 1
+    },
+    "ext": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "repond",
+       "💪 répond vite : a remarqué dans le quart d'heure 2 fois sur 4 après avoir encaissé"
+      ]
+     ],
+     "tirs": 19.4,
+     "cadres": 8.4,
+     "buts": 1.9,
+     "part_tirs": 0.73,
+     "possession": 57,
+     "conversion": 0.22,
+     "encaisses": 4,
+     "repond": 2,
+     "mene": 6,
+     "tue": 3,
+     "rattrapee": 2,
+     "encaisse_1er": 2,
+     "revient": 1
+    }
+   }
+  },
+  {
+   "match": "Al-Fateh - Al-Kholood",
+   "espn": {
+    "ligue": "ksa.1",
+    "id": "401900853"
+   },
+   "caractere": {
+    "dom": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 2 fois sur 4 matchs où elle menait"
+      ]
+     ],
+     "tirs": 10.4,
+     "cadres": 3.4,
+     "buts": 1.1,
+     "part_tirs": 0.37,
+     "possession": 39,
+     "conversion": 0.33,
+     "encaisses": 14,
+     "repond": 3,
+     "mene": 4,
+     "tue": 0,
+     "rattrapee": 2,
+     "encaisse_1er": 5,
+     "revient": 1
+    },
+    "ext": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 4 fois sur 5 matchs où elle menait"
+      ]
+     ],
+     "tirs": 12.9,
+     "cadres": 4.4,
+     "buts": 1.6,
+     "part_tirs": 0.46,
+     "possession": 45,
+     "conversion": 0.37,
+     "encaisses": 17,
+     "repond": 3,
+     "mene": 5,
+     "tue": 0,
+     "rattrapee": 4,
+     "encaisse_1er": 5,
+     "revient": 2
+    }
+   }
+  },
+  {
+   "match": "Al-Shabab - Neom",
+   "espn": {
+    "ligue": "ksa.1",
+    "id": "401900847"
+   },
+   "caractere": {
+    "dom": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "repond",
+       "💪 répond vite : a remarqué dans le quart d'heure 2 fois sur 5 après avoir encaissé"
+      ]
+     ],
+     "tirs": 16.2,
+     "cadres": 6.6,
+     "buts": 2.1,
+     "part_tirs": 0.6,
+     "possession": 50,
+     "conversion": 0.32,
+     "encaisses": 5,
+     "repond": 2,
+     "mene": 7,
+     "tue": 3,
+     "rattrapee": 2,
+     "encaisse_1er": 0,
+     "revient": 0
+    },
+    "ext": {
+     "n_stats": 7,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "sterile",
+       "🎯 domine sans marquer : 11 tirs (3 cadrés) par match pour 0,6 but"
+      ]
+     ],
+     "tirs": 10.9,
+     "cadres": 3.3,
+     "buts": 0.6,
+     "part_tirs": 0.52,
+     "possession": 58,
+     "conversion": 0.17,
+     "encaisses": 7,
+     "repond": 1,
+     "mene": 2,
+     "tue": 1,
+     "rattrapee": 0,
+     "encaisse_1er": 6,
+     "revient": 2
+    }
+   }
+  },
+  {
+   "match": "Al-Fayha - Al-Nassr",
+   "espn": {
+    "ligue": "ksa.1",
+    "id": "401900852"
+   },
+   "caractere": {
+    "dom": {
+     "n_stats": 7,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 4 fois sur 6 matchs où elle menait"
+      ],
+      [
+       "revient",
+       "🔄 revient au score : au moins le nul 3 fois sur 5 après avoir encaissé en premier"
+      ]
+     ],
+     "tirs": 11.7,
+     "cadres": 4.1,
+     "buts": 1.7,
+     "part_tirs": 0.45,
+     "possession": 49,
+     "conversion": 0.41,
+     "encaisses": 10,
+     "repond": 2,
+     "mene": 6,
+     "tue": 2,
+     "rattrapee": 4,
+     "encaisse_1er": 5,
+     "revient": 3
+    },
+    "ext": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 4 fois sur 8 matchs où elle menait"
+      ]
+     ],
+     "tirs": 16.8,
+     "cadres": 5.8,
+     "buts": 2.6,
+     "part_tirs": 0.64,
+     "possession": 53,
+     "conversion": 0.46,
+     "encaisses": 10,
+     "repond": 2,
+     "mene": 8,
+     "tue": 1,
+     "rattrapee": 4,
+     "encaisse_1er": 2,
+     "revient": 2
+    }
+   }
+  },
+  {
+   "match": "Atromitos Athens - AEK Athens",
+   "espn": {
+    "ligue": "gre.1",
+    "id": "401896749"
+   },
+   "caractere": {
+    "dom": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 2 fois sur 3 matchs où elle menait"
+      ]
+     ],
+     "tirs": 9.1,
+     "cadres": 2.6,
+     "buts": 1.0,
+     "part_tirs": 0.42,
+     "possession": 50,
+     "conversion": 0.38,
+     "encaisses": 14,
+     "repond": 2,
+     "mene": 3,
+     "tue": 1,
+     "rattrapee": 2,
+     "encaisse_1er": 4,
+     "revient": 1
+    },
+    "ext": {
+     "n_stats": 8,
+     "n_buts": 8,
+     "etiquettes": [
+      [
+       "accuse",
+       "😶 accuse le coup : n'a répondu vite que 1 fois sur 11 après avoir encaissé"
+      ],
+      [
+       "rattrapee",
+       "🫠 se fait rattraper : rejointe 3 fois sur 6 matchs où elle menait"
+      ]
+     ],
+     "tirs": 15.0,
+     "cadres": 5.1,
+     "buts": 1.9,
+     "part_tirs": 0.5,
+     "possession": 53,
+     "conversion": 0.37,
+     "encaisses": 11,
+     "repond": 1,
+     "mene": 6,
+     "tue": 1,
+     "rattrapee": 3,
+     "encaisse_1er": 3,
+     "revient": 1
+    }
+   }
+  },
+  {
+   "match": "Girona - Alavés",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "CD Castellón - Albacete",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "Reus FC Reddis - Real Sociedad",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "Jagiellonia Białystok - Pogoń Szczecin",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "Arosa - Atlético Madrid",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "Rayo Majadahonda - CA Osasuna",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "CD Mirandés - Deportivo La Coruña",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "UE Sant Andreu - Valencia",
+   "espn": null,
+   "caractere": null
+  },
+  {
+   "match": "Napoli - Fiorentina",
+   "espn": null,
+   "caractere": null
+  }
+ ],
+ "exemple_fiches": {
+  "401877505": {
+   "t": [
+    15.0,
+    17.0
+   ],
+   "c": [
+    6.0,
+    5.0
+   ],
+   "p": [
+    50.5,
+    49.5
+   ],
+   "b": [
+    [
+     45,
+     "a"
+    ],
+    [
+     54,
+     "h"
+    ],
+    [
+     77,
+     "h"
+    ],
+    [
+     78,
+     "h"
+    ]
+   ]
+  },
+  "401877514": {
+   "t": [
+    20.0,
+    21.0
+   ],
+   "c": [
+    9.0,
+    7.0
+   ],
+   "p": [
+    44.1,
+    55.9
+   ],
+   "b": [
+    [
+     41,
+     "a"
+    ],
+    [
+     44,
+     "h"
+    ],
+    [
+     49,
+     "h"
+    ],
+    [
+     90,
+     "a"
+    ],
+    [
+     90,
+     "h"
+    ]
+   ]
+  },
+  "401912591": {
+   "t": [
+    23.0,
+    18.0
+   ],
+   "c": [
+    9.0,
+    5.0
+   ],
+   "p": [
+    52.3,
+    47.7
+   ],
+   "b": [
+    [
+     85,
+     "h"
+    ],
+    [
+     88,
+     "a"
+    ]
+   ]
+  }
+ },
+ "fautes": {
+  "dom_sterile": {
+   "nom": "l'équipe qui reçoit domine mais marque peu",
+   "n": 2,
+   "gagnes": 1,
+   "roi": -0.145,
+   "roi_sans": 0.064,
+   "preuve": 0.2,
+   "deux_moities": true,
+   "actif": false
+  },
+  "dom_rattrapee": {
+   "nom": "l'équipe qui reçoit se fait souvent rattraper quand elle mène",
+   "n": 12,
+   "gagnes": 10,
+   "roi": 0.499,
+   "roi_sans": 0.038,
+   "preuve": -2.2,
+   "deux_moities": false,
+   "actif": false
+  },
+  "dom_tueuse": {
+   "nom": "l'équipe qui reçoit tue le match quand elle mène",
+   "n": 13,
+   "gagnes": 5,
+   "roi": -0.281,
+   "roi_sans": 0.082,
+   "preuve": 1.3,
+   "deux_moities": true,
+   "actif": false
+  },
+  "dom_accuse": {
+   "nom": "l'équipe qui reçoit accuse le coup quand elle encaisse",
+   "n": 8,
+   "gagnes": 5,
+   "roi": 0.174,
+   "roi_sans": 0.058,
+   "preuve": -0.3,
+   "deux_moities": false,
+   "actif": false
+  },
+  "ext_repond": {
+   "nom": "l'adversaire répond vite quand il encaisse",
+   "n": 5,
+   "gagnes": 1,
+   "roi": -0.608,
+   "roi_sans": 0.076,
+   "preuve": 1.7,
+   "deux_moities": true,
+   "actif": false
+  },
+  "ext_sterile": {
+   "nom": "l'adversaire domine mais marque peu",
+   "n": 3,
+   "gagnes": 1,
+   "roi": -0.36,
+   "roi_sans": 0.067,
+   "preuve": 0.7,
+   "deux_moities": true,
+   "actif": false
+  }
+ }
+}
