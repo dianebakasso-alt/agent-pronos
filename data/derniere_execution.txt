@@ -10,7 +10,7 @@
     direct : 99 matchs reliés aux scores en direct
     fatigue : 3 matchs avec une équipe qui joue en Europe à 3 jours
     stats : 141 équipes trouvées, 1 manquées
-    force : 70 matchs notés · pièges : 28 favoris en alerte
+    force : 70 matchs notés · pièges : 27 favoris en alerte
     paris de buts évités : [('btts', 0.65), ('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.962, 'btts': 1.044, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
@@ -26,7 +26,7 @@
   ! IA verdicts (paquet 1) : plafond IA du mois atteint (1.00 €)
     classement et forme ESPN : 30 matchs
     API-Football : 0 matchs enrichis, 0 requêtes (restantes aujourd'hui : None) · erreurs : ['quota API-Football du jour atteint']
-  Archive des résultats : {'lus': 735, 'total': 20654, 'joues': 20093, 'erreurs': 0}
+  Archive des résultats : {'lus': 735, 'total': 20654, 'joues': 20094, 'erreurs': 0}
   Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6396}
   ⚔️ Bataille du jour : Mixte (cote 3,46 : Arosa, Napoli, Reus FC Reddis), 5 €, avant 19 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
 Site généré : site/index.html
