@@ -935,7 +935,7 @@ def _forme_maison(x):
             f'{e(m["exterieur"])} {pts(fo["ext"]["pts"])} pt/match</small>')
 
 
-def bloc_caractere(m, classe="car"):
+def bloc_caractere(m, classe="car", sans_conclusion=False):
     """💪 Le caractère des deux équipes sur leurs derniers matchs (fiches ESPN) : domine sans marquer, répond vite,
     tue le match, se fait rattraper… Pour information : le chasseur de fautes vérifie sur le carnet si ça compte."""
     car = m.get("caractere") or {}
@@ -949,7 +949,7 @@ def bloc_caractere(m, classe="car"):
         cc = caractere.conclusion(car, m.get("domicile", ""), m.get("exterieur", ""))
     except Exception:
         cc = None
-    if cc:
+    if cc and not sans_conclusion:
         lignes.append(f'<small class="{classe} car-concl">🧠 <span class="car-n">En clair</span> : {e(cc)}</small>')
     for b in _bilan_caractere(car):
         lignes.append(f'<small class="{classe} car-bilan">📊 {e(b)}</small>')
@@ -971,7 +971,7 @@ def _bilan_caractere(car):
     vus = []
     for cote in ("dom", "ext"):
         for k, _ in ((car.get(cote) or {}).get("etiquettes") or []):
-            for qui, txt in (("équipe jouée", "SUR une équipe qui"), ("adversaire", "CONTRE une équipe qui")):
+            for qui, txt in (("équipe jouée", "l'équipe que tu joues"), ("adversaire", "l'équipe d'en face")):
                 r = sig.get((qui, k))
                 if r:
                     vus.append((min(r["hasard_aussi_bien"], r["hasard_aussi_mal"]), txt, r))
@@ -983,8 +983,10 @@ def _bilan_caractere(car):
         verdict = ("✅ signal confirmé" if r.get("prouve") else
                    "plutôt bon signe" if r["reussite"] - r["annoncee"] >= 0.04 else
                    "plutôt mauvais signe" if r["annoncee"] - r["reussite"] >= 0.04 else "ne change rien")
-        out.append(f'Tes paris {txt} {r["nom"]} : {r["reussite"] * 100:.0f} % gagnés pour '
-                   f'{r["annoncee"] * 100:.0f} % prévus par les cotes, sur {r["n"]} paris ({verdict})')
+        if verdict == "ne change rien":
+            continue
+        out.append(f'Dans ton historique, quand {txt} {r["nom"]} : {r["reussite"] * 100:.0f} paris gagnés sur 100, '
+                   f'les cotes en prévoyaient {r["annoncee"] * 100:.0f} ({r["n"]} paris · {verdict})')
         if len(out) == 2:
             break
     return out
@@ -1002,14 +1004,54 @@ def _analyse_pari(x):
     return f'<small class="car">{tete}{" — " + det if det else ""}</small>'
 
 
-def _ligne_simple(x, extra=""):
+def _verdict_simple(x):
+    """✅ / 👀 / ⛔ en une ligne : le verdict final (analyse + cote minimum + fautes + alertes), avec la raison principale."""
+    an = x.get("analyse")
+    if not an:
+        return ""
+    raisons = list(dict.fromkeys((an.get("contre") or []) + list(x.get("faute") or [])))
+    if an["verdict"] == "retire":
+        return f'<small class="vd vd-non">⛔ Retiré : {e(raisons[0]) if raisons else ""}</small>'
+    if raisons or x.get("prix_ok") is False:
+        r = raisons[0] if raisons else "cote trop basse pour le pari maison"
+        return f'<small class="vd vd-mid">👀 À surveiller, pas à jouer : {e(r)}</small>'
+    return '<small class="vd vd-ok">✅ À jouer : tout est au vert</small>'
+
+
+def _pin_court(x):
+    """📌 Pinnacle en une ligne : ses chances et s'il est d'accord."""
     m = x["match"]
+    pp = _pin_probas(m)
+    c = x.get("court")
+    if not pp or not c or not all(k in pp for k in c):
+        return ""
+    p = sum(pp[k] for k in c)
+    avis = ("d'accord" if p >= x["proba"] - 0.01 else "y croit un peu moins" if p > x["proba"] - 0.05 else "y croit nettement moins")
+    return f'<small class="pin">📌 Pinnacle (le plus fiable) : {p * 100:.0f} % · {avis}</small>'
+
+
+def _en_clair(m):
+    try:
+        import caractere
+        cc = caractere.conclusion(m.get("caractere") or {}, m.get("domicile", ""), m.get("exterieur", ""))
+    except Exception:
+        cc = None
+    return f'<small class="car car-concl">🧠 {e(cc)}</small>' if cc else ""
+
+
+def _ligne_simple(x, extra=""):
+    """Une ligne de pari simple : l'essentiel visible (chances, verdict, Pinnacle, en clair), le reste dans « Voir le détail »."""
+    m = x["match"]
+    atouts = "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
+                     for k, v in (x.get("atouts") or {}).items())
+    detail = (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) \
+        + bloc_caractere(m, sans_conclusion=True) + _infos_classement(x)
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
             f'<div class="j-txt"><b>{e(x["issue"])}</b><small>{e(m["domicile"])} – {e(m["exterieur"])}</small>'
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
             f'<small>{pct(x["proba"])} de chances{extra}</small>'
-            + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
-                      for k, v in (x.get("atouts") or {}).items()) + (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) + bloc_caractere(m) + _infos_classement(x) + '</div>'
+            + _verdict_simple(x) + _pin_court(x) + _en_clair(m) + atouts
+            + (f'<details class="det-p"><summary>Voir le détail</summary>{detail}</details>' if detail else "") + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
@@ -2025,7 +2067,9 @@ header.reduit h1 {{ font-size:30px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
 .carte.rentable {{ border:1px solid var(--ok); padding:14px 16px; margin:12px 0; }}
 .carte.rentable p {{ margin:6px 0 0; font:500 13.5px Inter,sans-serif; }}
-.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.pin {{ display:block; color:var(--muted); font-size:12px; }} small.pin-m {{ margin:4px 0 2px; }}
+.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.vd {{ display:block; font-weight:700; margin-top:3px; }} small.vd-ok {{ color:var(--accent); }} small.vd-mid {{ color:#e0a43a; }} small.vd-non {{ color:#ef6b6b; }}
+details.det-p {{ background:none; border:0; margin:4px 0 0; }} details.det-p summary {{ color:var(--muted); font-size:13px; cursor:pointer; padding:2px 0; }} details.det-p small {{ display:block; }}
+small.pin {{ display:block; color:var(--muted); font-size:12px; }} small.pin-m {{ margin:4px 0 2px; }}
 small.car-concl {{ color:var(--text); margin-top:2px; }} small.car-bilan {{ font-size:12px; }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
