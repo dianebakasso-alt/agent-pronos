@@ -1,23 +1,24 @@
 {
  "ligues": {
-  "soccer_greece_super_league": 9,
+  "soccer_saudi_arabia_pro_league": 9,
   "soccer_spain_copa_del_rey": 11,
   "soccer_poland_ekstraklasa": "erreur HTTP 400 \u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000��VJ�OIU�210�Q�M-.NL\u0007��\u00123sRS\u0014J�\u0015�SK\u0014R�R�J�\u0015R�R\n�3�J��j\u0001\u0000\u0000\u0000��\u0003\u0000�,\u0003�7\u0000\u0000\u0000",
-  "soccer_italy_coppa_italia": 1,
-  "soccer_saudi_arabia_pro_league": 9,
   "soccer_uefa_europa_conference_league": 18,
   "soccer_turkey_super_league": 9,
   "soccer_italy_serie_a": 10,
   "soccer_germany_bundesliga2": 9,
+  "soccer_netherlands_eredivisie": 9,
+  "soccer_italy_serie_b": 10,
   "soccer_germany_bundesliga": 9,
   "soccer_belgium_first_div": 9,
   "soccer_efl_champ": 12,
   "soccer_usa_mls": 1,
   "soccer_japan_j_league": 12,
-  "soccer_spain_segunda_division": 11
+  "soccer_spain_segunda_division": 11,
+  "soccer_greece_super_league": 9
  },
- "relies": 99,
+ "relies": 129,
  "manques": [],
  "europe": 18,
- "fatigue": 3
+ "fatigue": 6
 }

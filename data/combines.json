@@ -2242,5 +2242,37 @@
     "cote": 1.87
    }
   ]
+ },
+ {
+  "jour": "2026-12-17",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.31,
+  "proba": 0.2559,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "c4529f036d46ff186e78e6caad4e0852",
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "date": "2026-12-17T20:00:00Z",
+    "domicile": "FK Borac Banja Luka",
+    "exterieur": "Riga FC",
+    "pari": "Victoire FK Borac Banja Luka",
+    "court": "1",
+    "cote": 1.86
+   },
+   {
+    "id": "51e2451bc77c91fa96dad326642e22a9",
+    "sport_key": "soccer_uefa_europa_conference_league",
+    "date": "2026-12-17T20:00:00Z",
+    "domicile": "Panathinaikos FC",
+    "exterieur": "Brighton and Hove Albion",
+    "pari": "Victoire Brighton and Hove Albion",
+    "court": "2",
+    "cote": 1.78
+   }
+  ]
  }
 ]
