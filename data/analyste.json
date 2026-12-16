@@ -3,9 +3,9 @@
  "tickets": [
   {
    "ticket": "Mixte gros gain",
-   "cote": 8.78,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+   "cote": 8.64,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
    "ticket": "Gros gain",
@@ -29,13 +29,13 @@
    "ticket": "Prudent",
    "cote": 1.34,
    "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Mixte",
-   "cote": 2.98,
-   "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+   "cote": 2.94,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Système 2 sur 3",

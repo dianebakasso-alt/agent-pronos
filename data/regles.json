@@ -28,7 +28,7 @@
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids de départ 25% (1 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
+  "🎲 Simulateur : poids de départ 25% (5 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
  ],
  "ecartes": [
   {
@@ -204,16 +204,16 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 1744,
+ "n_paris": 1748,
  "jour": "2026-12-16",
- "maj": "2026-12-16T00:46:18.865029+00:00",
+ "maj": "2026-12-16T05:55:55.837671+00:00",
  "tickets_du_jour": [
   {
    "style": "mixte_gros",
    "nom": "Mixte gros gain",
    "num": 1,
-   "cote": 8.78,
-   "chance": 0.12,
+   "cote": 8.64,
+   "chance": 0.122,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
@@ -249,7 +249,7 @@
      "match": "Arosa - Atlético Madrid",
      "debut": "2026-12-16T20:00:00Z",
      "pari": "Plus de 2,5 buts",
-     "proba": 0.745,
+     "proba": 0.749,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -258,7 +258,7 @@
      "match": "Al-Fateh - Al-Kholood",
      "debut": "2026-12-16T14:30:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.657,
+     "proba": 0.661,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -267,7 +267,7 @@
      "match": "Al-Fayha - Al-Nassr",
      "debut": "2026-12-16T16:00:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.634,
+     "proba": 0.638,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
@@ -368,7 +368,7 @@
      "proba": 0.52,
      "proba_marche": 0.52,
      "pourquoi_perdre": {
-      "rouge": 0.088,
+      "rouge": 0.089,
       "penalty": 0.109,
       "jour_sans": 0.298
      }
@@ -381,7 +381,7 @@
    "num": 1,
    "cote": 3.53,
    "chance": 0.237,
-   "retour": 0.836,
+   "retour": 0.837,
    "conseille": false,
    "raison": "Le meilleur rapport valeur / chance du jour.",
    "jambes": [
@@ -446,7 +446,7 @@
      "pourquoi_perdre": {
       "rouge": 0.111,
       "penalty": 0.095,
-      "jour_sans": 0.372
+      "jour_sans": 0.373
      }
     }
    ]
@@ -455,8 +455,8 @@
    "style": "mixte",
    "nom": "Mixte",
    "num": 1,
-   "cote": 2.98,
-   "chance": 0.352,
+   "cote": 2.94,
+   "chance": 0.357,
    "retour": 1.05,
    "conseille": false,
    "raison": "Un favori + des paris de buts sur d'autres matchs.",
@@ -479,7 +479,7 @@
      "match": "Al-Fateh - Al-Kholood",
      "debut": "2026-12-16T14:30:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.657,
+     "proba": 0.661,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -488,7 +488,7 @@
      "match": "Al-Fayha - Al-Nassr",
      "debut": "2026-12-16T16:00:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.634,
+     "proba": 0.638,
      "proba_marche": null,
      "pourquoi_perdre": null
     }

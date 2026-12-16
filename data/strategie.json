@@ -7,10 +7,10 @@
   "cle": "mixte:2026-12-16",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 2.98,
-  "proba": 0.3525,
+  "cote": 2.94,
+  "proba": 0.3565,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
   "terrain_n": 55,
   "terrain_roi": 0.103,
@@ -45,10 +45,10 @@
   "cle": "mixte:2026-12-16",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 2.98,
-  "proba": 0.3525,
+  "cote": 2.94,
+  "proba": 0.3565,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
   "terrain_n": 55,
   "terrain_roi": 0.103,
@@ -82,10 +82,10 @@
    "cle": "mixte:2026-12-16",
    "nom": "Mixte",
    "style": "mixte",
-   "cote": 2.98,
-   "proba": 0.3525,
+   "cote": 2.94,
+   "proba": 0.3565,
    "retour": 1.05,
-   "avis": "joue",
+   "avis": "petit",
    "eviter": [],
    "terrain_n": 55,
    "terrain_roi": 0.103,
@@ -181,8 +181,8 @@
    "nom_jour": "jeudi",
    "coup": {
     "nom": "Mixte",
-    "cote": 1.79,
-    "proba": 0.5858,
+    "cote": 2.35,
+    "proba": 0.446,
     "retour": 1.05,
     "matchs": [
      {
@@ -191,37 +191,32 @@
       "debut": "2026-12-17T20:00:00Z"
      },
      {
-      "nom": "Al-Hilal–Abha Club",
-      "pari": "Plus de 2,5 buts",
-      "debut": "2026-12-17T16:00:00Z"
-     },
-     {
       "nom": "AS Monaco–Lincoln Red Imps FC",
       "pari": "Plus de 2,5 buts",
       "debut": "2026-12-17T20:00:00Z"
+     },
+     {
+      "nom": "Pafos FC–Hearts",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-17T20:00:00Z"
      }
     ],
-    "debut": "2026-12-17T16:00:00Z"
+    "debut": "2026-12-17T20:00:00Z"
    }
   },
   {
    "jour": "2026-12-18",
    "nom_jour": "vendredi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.46,
-    "proba": 0.3036,
+    "nom": "Buts",
+    "cote": 2.63,
+    "proba": 0.3999,
     "retour": 1.05,
     "matchs": [
      {
       "nom": "Lecce–Inter Milan",
-      "pari": "Victoire Inter Milan",
-      "debut": "2026-12-18T19:45:00Z"
-     },
-     {
-      "nom": "Frosinone–Lazio",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-18T17:30:00Z"
+      "debut": "2026-12-18T19:45:00Z"
      },
      {
       "nom": "Kasimpasa SK–Fenerbahce",
@@ -237,8 +232,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.67,
-    "proba": 0.2861,
+    "cote": 3.63,
+    "proba": 0.2894,
     "retour": 1.05,
     "matchs": [
      {
@@ -265,8 +260,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.73,
-    "proba": 0.3849,
+    "cote": 2.81,
+    "proba": 0.3736,
     "retour": 1.05,
     "matchs": [
      {
@@ -275,17 +270,17 @@
       "debut": "2026-12-20T15:00:00Z"
      },
      {
-      "nom": "Atalanta BC–Napoli",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T19:45:00Z"
-     },
-     {
       "nom": "Besiktas JK–Çaykur Rizespor",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-20T16:00:00Z"
+     },
+     {
+      "nom": "1. FC Heidenheim–Eintracht Braunschweig",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-20T12:30:00Z"
      }
     ],
-    "debut": "2026-12-20T15:00:00Z"
+    "debut": "2026-12-20T12:30:00Z"
    }
   },
   {
@@ -359,11 +354,11 @@
      "nom": "Mixte",
      "role": "bataille",
      "mise": 5.0,
-     "cote": 2.98,
+     "cote": 2.94,
      "debut": "2026-12-16T14:30:00Z"
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 2,98 : Arosa, Al-Fateh, Al-Fayha), 5 €, avant 15 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Mixte (cote 2,94 : Arosa, Al-Fateh, Al-Fayha), 5 €, avant 15 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }
