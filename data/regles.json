@@ -28,16 +28,12 @@
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids de départ 25% (7 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
+  "🎲 Simulateur : poids de départ 25% (21 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul)."
  ],
  "ecartes": [
   {
    "pari": "Kasimpasa SK - Fenerbahce : Victoire à l'extérieur",
    "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
-  },
-  {
-   "pari": "Kashima Antlers - Tokyo Verdy : Victoire à domicile",
-   "raison": "la simulation le voit 12 points sous la cote (favori surcoté)"
   },
   {
    "pari": "V-Varen Nagasaki - Urawa Red Diamonds : Victoire à l'extérieur",
@@ -208,9 +204,9 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 1750,
+ "n_paris": 1766,
  "jour": "2026-12-17",
- "maj": "2026-12-16T23:22:20.344538+00:00",
+ "maj": "2026-12-16T23:31:03.497706+00:00",
  "tickets_du_jour": [
   {
    "style": "gros",
@@ -232,7 +228,7 @@
      "pourquoi_perdre": {
       "rouge": 0.093,
       "penalty": 0.114,
-      "jour_sans": 0.281
+      "jour_sans": 0.279
      }
     },
     {
@@ -358,7 +354,7 @@
    "num": 1,
    "cote": 1.13,
    "chance": 0.769,
-   "retour": 0.871,
+   "retour": 0.87,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-1 % sur 48 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
    "jambes": [
@@ -367,8 +363,8 @@
      "match": "Real Ávila - Real Madrid",
      "debut": "2026-12-17T20:00:00Z",
      "pari": "Victoire Real Madrid",
-     "proba": 0.914,
-     "proba_marche": 0.914,
+     "proba": 0.913,
+     "proba_marche": 0.913,
      "pourquoi_perdre": {
       "rouge": 0.116,
       "penalty": 0.063,
@@ -394,7 +390,7 @@
    "style": "mixte",
    "nom": "Mixte",
    "num": 1,
-   "cote": 1.83,
+   "cote": 1.84,
    "chance": 0.572,
    "retour": 1.05,
    "conseille": false,
@@ -418,7 +414,7 @@
      "match": "AS Monaco - Lincoln Red Imps FC",
      "debut": "2026-12-17T20:00:00Z",
      "pari": "Plus de 2,5 buts",
-     "proba": 0.832,
+     "proba": 0.831,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -438,7 +434,7 @@
    "nom": "Buts",
    "num": 1,
    "cote": 1.91,
-   "chance": 0.55,
+   "chance": 0.549,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 à 3 paris de buts sur des matchs différents.",
@@ -448,7 +444,7 @@
      "match": "AS Monaco - Lincoln Red Imps FC",
      "debut": "2026-12-17T20:00:00Z",
      "pari": "Plus de 2,5 buts",
-     "proba": 0.832,
+     "proba": 0.831,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -492,7 +488,7 @@
      "pourquoi_perdre": {
       "rouge": 0.093,
       "penalty": 0.114,
-      "jour_sans": 0.281
+      "jour_sans": 0.279
      }
     },
     {

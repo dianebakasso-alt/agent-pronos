@@ -7,8 +7,8 @@
   "cle": "mixte:2026-12-17",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 1.83,
-  "proba": 0.5724,
+  "cote": 1.84,
+  "proba": 0.572,
   "retour": 1.05,
   "avis": "joue",
   "eviter": [],
@@ -45,8 +45,8 @@
   "cle": "mixte:2026-12-17",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 1.83,
-  "proba": 0.5724,
+  "cote": 1.84,
+  "proba": 0.572,
   "retour": 1.05,
   "avis": "joue",
   "eviter": [],
@@ -82,8 +82,8 @@
    "cle": "mixte:2026-12-17",
    "nom": "Mixte",
    "style": "mixte",
-   "cote": 1.83,
-   "proba": 0.5724,
+   "cote": 1.84,
+   "proba": 0.572,
    "retour": 1.05,
    "avis": "joue",
    "eviter": [],
@@ -180,20 +180,25 @@
    "jour": "2026-12-18",
    "nom_jour": "vendredi",
    "coup": {
-    "nom": "Buts",
-    "cote": 2.64,
-    "proba": 0.3982,
+    "nom": "Mixte",
+    "cote": 3.84,
+    "proba": 0.2734,
     "retour": 1.05,
     "matchs": [
      {
       "nom": "Lecce–Inter Milan",
-      "pari": "Les 2 équipes marquent",
+      "pari": "Victoire Inter Milan",
       "debut": "2026-12-18T19:45:00Z"
      },
      {
       "nom": "Kasimpasa SK–Fenerbahce",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-18T17:00:00Z"
+     },
+     {
+      "nom": "FC Energie Cottbus–Holstein Kiel",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-18T17:30:00Z"
      }
     ],
     "debut": "2026-12-18T17:00:00Z"
@@ -204,8 +209,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.53,
-    "proba": 0.2975,
+    "cote": 3.49,
+    "proba": 0.301,
     "retour": 1.05,
     "matchs": [
      {
@@ -232,8 +237,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.9,
-    "proba": 0.3624,
+    "cote": 2.87,
+    "proba": 0.3662,
     "retour": 1.05,
     "matchs": [
      {
@@ -344,11 +349,11 @@
      "nom": "Mixte",
      "role": "bataille",
      "mise": 5.0,
-     "cote": 1.83,
+     "cote": 1.84,
      "debut": "2026-12-17T16:00:00Z"
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 1,83 : FC Nordsjaelland, AS Monaco, Al-Hilal), 5 €, avant 17 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Mixte (cote 1,84 : FC Nordsjaelland, AS Monaco, Al-Hilal), 5 €, avant 17 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }
