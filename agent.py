@@ -27,6 +27,7 @@ import regles
 import simulation
 import crible
 import archive
+import caractere
 import stats
 import strategie
 import site_web
@@ -1090,6 +1091,16 @@ def main():
             moteur._ARCHIVE.clear()
         except Exception as e:
             print(f"  ! Archive des résultats : {e}")
+        try:   # 💪 caractère des équipes : domine sans marquer, répond vite, tue le match… (fiches ESPN, gratuit)
+            print(f"  Caractère des équipes : {caractere.maj([a for j in jours for a in j['analyses']], carnet, moteur.archive_index())}")
+        except Exception as e:
+            print(f"  ! Caractère des équipes : {e}")
+    for j in jours:
+        for a in j["analyses"]:
+            try:
+                a["caractere"] = caractere.pour_match(moteur.archive_index(), a.get("espn"), a.get("debut"))
+            except Exception:
+                a["caractere"] = None
     for j in jours:
         jj = [a for a in j["analyses"] if not a.get("deja_commence")]
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]

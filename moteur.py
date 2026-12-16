@@ -718,6 +718,13 @@ FAUTES_SURVEILLEES = {
     "bas_contre_haut": "équipe du bas du classement contre une du haut",
     "absences_cles": "un joueur clé (meilleur buteur ou passeur) absent",
     "forme_contre": "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire",
+    # 💪 caractère des équipes (fiches ESPN) : en observation, écartés seulement si la preuve est solide
+    "dom_sterile": "l'équipe qui reçoit domine mais marque peu",
+    "dom_rattrapee": "l'équipe qui reçoit se fait souvent rattraper quand elle mène",
+    "dom_tueuse": "l'équipe qui reçoit tue le match quand elle mène",
+    "dom_accuse": "l'équipe qui reçoit accuse le coup quand elle encaisse",
+    "ext_repond": "l'adversaire répond vite quand il encaisse",
+    "ext_sterile": "l'adversaire domine mais marque peu",
 }
 FAUTE_N_MIN, FAUTE_SE = 40, 2.5
 
@@ -763,6 +770,17 @@ def archive_index():
     return _ARCHIVE["idx"]
 
 
+def _traits_caractere(espn, avant, car=None):
+    """💪 Les signaux « caractère » d'un match (domine sans marquer, se fait rattraper…), calculés avant le match."""
+    try:
+        import caractere
+        if car is None:
+            car = caractere.pour_match(archive_index(), espn, avant)
+        return caractere.traits(car)
+    except Exception:
+        return []
+
+
 def forme_comparee(hist, dom, ext, avant, espn=None):
     """📈 Qui est en meilleure forme récente ? « forme_pour » si l'équipe qui reçoit a pris plus de points par match.
     D'abord sur l'archive ESPN (tous les vrais matchs des deux équipes, toutes compétitions) ;
@@ -799,7 +817,7 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     for p in rej:   # 📈 la forme récente se recalcule sur le carnet : elle compte aussi pour les anciens paris
         j = p["jambes"][0]
         fc = forme_comparee(hist, j["domicile"], j["exterieur"], j["date"], j.get("espn"))
-        traits[id(p)] = list(j.get("traits") or []) + ([fc["trait"]] if fc else [])
+        traits[id(p)] = list(j.get("traits") or []) + ([fc["trait"]] if fc else []) + _traits_caractere(j.get("espn"), j["date"])
 
     def seg(ps):
         x = [p["gain"] / p["mise"] for p in ps if p.get("mise")]
@@ -847,7 +865,8 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
             if fautes is not None:   # 🕵️ les fautes connues : écarté du « bon prix »
                 import autopsie
                 tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m) \
-                    + ([x["forme"]["trait"]] if x["forme"] else [])
+                    + ([x["forme"]["trait"]] if x["forme"] else []) \
+                    + _traits_caractere(m.get("espn"), m.get("debut"), m.get("caractere"))
                 f = [fautes[t]["nom"] for t in tr if (fautes.get(t) or {}).get("actif")]
                 if (m.get("verdict_ia") or {}).get("verdict") == "eviter":
                     f.append("l'IA a lu l'actu et dit d'éviter ce match")

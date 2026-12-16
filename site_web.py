@@ -259,6 +259,7 @@ def ligne_match(m):
         {affiche(m)}
         {barre_probas(m, vcourt)}
         {bloc_stats(m, compact=True)}
+        {'<div class="car-bloc">' + bloc_caractere(m) + '</div>' if bloc_caractere(m) else ''}
         {bloc_alertes(m)}
         {bloc_buts(m, compact=True)}
         <div class="cases">{cases}</div>
@@ -902,6 +903,18 @@ def _forme_maison(x):
             f'{e(m["exterieur"])} {pts(fo["ext"]["pts"])} pt/match</small>')
 
 
+def bloc_caractere(m, classe="car"):
+    """💪 Le caractère des deux équipes sur leurs derniers matchs (fiches ESPN) : domine sans marquer, répond vite,
+    tue le match, se fait rattraper… Pour information : le chasseur de fautes vérifie sur le carnet si ça compte."""
+    car = m.get("caractere") or {}
+    lignes = []
+    for cote, nom in (("dom", m.get("domicile", "")), ("ext", m.get("exterieur", ""))):
+        et = [t for _, t in ((car.get(cote) or {}).get("etiquettes") or [])]
+        if et:
+            lignes.append(f'<small class="{classe}"><span class="car-n">{e(nom)}</span> : {" · ".join(e(t) for t in et)}</small>')
+    return "".join(lignes)
+
+
 def _ligne_simple(x, extra=""):
     m = x["match"]
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
@@ -909,7 +922,7 @@ def _ligne_simple(x, extra=""):
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
             f'<small>{pct(x["proba"])} de chances{extra}</small>'
             + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
-                      for k, v in (x.get("atouts") or {}).items()) + _forme_maison(x) + _infos_classement(x) + '</div>'
+                      for k, v in (x.get("atouts") or {}).items()) + _forme_maison(x) + bloc_caractere(m) + _infos_classement(x) + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
@@ -1921,6 +1934,7 @@ header.reduit h1 {{ font-size:30px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
 .carte.rentable {{ border:1px solid var(--ok); padding:14px 16px; margin:12px 0; }}
 .carte.rentable p {{ margin:6px 0 0; font:500 13.5px Inter,sans-serif; }}
+.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
 .jambes.simples small.atout {{ color:#f5b942; font-weight:600; }}

@@ -1,0 +1,29 @@
+name: Caractère (essai gratuit)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pronos
+  cancel-in-progress: false
+
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python outils/test_caractere.py
+      - name: Sauvegarder
+        run: |
+          git config user.name "agent-pronos"
+          git config user.email "agent-pronos@users.noreply.github.com"
+          git add data/fiches.json data/caractere_test.json
+          git commit -m "Caractère : essai" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
