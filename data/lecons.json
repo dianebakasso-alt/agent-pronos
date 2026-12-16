@@ -1,39 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Crawley Town - Tranmere Rovers",
-  "pari": "Victoire Tranmere Rovers",
-  "cote": 2.55,
-  "proba": 0.3731,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 15-10, cadrés 8-4, possession 38-62 %). Crawley Town a été plus dangereux (8 tirs cadrés contre 4).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Union Saint-Gilloise - Real Sociedad",
-  "pari": "Victoire Real Sociedad",
-  "cote": 2.52,
-  "proba": 0.3728,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 16-5, cadrés 5-1, possession 44-56 %). Union Saint-Gilloise a été plus dangereux (5 tirs cadrés contre 1); but décisif de Union Saint-Gilloise à la 88e.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "malchance"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Portsmouth - Swansea City",
   "pari": "Victoire Swansea City",
   "cote": 2.45,
@@ -6644,6 +6611,39 @@
   "proba": 0.4687,
   "score": "0-1",
   "pourquoi": "Score 0-1 (tirs 20-11, cadrés 11-7, possession 61-39 %). Adelaide United a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-16",
+  "match": "Gamba Osaka - Kashiwa Reysol",
+  "pari": "Victoire Kashiwa Reysol",
+  "cote": 1.77,
+  "proba": 0.4802,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 16-12, cadrés 7-5, possession 59-41 %). Gamba Osaka a été plus dangereux (7 tirs cadrés contre 5).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-16",
+  "match": "Kashima Antlers - FC Machida Zelvia",
+  "pari": "Victoire FC Machida Zelvia",
+  "cote": 2.65,
+  "proba": 0.3945,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 7-20, cadrés 1-7, possession 33-67 %). FC Machida Zelvia a dominé sans marquer assez.",
   "previsible": "non",
   "signal_rate": "",
   "tags": [

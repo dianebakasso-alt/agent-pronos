@@ -1,68 +1,68 @@
 {
- "maj": "2026-12-16T12:05:18.420087+00:00",
+ "maj": "2026-12-16T12:29:23.975605+00:00",
  "bookmakers": {
   "sport888": {
-   "n": 437,
-   "brier": 0.5821,
-   "relatif": -0.00036,
-   "favori_ok": 0.529,
-   "poids_mesure": 1.037
+   "n": 439,
+   "brier": 0.5828,
+   "relatif": -0.00029,
+   "favori_ok": 0.528,
+   "poids_mesure": 1.03
   },
   "betfair_ex_eu": {
-   "n": 491,
-   "brier": 0.585,
+   "n": 493,
+   "brier": 0.5855,
    "relatif": 0.00148,
    "favori_ok": 0.521,
    "poids_mesure": 0.863
   },
   "onexbet": {
-   "n": 483,
-   "brier": 0.5854,
-   "relatif": -0.00098,
+   "n": 485,
+   "brier": 0.586,
+   "relatif": -0.00092,
    "favori_ok": 0.53,
-   "poids_mesure": 1.103
+   "poids_mesure": 1.096
   },
   "pmu_fr": {
-   "n": 448,
-   "brier": 0.5929,
-   "relatif": -0.00062,
+   "n": 450,
+   "brier": 0.5933,
+   "relatif": -0.00072,
    "favori_ok": 0.52,
-   "poids_mesure": 1.064
+   "poids_mesure": 1.074
   },
   "winamax_fr": {
-   "n": 453,
-   "brier": 0.5914,
-   "relatif": 0.00131,
+   "n": 455,
+   "brier": 0.5919,
+   "relatif": 0.00125,
    "favori_ok": 0.525,
-   "poids_mesure": 0.877
+   "poids_mesure": 0.883
   },
   "marathonbet": {
-   "n": 462,
-   "brier": 0.5906,
-   "relatif": -0.00077,
+   "n": 464,
+   "brier": 0.5912,
+   "relatif": -0.00071,
    "favori_ok": 0.519,
-   "poids_mesure": 1.081
+   "poids_mesure": 1.073
   },
   "betclic_fr": {
-   "n": 467,
-   "brier": 0.5855,
-   "relatif": -0.00019,
+   "n": 469,
+   "brier": 0.586,
+   "relatif": -0.00021,
    "favori_ok": 0.533,
-   "poids_mesure": 1.019
+   "poids_mesure": 1.021
   },
   "pinnacle": {
-   "n": 490,
-   "brier": 0.5873,
-   "relatif": -0.00019,
+   "n": 492,
+   "brier": 0.5877,
+   "relatif": -0.00022,
    "favori_ok": 0.522,
-   "poids_mesure": 1.019
+   "poids_mesure": 1.022
   },
   "unibet_fr": {
-   "n": 479,
-   "brier": 0.59,
+   "n": 481,
+   "brier": 0.5905,
    "relatif": 0.00073,
    "favori_ok": 0.52,
-   "poids_mesure": 0.93
+   "poids_mesure": 0.929
   },
   "netbet_fr": {
    "n": 411,
