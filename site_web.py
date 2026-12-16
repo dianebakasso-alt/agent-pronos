@@ -912,6 +912,14 @@ def bloc_caractere(m, classe="car"):
         et = [t for _, t in ((car.get(cote) or {}).get("etiquettes") or [])]
         if et:
             lignes.append(f'<small class="{classe}"><span class="car-n">{e(nom)}</span> : {" · ".join(e(t) for t in et)}</small>')
+    try:
+        import caractere
+        cc = caractere.conclusion(car, m.get("domicile", ""), m.get("exterieur", ""))
+    except Exception:
+        cc = None
+    if cc:
+        lignes.append(f'<small class="{classe} car-concl">🧠 <span class="car-n">En clair</span> : {e(cc)} '
+                      f'<i>(lecture des derniers matchs, pas encore une preuve)</i></small>')
     return "".join(lignes)
 
 
@@ -1934,7 +1942,7 @@ header.reduit h1 {{ font-size:30px; }}
 .roi-l {{ font:600 12.5px Inter,sans-serif; margin:4px 0 0; }}
 .carte.rentable {{ border:1px solid var(--ok); padding:14px 16px; margin:12px 0; }}
 .carte.rentable p {{ margin:6px 0 0; font:500 13.5px Inter,sans-serif; }}
-.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }}
+.car-bloc {{ display:flex; flex-direction:column; gap:2px; margin:6px 0; }} small.car {{ display:block; color:var(--muted); line-height:1.35; }} small.car .car-n {{ display:inline; font-weight:700; color:var(--text); }} small.car-concl {{ color:var(--text); margin-top:2px; }} small.car-concl i {{ color:var(--muted); font-style:normal; font-size:12px; }}
 details.maison-bas {{ margin:6px 0 10px; font-size:13px; }} details.maison-bas summary {{ color:var(--muted); cursor:pointer; }}
 .jambes.simples li small {{ display:block; white-space:normal; }}
 .jambes.simples small.atout {{ color:#f5b942; font-weight:600; }}

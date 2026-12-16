@@ -295,3 +295,57 @@ def traits(car):
             if k in ("sterile", "rattrapee", "tueuse", "repond", "accuse"):
                 t.append(pref + k)
     return t
+
+
+# ---------------------------------------------------------------- la conclusion en une phrase
+_POINTS = {"repond": 1, "tueuse": 1, "revient": 1, "accuse": -1, "rattrapee": -1, "sterile": -1}
+
+
+def conclusion(car, dom, ext):
+    """🧠 En clair : ce que le caractère des deux équipes laisse attendre du match, en une ou deux phrases.
+    C'est une lecture des derniers matchs : elle ne change pas les tickets tant que le chasseur de fautes
+    n'a pas prouvé sur le carnet que ces signaux comptent."""
+    if not car:
+        return None
+    et = {c: {k for k, _ in ((car.get(c) or {}).get("etiquettes") or [])} for c in ("dom", "ext")}
+    nom = {"dom": dom, "ext": ext}
+    if not et["dom"] and not et["ext"]:
+        return None
+    autre = {"dom": "ext", "ext": "dom"}
+    phrases = []
+    if "rattrapee" in et["dom"] and "rattrapee" in et["ext"]:
+        phrases.append("Aucune des deux ne sait garder un avantage : un but d'avance ne sera jamais tranquille")
+    if "repond" in et["dom"] and "repond" in et["ext"]:
+        phrases.append("Les deux répondent vite quand elles encaissent : attends-toi à un match qui bouge")
+    for c in ("dom", "ext"):
+        a, b = nom[c], nom[autre[c]]
+        if "tueuse" in et[c] and ({"accuse", "rattrapee"} & et[autre[c]]):
+            phrases.append(f"Si {a} marque en premier, le match peut vite être plié : {b} a du mal à réagir")
+        if "repond" in et[c] and "rattrapee" in et[autre[c]] and "rattrapee" not in et["dom"] & et["ext"]:
+            phrases.append(f"Si {b} ouvre le score, ce n'est pas fini : {a} répond vite et {b} se fait souvent rejoindre")
+        if "sterile" in et[c]:
+            phrases.append(f"{a} risque d'avoir le ballon et des occasions sans les mettre au fond"
+                           + (f", et {b} répond vite quand elle encaisse" if "repond" in et[autre[c]] else ""))
+        if "realiste" in et[c]:
+            phrases.append(f"{a} marque beaucoup avec peu d'occasions ces temps-ci : ça peut s'arrêter")
+        if "accuse" in et[c] and "tueuse" not in et[autre[c]]:
+            phrases.append(f"Si {a} encaisse, elle réagit rarement")
+        if "revient" in et[c] and "accuse" not in et[c] and "rattrapee" not in et[autre[c]]:
+            phrases.append(f"{a} ne lâche pas quand elle est menée")
+    pts = {c: sum(_POINTS.get(k, 0) for k in et[c]) for c in ("dom", "ext")}
+    ecart = pts["dom"] - pts["ext"]
+    if abs(ecart) >= 2:
+        fort = "dom" if ecart > 0 else "ext"
+        verdict = f"Côté caractère, avantage {nom[fort]}"
+    elif phrases:
+        verdict = None
+    else:
+        return None
+    vus, uniques = set(), []
+    for p in phrases:
+        if p not in vus:
+            vus.add(p); uniques.append(p)
+    texte = ". ".join(uniques[:2])
+    if verdict:
+        texte = f"{verdict}. {texte}" if texte else verdict
+    return texte.rstrip(".") + "."
