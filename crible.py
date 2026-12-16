@@ -97,6 +97,15 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
                 al.append("l'IA dit d'éviter ce match")
             if sc and sc["n"] >= 25 and sc["roi"] <= -0.12:
                 al.append(f"championnat perdant dans la mémoire ({sc['roi'] * 100:+.0f} % sur {sc['n']} paris)")
+            an = None
+            if i["court"] in ("1", "2"):   # 🔬 même analyse que le pari maison avant de dire « à jouer »
+                try:
+                    import caractere
+                    an = caractere.analyse_pari(m, i["court"], i["proba"], c)
+                    if an["verdict"] != "jouer":
+                        al += [x for x in an["contre"] if x not in al]
+                except Exception:
+                    an = None
             retour = p * c
             jouer = retour >= RETOUR_MIN and not al and p >= SEUIL_SUR
             mx = maison_ids.get((m["id"], i["court"]))
@@ -110,7 +119,7 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
             out.append({"match": m, "court": i["court"], "issue": i["issue"], "cote": c, "bookmaker": "Betclic",
                         "proba": p, "proba_bk": i.get("proba_marche") or i["proba"], "retour": retour,
                         "alertes": al, "risque": p < SEUIL_SUR,
-                        "jouer": jouer, "maison": mx is not None,
+                        "jouer": jouer, "maison": mx is not None, "analyse": an,
                         "mem_type": st and st["n"] >= 20 and {"n": st["n"], "reel": st["reel"], "roi": st["roi"],
                                             "lib": f'{NOM_TYPE[i["court"]]} annoncée {_lib_tranche(_tranche(i.get("proba_marche") or i["proba"]))}'},
                         "mem_champ": sc and sc["n"] >= 15 and p >= SEUIL_SUR and {"n": sc["n"], "reel": sc["reel"], "roi": sc["roi"],

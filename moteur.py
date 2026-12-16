@@ -873,6 +873,15 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                 if f:
                     x["faute"] = f
                     x["prix_ok"] = False
+                try:   # 🔬 l'analyse avant de lâcher le pari : bookmakers d'accord, actu, caractère jugé par le bilan
+                    import caractere
+                    an = caractere.analyse_pari(m, "1", i["proba"], i["cote"])
+                    x["analyse"] = an
+                    if an["verdict"] != "jouer":
+                        x["faute"] = (x.get("faute") or []) + [c for c in an["contre"] if c not in (x.get("faute") or [])]
+                        x["prix_ok"] = False
+                except Exception:
+                    pass
             out.append(x)
     return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
 

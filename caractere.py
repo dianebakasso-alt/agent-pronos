@@ -349,3 +349,67 @@ def conclusion(car, dom, ext):
     if verdict:
         texte = f"{verdict}. {texte}" if texte else verdict
     return texte.rstrip(".") + "."
+
+
+# ---------------------------------------------------------------- 🔬 l'analyse avant de lâcher un pari maison
+FICHIER_BILAN = Path(__file__).parent / "data" / "caractere_bilan.json"
+
+
+def charger_bilan():
+    if "bilan" not in _CACHE:
+        try:
+            _CACHE["bilan"] = json.loads(FICHIER_BILAN.read_text(encoding="utf-8"))
+        except Exception:
+            _CACHE["bilan"] = {}
+    return _CACHE["bilan"]
+
+
+def analyse_pari(m, court, proba, cote, bilan=None):
+    """🔬 Avant de lâcher un pari maison, on le passe aux mêmes analyses que les tickets :
+    1. les bookmakers sont d'accord : au moins 5 bookmakers, références d'accord entre elles,
+       (le prix est jugé à part : cote minimum du pari maison, rendement du crible) ;
+    2. l'actu : l'IA n'a pas dit d'éviter le match, pas d'alerte « match piège » ;
+    3. le caractère, jugé par le bilan de tes paris (data/caractere_bilan.json) : un signal prouvé contre retire le pari ;
+       un signal dont le rendement est nettement moins bon que la moyenne (≥ 100 paris) le met « à surveiller ».
+    Renvoie {'verdict': 'jouer' | 'surveiller' | 'retire', 'pour': [...], 'contre': [...]}."""
+    pour, contre, retire = [], [], False
+    # 1. bookmakers
+    nb, ec = m.get("nb_bookmakers", 0), m.get("ecart_refs", 0) or 0
+    if nb < 5:
+        contre.append(f"seulement {nb} bookmakers : prix pas fiable"); retire = True
+    elif ec > 0.03:
+        contre.append("les bookmakers ne sont pas d'accord entre eux sur ce match"); retire = True
+    else:   # le prix lui-même est jugé à part (cote minimum du pari maison, rendement du crible)
+        pour.append(f"{nb} bookmakers d'accord sur ses chances ({proba:.0%})")
+    # 2. actu
+    if (m.get("verdict_ia") or {}).get("verdict") == "eviter":
+        contre.append("l'IA a lu l'actu et dit d'éviter ce match"); retire = True
+    elif (m.get("verdict_ia") or {}).get("verdict") == "jouer":
+        pour.append("l'IA a lu l'actu et valide")
+    if (m.get("pieges") or {}).get(court):
+        contre.append("alerte « match piège »")
+    # 3. caractère jugé par le bilan
+    car = m.get("caractere") or {}
+    bilan = charger_bilan() if bilan is None else bilan
+    sig = {(r["qui"], r["signal"]): r for r in (bilan.get("signaux") or []) if r.get("type") == "victoire"}
+    base = sig.get(("tous", "")) or {}
+    roi_base = base.get("roi", 0)
+    moi, lui = ("dom", "ext") if court in ("1", "1N") else ("ext", "dom")
+    for cote_eq, qui in ((moi, "équipe jouée"), (lui, "adversaire")):
+        for k, _ in ((car.get(cote_eq) or {}).get("etiquettes") or []):
+            r = sig.get((qui, k))
+            if not r:
+                continue
+            txt = ("elle " if qui == "équipe jouée" else "l'adversaire ") + r["nom"]
+            d = r["reussite"] - r["annoncee"]
+            if r.get("prouve") and d < 0:
+                contre.append(f"✅ prouvé : quand {txt}, tes paris perdent ({r['reussite']:.0%} gagnés pour {r['annoncee']:.0%} prévus)")
+                retire = True
+            elif r.get("prouve") and d > 0:
+                pour.append(f"✅ prouvé : quand {txt}, tes paris gagnent plus ({r['reussite']:.0%} pour {r['annoncee']:.0%} prévus)")
+            elif r["n"] >= 100 and r["roi"] <= roi_base - 0.05:
+                contre.append(f"quand {txt}, tes paris rapportent moins ({r['roi']:+.0%} sur {r['n']} paris, moyenne {roi_base:+.0%})")
+            elif r["n"] >= 100 and r["roi"] >= roi_base + 0.05:
+                pour.append(f"quand {txt}, tes paris rapportent plus ({r['roi']:+.0%} sur {r['n']} paris, moyenne {roi_base:+.0%})")
+    verdict = "retire" if retire else ("surveiller" if contre else "jouer")
+    return {"verdict": verdict, "pour": pour, "contre": contre}

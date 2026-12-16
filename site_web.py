@@ -958,6 +958,17 @@ def _bilan_caractere(car):
     return out
 
 
+def _analyse_pari(x):
+    """🔬 Le résultat de l'analyse faite avant de lâcher le pari (bookmakers, actu, caractère jugé par le bilan)."""
+    an = x.get("analyse")
+    if not an:
+        return ""
+    tete = {"jouer": '<b class="vert">🔬 Analysé : à jouer</b>', "surveiller": '<b>🔬 Analysé : à surveiller, pas à jouer</b>',
+            "retire": '<b class="rouge">🔬 Analysé : retiré</b>'}[an["verdict"]]
+    det = " · ".join([f"✔ {e(p)}" for p in an["pour"]] + [f"✘ {e(c)}" for c in an["contre"]])
+    return f'<small class="car">{tete}{" — " + det if det else ""}</small>'
+
+
 def _ligne_simple(x, extra=""):
     m = x["match"]
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
@@ -965,7 +976,7 @@ def _ligne_simple(x, extra=""):
             f'<span class="j-h">🕒 {heure(m["debut"])}</span>'
             f'<small>{pct(x["proba"])} de chances{extra}</small>'
             + "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
-                      for k, v in (x.get("atouts") or {}).items()) + _forme_maison(x) + bloc_caractere(m) + _infos_classement(x) + '</div>'
+                      for k, v in (x.get("atouts") or {}).items()) + _analyse_pari(x) + _forme_maison(x) + bloc_caractere(m) + _infos_classement(x) + '</div>'
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
