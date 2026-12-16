@@ -369,10 +369,10 @@ def analyse_pari(m, court, proba, cote, bilan=None):
     1. les bookmakers sont d'accord : au moins 5 bookmakers, références d'accord entre elles,
        (le prix est jugé à part : cote minimum du pari maison, rendement du crible) ;
     2. l'actu : l'IA n'a pas dit d'éviter le match, pas d'alerte « match piège » ;
-    3. le caractère, jugé par le bilan de tes paris (data/caractere_bilan.json) : un signal prouvé contre retire le pari ;
-       un signal dont le rendement est nettement moins bon que la moyenne (≥ 100 paris) le met « à surveiller ».
+    3. le caractère, jugé par le bilan de tes paris (data/caractere_bilan.json) : seul un signal PROUVÉ contre retire le pari ;
+       un signal pas encore prouvé est affiché comme tendance, sans bloquer.
     Renvoie {'verdict': 'jouer' | 'surveiller' | 'retire', 'pour': [...], 'contre': [...]}."""
-    pour, contre, retire = [], [], False
+    pour, contre, tendances, retire = [], [], [], False
     # 1. bookmakers
     nb, ec = m.get("nb_bookmakers", 0), m.get("ecart_refs", 0) or 0
     if nb < 5:
@@ -407,9 +407,10 @@ def analyse_pari(m, court, proba, cote, bilan=None):
                 retire = True
             elif r.get("prouve") and d > 0:
                 pour.append(f"✅ prouvé : quand {txt}, tes paris gagnent plus ({r['reussite']:.0%} pour {r['annoncee']:.0%} prévus)")
-            elif r["n"] >= 100 and r["roi"] <= roi_base - 0.05:
-                contre.append(f"quand {txt}, tes paris rapportent moins ({r['roi']:+.0%} sur {r['n']} paris, moyenne {roi_base:+.0%})")
-            elif r["n"] >= 100 and r["roi"] >= roi_base + 0.05:
-                pour.append(f"quand {txt}, tes paris rapportent plus ({r['roi']:+.0%} sur {r['n']} paris, moyenne {roi_base:+.0%})")
+            elif r["n"] >= 100 and abs(r["roi"] - roi_base) >= 0.05:
+                # pas encore prouvé : affiché comme tendance, ne bloque pas le pari (testé le 16/12 sur 1 387 paris :
+                # écart réel mais le hasard fait aussi bien 1 fois sur 5, et aucun écart sur le pari maison)
+                tendances.append(f"quand {txt}, tes paris rapportent {'moins' if r['roi'] < roi_base else 'plus'} "
+                                 f"({r['roi']:+.0%} sur {r['n']} paris, moyenne {roi_base:+.0%}, pas encore prouvé)")
     verdict = "retire" if retire else ("surveiller" if contre else "jouer")
-    return {"verdict": verdict, "pour": pour, "contre": contre}
+    return {"verdict": verdict, "pour": pour, "contre": contre, "tendances": tendances}

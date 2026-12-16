@@ -965,7 +965,8 @@ def _analyse_pari(x):
         return ""
     tete = {"jouer": '<b class="vert">🔬 Analysé : à jouer</b>', "surveiller": '<b>🔬 Analysé : à surveiller, pas à jouer</b>',
             "retire": '<b class="rouge">🔬 Analysé : retiré</b>'}[an["verdict"]]
-    det = " · ".join([f"✔ {e(p)}" for p in an["pour"]] + [f"✘ {e(c)}" for c in an["contre"]])
+    det = " · ".join([f"✔ {e(p)}" for p in an["pour"]] + [f"✘ {e(c)}" for c in an["contre"]]
+                     + [f"〰 {e(t)}" for t in an.get("tendances") or []])
     return f'<small class="car">{tete}{" — " + det if det else ""}</small>'
 
 
