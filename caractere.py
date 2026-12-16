@@ -413,6 +413,20 @@ def analyse_pari(m, court, proba, cote, bilan=None):
         contre.append("les bookmakers ne sont pas d'accord entre eux sur ce match"); retire = True
     else:   # le prix lui-même est jugé à part (cote minimum du pari maison, rendement du crible)
         pour.append(f"{nb} bookmakers d'accord sur ses chances ({proba:.0%})")
+    # 1 bis. 📌 l'avis de Pinnacle, le bookmaker le plus fiable (sa marge retirée)
+    pin = ((m.get("probas_bk") or {}).get("pinnacle") or {}).get(court)
+    if pin is None:
+        tendances.append("Pinnacle ne propose pas ce match")
+    else:
+        rend = pin * cote - 1
+        txt = (f"📌 Pinnacle (le plus fiable) : {pin:.0%} de chances, cote juste {1 / pin:.2f}, "
+               f"rendement attendu à {cote:.2f} : {rend:+.0%}").replace(".", ",")
+        if pin <= proba - 0.05:
+            contre.append(txt + " — Pinnacle y croit nettement moins que les autres")
+        elif pin >= proba - 0.01:
+            pour.append(txt + " — Pinnacle est d'accord")
+        else:
+            tendances.append(txt + " — Pinnacle un peu moins optimiste")
     # 2. actu
     if (m.get("verdict_ia") or {}).get("verdict") == "eviter":
         contre.append("l'IA a lu l'actu et dit d'éviter ce match"); retire = True
