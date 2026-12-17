@@ -10,7 +10,7 @@
     direct : 129 matchs reliés aux scores en direct
     fatigue : 6 matchs avec une équipe qui joue en Europe à 3 jours
     stats : 213 équipes trouvées, 1 manquées
-    force : 106 matchs notés · pièges : 43 favoris en alerte
+    force : 106 matchs notés · pièges : 44 favoris en alerte
     paris de buts évités : [('btts', 0.65), ('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.962, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
@@ -25,8 +25,8 @@
 4/4 Vérification des infos et avis d'experts par l'IA…
   ! IA verdicts (paquet 1) : plafond IA du mois atteint (1.00 €)
     classement et forme ESPN : 40 matchs
-    API-Football : 15 matchs enrichis, 34 requêtes (restantes aujourd'hui : 76)
-  Archive des résultats : {'lus': 737, 'total': 20656, 'joues': 20140, 'erreurs': 0}
-  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6406}
+    API-Football : 15 matchs enrichis, 15 requêtes (restantes aujourd'hui : 60)
+  Archive des résultats : {'lus': 592, 'total': 20656, 'joues': 20140, 'erreurs': 0}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6429}
   ⚔️ Bataille du jour : Mixte (cote 1,84 : FC Nordsjaelland, AS Monaco, Al-Hilal), 5 €, avant 17 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
 Site généré : site/index.html
