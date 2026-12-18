@@ -153,23 +153,28 @@
    "jour": "2026-12-19",
    "nom_jour": "samedi",
    "coup": {
-    "nom": "Équilibré",
-    "cote": 5.06,
-    "proba": 0.2232,
-    "retour": 1.129,
+    "nom": "Mixte",
+    "cote": 3.48,
+    "proba": 0.3021,
+    "retour": 1.05,
     "matchs": [
      {
-      "nom": "Cercle Brugge KSV–SV Zulte-Waregem",
-      "pari": "Victoire Cercle Brugge KSV",
-      "debut": "2026-12-19T17:15:00Z"
+      "nom": "Mito HollyHock–FC Tokyo",
+      "pari": "Victoire FC Tokyo",
+      "debut": "2026-12-19T05:00:00Z"
      },
      {
-      "nom": "JEF United Chiba–Cerezo Osaka",
-      "pari": "Victoire JEF United Chiba",
-      "debut": "2026-12-19T04:00:00Z"
+      "nom": "Real Sociedad B–Córdoba",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-19T17:30:00Z"
+     },
+     {
+      "nom": "Bristol City–Cardiff City",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-19T12:30:00Z"
      }
     ],
-    "debut": "2026-12-19T04:00:00Z"
+    "debut": "2026-12-19T05:00:00Z"
    }
   },
   {
@@ -178,7 +183,7 @@
    "coup": {
     "nom": "Mixte",
     "cote": 2.64,
-    "proba": 0.397,
+    "proba": 0.3971,
     "retour": 1.05,
     "matchs": [
      {
@@ -205,8 +210,8 @@
    "nom_jour": "lundi",
    "coup": {
     "nom": "Buts",
-    "cote": 3.4,
-    "proba": 0.3084,
+    "cote": 3.42,
+    "proba": 0.3073,
     "retour": 1.05,
     "matchs": [
      {

@@ -1,34 +1,32 @@
 1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…
-    🎟️ Combinés : +22% de rendement sur 57 tickets.
+    🎟️ Combinés : +20% de rendement sur 58 tickets.
 2/4 Recherche des championnats avec des matchs…
-    quota cotes : 12 championnat(s) aujourd'hui (288 crédits restants ce mois-ci)
-    ordre des championnats : Süper Lig +14 %, Serie A +13 %, Saudi Pro League +10 %, MLS +5 %, Liga 2 +3 %, Pro League +2 %, Ligue des champions -2 %, A-League -5 %
-    crédits malins : Süper Lig (palier 0, 5 matchs sous 48 h), Serie A (palier 0, 5 matchs sous 48 h), Saudi Pro League (palier 0, 1 matchs sous 48 h), MLS (palier 0, 1 matchs sous 48 h), Liga 2 (palier 0, 5 matchs sous 48 h), Pro League (palier 0, 5 matchs sous 48 h), 2. Bundesliga (palier 0, 6 matchs sous 48 h), Super League GRE (palier 0, 3 matchs sous 48 h), J1 League (palier 0, 10 matchs sous 48 h), Super League (palier 0, 3 matchs sous 48 h), Serie B (palier 0, 8 matchs sous 48 h), Championship (palier 0, 12 matchs sous 48 h)
-    12 championnats retenus
+    quota cotes : 0 championnat(s) aujourd'hui (276 crédits restants ce mois-ci)
+    0 championnats retenus
 3/4 Récupération des cotes…
-    86 matchs repris du cache (cotes d'un passage précédent)
+    183 matchs repris du cache (cotes d'un passage précédent)
     115 matchs analysés, 0 value bets
     Forme et stats des équipes…
     direct : 110 matchs reliés aux scores en direct
     fatigue : 8 matchs avec une équipe qui joue en Europe à 3 jours
     stats : 223 équipes trouvées, 1 manquées
-    force : 111 matchs notés · pièges : 47 favoris en alerte
+    force : 111 matchs notés · pièges : 48 favoris en alerte
     paris de buts évités : [('btts', 0.65), ('plus25', 0.65), ('plus25', 0.7)]
-    calibrage buts : {'moins25': 0.816, 'plus25': 0.962, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
+    calibrage buts : {'moins25': 0.816, 'plus25': 0.958, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
     🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
-    🎲 Simulateur : poids de départ 25% (21 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul).
+    🎲 Simulateur : poids de départ 25% (45 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul).
     simulation : 115 matchs joués 10000 fois · poids du simulateur 25% · 2 interdictions, 1 corrections
-    cotes de clôture suivies : 56 paris
+    cotes de clôture suivies : 81 paris
     bookmakers les plus justes (mêmes matchs) : onexbet (-1.0, 519 matchs), pmu_fr (-0.7, 463 matchs), marathonbet (-0.6, 482 matchs)
-    autopsies gratuites : 9
+    autopsies gratuites : 0
     tickets par rendement : {'match': -0.02, 'prudent': -0.004, 'equilibre': 0.157, 'gros': -0.135, 'buts': 0.049, 'mixte': 0.083, 'mixte_gros': 0.158, 'systeme': -0.061, 'maison': 0.072, 'jour': -0.02, 'prudence': -0.08, 'prudence_combi': -0.25, 'prudence_gros': -0.663} · « à éviter » de l'IA affichés seulement (102 favoris écartés, 61 % gagnés pour 58 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
   ! IA verdicts (paquet 1) : plafond IA du mois atteint (1.00 €)
-    classement et forme ESPN : 36 matchs
-    API-Football : 25 matchs enrichis, 62 requêtes (restantes aujourd'hui : 38)
-  Archive des résultats : {'lus': 666, 'total': 20730, 'joues': 20173, 'erreurs': 0}
-  Caractère des équipes : {'lues': 14, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 14, 'total': 6443}
+    classement et forme ESPN : 35 matchs
+    API-Football : 25 matchs enrichis, 25 requêtes (restantes aujourd'hui : 22)
+  Archive des résultats : {'lus': 541, 'total': 20730, 'joues': 20174, 'erreurs': 0}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6459}
   ⚔️ Bataille du jour : Buts (cote 2,62 : Kasimpasa SK, FC Energie Cottbus), 5 €, avant 18 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
 Site généré : site/index.html

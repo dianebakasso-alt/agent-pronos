@@ -2253,8 +2253,8 @@
   "proba": 0.2559,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "c4529f036d46ff186e78e6caad4e0852",
@@ -2264,7 +2264,10 @@
     "exterieur": "Riga FC",
     "pari": "Victoire FK Borac Banja Luka",
     "court": "1",
-    "cote": 1.86
+    "cote": 1.86,
+    "res": "2",
+    "score": "0-6",
+    "ok": false
    },
    {
     "id": "51e2451bc77c91fa96dad326642e22a9",
@@ -2274,7 +2277,10 @@
     "exterieur": "Brighton and Hove Albion",
     "pari": "Victoire Brighton and Hove Albion",
     "court": "2",
-    "cote": 1.78
+    "cote": 1.78,
+    "res": "N",
+    "score": "1-1",
+    "ok": false
    }
   ]
  },
