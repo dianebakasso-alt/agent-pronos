@@ -119092,7 +119092,7 @@
     "p_espn_matin": 0.4681,
     "p_espn_matin_quand": "2026-12-12T20:08:29.715469+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.85,
@@ -119101,7 +119101,9 @@
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:d1f98c3fc3a70c5b287e38df88abfb23:1",
@@ -119131,7 +119133,9 @@
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:d1f98c3fc3a70c5b287e38df88abfb23:2",
@@ -123825,7 +123829,7 @@
     "exterieur": "Al-Faisaly KSA FC",
     "championnat": "Saudi Pro League",
     "pari": "Victoire Al-Taawoun",
-    "cote": 1.87,
+    "cote": 1.95,
     "proba": 0.4668,
     "court": "1",
     "espn": {
@@ -123836,16 +123840,20 @@
     "p_espn_matin": 0.4727,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
     "p_espn_tard": 0.4394,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.87,
+  "cote": 1.95,
   "proba": 0.4668,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "cote_min_pin": 2.0,
+  "p_pinnacle": 0.4752,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:29121be04f9999a9537f38b5d0c45da4:1",
@@ -123872,7 +123880,7 @@
     "p_espn_matin": 0.4871,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.4925,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.83,
@@ -123881,7 +123889,9 @@
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:b857ec611e5bcede079ed808e01ddc22:1",
@@ -123895,7 +123905,7 @@
     "exterieur": "Parma",
     "championnat": "Serie A",
     "pari": "Victoire Sassuolo",
-    "cote": 1.71,
+    "cote": 1.85,
     "proba": 0.5288,
     "court": "1",
     "espn": {
@@ -123908,16 +123918,20 @@
      "piege"
     ],
     "p_espn_tard": 0.4953,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.71,
+  "cote": 1.85,
   "proba": 0.5288,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "cote_min_pin": 1.89,
+  "p_pinnacle": 0.5049,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:609b2e14389497dc5d19d823b8afba64:1",
@@ -123944,7 +123958,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4845,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.89,
@@ -123953,7 +123967,11 @@
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "cote_min_pin": 1.92,
+  "p_pinnacle": 0.4948,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:8ac5b003b54f97671b2b630b57721a36:1",
@@ -123980,7 +123998,7 @@
     "p_espn_matin": 0.5967,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.6007,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.6,
@@ -123989,7 +124007,9 @@
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:03d1f4b1fddf44d9feb5ef15bd00c6bb:1",
@@ -124003,7 +124023,7 @@
     "exterieur": "Real Valladolid CF",
     "championnat": "Liga 2",
     "pari": "Victoire Almería",
-    "cote": 1.64,
+    "cote": 1.69,
     "proba": 0.5273,
     "court": "1",
     "espn": {
@@ -124016,16 +124036,20 @@
     "p_espn_matin": 0.5166,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.5136,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.64,
+  "cote": 1.69,
   "proba": 0.5273,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
-  "gain": 0.0
+  "gain": 0.0,
+  "prix_ok": false,
+  "cote_min_pin": 1.84,
+  "p_pinnacle": 0.5179,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "prudence:54b31bc083b69dd4ee852c07153fc05c",
@@ -125649,7 +125673,7 @@
     "exterieur": "KV Mechelen",
     "championnat": "Pro League",
     "pari": "Victoire SK Beveren",
-    "cote": 2.0,
+    "cote": 1.84,
     "proba": 0.4649,
     "court": "1",
     "espn": {
@@ -125662,17 +125686,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4887,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 2.0,
+  "cote": 1.84,
   "proba": 0.4649,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "cote_min_pin": 1.96,
+  "p_pinnacle": 0.4859,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:e00b62b544ba4129ded230c9b0070d16:1",
@@ -125686,7 +125713,7 @@
     "exterieur": "Cagliari",
     "championnat": "Serie A",
     "pari": "Victoire Torino",
-    "cote": 2.02,
+    "cote": 1.93,
     "proba": 0.4554,
     "court": "1",
     "espn": {
@@ -125700,17 +125727,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4642,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 2.02,
+  "cote": 1.93,
   "proba": 0.4554,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "cote_min_pin": 2.03,
+  "p_pinnacle": 0.4682,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:5a118f006649487735ad8541c4190c49:1",
@@ -125724,7 +125754,7 @@
     "exterieur": "Leganés",
     "championnat": "Liga 2",
     "pari": "Victoire Sporting Gijón",
-    "cote": 1.83,
+    "cote": 1.79,
     "proba": 0.4755,
     "court": "1",
     "espn": {
@@ -125738,17 +125768,20 @@
     "p_espn_matin": 0.4735,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.477,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.83,
+  "cote": 1.79,
   "proba": 0.4755,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "cote_min_pin": 1.96,
+  "p_pinnacle": 0.4856,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:28c7c49529a439ac71761a494d42a58f:N",
@@ -125773,7 +125806,7 @@
     "p_espn_matin": 0.2371,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2363,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 3.65,
@@ -125807,7 +125840,7 @@
     "p_espn_matin": 0.1773,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.1779,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 5.25,
@@ -125971,7 +126004,7 @@
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "traits": [],
     "p_espn_tard": 0.1615,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 6.0,
@@ -126010,7 +126043,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3679,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.7,
@@ -126048,7 +126081,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4058,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.06,
@@ -126058,7 +126091,8 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:4637f4f5a05e4894dfe3abf3f9fdfdff:1",
@@ -126087,7 +126121,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4058,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.06,
@@ -126125,7 +126159,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4264,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.12,
@@ -126135,7 +126169,8 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:7bcc2e2904ac67074348683ae376805b:1",
@@ -126164,7 +126199,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4153,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.08,
@@ -126174,7 +126209,8 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "match:51dd148d76f54144195e8163ef45c1ee",
@@ -126292,7 +126328,8 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:3c3aaed2563a689287e6f1894eb8c46e:N",
@@ -126319,7 +126356,7 @@
     "p_espn_matin": 0.2594,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2612,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 3.55,
@@ -126358,7 +126395,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2438,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 4.0,
@@ -126381,7 +126418,7 @@
     "exterieur": "Gazişehir Gaziantep",
     "championnat": "Süper Lig",
     "pari": "Victoire Samsunspor",
-    "cote": 1.97,
+    "cote": 1.88,
     "proba": 0.4635,
     "court": "1",
     "espn": {
@@ -126395,14 +126432,17 @@
     ]
    }
   ],
-  "cote": 1.97,
+  "cote": 1.88,
   "proba": 0.4635,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "cote_min_pin": 2.01,
+  "p_pinnacle": 0.4745,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:ffb15b17f355aa995e3429023e9f8a4e:1",
@@ -126429,7 +126469,7 @@
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "traits": [],
     "p_espn_tard": 0.53,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.64,
@@ -126484,7 +126524,7 @@
     "exterieur": "Atromitos Athens",
     "championnat": "Super League GRE",
     "pari": "Victoire AE Kifisia FC",
-    "cote": 2.0,
+    "cote": 1.98,
     "proba": 0.4588,
     "court": "1",
     "espn": {
@@ -126500,17 +126540,20 @@
     "p_espn_matin": 0.4304,
     "p_espn_matin_quand": "2026-12-16T23:22:20.344538+00:00",
     "p_espn_tard": 0.4304,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 2.0,
+  "cote": 1.98,
   "proba": 0.4588,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true
+  "prix_ok": false,
+  "cote_min_pin": 2.22,
+  "p_pinnacle": 0.4293,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:355d1ad6db6267612a0c0d5e4c55351d:1",
@@ -126524,7 +126567,7 @@
     "exterieur": "Yokohama F Marinos",
     "championnat": "J1 League",
     "pari": "Victoire Vissel Kobe",
-    "cote": 1.75,
+    "cote": 1.8,
     "proba": 0.4802,
     "court": "1",
     "espn": {
@@ -126539,17 +126582,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4814,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.75,
+  "cote": 1.8,
   "proba": 0.4802,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.97,
+  "p_pinnacle": 0.4833,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:2d570c6c039c264ed8f61c929c0d1788:1",
@@ -126563,7 +126609,7 @@
     "exterieur": "Kalamata FC",
     "championnat": "Super League GRE",
     "pari": "Victoire OFI Crete",
-    "cote": 1.58,
+    "cote": 1.6,
     "proba": 0.514,
     "court": "1",
     "espn": {
@@ -126579,17 +126625,20 @@
     "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
     "traits": [],
     "p_espn_tard": 0.5332,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.58,
+  "cote": 1.6,
   "proba": 0.514,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.78,
+  "p_pinnacle": 0.535,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:48d2b1af534ebfc20c250fda88abd2dd:1",
@@ -126603,7 +126652,7 @@
     "exterieur": "Tokyo Verdy",
     "championnat": "J1 League",
     "pari": "Victoire Kashima Antlers",
-    "cote": 1.41,
+    "cote": 1.44,
     "proba": 0.4927,
     "court": "1",
     "espn": {
@@ -126619,17 +126668,20 @@
     "p_espn_matin": 0.5897,
     "p_espn_matin_quand": "2026-12-16T15:39:12.907074+00:00",
     "p_espn_tard": 0.5887,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.41,
+  "cote": 1.44,
   "proba": 0.4927,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.61,
+  "p_pinnacle": 0.593,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "match:170e32e5c0094c39ceb17301c4b73875",
@@ -127129,7 +127181,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4845,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.83,
@@ -127167,7 +127219,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4887,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.81,
@@ -127272,7 +127324,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3722,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.22,
@@ -127308,7 +127360,7 @@
     "p_espn_matin_quand": "2026-12-15T11:10:24.478970+00:00",
     "traits": [],
     "p_espn_tard": 0.4133,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.15,
@@ -127346,7 +127398,7 @@
      "piege"
     ],
     "p_espn_tard": 0.421,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.18,
@@ -127386,7 +127438,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4157,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.13,
@@ -127461,7 +127513,7 @@
     "exterieur": "VfL Osnabrück",
     "championnat": "2. Bundesliga",
     "pari": "Victoire 1. FC Nürnberg",
-    "cote": 1.64,
+    "cote": 1.67,
     "proba": 0.5114,
     "court": "1",
     "espn": {
@@ -127478,17 +127530,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.64,
+  "cote": 1.67,
   "proba": 0.5114,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.85,
+  "p_pinnacle": 0.5155,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:d68263f80e37846c3f4acd72ba4ce01f:1",
@@ -127517,7 +127572,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5153,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.68,
@@ -127527,7 +127582,10 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.83,
+  "p_pinnacle": 0.5216,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:5e68e61503ebe9d5f2e6705ca72f02e3:1",
@@ -127556,7 +127614,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2199,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 4.1,
@@ -127594,7 +127652,7 @@
      "exterieur"
     ],
     "p_espn_tard": 0.235,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 3.9,
@@ -127651,7 +127709,7 @@
     "exterieur": "Eintracht Braunschweig",
     "championnat": "2. Bundesliga",
     "pari": "Victoire 1. FC Heidenheim",
-    "cote": 1.5,
+    "cote": 1.6,
     "proba": 0.5296,
     "court": "1",
     "espn": {
@@ -127670,17 +127728,20 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.5181,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.5,
+  "cote": 1.6,
   "proba": 0.5296,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.79,
+  "p_pinnacle": 0.5332,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "match:5cf5b8bf9b3afa4fc78c205a510a5181",
@@ -128638,7 +128699,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.1719,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 4.9,
@@ -130023,7 +130084,7 @@
      "fragile_domicile"
     ],
     "p_espn_tard": 0.5652,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.64,
@@ -130033,7 +130094,10 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.81,
+  "p_pinnacle": 0.5258,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:47207b74621d2e64ed17987fcaf67b01:1",
@@ -130047,7 +130111,7 @@
     "exterieur": "Cremonese",
     "championnat": "Serie B",
     "pari": "Victoire Hellas Verona",
-    "cote": 1.74,
+    "cote": 1.73,
     "proba": 0.4976,
     "court": "1",
     "espn": {
@@ -130060,17 +130124,20 @@
     "p_espn_matin_quand": "2026-12-16T23:22:20.344538+00:00",
     "traits": [],
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.74,
+  "cote": 1.73,
   "proba": 0.4976,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.92,
+  "p_pinnacle": 0.4963,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:02ace7616ffddd2ba9e6334067f28600:1",
@@ -130084,7 +130151,7 @@
     "exterieur": "Blackburn Rovers",
     "championnat": "Championship",
     "pari": "Victoire Southampton",
-    "cote": 1.54,
+    "cote": 1.56,
     "proba": 0.5269,
     "court": "1",
     "espn": {
@@ -130102,17 +130169,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5796,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.54,
+  "cote": 1.56,
   "proba": 0.5269,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.66,
+  "p_pinnacle": 0.5726,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:49b6a52e56428849ae93399bf72cae75:1",
@@ -130143,7 +130213,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5385,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.71,
@@ -130153,7 +130223,10 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.79,
+  "p_pinnacle": 0.5324,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:592b678b0f51776333175cc4990ca4fd:1",
@@ -130184,7 +130257,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.483,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.81,
@@ -130194,7 +130267,10 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.92,
+  "p_pinnacle": 0.4963,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:bab6fbb8177710d49f5fc7187ebc1dea:1",
@@ -130208,7 +130284,7 @@
     "exterieur": "Charlton Athletic",
     "championnat": "Championship",
     "pari": "Victoire Millwall",
-    "cote": 1.72,
+    "cote": 1.74,
     "proba": 0.4578,
     "court": "1",
     "espn": {
@@ -130224,17 +130300,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5212,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.72,
+  "cote": 1.74,
   "proba": 0.4578,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.8,
+  "p_pinnacle": 0.529,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:bab6fbb8177710d49f5fc7187ebc1dea:2",
@@ -130264,7 +130343,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2274,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 3.78,
@@ -130303,7 +130382,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2712,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 3.53,
@@ -130342,7 +130421,7 @@
      "piege"
     ],
     "p_espn_tard": 0.1986,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 4.3,
@@ -130383,7 +130462,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4264,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.97,
@@ -130423,7 +130502,7 @@
     "p_espn_matin": 0.4797,
     "p_espn_matin_quand": "2026-12-16T23:31:03.497706+00:00",
     "p_espn_tard": 0.4853,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.85,
@@ -130433,7 +130512,10 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.94,
+  "p_pinnacle": 0.4916,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "maison:895db0c9cbd7d637d1f638734de9a2de:1",
@@ -130447,7 +130529,7 @@
     "exterieur": "Arezzo",
     "championnat": "Serie B",
     "pari": "Victoire US Catanzaro 1929",
-    "cote": 1.61,
+    "cote": 1.6,
     "proba": 0.5299,
     "court": "1",
     "espn": {
@@ -130462,17 +130544,20 @@
     "p_espn_matin": 0.5292,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5287,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
-  "cote": 1.61,
+  "cote": 1.6,
   "proba": 0.5299,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 1.76,
+  "p_pinnacle": 0.5397,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "bonprix:9900b61fc793825ddc8148f9efeb34ea:2",
@@ -130502,7 +130587,7 @@
     "p_espn_matin": 0.3163,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.3163,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 2.83,
@@ -130541,7 +130626,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4465,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.98,
@@ -130579,7 +130664,7 @@
     "p_espn_matin": 0.1541,
     "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
     "p_espn_tard": 0.1541,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 5.6,
@@ -133804,7 +133889,10 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": false
+  "prix_ok": false,
+  "cote_min_pin": 2.52,
+  "p_pinnacle": 0.3772,
+  "maj_prix": "2026-12-18T14:07+00:00"
  },
  {
   "cle": "crible:e94f5c71026ade0f402b327edd012325:1",
@@ -133835,7 +133923,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.789,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 1.15,
@@ -133875,7 +133963,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.1872,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00"
    }
   ],
   "cote": 5.0,
@@ -133952,7 +134040,7 @@
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4394,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    }
   ],
@@ -134134,7 +134222,7 @@
     "p_espn_matin": 0.6427,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.6744,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur",
      "force_contre"
@@ -134235,7 +134323,7 @@
     "p_espn_matin": 0.4527,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4605,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur"
     ]
@@ -134335,7 +134423,7 @@
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -134437,7 +134525,7 @@
     "p_espn_matin": 0.5069,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5408,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur",
      "piege",
@@ -134539,7 +134627,7 @@
     "p_espn_matin": 0.5337,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5652,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -134641,7 +134729,7 @@
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    }
   ],
@@ -134837,7 +134925,7 @@
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.7353,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -134940,7 +135028,7 @@
     "p_espn_matin": 0.362,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.3679,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur"
     ]
@@ -135040,7 +135128,7 @@
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135078,7 +135166,7 @@
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4394,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    },
    {
@@ -135100,7 +135188,7 @@
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135157,7 +135245,7 @@
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    },
    {
@@ -135179,7 +135267,7 @@
     "p_espn_matin": 0.4527,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4605,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur"
     ]
@@ -135203,7 +135291,7 @@
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -135244,7 +135332,7 @@
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4394,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    },
    {
@@ -135266,7 +135354,7 @@
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    }
   ],
@@ -135303,7 +135391,7 @@
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.7353,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -135330,7 +135418,7 @@
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -135371,7 +135459,7 @@
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.7353,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -135508,7 +135596,7 @@
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4394,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": []
    },
    {
@@ -135530,7 +135618,7 @@
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135585,7 +135673,7 @@
     "p_marche": 0.7354,
     "sim_d1": -0.1896,
     "p_espn_matin": 0.7353,
-    "p_espn_matin_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -135624,7 +135712,7 @@
     "p_marche": 0.4533,
     "sim_d1": -0.0207,
     "p_espn_matin": 0.443,
-    "p_espn_matin_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135660,7 +135748,7 @@
     "p_marche": 0.454,
     "sim_d1": -0.0734,
     "p_espn_matin": 0.4605,
-    "p_espn_matin_quand": "2026-12-18T14:00:44.784176+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:07:30.559120+00:00",
     "traits": [
      "exterieur"
     ]
