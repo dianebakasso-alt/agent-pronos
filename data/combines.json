@@ -2277,5 +2277,37 @@
     "cote": 1.78
    }
   ]
+ },
+ {
+  "jour": "2026-12-18",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.37,
+  "proba": 0.2341,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "031608049d93acb4e000b0a6b522003c",
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "date": "2026-12-18T14:45:00Z",
+    "domicile": "Al-Taawoun",
+    "exterieur": "Al-Faisaly KSA FC",
+    "pari": "Victoire Al-Taawoun",
+    "court": "1",
+    "cote": 1.95
+   },
+   {
+    "id": "47207b74621d2e64ed17987fcaf67b01",
+    "sport_key": "soccer_italy_serie_b",
+    "date": "2026-12-18T19:30:00Z",
+    "domicile": "Hellas Verona",
+    "exterieur": "Cremonese",
+    "pari": "Victoire Hellas Verona",
+    "court": "1",
+    "cote": 1.73
+   }
+  ]
  }
 ]

@@ -1,7 +1,7 @@
 {
  "compteur": {
-  "jour": "2026-12-17",
-  "n": 49
+  "jour": "2026-12-18",
+  "n": 62
  },
  "jours": {
   "fixtures:2026-12-15": [
@@ -6201,6 +6201,7688 @@
     "ext": "QPCC",
     "ext_id": 28733
    }
+  ],
+  "fixtures:2026-12-19": [
+   {
+    "id": 1657612,
+    "date": "2026-12-19T01:00:00+01:00",
+    "ligue": 591,
+    "saison": 2027,
+    "dom": "Morvant Caledonia United",
+    "dom_id": 12565,
+    "ext": "Point Fortin",
+    "ext_id": 12566
+   },
+   {
+    "id": 1657613,
+    "date": "2026-12-19T01:00:00+01:00",
+    "ligue": 591,
+    "saison": 2027,
+    "dom": "Defence Force",
+    "dom_id": 12563,
+    "ext": "Club Sando",
+    "ext_id": 12561
+   },
+   {
+    "id": 1647148,
+    "date": "2026-12-19T01:30:00+01:00",
+    "ligue": 421,
+    "saison": 2026,
+    "dom": "Dakota",
+    "dom_id": 8237,
+    "ext": "Nacional",
+    "ext_id": 8232
+   },
+   {
+    "id": 1657004,
+    "date": "2026-12-19T03:00:00+01:00",
+    "ligue": 253,
+    "saison": 2026,
+    "dom": "Vancouver Whitecaps",
+    "dom_id": 1603,
+    "ext": "New England Revolution",
+    "ext_id": 1609
+   },
+   {
+    "id": 1657652,
+    "date": "2026-12-19T03:00:00+01:00",
+    "ligue": 673,
+    "saison": 2026,
+    "dom": "Monterrey W",
+    "dom_id": 14879,
+    "ext": "América W",
+    "ext_id": 14868
+   },
+   {
+    "id": 1556192,
+    "date": "2026-12-19T05:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "JEF United Chiba",
+    "dom_id": 301,
+    "ext": "Cerezo Osaka",
+    "ext_id": 291
+   },
+   {
+    "id": 1556196,
+    "date": "2026-12-19T05:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Kyoto Sanga",
+    "dom_id": 302,
+    "ext": "Fagiano Okayama",
+    "ext_id": 310
+   },
+   {
+    "id": 1593721,
+    "date": "2026-12-19T05:00:00+01:00",
+    "ligue": 188,
+    "saison": 2026,
+    "dom": "Wellington Phoenix",
+    "dom_id": 942,
+    "ext": "Auckland",
+    "ext_id": 24608
+   },
+   {
+    "id": 1556197,
+    "date": "2026-12-19T06:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Mito Hollyhock",
+    "dom_id": 305,
+    "ext": "FC Tokyo",
+    "ext_id": 292
+   },
+   {
+    "id": 1556198,
+    "date": "2026-12-19T06:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Nagoya Grampus",
+    "dom_id": 288,
+    "ext": "Sanfrecce Hiroshima",
+    "ext_id": 282
+   },
+   {
+    "id": 1556191,
+    "date": "2026-12-19T06:30:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Avispa Fukuoka",
+    "dom_id": 316,
+    "ext": "Shimizu S-pulse",
+    "ext_id": 283
+   },
+   {
+    "id": 1556200,
+    "date": "2026-12-19T06:30:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "V-varen Nagasaki",
+    "dom_id": 285,
+    "ext": "Urawa",
+    "ext_id": 287
+   },
+   {
+    "id": 1632138,
+    "date": "2026-12-19T06:55:00+01:00",
+    "ligue": 190,
+    "saison": 2026,
+    "dom": "Melbourne City W",
+    "dom_id": 1971,
+    "ext": "Melbourne Victory W",
+    "ext_id": 1976
+   },
+   {
+    "id": 1556194,
+    "date": "2026-12-19T07:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Kashima",
+    "dom_id": 290,
+    "ext": "Tokyo Verdy",
+    "ext_id": 306
+   },
+   {
+    "id": 1556199,
+    "date": "2026-12-19T07:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Vissel Kobe",
+    "dom_id": 289,
+    "ext": "Yokohama F. Marinos",
+    "ext_id": 296
+   },
+   {
+    "id": 1593722,
+    "date": "2026-12-19T07:00:00+01:00",
+    "ligue": 188,
+    "saison": 2026,
+    "dom": "Brisbane Roar",
+    "dom_id": 947,
+    "ext": "Western Sydney Wanderers",
+    "ext_id": 939
+   },
+   {
+    "id": 1632137,
+    "date": "2026-12-19T07:00:00+01:00",
+    "ligue": 190,
+    "saison": 2026,
+    "dom": "Canberra United W",
+    "dom_id": 1970,
+    "ext": "Newcastle Jets FC W",
+    "ext_id": 1975
+   },
+   {
+    "id": 1556193,
+    "date": "2026-12-19T08:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Gamba Osaka",
+    "dom_id": 293,
+    "ext": "Machida Zelvia",
+    "ext_id": 303
+   },
+   {
+    "id": 1556195,
+    "date": "2026-12-19T08:00:00+01:00",
+    "ligue": 98,
+    "saison": 2027,
+    "dom": "Kawasaki Frontale",
+    "dom_id": 294,
+    "ext": "Kashiwa Reysol",
+    "ext_id": 281
+   },
+   {
+    "id": 1607349,
+    "date": "2026-12-19T08:00:00+01:00",
+    "ligue": 380,
+    "saison": 2026,
+    "dom": "Eastern",
+    "dom_id": 4451,
+    "ext": "Warriors",
+    "ext_id": 4207
+   },
+   {
+    "id": 1657654,
+    "date": "2026-12-19T09:00:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "LCS",
+    "dom_id": 20976,
+    "ext": "Majantja",
+    "ext_id": 25065
+   },
+   {
+    "id": 1601177,
+    "date": "2026-12-19T09:30:00+01:00",
+    "ligue": 278,
+    "saison": 2026,
+    "dom": "Penang",
+    "dom_id": 2504,
+    "ext": "Negeri Sembilan",
+    "ext_id": 2502
+   },
+   {
+    "id": 1635049,
+    "date": "2026-12-19T09:30:00+01:00",
+    "ligue": 637,
+    "saison": 2027,
+    "dom": "Long An",
+    "dom_id": 9165,
+    "ext": "Binh Duong",
+    "ext_id": 3668
+   },
+   {
+    "id": 1637752,
+    "date": "2026-12-19T09:30:00+01:00",
+    "ligue": 275,
+    "saison": 2026,
+    "dom": "Dejan",
+    "dom_id": 24994,
+    "ext": "Persela Lamongan",
+    "ext_id": 2450
+   },
+   {
+    "id": 1640146,
+    "date": "2026-12-19T09:30:00+01:00",
+    "ligue": 398,
+    "saison": 2027,
+    "dom": "Abahani",
+    "dom_id": 5009,
+    "ext": "Mohammedan Dhaka",
+    "ext_id": 5014
+   },
+   {
+    "id": 1640148,
+    "date": "2026-12-19T09:30:00+01:00",
+    "ligue": 398,
+    "saison": 2027,
+    "dom": "City Club",
+    "dom_id": 28429,
+    "ext": "Dhaka Wanderers",
+    "ext_id": 25415
+   },
+   {
+    "id": 1593723,
+    "date": "2026-12-19T09:40:00+01:00",
+    "ligue": 188,
+    "saison": 2026,
+    "dom": "Melbourne City",
+    "dom_id": 945,
+    "ext": "Melbourne Victory",
+    "ext_id": 944
+   },
+   {
+    "id": 1632139,
+    "date": "2026-12-19T10:00:00+01:00",
+    "ligue": 190,
+    "saison": 2026,
+    "dom": "Perth Glory FC W",
+    "dom_id": 1969,
+    "ext": "Western Sydney Wanderers W",
+    "ext_id": 1974
+   },
+   {
+    "id": 1634883,
+    "date": "2026-12-19T10:00:00+01:00",
+    "ligue": 588,
+    "saison": 2026,
+    "dom": "Ayeyawady United",
+    "dom_id": 12523,
+    "ext": "Sagaing United",
+    "ext_id": 12528
+   },
+   {
+    "id": 1634884,
+    "date": "2026-12-19T10:00:00+01:00",
+    "ligue": 588,
+    "saison": 2026,
+    "dom": "Myawady",
+    "dom_id": 19048,
+    "ext": "Dagon",
+    "ext_id": 12532
+   },
+   {
+    "id": 1657655,
+    "date": "2026-12-19T10:00:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "Members",
+    "dom_id": 26611,
+    "ext": "Mzamane",
+    "ext_id": 25066
+   },
+   {
+    "id": 1634885,
+    "date": "2026-12-19T10:30:00+01:00",
+    "ligue": 588,
+    "saison": 2026,
+    "dom": "Thitsar Arman",
+    "dom_id": 24091,
+    "ext": "Yangon Royals",
+    "ext_id": 28338
+   },
+   {
+    "id": 1569488,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 705,
+    "saison": 2026,
+    "dom": "Empoli U20",
+    "dom_id": 24730,
+    "ext": "Genoa U20",
+    "ext_id": 24732
+   },
+   {
+    "id": 1590515,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 552,
+    "saison": 2026,
+    "dom": "Fatsa Belediyespor",
+    "dom_id": 7404,
+    "ext": "Kartal Bulvarspor",
+    "ext_id": 19301
+   },
+   {
+    "id": 1590518,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 552,
+    "saison": 2026,
+    "dom": "Küçükçekmece Sinopspor",
+    "dom_id": 21994,
+    "ext": "Orduspor 1967",
+    "ext_id": 17261
+   },
+   {
+    "id": 1590519,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 552,
+    "saison": 2026,
+    "dom": "Pazarspor",
+    "dom_id": 7420,
+    "ext": "Beykoz Anadolu",
+    "ext_id": 3609
+   },
+   {
+    "id": 1590521,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 552,
+    "saison": 2026,
+    "dom": "Zonguldak Kömürspor",
+    "dom_id": 3611,
+    "ext": "Galata",
+    "ext_id": 26465
+   },
+   {
+    "id": 1590826,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 553,
+    "saison": 2026,
+    "dom": "Kepezspor",
+    "dom_id": 6529,
+    "ext": "Bigaspor",
+    "ext_id": 6512
+   },
+   {
+    "id": 1591125,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 554,
+    "saison": 2026,
+    "dom": "Adana Adaletgucu",
+    "dom_id": 27999,
+    "ext": "Kırıkkale Büyük Anadolu",
+    "ext_id": 6531
+   },
+   {
+    "id": 1591126,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 554,
+    "saison": 2026,
+    "dom": "Bitlis Özgüzelderespor",
+    "dom_id": 6513,
+    "ext": "Ağrı 1970",
+    "ext_id": 6509
+   },
+   {
+    "id": 1591129,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 554,
+    "saison": 2026,
+    "dom": "Kırşehir Belediyespor",
+    "dom_id": 6341,
+    "ext": "Adanaspor",
+    "ext_id": 3564
+   },
+   {
+    "id": 1591130,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 554,
+    "saison": 2026,
+    "dom": "Yeşilyurt Belediyespor",
+    "dom_id": 6541,
+    "ext": "Yeni Mersin Idmanyurdu",
+    "ext_id": 6546
+   },
+   {
+    "id": 1591432,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "68 Aksaray Belediyespor",
+    "dom_id": 6507,
+    "ext": "Menemen FK",
+    "ext_id": 3599
+   },
+   {
+    "id": 1591437,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "Muş Sport Klübü",
+    "dom_id": 6536,
+    "ext": "Şanlıurfaspor",
+    "ext_id": 3613
+   },
+   {
+    "id": 1591722,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "24 Erzincanspor",
+    "dom_id": 7392,
+    "ext": "1461 Trabzon FK",
+    "ext_id": 6340
+   },
+   {
+    "id": 1601957,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 419,
+    "saison": 2026,
+    "dom": "Araz",
+    "dom_id": 11238,
+    "ext": "Şamaxı FK",
+    "ext_id": 666
+   },
+   {
+    "id": 1623737,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Pisa U19",
+    "dom_id": 15674,
+    "ext": "Benevento U19",
+    "ext_id": 15655
+   },
+   {
+    "id": 1629519,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 1240,
+    "saison": 2026,
+    "dom": "İstanbul Başakşehir U19",
+    "dom_id": 16397,
+    "ext": "Erzurumspor U19",
+    "ext_id": 28243
+   },
+   {
+    "id": 1629521,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 1240,
+    "saison": 2026,
+    "dom": "Galatasaray U19",
+    "dom_id": 7900,
+    "ext": "Alanyaspor U19",
+    "ext_id": 28240
+   },
+   {
+    "id": 1629522,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 1240,
+    "saison": 2026,
+    "dom": "Genclerbirligi U19",
+    "dom_id": 28247,
+    "ext": "Corum U19",
+    "ext_id": 28242
+   },
+   {
+    "id": 1629524,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 1240,
+    "saison": 2026,
+    "dom": "Konyaspor U19",
+    "dom_id": 28251,
+    "ext": "Eyupspor U19",
+    "ext_id": 28244
+   },
+   {
+    "id": 1635050,
+    "date": "2026-12-19T11:00:00+01:00",
+    "ligue": 637,
+    "saison": 2027,
+    "dom": "Sanna Khanh Hoa",
+    "dom_id": 3677,
+    "ext": "Văn Hiến",
+    "ext_id": 26603
+   },
+   {
+    "id": 1657656,
+    "date": "2026-12-19T11:15:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "Lijabatho",
+    "dom_id": 20980,
+    "ext": "Limkokwing University",
+    "ext_id": 25064
+   },
+   {
+    "id": 1584508,
+    "date": "2026-12-19T11:30:00+01:00",
+    "ligue": 203,
+    "saison": 2026,
+    "dom": "Konyaspor",
+    "dom_id": 607,
+    "ext": "Eyüpspor",
+    "ext_id": 3588
+   },
+   {
+    "id": 1585869,
+    "date": "2026-12-19T11:30:00+01:00",
+    "ligue": 204,
+    "saison": 2026,
+    "dom": "Batman Petrolspor",
+    "dom_id": 7395,
+    "ext": "Antalyaspor",
+    "ext_id": 1005
+   },
+   {
+    "id": 1614371,
+    "date": "2026-12-19T11:30:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Eldense B",
+    "dom_id": 28103,
+    "ext": "SC Torrevieja",
+    "ext_id": 28104
+   },
+   {
+    "id": 1623738,
+    "date": "2026-12-19T11:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Salernitana U19",
+    "dom_id": 15679,
+    "ext": "Ascoli U19",
+    "ext_id": 15654
+   },
+   {
+    "id": 1623739,
+    "date": "2026-12-19T11:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Udinese U19",
+    "dom_id": 15684,
+    "ext": "Sampdoria U19",
+    "ext_id": 15680
+   },
+   {
+    "id": 1572165,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Deportivo Alavés II",
+    "dom_id": 9582,
+    "ext": "Amorebieta",
+    "ext_id": 9380
+   },
+   {
+    "id": 1572783,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 877,
+    "saison": 2026,
+    "dom": "Ucam Murcia",
+    "dom_id": 800,
+    "ext": "Deportiva Minera",
+    "ext_id": 9811
+   },
+   {
+    "id": 1592098,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Benfica U19",
+    "dom_id": 7888,
+    "ext": "Santa Clara U19",
+    "ext_id": 26301
+   },
+   {
+    "id": 1593194,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 82,
+    "saison": 2026,
+    "dom": "FC Koln W",
+    "dom_id": 1871,
+    "ext": "Stuttgart W",
+    "ext_id": 24130
+   },
+   {
+    "id": 1597854,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 865,
+    "saison": 2026,
+    "dom": "CF Os Belenenses",
+    "dom_id": 17692,
+    "ext": "Vitória de Sernache",
+    "ext_id": 4816
+   },
+   {
+    "id": 1598108,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 296,
+    "saison": 2026,
+    "dom": "Rayong FC",
+    "dom_id": 2797,
+    "ext": "Bangkok United",
+    "ext_id": 2770
+   },
+   {
+    "id": 1602781,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 297,
+    "saison": 2026,
+    "dom": "Nong Bua Pitchaya",
+    "dom_id": 2796,
+    "ext": "Songkhla",
+    "ext_id": 6604
+   },
+   {
+    "id": 1610683,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 410,
+    "saison": 2026,
+    "dom": "Kompong Dewa",
+    "dom_id": 26303,
+    "ext": "Angkor Tiger",
+    "ext_id": 5385
+   },
+   {
+    "id": 1610684,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 410,
+    "saison": 2026,
+    "dom": "NagaWorld",
+    "dom_id": 5566,
+    "ext": "Phnom Penh Crown",
+    "ext_id": 5394
+   },
+   {
+    "id": 1614374,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Soneja",
+    "dom_id": 22140,
+    "ext": "Levante II",
+    "ext_id": 9591
+   },
+   {
+    "id": 1620455,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 580,
+    "saison": 2026,
+    "dom": "Thiva",
+    "dom_id": 24880,
+    "ext": "Diagoras Agias",
+    "ext_id": 28160
+   },
+   {
+    "id": 1622029,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "Fulham U18",
+    "dom_id": 15393,
+    "ext": "Arsenal U18",
+    "ext_id": 15388
+   },
+   {
+    "id": 1622030,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "Norwich City U18",
+    "dom_id": 15395,
+    "ext": "Birmingham City U18",
+    "ext_id": 17425
+   },
+   {
+    "id": 1622031,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "Reading U18",
+    "dom_id": 15396,
+    "ext": "AFC Bournemouth U18",
+    "ext_id": 23159
+   },
+   {
+    "id": 1622032,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "Tottenham Hotspur U18",
+    "dom_id": 15398,
+    "ext": "Chelsea U18",
+    "ext_id": 15391
+   },
+   {
+    "id": 1622033,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "West Ham United U18",
+    "dom_id": 15400,
+    "ext": "Brighton U18",
+    "ext_id": 15390
+   },
+   {
+    "id": 1622359,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 695,
+    "saison": 2026,
+    "dom": "Blackburn Rovers U18",
+    "dom_id": 15375,
+    "ext": "Stoke City U18",
+    "ext_id": 15385
+   },
+   {
+    "id": 1635051,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 637,
+    "saison": 2027,
+    "dom": "Than Quang Ninh",
+    "dom_id": 3679,
+    "ext": "Bóng đá Huế",
+    "ext_id": 9162
+   },
+   {
+    "id": 1635052,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 637,
+    "saison": 2027,
+    "dom": "Hung Yen",
+    "dom_id": 28214,
+    "ext": "Ho Chi Minh",
+    "ext_id": 3672
+   },
+   {
+    "id": 1644983,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 424,
+    "saison": 2026,
+    "dom": "Lubumbashi Sport",
+    "dom_id": 8576,
+    "ext": "Tanganyika",
+    "ext_id": 21622
+   },
+   {
+    "id": 1645730,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 425,
+    "saison": 2026,
+    "dom": "Damascus Al-Ahli",
+    "dom_id": 27269,
+    "ext": "Al Karama",
+    "ext_id": 9111
+   },
+   {
+    "id": 1655371,
+    "date": "2026-12-19T12:00:00+01:00",
+    "ligue": 277,
+    "saison": 2026,
+    "dom": "Kibera Soccer",
+    "dom_id": 25751,
+    "ext": "MOFA",
+    "ext_id": 23407
+   },
+   {
+    "id": 1612844,
+    "date": "2026-12-19T12:15:00+01:00",
+    "ligue": 439,
+    "saison": 2026,
+    "dom": "Silva",
+    "dom_id": 9615,
+    "ext": "Coruña",
+    "ext_id": 26534
+   },
+   {
+    "id": 1548585,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 210,
+    "saison": 2026,
+    "dom": "Rudes",
+    "dom_id": 1019,
+    "ext": "HNK Gorica",
+    "ext_id": 1068
+   },
+   {
+    "id": 1565340,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 283,
+    "saison": 2026,
+    "dom": "Sepsi OSK Sfantu Gheorghe",
+    "dom_id": 2585,
+    "ext": "Csikszereda",
+    "ext_id": 6230
+   },
+   {
+    "id": 1573083,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 878,
+    "saison": 2026,
+    "dom": "Puente Genil",
+    "dom_id": 9764,
+    "ext": "Sanluqueño",
+    "ext_id": 9601
+   },
+   {
+    "id": 1598109,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 296,
+    "saison": 2026,
+    "dom": "Chiangrai United",
+    "dom_id": 2771,
+    "ext": "Rasi Salai United",
+    "ext_id": 15282
+   },
+   {
+    "id": 1602782,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 297,
+    "saison": 2026,
+    "dom": "Chiangmai United",
+    "dom_id": 2863,
+    "ext": "Muang Loei United",
+    "ext_id": 6573
+   },
+   {
+    "id": 1615302,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 447,
+    "saison": 2026,
+    "dom": "Melilla",
+    "dom_id": 5268,
+    "ext": "Mancha Real",
+    "ext_id": 9749
+   },
+   {
+    "id": 1615605,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 448,
+    "saison": 2026,
+    "dom": "Córdoba II",
+    "dom_id": 9759,
+    "ext": "San Roque Lepe",
+    "ext_id": 9767
+   },
+   {
+    "id": 1622034,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "Brentford U18",
+    "dom_id": 23164,
+    "ext": "Crystal Palace U18",
+    "ext_id": 15392
+   },
+   {
+    "id": 1657629,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 847,
+    "saison": 2026,
+    "dom": "Ubombo Sugar",
+    "dom_id": 26849,
+    "ext": "Green Mamba",
+    "ext_id": 6421
+   },
+   {
+    "id": 1657657,
+    "date": "2026-12-19T12:30:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "Villa",
+    "dom_id": 28600,
+    "ext": "Manonyane",
+    "ext_id": 20985
+   },
+   {
+    "id": 1634498,
+    "date": "2026-12-19T12:55:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Al Sahel",
+    "dom_id": 15362,
+    "ext": "Al Safa",
+    "ext_id": 2990
+   },
+   {
+    "id": 1569489,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 705,
+    "saison": 2026,
+    "dom": "Internazionale U20",
+    "dom_id": 24734,
+    "ext": "Milan U20",
+    "ext_id": 24737
+   },
+   {
+    "id": 1570881,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 435,
+    "saison": 2026,
+    "dom": "Ponferradina",
+    "dom_id": 4907,
+    "ext": "Athletic Club II",
+    "ext_id": 9579
+   },
+   {
+    "id": 1573089,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 878,
+    "saison": 2026,
+    "dom": "Tamaraceite",
+    "dom_id": 9415,
+    "ext": "Las Palmas II",
+    "ext_id": 9574
+   },
+   {
+    "id": 1576274,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 79,
+    "saison": 2026,
+    "dom": "Karlsruher SC",
+    "dom_id": 785,
+    "ext": "Dynamo Dresden",
+    "ext_id": 183
+   },
+   {
+    "id": 1576276,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 79,
+    "saison": 2026,
+    "dom": "FC St. Pauli",
+    "dom_id": 186,
+    "ext": "Hertha BSC",
+    "ext_id": 159
+   },
+   {
+    "id": 1576277,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 79,
+    "saison": 2026,
+    "dom": "VfL Wolfsburg",
+    "dom_id": 161,
+    "ext": "Arminia Bielefeld",
+    "ext_id": 188
+   },
+   {
+    "id": 1577082,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 754,
+    "saison": 2026,
+    "dom": "Hertha Zehlendorf",
+    "dom_id": 12786,
+    "ext": "Anker Wismar",
+    "ext_id": 13946
+   },
+   {
+    "id": 1577084,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 754,
+    "saison": 2026,
+    "dom": "Eintracht Mahlsdorf",
+    "dom_id": 12759,
+    "ext": "Siedenbollentin",
+    "ext_id": 22909
+   },
+   {
+    "id": 1577088,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 754,
+    "saison": 2026,
+    "dom": "FC Lok Stendal",
+    "dom_id": 1654,
+    "ext": "Tennis Borussia",
+    "ext_id": 12876
+   },
+   {
+    "id": 1577321,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "Auerbach",
+    "dom_id": 9350,
+    "ext": "VfL Halle",
+    "ext_id": 14812
+   },
+   {
+    "id": 1577322,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "Eilenburg",
+    "dom_id": 12756,
+    "ext": "Budissa Bautzen",
+    "ext_id": 12747
+   },
+   {
+    "id": 1577323,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "Einheit Rudolstadt",
+    "dom_id": 14548,
+    "ext": "Plauen",
+    "ext_id": 12833
+   },
+   {
+    "id": 1577324,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "Einheit Wernigerode",
+    "dom_id": 17035,
+    "ext": "Germania Halberstadt",
+    "ext_id": 1643
+   },
+   {
+    "id": 1577325,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "SC Freital",
+    "dom_id": 18170,
+    "ext": "Dresden II",
+    "ext_id": 27909
+   },
+   {
+    "id": 1577326,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "Empor Glauchau",
+    "dom_id": 22899,
+    "ext": "ZFC Meuselwitz",
+    "ext_id": 9358
+   },
+   {
+    "id": 1577328,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 755,
+    "saison": 2026,
+    "dom": "Weissenfels",
+    "dom_id": 27910,
+    "ext": "FC Frankfurt",
+    "ext_id": 17038
+   },
+   {
+    "id": 1590517,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 552,
+    "saison": 2026,
+    "dom": "İnkılapspor",
+    "dom_id": 26467,
+    "ext": "Karabük İdman Yurdu",
+    "ext_id": 20294
+   },
+   {
+    "id": 1590820,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 553,
+    "saison": 2026,
+    "dom": "Ayvalikgucu",
+    "dom_id": 13407,
+    "ext": "Bursa Yıldırımspor",
+    "ext_id": 6517
+   },
+   {
+    "id": 1590822,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 553,
+    "saison": 2026,
+    "dom": "Nilüfer Belediye",
+    "dom_id": 24602,
+    "ext": "Balıkesirspor",
+    "ext_id": 3568
+   },
+   {
+    "id": 1590827,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 553,
+    "saison": 2026,
+    "dom": "Söke 1970",
+    "dom_id": 19303,
+    "ext": "Altay",
+    "ext_id": 3566
+   },
+   {
+    "id": 1591433,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "Aliağa FAŞ",
+    "dom_id": 21993,
+    "ext": "Hatayspor",
+    "ext_id": 3575
+   },
+   {
+    "id": 1591435,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "Güzide Gebzespor",
+    "dom_id": 6511,
+    "ext": "Çorluspor 1947",
+    "ext_id": 22451
+   },
+   {
+    "id": 1591725,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "Beyoğlu Yeni Çarşı",
+    "dom_id": 7406,
+    "ext": "Adana 01 FK",
+    "ext_id": 22009
+   },
+   {
+    "id": 1598110,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 296,
+    "saison": 2026,
+    "dom": "Sisaket United",
+    "dom_id": 18395,
+    "ext": "Sukhothai FC",
+    "ext_id": 2783
+   },
+   {
+    "id": 1602783,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 297,
+    "saison": 2026,
+    "dom": "Nakhon Pathom",
+    "dom_id": 6578,
+    "ext": "Khon Kaen United",
+    "ext_id": 10086
+   },
+   {
+    "id": 1616207,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 450,
+    "saison": 2026,
+    "dom": "Panadería Pulido",
+    "dom_id": 9800,
+    "ext": "Villa Santa Brígida",
+    "ext_id": 9807
+   },
+   {
+    "id": 1621122,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 702,
+    "saison": 2026,
+    "dom": "Liverpool U21",
+    "dom_id": 7196,
+    "ext": "Aston Villa U21",
+    "ext_id": 7190
+   },
+   {
+    "id": 1621905,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Tzeirey Tamra",
+    "dom_id": 20110,
+    "ext": "Hapoel Ihud Bnei Jatt",
+    "ext_id": 6155
+   },
+   {
+    "id": 1622035,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "Southampton U18",
+    "dom_id": 15397,
+    "ext": "Aston Villa U18",
+    "ext_id": 15389
+   },
+   {
+    "id": 1622036,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 696,
+    "saison": 2026,
+    "dom": "West Bromwich Albion U18",
+    "dom_id": 15399,
+    "ext": "Ipswich Town U18",
+    "ext_id": 23179
+   },
+   {
+    "id": 1622366,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 695,
+    "saison": 2026,
+    "dom": "Manchester United U18",
+    "dom_id": 15382,
+    "ext": "Leicester City U18",
+    "ext_id": 15394
+   },
+   {
+    "id": 1622370,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 695,
+    "saison": 2026,
+    "dom": "Wolves U18",
+    "dom_id": 15387,
+    "ext": "Manchester City U18",
+    "ext_id": 15381
+   },
+   {
+    "id": 1637753,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 275,
+    "saison": 2026,
+    "dom": "Deltras",
+    "dom_id": 15771,
+    "ext": "Tornado Pekanbaru",
+    "ext_id": 26648
+   },
+   {
+    "id": 1637754,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 275,
+    "saison": 2026,
+    "dom": "Persiku Kudus",
+    "dom_id": 24997,
+    "ext": "Persikad Depok FC",
+    "ext_id": 26646
+   },
+   {
+    "id": 1641392,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 363,
+    "saison": 2026,
+    "dom": "Sidama Bunna",
+    "dom_id": 4123,
+    "ext": "Mebrat Hayl",
+    "ext_id": 4127
+   },
+   {
+    "id": 1649619,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 290,
+    "saison": 2026,
+    "dom": "Sanat Naft",
+    "dom_id": 2743,
+    "ext": "ZOB Ahan",
+    "ext_id": 2738
+   },
+   {
+    "id": 1653657,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Les Ulis",
+    "dom_id": 3196,
+    "ext": "St Ouen l'Aumône",
+    "ext_id": 13630
+   },
+   {
+    "id": 1653823,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 664,
+    "saison": 2026,
+    "dom": "Drenica Skënderaj",
+    "dom_id": 14392,
+    "ext": "Gjilani",
+    "ext_id": 12772
+   },
+   {
+    "id": 1653824,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 664,
+    "saison": 2026,
+    "dom": "Vushtrria",
+    "dom_id": 14396,
+    "ext": "Dukagjini",
+    "ext_id": 14393
+   },
+   {
+    "id": 1655375,
+    "date": "2026-12-19T13:00:00+01:00",
+    "ligue": 277,
+    "saison": 2026,
+    "dom": "Fortune Sacco",
+    "dom_id": 19480,
+    "ext": "Equity Bank",
+    "ext_id": 21214
+   },
+   {
+    "id": 1601178,
+    "date": "2026-12-19T13:15:00+01:00",
+    "ligue": 278,
+    "saison": 2026,
+    "dom": "Kuala Lumpur FA",
+    "dom_id": 2517,
+    "ext": "Terengganu",
+    "ext_id": 2518
+   },
+   {
+    "id": 1655910,
+    "date": "2026-12-19T13:15:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "Lahti",
+    "dom_id": 1166,
+    "ext": "Kooteepee",
+    "ext_id": 2076
+   },
+   {
+    "id": 1634500,
+    "date": "2026-12-19T13:20:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Al Gottah",
+    "dom_id": 27475,
+    "ext": "Baish",
+    "ext_id": 28336
+   },
+   {
+    "id": 1634501,
+    "date": "2026-12-19T13:20:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Al Qwarah",
+    "dom_id": 28335,
+    "ext": "Al-Ain",
+    "ext_id": 13170
+   },
+   {
+    "id": 1634502,
+    "date": "2026-12-19T13:20:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Arar",
+    "dom_id": 2973,
+    "ext": "Al Baten",
+    "ext_id": 2926
+   },
+   {
+    "id": 1634503,
+    "date": "2026-12-19T13:25:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Al Rayan",
+    "dom_id": 27479,
+    "ext": "Mudhar Club",
+    "ext_id": 27482
+   },
+   {
+    "id": 1538758,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 391,
+    "saison": 2026,
+    "dom": "CIVO United",
+    "dom_id": 11125,
+    "ext": "Red Lions",
+    "ext_id": 4601
+   },
+   {
+    "id": 1538760,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 391,
+    "saison": 2026,
+    "dom": "Ekhaya",
+    "dom_id": 25893,
+    "ext": "Mitundu Baptist",
+    "ext_id": 27656
+   },
+   {
+    "id": 1538761,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 391,
+    "saison": 2026,
+    "dom": "Kamuzu Barracks",
+    "dom_id": 4588,
+    "ext": "Masters FC",
+    "ext_id": 27655
+   },
+   {
+    "id": 1538763,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 391,
+    "saison": 2026,
+    "dom": "MAFCO",
+    "dom_id": 11127,
+    "ext": "Be Forward Wanderers",
+    "ext_id": 4583
+   },
+   {
+    "id": 1557328,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 146,
+    "saison": 2026,
+    "dom": "Gent W",
+    "dom_id": 1789,
+    "ext": "Club Brugge W",
+    "ext_id": 6344
+   },
+   {
+    "id": 1557519,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 39,
+    "saison": 2026,
+    "dom": "Brentford",
+    "dom_id": 55,
+    "ext": "Newcastle",
+    "ext_id": 34
+   },
+   {
+    "id": 1560306,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 271,
+    "saison": 2026,
+    "dom": "Nyiregyhaza",
+    "dom_id": 2403,
+    "ext": "Vasas",
+    "ext_id": 675
+   },
+   {
+    "id": 1563335,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Birmingham",
+    "dom_id": 54,
+    "ext": "West Ham",
+    "ext_id": 48
+   },
+   {
+    "id": 1563336,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Bristol City",
+    "dom_id": 56,
+    "ext": "Cardiff",
+    "ext_id": 43
+   },
+   {
+    "id": 1563340,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Millwall",
+    "dom_id": 58,
+    "ext": "Charlton",
+    "ext_id": 1335
+   },
+   {
+    "id": 1563343,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Swansea",
+    "dom_id": 76,
+    "ext": "Preston",
+    "ext_id": 59
+   },
+   {
+    "id": 1563344,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Watford",
+    "dom_id": 38,
+    "ext": "Bolton",
+    "ext_id": 68
+   },
+   {
+    "id": 1563917,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Northampton",
+    "dom_id": 1337,
+    "ext": "Exeter City",
+    "ext_id": 1364
+   },
+   {
+    "id": 1564464,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Barnsley",
+    "dom_id": 747,
+    "ext": "Huddersfield",
+    "ext_id": 37
+   },
+   {
+    "id": 1564471,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Sheffield Wednesday",
+    "dom_id": 74,
+    "ext": "Luton",
+    "ext_id": 1359
+   },
+   {
+    "id": 1585402,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Boston United",
+    "dom_id": 8146,
+    "ext": "Yeovil Town",
+    "ext_id": 1377
+   },
+   {
+    "id": 1585403,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "AFC Hornchurch",
+    "dom_id": 7690,
+    "ext": "Harrogate Town",
+    "ext_id": 1842
+   },
+   {
+    "id": 1585404,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Sutton Utd",
+    "dom_id": 1835,
+    "ext": "Kidderminster Harriers",
+    "ext_id": 4695
+   },
+   {
+    "id": 1585405,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Woking",
+    "dom_id": 1836,
+    "ext": "Eastleigh",
+    "ext_id": 1822
+   },
+   {
+    "id": 1590122,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 310,
+    "saison": 2026,
+    "dom": "Tirana",
+    "dom_id": 694,
+    "ext": "Vllaznia Shkodër",
+    "ext_id": 3339
+   },
+   {
+    "id": 1590124,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 310,
+    "saison": 2026,
+    "dom": "Vora",
+    "dom_id": 3340,
+    "ext": "Laci",
+    "ext_id": 2256
+   },
+   {
+    "id": 1590823,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 553,
+    "saison": 2026,
+    "dom": "Denizli İYG",
+    "dom_id": 26470,
+    "ext": "Etimesgut SK",
+    "ext_id": 3587
+   },
+   {
+    "id": 1591439,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 205,
+    "saison": 2026,
+    "dom": "Somaspor",
+    "dom_id": 6538,
+    "ext": "Kastamonuspor",
+    "ext_id": 3594
+   },
+   {
+    "id": 1598111,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 296,
+    "saison": 2026,
+    "dom": "Prachuap",
+    "dom_id": 2791,
+    "ext": "Uthai Thani",
+    "ext_id": 10088
+   },
+   {
+    "id": 1602784,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 297,
+    "saison": 2026,
+    "dom": "Mahasarakham United",
+    "dom_id": 17910,
+    "ext": "Esan Pattaya",
+    "ext_id": 13309
+   },
+   {
+    "id": 1609580,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "Ethnikos Achna",
+    "dom_id": 3412,
+    "ext": "Digenis Morphou",
+    "ext_id": 3423
+   },
+   {
+    "id": 1609581,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "Anagennisi Deryneia",
+    "dom_id": 3407,
+    "ext": "Halkanoras",
+    "ext_id": 3429
+   },
+   {
+    "id": 1609582,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "APEA",
+    "dom_id": 3420,
+    "ext": "Ayia Napa",
+    "ext_id": 3409
+   },
+   {
+    "id": 1609583,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "Akritas",
+    "dom_id": 3406,
+    "ext": "Spartakos Kitiou",
+    "ext_id": 22127
+   },
+   {
+    "id": 1609584,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "Ermis",
+    "dom_id": 3400,
+    "ext": "Doxa",
+    "ext_id": 3398
+   },
+   {
+    "id": 1609585,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "MEAP Nisou",
+    "dom_id": 3414,
+    "ext": "ASIL Lysi",
+    "ext_id": 3405
+   },
+   {
+    "id": 1609619,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 319,
+    "saison": 2026,
+    "dom": "Polemidion",
+    "dom_id": 28054,
+    "ext": "Iraklis Yerolakkou",
+    "ext_id": 6405
+   },
+   {
+    "id": 1622371,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 695,
+    "saison": 2026,
+    "dom": "Middlesbrough U18",
+    "dom_id": 15383,
+    "ext": "Everton U18",
+    "ext_id": 15378
+   },
+   {
+    "id": 1623735,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Palermo U19",
+    "dom_id": 22404,
+    "ext": "Cosenza U19",
+    "ext_id": 15661
+   },
+   {
+    "id": 1628418,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 311,
+    "saison": 2026,
+    "dom": "FK Kukesi",
+    "dom_id": 577,
+    "ext": "Bylis",
+    "ext_id": 3325
+   },
+   {
+    "id": 1628419,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 311,
+    "saison": 2026,
+    "dom": "Sopoti Librazhd",
+    "dom_id": 3839,
+    "ext": "Flamurtari",
+    "ext_id": 3317
+   },
+   {
+    "id": 1628420,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 311,
+    "saison": 2026,
+    "dom": "Oriku",
+    "dom_id": 3333,
+    "ext": "Kastrioti Krujë",
+    "ext_id": 3319
+   },
+   {
+    "id": 1628421,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 311,
+    "saison": 2026,
+    "dom": "Pogradeci",
+    "dom_id": 3334,
+    "ext": "Korabi Peshkopi",
+    "ext_id": 3331
+   },
+   {
+    "id": 1641385,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 363,
+    "saison": 2026,
+    "dom": "Ethiopia Nigd Bank",
+    "dom_id": 4130,
+    "ext": "Hadiya Hosaena",
+    "ext_id": 9983
+   },
+   {
+    "id": 1657658,
+    "date": "2026-12-19T13:30:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "LMPS",
+    "dom_id": 20978,
+    "ext": "Lioli",
+    "ext_id": 20982
+   },
+   {
+    "id": 1634504,
+    "date": "2026-12-19T13:35:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Hetten FC",
+    "dom_id": 2978,
+    "ext": "Afif",
+    "ext_id": 2970
+   },
+   {
+    "id": 1634505,
+    "date": "2026-12-19T13:40:00+01:00",
+    "ligue": 309,
+    "saison": 2026,
+    "dom": "Al-Wajj",
+    "dom_id": 2965,
+    "ext": "Al Taraji",
+    "ext_id": 2991
+   },
+   {
+    "id": 1576039,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 110,
+    "saison": 2026,
+    "dom": "Cambrian & Clydach",
+    "dom_id": 2202,
+    "ext": "Haverfordwest County AFC",
+    "ext_id": 2194
+   },
+   {
+    "id": 1607747,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 44,
+    "saison": 2026,
+    "dom": "Brighton W",
+    "dom_id": 1857,
+    "ext": "Chelsea W",
+    "ext_id": 1853
+   },
+   {
+    "id": 1607750,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 44,
+    "saison": 2026,
+    "dom": "Aston Villa W",
+    "dom_id": 14219,
+    "ext": "London City Lionesses W",
+    "ext_id": 15406
+   },
+   {
+    "id": 1637025,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 494,
+    "saison": 2026,
+    "dom": "Olympiakos Piraeus II",
+    "dom_id": 18017,
+    "ext": "PAOK II",
+    "ext_id": 18018
+   },
+   {
+    "id": 1644314,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 303,
+    "saison": 2026,
+    "dom": "Al Fujairah SC",
+    "dom_id": 2880,
+    "ext": "Al Thaid",
+    "ext_id": 9138
+   },
+   {
+    "id": 1644315,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 303,
+    "saison": 2026,
+    "dom": "Palm City",
+    "dom_id": 27995,
+    "ext": "Ittifaq",
+    "ext_id": 26612
+   },
+   {
+    "id": 1649618,
+    "date": "2026-12-19T13:45:00+01:00",
+    "ligue": 290,
+    "saison": 2026,
+    "dom": "Gol Gohar",
+    "dom_id": 2714,
+    "ext": "Persepolis FC",
+    "ext_id": 2742
+   },
+   {
+    "id": 1555578,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 383,
+    "saison": 2026,
+    "dom": "Hapoel Tel Aviv",
+    "dom_id": 4501,
+    "ext": "Hapoel Haifa",
+    "ext_id": 2253
+   },
+   {
+    "id": 1570078,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 141,
+    "saison": 2026,
+    "dom": "Sabadell",
+    "dom_id": 9593,
+    "ext": "Las Palmas",
+    "ext_id": 534
+   },
+   {
+    "id": 1570501,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 140,
+    "saison": 2026,
+    "dom": "Sevilla",
+    "dom_id": 536,
+    "ext": "Racing Santander",
+    "ext_id": 4665
+   },
+   {
+    "id": 1575107,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 91,
+    "saison": 2026,
+    "dom": "ADO Den Haag W",
+    "dom_id": 1894,
+    "ext": "PEC Zwolle W",
+    "ext_id": 1900
+   },
+   {
+    "id": 1579560,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 492,
+    "saison": 2026,
+    "dom": "Kozakken Boys",
+    "dom_id": 1242,
+    "ext": "RKAV Volendam",
+    "ext_id": 1238
+   },
+   {
+    "id": 1584114,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 80,
+    "saison": 2026,
+    "dom": "MSV Duisburg",
+    "dom_id": 187,
+    "ext": "Alemannia Aachen",
+    "ext_id": 4259
+   },
+   {
+    "id": 1584116,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 80,
+    "saison": 2026,
+    "dom": "Hansa Rostock",
+    "dom_id": 1321,
+    "ext": "Preußen Münster",
+    "ext_id": 1313
+   },
+   {
+    "id": 1584117,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 80,
+    "saison": 2026,
+    "dom": "Hoffenheim II",
+    "dom_id": 9364,
+    "ext": "SV Wehen",
+    "ext_id": 1319
+   },
+   {
+    "id": 1584119,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 80,
+    "saison": 2026,
+    "dom": "SSV Jahn Regensburg",
+    "dom_id": 177,
+    "ext": "Fortuna Köln",
+    "ext_id": 1326
+   },
+   {
+    "id": 1584123,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 80,
+    "saison": 2026,
+    "dom": "Würzburger Kickers",
+    "dom_id": 784,
+    "ext": "SG Sonnenhof Grossaspach",
+    "ext_id": 1317
+   },
+   {
+    "id": 1584503,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 203,
+    "saison": 2026,
+    "dom": "Başakşehir",
+    "dom_id": 564,
+    "ext": "Erzurumspor FK",
+    "ext_id": 1009
+   },
+   {
+    "id": 1585871,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 204,
+    "saison": 2026,
+    "dom": "Esenler Erokspor",
+    "dom_id": 7402,
+    "ext": "Bandırmaspor",
+    "ext_id": 3584
+   },
+   {
+    "id": 1585875,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 204,
+    "saison": 2026,
+    "dom": "Kayserispor",
+    "dom_id": 1001,
+    "ext": "Boluspor",
+    "ext_id": 3569
+   },
+   {
+    "id": 1592602,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 751,
+    "saison": 2026,
+    "dom": "Sonsbeck",
+    "dom_id": 14555,
+    "ext": "Fortuna Düsseldorf II",
+    "ext_id": 9369
+   },
+   {
+    "id": 1593191,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 82,
+    "saison": 2026,
+    "dom": "Nürnberg W",
+    "dom_id": 20487,
+    "ext": "Werder Bremen W",
+    "ext_id": 1870
+   },
+   {
+    "id": 1601179,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 278,
+    "saison": 2026,
+    "dom": "Kelantan Red Warrior FC",
+    "dom_id": 27373,
+    "ext": "Melaka",
+    "ext_id": 21038
+   },
+   {
+    "id": 1607496,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 202,
+    "saison": 2026,
+    "dom": "ES Metlaoui",
+    "dom_id": 984,
+    "ext": "CA Bizertin",
+    "ext_id": 981
+   },
+   {
+    "id": 1611478,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 186,
+    "saison": 2026,
+    "dom": "JS El Biar",
+    "dom_id": 20699,
+    "ext": "US Biskra",
+    "ext_id": 909
+   },
+   {
+    "id": 1611479,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 186,
+    "saison": 2026,
+    "dom": "Khenchela",
+    "dom_id": 10752,
+    "ext": "MB Rouisset",
+    "ext_id": 10777
+   },
+   {
+    "id": 1619571,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 566,
+    "saison": 2026,
+    "dom": "Inter Star",
+    "dom_id": 12180,
+    "ext": "Panthere Noir",
+    "ext_id": 28130
+   },
+   {
+    "id": 1619582,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 566,
+    "saison": 2026,
+    "dom": "Rukinzo",
+    "dom_id": 8070,
+    "ext": "Ngozi City",
+    "ext_id": 12185
+   },
+   {
+    "id": 1619963,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 576,
+    "saison": 2026,
+    "dom": "Apollon Paralimniou",
+    "dom_id": 5030,
+    "ext": "Doxa Dramas",
+    "ext_id": 2104
+   },
+   {
+    "id": 1619964,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 576,
+    "saison": 2026,
+    "dom": "Eleftheroupolis",
+    "dom_id": 28140,
+    "ext": "Doxa Neo Sidirochori",
+    "ext_id": 5036
+   },
+   {
+    "id": 1619965,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 576,
+    "saison": 2026,
+    "dom": "Kavala",
+    "dom_id": 5049,
+    "ext": "Thrakis",
+    "ext_id": 28142
+   },
+   {
+    "id": 1619966,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 576,
+    "saison": 2026,
+    "dom": "Pontion Nea Amisos",
+    "dom_id": 24868,
+    "ext": "MAS Ardas Kastanion",
+    "ext_id": 28141
+   },
+   {
+    "id": 1619967,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 576,
+    "saison": 2026,
+    "dom": "Xanthi FC",
+    "dom_id": 959,
+    "ext": "Aetos Orfani",
+    "ext_id": 6294
+   },
+   {
+    "id": 1620027,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 577,
+    "saison": 2026,
+    "dom": "Iraklis Therm.",
+    "dom_id": 26578,
+    "ext": "PAO Kristoni",
+    "ext_id": 20056
+   },
+   {
+    "id": 1620028,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 577,
+    "saison": 2026,
+    "dom": "Kilkisiakos",
+    "dom_id": 12366,
+    "ext": "Poseidon Nea Michaniona",
+    "ext_id": 12375
+   },
+   {
+    "id": 1620084,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 577,
+    "saison": 2026,
+    "dom": "Akrites Sykeon",
+    "dom_id": 26581,
+    "ext": "Mpam",
+    "ext_id": 28150
+   },
+   {
+    "id": 1620085,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 577,
+    "saison": 2026,
+    "dom": "Makedonikos Neapolis",
+    "dom_id": 12372,
+    "ext": "Finikas Polichnis",
+    "ext_id": 28149
+   },
+   {
+    "id": 1620577,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 581,
+    "saison": 2026,
+    "dom": "Levante",
+    "dom_id": 28408,
+    "ext": "Preveza",
+    "ext_id": 12393
+   },
+   {
+    "id": 1621432,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Tzeirei Umm al-Fahm",
+    "dom_id": 20706,
+    "ext": "Maccabi Nujeidat Ahmed",
+    "ext_id": 6198
+   },
+   {
+    "id": 1622372,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 695,
+    "saison": 2026,
+    "dom": "Liverpool U18",
+    "dom_id": 15380,
+    "ext": "Newcastle United U18",
+    "ext_id": 15384
+   },
+   {
+    "id": 1623734,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Padova U19",
+    "dom_id": 19856,
+    "ext": "Vicenza U19",
+    "ext_id": 15687
+   },
+   {
+    "id": 1623740,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Venezia U19",
+    "dom_id": 15685,
+    "ext": "Renate U19",
+    "ext_id": 22405
+   },
+   {
+    "id": 1630685,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 400,
+    "saison": 2026,
+    "dom": "Kabwe Warriors",
+    "dom_id": 5201,
+    "ext": "Red Arrows",
+    "ext_id": 5213
+   },
+   {
+    "id": 1630686,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 400,
+    "saison": 2026,
+    "dom": "Konkola Blades",
+    "dom_id": 5514,
+    "ext": "Kansanshi Dynamos",
+    "ext_id": 7455
+   },
+   {
+    "id": 1630687,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 400,
+    "saison": 2026,
+    "dom": "Mufulira Wanderers",
+    "dom_id": 5206,
+    "ext": "ZESCO United",
+    "ext_id": 5214
+   },
+   {
+    "id": 1630689,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 400,
+    "saison": 2026,
+    "dom": "Nchanga Rangers",
+    "dom_id": 5511,
+    "ext": "Nkana",
+    "ext_id": 5209
+   },
+   {
+    "id": 1630691,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 400,
+    "saison": 2026,
+    "dom": "Roan United",
+    "dom_id": 11273,
+    "ext": "Green Eagles",
+    "ext_id": 5200
+   },
+   {
+    "id": 1630692,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 400,
+    "saison": 2026,
+    "dom": "Trident",
+    "dom_id": 21876,
+    "ext": "Power Dynamos",
+    "ext_id": 5211
+   },
+   {
+    "id": 1632579,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 405,
+    "saison": 2026,
+    "dom": "Bugesera",
+    "dom_id": 5312,
+    "ext": "Gorilla",
+    "ext_id": 15560
+   },
+   {
+    "id": 1632581,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 405,
+    "saison": 2026,
+    "dom": "Kiyovu Sports",
+    "dom_id": 5317,
+    "ext": "Gicumbi",
+    "ext_id": 5315
+   },
+   {
+    "id": 1632582,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 405,
+    "saison": 2026,
+    "dom": "Marines",
+    "dom_id": 5318,
+    "ext": "Sunrise",
+    "ext_id": 5324
+   },
+   {
+    "id": 1632583,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 405,
+    "saison": 2026,
+    "dom": "Musanze",
+    "dom_id": 5321,
+    "ext": "AS Kigali",
+    "ext_id": 5310
+   },
+   {
+    "id": 1635374,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 585,
+    "saison": 2026,
+    "dom": "Kitara",
+    "dom_id": 15562,
+    "ext": "Vipers",
+    "ext_id": 8114
+   },
+   {
+    "id": 1637022,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 494,
+    "saison": 2026,
+    "dom": "Apollon Pontou",
+    "dom_id": 2102,
+    "ext": "Ellas Syros",
+    "ext_id": 22244
+   },
+   {
+    "id": 1637024,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 494,
+    "saison": 2026,
+    "dom": "Niki Volos",
+    "dom_id": 5056,
+    "ext": "Kallithea",
+    "ext_id": 2095
+   },
+   {
+    "id": 1639149,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 677,
+    "saison": 2026,
+    "dom": "Al Bidda SC",
+    "dom_id": 2925,
+    "ext": "Al-Sailiya",
+    "ext_id": 2898
+   },
+   {
+    "id": 1639150,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 677,
+    "saison": 2026,
+    "dom": "Al-Duhail SC",
+    "dom_id": 2904,
+    "ext": "Al-Markhiya",
+    "ext_id": 2908
+   },
+   {
+    "id": 1642420,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 582,
+    "saison": 2026,
+    "dom": "Asteras Amaliadas",
+    "dom_id": 28462,
+    "ext": "Panthyreatikos",
+    "ext_id": 28459
+   },
+   {
+    "id": 1642421,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 582,
+    "saison": 2026,
+    "dom": "Ermis Kiveriou",
+    "dom_id": 28460,
+    "ext": "Miltiadis Pyrgos",
+    "ext_id": 24876
+   },
+   {
+    "id": 1642422,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 582,
+    "saison": 2026,
+    "dom": "Iraklis Xylokastro",
+    "dom_id": 15482,
+    "ext": "Panthouriakos",
+    "ext_id": 20059
+   },
+   {
+    "id": 1642423,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 582,
+    "saison": 2026,
+    "dom": "Korinthos",
+    "dom_id": 6307,
+    "ext": "Pelopas Kiatou",
+    "ext_id": 26586
+   },
+   {
+    "id": 1642424,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 582,
+    "saison": 2026,
+    "dom": "Loutraki",
+    "dom_id": 24874,
+    "ext": "Panargiakos",
+    "ext_id": 6315
+   },
+   {
+    "id": 1642425,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 582,
+    "saison": 2026,
+    "dom": "Telos Agras",
+    "dom_id": 28458,
+    "ext": "Asteras Vlachioti",
+    "ext_id": 12408
+   },
+   {
+    "id": 1642799,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 694,
+    "saison": 2026,
+    "dom": "Rethymniakos",
+    "dom_id": 12421,
+    "ext": "Ergotelis",
+    "ext_id": 2105
+   },
+   {
+    "id": 1645739,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 425,
+    "saison": 2026,
+    "dom": "Jaish",
+    "dom_id": 8040,
+    "ext": "Homs Al Fidaa",
+    "ext_id": 9118
+   },
+   {
+    "id": 1646654,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 324,
+    "saison": 2026,
+    "dom": "Gokulam",
+    "dom_id": 3464,
+    "ext": "Shillong Lajong",
+    "ext_id": 3470
+   },
+   {
+    "id": 1646655,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 324,
+    "saison": 2026,
+    "dom": "Nagaland United",
+    "dom_id": 28559,
+    "ext": "Mohammedan",
+    "ext_id": 15585
+   },
+   {
+    "id": 1647738,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 20,
+    "saison": 2026,
+    "dom": "Red Arrows",
+    "dom_id": 5213,
+    "ext": "Singida Black Stars",
+    "ext_id": 24353
+   },
+   {
+    "id": 1649318,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 584,
+    "saison": 2026,
+    "dom": "Al-Akhdar",
+    "dom_id": 12427,
+    "ext": "Al-Sharara",
+    "ext_id": 12447
+   },
+   {
+    "id": 1649752,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 844,
+    "saison": 2026,
+    "dom": "Vegas",
+    "dom_id": 22720,
+    "ext": "Diables Noirs",
+    "ext_id": 3170
+   },
+   {
+    "id": 1651646,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Mgarr United",
+    "dom_id": 17710,
+    "ext": "Attard",
+    "ext_id": 19912
+   },
+   {
+    "id": 1651649,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Swieqi United",
+    "dom_id": 4612,
+    "ext": "Balzan FC",
+    "ext_id": 696
+   },
+   {
+    "id": 1651650,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Valletta FC",
+    "dom_id": 659,
+    "ext": "Birkirkara",
+    "ext_id": 2277
+   },
+   {
+    "id": 1653779,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 863,
+    "saison": 2026,
+    "dom": "Al Wihdat",
+    "dom_id": 4537,
+    "ext": "Ittihad Al Ramtha",
+    "ext_id": 11471
+   },
+   {
+    "id": 1654236,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "JIPPO",
+    "dom_id": 9172,
+    "ext": "MP",
+    "ext_id": 9175
+   },
+   {
+    "id": 1656990,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "CR Béni Thour",
+    "dom_id": 10735,
+    "ext": "Teleghma",
+    "ext_id": 10806
+   },
+   {
+    "id": 1656993,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "RC Arba",
+    "dom_id": 937,
+    "ext": "Blida",
+    "ext_id": 912
+   },
+   {
+    "id": 1656994,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "ASM Oran",
+    "dom_id": 924,
+    "ext": "Koléa",
+    "ext_id": 10710
+   },
+   {
+    "id": 1656995,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "Usm El Harrach",
+    "dom_id": 919,
+    "ext": "Mostaganem",
+    "ext_id": 1070
+   },
+   {
+    "id": 1656996,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "Tiaret",
+    "dom_id": 10786,
+    "ext": "GC Mascara",
+    "ext_id": 927
+   },
+   {
+    "id": 1656997,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "MO Bejaia",
+    "dom_id": 920,
+    "ext": "JSM Skikda",
+    "ext_id": 933
+   },
+   {
+    "id": 1656998,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "MO Constantine",
+    "dom_id": 10713,
+    "ext": "NC Magra",
+    "ext_id": 1071
+   },
+   {
+    "id": 1656999,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "IRB Nezla",
+    "dom_id": 20696,
+    "ext": "US Chaouia",
+    "ext_id": 10708
+   },
+   {
+    "id": 1657000,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "RC Kouba",
+    "dom_id": 935,
+    "ext": "El Bayadh",
+    "ext_id": 10743
+   },
+   {
+    "id": 1657001,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "MC Saida",
+    "dom_id": 934,
+    "ext": "WA Tlemcen",
+    "ext_id": 928
+   },
+   {
+    "id": 1657002,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 187,
+    "saison": 2026,
+    "dom": "Taghit",
+    "dom_id": 28238,
+    "ext": "Sidi Benali",
+    "ext_id": 28237
+   },
+   {
+    "id": 1657659,
+    "date": "2026-12-19T14:00:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "Lifofane",
+    "dom_id": 20979,
+    "ext": "Linare",
+    "ext_id": 20981
+   },
+   {
+    "id": 1579545,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 492,
+    "saison": 2026,
+    "dom": "HHC",
+    "dom_id": 1278,
+    "ext": "Katwijk",
+    "ext_id": 1237
+   },
+   {
+    "id": 1579552,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 492,
+    "saison": 2026,
+    "dom": "Rijnsburgse Boys",
+    "dom_id": 1248,
+    "ext": "Spakenburg",
+    "ext_id": 1249
+   },
+   {
+    "id": 1600402,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 288,
+    "saison": 2026,
+    "dom": "Marumo Gallants",
+    "dom_id": 2682,
+    "ext": "Kaizer Chiefs",
+    "ext_id": 2691
+   },
+   {
+    "id": 1600403,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 288,
+    "saison": 2026,
+    "dom": "Sekhukhune United",
+    "dom_id": 15537,
+    "ext": "Golden Arrows",
+    "ext_id": 2690
+   },
+   {
+    "id": 1608411,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 138,
+    "saison": 2026,
+    "dom": "Alcione",
+    "dom_id": 17824,
+    "ext": "Juventus U23",
+    "ext_id": 1715
+   },
+   {
+    "id": 1608419,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 138,
+    "saison": 2026,
+    "dom": "Trento",
+    "dom_id": 17147,
+    "ext": "Novara",
+    "ext_id": 513
+   },
+   {
+    "id": 1608797,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 942,
+    "saison": 2026,
+    "dom": "Pianese",
+    "dom_id": 6381,
+    "ext": "Spezia",
+    "ext_id": 515
+   },
+   {
+    "id": 1608799,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 942,
+    "saison": 2026,
+    "dom": "Torres",
+    "dom_id": 9534,
+    "ext": "Vis Pesaro",
+    "ext_id": 1708
+   },
+   {
+    "id": 1609175,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 943,
+    "saison": 2026,
+    "dom": "Cosenza",
+    "dom_id": 10137,
+    "ext": "Barletta",
+    "ext_id": 19968
+   },
+   {
+    "id": 1609180,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 943,
+    "saison": 2026,
+    "dom": "Sorrento",
+    "dom_id": 9537,
+    "ext": "Potenza",
+    "ext_id": 1710
+   },
+   {
+    "id": 1618491,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 92,
+    "saison": 2026,
+    "dom": "ACV",
+    "dom_id": 3911,
+    "ext": "Harkemase Boys",
+    "ext_id": 1258
+   },
+   {
+    "id": 1622367,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 695,
+    "saison": 2026,
+    "dom": "Nottingham Forest U18",
+    "dom_id": 17426,
+    "ext": "Leeds United U18",
+    "ext_id": 15379
+   },
+   {
+    "id": 1623726,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Bari U19",
+    "dom_id": 22403,
+    "ext": "Frosinone U19",
+    "ext_id": 15666
+   },
+   {
+    "id": 1623727,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Brescia U19",
+    "dom_id": 15657,
+    "ext": "Pro Vercelli U19",
+    "ext_id": 24358
+   },
+   {
+    "id": 1623729,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Cittadella U19",
+    "dom_id": 15660,
+    "ext": "Sudtirol U19",
+    "ext_id": 22406
+   },
+   {
+    "id": 1623730,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Cremonese U19",
+    "dom_id": 15662,
+    "ext": "Reggiana U19",
+    "ext_id": 15676
+   },
+   {
+    "id": 1623731,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Latina U19",
+    "dom_id": 27997,
+    "ext": "Napoli U19",
+    "ext_id": 7917
+   },
+   {
+    "id": 1623733,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Modena U19",
+    "dom_id": 24357,
+    "ext": "Mantova U19",
+    "ext_id": 27996
+   },
+   {
+    "id": 1624451,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 427,
+    "saison": 2026,
+    "dom": "Pro Palazzolo",
+    "dom_id": 22329,
+    "ext": "Tritium",
+    "ext_id": 9459
+   },
+   {
+    "id": 1624744,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 428,
+    "saison": 2026,
+    "dom": "Mestre",
+    "dom_id": 1704,
+    "ext": "Clodiense",
+    "ext_id": 9469
+   },
+   {
+    "id": 1625049,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 434,
+    "saison": 2026,
+    "dom": "Siracusa",
+    "dom_id": 894,
+    "ext": "Sambiase",
+    "ext_id": 24699
+   },
+   {
+    "id": 1637755,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 275,
+    "saison": 2026,
+    "dom": "Persiraja Banda Aceh",
+    "dom_id": 4242,
+    "ext": "PSMS Medan",
+    "ext_id": 2447
+   },
+   {
+    "id": 1641255,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 201,
+    "saison": 2026,
+    "dom": "Mouloudia Oujda",
+    "dom_id": 1075,
+    "ext": "KAC Kenitra",
+    "ext_id": 979
+   },
+   {
+    "id": 1649322,
+    "date": "2026-12-19T14:30:00+01:00",
+    "ligue": 584,
+    "saison": 2026,
+    "dom": "Khaleej Sart",
+    "dom_id": 12438,
+    "ext": "Al Ahli Benghazi",
+    "ext_id": 12423
+   },
+   {
+    "id": 1657630,
+    "date": "2026-12-19T14:45:00+01:00",
+    "ligue": 847,
+    "saison": 2026,
+    "dom": "Red Rhinos",
+    "dom_id": 28440,
+    "ext": "Amawele",
+    "ext_id": 26847
+   },
+   {
+    "id": 1657631,
+    "date": "2026-12-19T14:45:00+01:00",
+    "ligue": 847,
+    "saison": 2026,
+    "dom": "Young Buffaloes",
+    "dom_id": 8076,
+    "ext": "Nsingizini Hotspurs",
+    "ext_id": 20372
+   },
+   {
+    "id": 1548586,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 210,
+    "saison": 2026,
+    "dom": "NK Varazdin",
+    "dom_id": 1483,
+    "ext": "NK Lokomotiva Zagreb",
+    "ext_id": 1017
+   },
+   {
+    "id": 1550244,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 135,
+    "saison": 2026,
+    "dom": "Sassuolo",
+    "dom_id": 488,
+    "ext": "Parma",
+    "ext_id": 523
+   },
+   {
+    "id": 1565339,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 283,
+    "saison": 2026,
+    "dom": "Petrolul Ploiesti",
+    "dom_id": 2598,
+    "ext": "FC Voluntari",
+    "ext_id": 2578
+   },
+   {
+    "id": 1569485,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 705,
+    "saison": 2026,
+    "dom": "Bologna U20",
+    "dom_id": 24726,
+    "ext": "Cesena U20",
+    "ext_id": 24728
+   },
+   {
+    "id": 1576567,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 95,
+    "saison": 2026,
+    "dom": "Amarante",
+    "dom_id": 4725,
+    "ext": "Chaves",
+    "ext_id": 223
+   },
+   {
+    "id": 1580587,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 111,
+    "saison": 2026,
+    "dom": "Bala Town",
+    "dom_id": 352,
+    "ext": "Penrhyncoch",
+    "ext_id": 5620
+   },
+   {
+    "id": 1580588,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 111,
+    "saison": 2026,
+    "dom": "Denbigh Town",
+    "dom_id": 6451,
+    "ext": "Guilsfield",
+    "ext_id": 5616
+   },
+   {
+    "id": 1580589,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 111,
+    "saison": 2026,
+    "dom": "Rhyl",
+    "dom_id": 5623,
+    "ext": "Llanuwchllyn",
+    "ext_id": 11303
+   },
+   {
+    "id": 1580830,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 111,
+    "saison": 2026,
+    "dom": "Pontardawe Town",
+    "dom_id": 7598,
+    "ext": "Aberystwyth Town",
+    "ext_id": 351
+   },
+   {
+    "id": 1601664,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Benevento",
+    "dom_id": 506,
+    "ext": "Pisa",
+    "ext_id": 801
+   },
+   {
+    "id": 1601665,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Carrarese",
+    "dom_id": 1581,
+    "ext": "Avellino",
+    "ext_id": 528
+   },
+   {
+    "id": 1601668,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Juve Stabia",
+    "dom_id": 863,
+    "ext": "Mantova",
+    "ext_id": 1693
+   },
+   {
+    "id": 1601669,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Vicenza Virtus",
+    "dom_id": 1584,
+    "ext": "Sudtirol",
+    "ext_id": 1578
+   },
+   {
+    "id": 1601670,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Padova",
+    "dom_id": 870,
+    "ext": "Cesena",
+    "ext_id": 509
+   },
+   {
+    "id": 1621125,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 702,
+    "saison": 2026,
+    "dom": "Brentford U21",
+    "dom_id": 20079,
+    "ext": "Crystal Palace U21",
+    "ext_id": 17000
+   },
+   {
+    "id": 1623725,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Avellino U19",
+    "dom_id": 24356,
+    "ext": "Pescara U19",
+    "ext_id": 15673
+   },
+   {
+    "id": 1623728,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Catanzaro U19",
+    "dom_id": 26373,
+    "ext": "Monopoli U19",
+    "ext_id": 19855
+   },
+   {
+    "id": 1623736,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Perugia U19",
+    "dom_id": 17729,
+    "ext": "Spezia U19",
+    "ext_id": 15682
+   },
+   {
+    "id": 1624146,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 426,
+    "saison": 2026,
+    "dom": "Fezzanese",
+    "dom_id": 9433,
+    "ext": "Ligorna",
+    "ext_id": 9437
+   },
+   {
+    "id": 1625402,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 429,
+    "saison": 2026,
+    "dom": "Solbiatese",
+    "dom_id": 28201,
+    "ext": "Varesina",
+    "ext_id": 18177
+   },
+   {
+    "id": 1627356,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 397,
+    "saison": 2026,
+    "dom": "Sporting de Cabinda",
+    "dom_id": 4926,
+    "ext": "Recreativo da Caála",
+    "ext_id": 4930
+   },
+   {
+    "id": 1627360,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 397,
+    "saison": 2026,
+    "dom": "Sagrada Esperança",
+    "dom_id": 4925,
+    "ext": "Académica do Lobito",
+    "ext_id": 4915
+   },
+   {
+    "id": 1634160,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 412,
+    "saison": 2026,
+    "dom": "Morupule Wanderers",
+    "dom_id": 6386,
+    "ext": "Centre Chiefs",
+    "ext_id": 5419
+   },
+   {
+    "id": 1634161,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 412,
+    "saison": 2026,
+    "dom": "Nico United",
+    "dom_id": 5602,
+    "ext": "TAFIC",
+    "ext_id": 5597
+   },
+   {
+    "id": 1634162,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 412,
+    "saison": 2026,
+    "dom": "Orapa United",
+    "dom_id": 5425,
+    "ext": "Sua Flamingoes",
+    "ext_id": 18122
+   },
+   {
+    "id": 1642055,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 390,
+    "saison": 2026,
+    "dom": "Al Ansar",
+    "dom_id": 4569,
+    "ext": "Al Nejmeh",
+    "ext_id": 4570
+   },
+   {
+    "id": 1646243,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 424,
+    "saison": 2026,
+    "dom": "Novakin",
+    "dom_id": 28513,
+    "ext": "Étoile du Congo",
+    "ext_id": 8077
+   },
+   {
+    "id": 1646499,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 813,
+    "saison": 2027,
+    "dom": "Bamboutos",
+    "dom_id": 5557,
+    "ext": "Les Astres",
+    "ext_id": 5407
+   },
+   {
+    "id": 1646500,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 813,
+    "saison": 2027,
+    "dom": "Fortuna Mfou",
+    "dom_id": 5405,
+    "ext": "Elecsport",
+    "ext_id": 28557
+   },
+   {
+    "id": 1646501,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 813,
+    "saison": 2027,
+    "dom": "Kumba",
+    "dom_id": 27457,
+    "ext": "FAP",
+    "ext_id": 16525
+   },
+   {
+    "id": 1646502,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 813,
+    "saison": 2027,
+    "dom": "Sable",
+    "dom_id": 27458,
+    "ext": "Jeunes Fauves",
+    "ext_id": 16526
+   },
+   {
+    "id": 1646503,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 813,
+    "saison": 2027,
+    "dom": "Tonnerre",
+    "dom_id": 10153,
+    "ext": "Atlantic",
+    "ext_id": 25429
+   },
+   {
+    "id": 1648148,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 404,
+    "saison": 2026,
+    "dom": "Cosmos",
+    "dom_id": 5298,
+    "ext": "Tre Fiori",
+    "ext_id": 2260
+   },
+   {
+    "id": 1648149,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 404,
+    "saison": 2026,
+    "dom": "Fiorentino",
+    "dom_id": 5301,
+    "ext": "Tre Penne",
+    "ext_id": 700
+   },
+   {
+    "id": 1648150,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 404,
+    "saison": 2026,
+    "dom": "La Fiorita",
+    "dom_id": 2249,
+    "ext": "Juvenes / Dogana",
+    "ext_id": 5302
+   },
+   {
+    "id": 1648151,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 404,
+    "saison": 2026,
+    "dom": "San Marino Academy",
+    "dom_id": 22179,
+    "ext": "Murata",
+    "ext_id": 5305
+   },
+   {
+    "id": 1653301,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 402,
+    "saison": 2027,
+    "dom": "Al Ahli Wad Medani",
+    "dom_id": 5543,
+    "ext": "Al Hilal Manaqil",
+    "ext_id": 27318
+   },
+   {
+    "id": 1653302,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 402,
+    "saison": 2027,
+    "dom": "Merreikh Kosti",
+    "dom_id": 5545,
+    "ext": "Umm Mughad",
+    "ext_id": 25524
+   },
+   {
+    "id": 1657660,
+    "date": "2026-12-19T15:00:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "LDF",
+    "dom_id": 20977,
+    "ext": "Machokha",
+    "ext_id": 20984
+   },
+   {
+    "id": 1575259,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 78,
+    "saison": 2026,
+    "dom": "Bayer Leverkusen",
+    "dom_id": 168,
+    "ext": "Eintracht Frankfurt",
+    "ext_id": 169
+   },
+   {
+    "id": 1575261,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 78,
+    "saison": 2026,
+    "dom": "FC Augsburg",
+    "dom_id": 170,
+    "ext": "SC Paderborn 07",
+    "ext_id": 185
+   },
+   {
+    "id": 1575264,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 78,
+    "saison": 2026,
+    "dom": "SV Elversberg",
+    "dom_id": 1660,
+    "ext": "Hamburger SV",
+    "ext_id": 175
+   },
+   {
+    "id": 1575265,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 78,
+    "saison": 2026,
+    "dom": "FSV Mainz 05",
+    "dom_id": 164,
+    "ext": "1. FC Köln",
+    "ext_id": 192
+   },
+   {
+    "id": 1580590,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 111,
+    "saison": 2026,
+    "dom": "Porthmadog",
+    "dom_id": 5621,
+    "ext": "Gresford Athletic",
+    "ext_id": 5615
+   },
+   {
+    "id": 1614678,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 445,
+    "saison": 2026,
+    "dom": "Leganés II",
+    "dom_id": 9710,
+    "ext": "Parla Escuela",
+    "ext_id": 25035
+   },
+   {
+    "id": 1614984,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "Mirandés II",
+    "dom_id": 9733,
+    "ext": "Colegios Diocesanos",
+    "ext_id": 15354
+   },
+   {
+    "id": 1615902,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 449,
+    "saison": 2026,
+    "dom": "Mercadal",
+    "dom_id": 17599,
+    "ext": "Sineu",
+    "ext_id": 28112
+   },
+   {
+    "id": 1617125,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 453,
+    "saison": 2026,
+    "dom": "Avance Ezcabarte",
+    "dom_id": 17609,
+    "ext": "Cortes",
+    "ext_id": 9849
+   },
+   {
+    "id": 1641251,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 201,
+    "saison": 2026,
+    "dom": "Chabab Atl. Khenifra",
+    "dom_id": 970,
+    "ext": "El Massira",
+    "ext_id": 3451
+   },
+   {
+    "id": 1641252,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 201,
+    "saison": 2026,
+    "dom": "Chabab Mohammédia",
+    "dom_id": 6387,
+    "ext": "Union Sportive Boujaad",
+    "ext_id": 26496
+   },
+   {
+    "id": 1641257,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 201,
+    "saison": 2026,
+    "dom": "Olympique Khouribga",
+    "dom_id": 972,
+    "ext": "Yacoub El Mansour",
+    "ext_id": 25058
+   },
+   {
+    "id": 1652092,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "Mounana",
+    "dom_id": 8090,
+    "ext": "Bitam",
+    "ext_id": 21187
+   },
+   {
+    "id": 1652093,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "Lozo",
+    "dom_id": 21191,
+    "ext": "FC 105",
+    "ext_id": 21190
+   },
+   {
+    "id": 1652094,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "Mangasport",
+    "dom_id": 8089,
+    "ext": "Vautour Club",
+    "ext_id": 21194
+   },
+   {
+    "id": 1652095,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "Missile",
+    "dom_id": 21192,
+    "ext": "Pélican",
+    "ext_id": 8069
+   },
+   {
+    "id": 1652096,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "Ogooue FC",
+    "dom_id": 27625,
+    "ext": "Cercle Mbéri",
+    "ext_id": 6415
+   },
+   {
+    "id": 1652097,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "Stade Mandji",
+    "dom_id": 19865,
+    "ext": "Stade Migoveen",
+    "ext_id": 27575
+   },
+   {
+    "id": 1652098,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 968,
+    "saison": 2026,
+    "dom": "US Oyem",
+    "dom_id": 21193,
+    "ext": "Oyem AC",
+    "ext_id": 27734
+   },
+   {
+    "id": 1653651,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Chambly Thelle FC",
+    "dom_id": 1291,
+    "ext": "Epinal",
+    "ext_id": 1309
+   },
+   {
+    "id": 1653658,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Limonest",
+    "dom_id": 3071,
+    "ext": "Annecy",
+    "ext_id": 3012
+   },
+   {
+    "id": 1653674,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "St-Pryvé St-Hilaire",
+    "dom_id": 3117,
+    "ext": "Orleans",
+    "ext_id": 103
+   },
+   {
+    "id": 1653676,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Montpellier",
+    "dom_id": 82,
+    "ext": "La Tamponnaise",
+    "ext_id": 20573
+   },
+   {
+    "id": 1653677,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Thaon",
+    "dom_id": 3123,
+    "ext": "Quevilly",
+    "ext_id": 431
+   },
+   {
+    "id": 1657661,
+    "date": "2026-12-19T15:30:00+01:00",
+    "ligue": 962,
+    "saison": 2026,
+    "dom": "Bantu",
+    "dom_id": 15563,
+    "ext": "Matlama",
+    "ext_id": 6426
+   },
+   {
+    "id": 1572169,
+    "date": "2026-12-19T15:45:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Llanera",
+    "dom_id": 9627,
+    "ext": "Eibar II",
+    "ext_id": 24572
+   },
+   {
+    "id": 1612843,
+    "date": "2026-12-19T15:45:00+01:00",
+    "ligue": 439,
+    "saison": 2026,
+    "dom": "Villalbés",
+    "dom_id": 9618,
+    "ext": "Antela",
+    "ext_id": 28094
+   },
+   {
+    "id": 1613145,
+    "date": "2026-12-19T15:45:00+01:00",
+    "ligue": 440,
+    "saison": 2026,
+    "dom": "Andes",
+    "dom_id": 28097,
+    "ext": "Langreo",
+    "ext_id": 5265
+   },
+   {
+    "id": 1613152,
+    "date": "2026-12-19T15:45:00+01:00",
+    "ligue": 440,
+    "saison": 2026,
+    "dom": "Ceares",
+    "dom_id": 9620,
+    "ext": "Lealtad",
+    "ext_id": 9396
+   },
+   {
+    "id": 1613453,
+    "date": "2026-12-19T15:45:00+01:00",
+    "ligue": 441,
+    "saison": 2026,
+    "dom": "Guarnizo",
+    "dom_id": 9642,
+    "ext": "Barquereño",
+    "ext_id": 8152
+   },
+   {
+    "id": 1617129,
+    "date": "2026-12-19T15:45:00+01:00",
+    "ligue": 453,
+    "saison": 2026,
+    "dom": "Valle Egüés",
+    "dom_id": 9858,
+    "ext": "Izarra",
+    "ext_id": 9583
+   },
+   {
+    "id": 1547064,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Buckie Thistle",
+    "dom_id": 7432,
+    "ext": "Strathspey Thistle",
+    "ext_id": 7451
+   },
+   {
+    "id": 1547065,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Deveronvale",
+    "dom_id": 7438,
+    "ext": "Huntly",
+    "ext_id": 7521
+   },
+   {
+    "id": 1547066,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Formartine United",
+    "dom_id": 6768,
+    "ext": "Turriff United",
+    "ext_id": 7452
+   },
+   {
+    "id": 1547067,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Forres Mechanics",
+    "dom_id": 7441,
+    "ext": "Nairn County",
+    "ext_id": 7448
+   },
+   {
+    "id": 1547068,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Invergordon",
+    "dom_id": 19792,
+    "ext": "Clachnacuddin",
+    "ext_id": 7435
+   },
+   {
+    "id": 1547069,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Inverurie Loco Works",
+    "dom_id": 7445,
+    "ext": "Banks O' Dee",
+    "ext_id": 6729
+   },
+   {
+    "id": 1547070,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Keith",
+    "dom_id": 7446,
+    "ext": "Fraserburgh",
+    "ext_id": 6769
+   },
+   {
+    "id": 1547071,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Rothes",
+    "dom_id": 7449,
+    "ext": "Lossiemouth",
+    "ext_id": 7447
+   },
+   {
+    "id": 1547072,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 730,
+    "saison": 2026,
+    "dom": "Wick Academy",
+    "dom_id": 7454,
+    "ext": "Brora Rangers",
+    "ext_id": 6760
+   },
+   {
+    "id": 1556737,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 179,
+    "saison": 2026,
+    "dom": "Dundee Utd",
+    "dom_id": 1386,
+    "ext": "Kilmarnock",
+    "ext_id": 250
+   },
+   {
+    "id": 1556738,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 179,
+    "saison": 2026,
+    "dom": "Hibernian",
+    "dom_id": 249,
+    "ext": "ST Johnstone",
+    "ext_id": 258
+   },
+   {
+    "id": 1556739,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 179,
+    "saison": 2026,
+    "dom": "Motherwell",
+    "dom_id": 256,
+    "ext": "Dundee",
+    "ext_id": 253
+   },
+   {
+    "id": 1556741,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 179,
+    "saison": 2026,
+    "dom": "ST Mirren",
+    "dom_id": 251,
+    "ext": "Falkirk",
+    "ext_id": 1389
+   },
+   {
+    "id": 1556916,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 180,
+    "saison": 2026,
+    "dom": "Livingston",
+    "dom_id": 255,
+    "ext": "Dunfermline",
+    "ext_id": 1388
+   },
+   {
+    "id": 1556917,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 180,
+    "saison": 2026,
+    "dom": "Morton",
+    "dom_id": 1383,
+    "ext": "Arbroath",
+    "ext_id": 4249
+   },
+   {
+    "id": 1556918,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 180,
+    "saison": 2026,
+    "dom": "Partick",
+    "dom_id": 901,
+    "ext": "Ayr Utd",
+    "ext_id": 1387
+   },
+   {
+    "id": 1556920,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 180,
+    "saison": 2026,
+    "dom": "Stenhousemuir",
+    "dom_id": 6784,
+    "ext": "Inverness CT",
+    "ext_id": 903
+   },
+   {
+    "id": 1557096,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 183,
+    "saison": 2026,
+    "dom": "Airdrie United",
+    "dom_id": 4668,
+    "ext": "Ross County",
+    "ext_id": 902
+   },
+   {
+    "id": 1557097,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 183,
+    "saison": 2026,
+    "dom": "East Fife",
+    "dom_id": 6764,
+    "ext": "Cove Rangers",
+    "ext_id": 6763
+   },
+   {
+    "id": 1557098,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 183,
+    "saison": 2026,
+    "dom": "Hamilton Academical",
+    "dom_id": 248,
+    "ext": "Alloa Athletic",
+    "ext_id": 1391
+   },
+   {
+    "id": 1557099,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 183,
+    "saison": 2026,
+    "dom": "Montrose",
+    "dom_id": 4251,
+    "ext": "East Kilbride",
+    "ext_id": 6765
+   },
+   {
+    "id": 1557100,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 183,
+    "saison": 2026,
+    "dom": "Queen of the South",
+    "dom_id": 1384,
+    "ext": "Peterhead",
+    "ext_id": 6777
+   },
+   {
+    "id": 1557330,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 146,
+    "saison": 2026,
+    "dom": "Zulte-Waregem W",
+    "dom_id": 14035,
+    "ext": "OH Leuven W",
+    "ext_id": 1790
+   },
+   {
+    "id": 1557518,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 39,
+    "saison": 2026,
+    "dom": "Bournemouth",
+    "dom_id": 35,
+    "ext": "Coventry",
+    "ext_id": 1346
+   },
+   {
+    "id": 1557522,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 39,
+    "saison": 2026,
+    "dom": "Leeds",
+    "dom_id": 63,
+    "ext": "Fulham",
+    "ext_id": 36
+   },
+   {
+    "id": 1557524,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 39,
+    "saison": 2026,
+    "dom": "Manchester City",
+    "dom_id": 50,
+    "ext": "Hull City",
+    "ext_id": 64
+   },
+   {
+    "id": 1557834,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 184,
+    "saison": 2026,
+    "dom": "Edinburgh City",
+    "dom_id": 6766,
+    "ext": "Stranraer",
+    "ext_id": 6785
+   },
+   {
+    "id": 1557835,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 184,
+    "saison": 2026,
+    "dom": "Elgin City",
+    "dom_id": 6767,
+    "ext": "Spartans",
+    "ext_id": 6781
+   },
+   {
+    "id": 1557836,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 184,
+    "saison": 2026,
+    "dom": "Forfar Athletic",
+    "dom_id": 4250,
+    "ext": "Dumbarton",
+    "ext_id": 1382
+   },
+   {
+    "id": 1557837,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 184,
+    "saison": 2026,
+    "dom": "Kelty Hearts",
+    "dom_id": 6773,
+    "ext": "Clyde",
+    "ext_id": 6762
+   },
+   {
+    "id": 1557838,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 184,
+    "saison": 2026,
+    "dom": "Stirling Albion",
+    "dom_id": 4669,
+    "ext": "Annan Athletic",
+    "ext_id": 6757
+   },
+   {
+    "id": 1558708,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 144,
+    "saison": 2026,
+    "dom": "SK Beveren",
+    "dom_id": 738,
+    "ext": "KV Mechelen",
+    "ext_id": 266
+   },
+   {
+    "id": 1559227,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 145,
+    "saison": 2026,
+    "dom": "Dender",
+    "dom_id": 6215,
+    "ext": "AS Eupen",
+    "ext_id": 739
+   },
+   {
+    "id": 1559228,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 145,
+    "saison": 2026,
+    "dom": "KAA Gent II",
+    "dom_id": 19685,
+    "ext": "Liège",
+    "ext_id": 6220
+   },
+   {
+    "id": 1560303,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 271,
+    "saison": 2026,
+    "dom": "Debreceni VSC",
+    "dom_id": 2392,
+    "ext": "Paks",
+    "ext_id": 2390
+   },
+   {
+    "id": 1562146,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 408,
+    "saison": 2026,
+    "dom": "Coleraine FC",
+    "dom_id": 669,
+    "ext": "Bangor",
+    "ext_id": 11112
+   },
+   {
+    "id": 1562147,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 408,
+    "saison": 2026,
+    "dom": "Crusaders FC",
+    "dom_id": 697,
+    "ext": "Glentoran",
+    "ext_id": 5352
+   },
+   {
+    "id": 1562148,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 408,
+    "saison": 2026,
+    "dom": "Dungannon Swifts",
+    "dom_id": 5351,
+    "ext": "Ballymena United",
+    "ext_id": 668
+   },
+   {
+    "id": 1562149,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 408,
+    "saison": 2026,
+    "dom": "Limavady United",
+    "dom_id": 11114,
+    "ext": "Larne",
+    "ext_id": 5354
+   },
+   {
+    "id": 1562150,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 408,
+    "saison": 2026,
+    "dom": "Linfield",
+    "dom_id": 583,
+    "ext": "Cliftonville FC",
+    "ext_id": 2266
+   },
+   {
+    "id": 1562151,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 408,
+    "saison": 2026,
+    "dom": "Portadown",
+    "dom_id": 5348,
+    "ext": "Carrick Rangers",
+    "ext_id": 5350
+   },
+   {
+    "id": 1563337,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Burnley",
+    "dom_id": 44,
+    "ext": "Stoke City",
+    "ext_id": 75
+   },
+   {
+    "id": 1563338,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Derby",
+    "dom_id": 69,
+    "ext": "Lincoln",
+    "ext_id": 1379
+   },
+   {
+    "id": 1563339,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Middlesbrough",
+    "dom_id": 70,
+    "ext": "Portsmouth",
+    "ext_id": 1355
+   },
+   {
+    "id": 1563341,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Norwich",
+    "dom_id": 71,
+    "ext": "Wolves",
+    "ext_id": 39
+   },
+   {
+    "id": 1563342,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Southampton",
+    "dom_id": 41,
+    "ext": "Blackburn",
+    "ext_id": 67
+   },
+   {
+    "id": 1563346,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 40,
+    "saison": 2026,
+    "dom": "Wrexham",
+    "dom_id": 1837,
+    "ext": "QPR",
+    "ext_id": 72
+   },
+   {
+    "id": 1563911,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Accrington ST",
+    "dom_id": 1360,
+    "ext": "Chesterfield",
+    "ext_id": 1345
+   },
+   {
+    "id": 1563914,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Gillingham",
+    "dom_id": 1347,
+    "ext": "Cheltenham",
+    "ext_id": 1372
+   },
+   {
+    "id": 1563915,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Grimsby",
+    "dom_id": 1365,
+    "ext": "Barnet",
+    "ext_id": 1369
+   },
+   {
+    "id": 1563916,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Newport County",
+    "dom_id": 1367,
+    "ext": "Oldham",
+    "ext_id": 1349
+   },
+   {
+    "id": 1563918,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Port Vale",
+    "dom_id": 1351,
+    "ext": "Rotherham",
+    "ext_id": 73
+   },
+   {
+    "id": 1563919,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Rochdale",
+    "dom_id": 1339,
+    "ext": "Bristol Rovers",
+    "ext_id": 1334
+   },
+   {
+    "id": 1563920,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Swindon Town",
+    "dom_id": 1353,
+    "ext": "Tranmere",
+    "ext_id": 1381
+   },
+   {
+    "id": 1563921,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "Walsall",
+    "dom_id": 1342,
+    "ext": "Shrewsbury",
+    "ext_id": 1352
+   },
+   {
+    "id": 1563922,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 42,
+    "saison": 2026,
+    "dom": "York",
+    "dom_id": 1828,
+    "ext": "Crawley Town",
+    "ext_id": 1362
+   },
+   {
+    "id": 1564463,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "AFC Wimbledon",
+    "dom_id": 1333,
+    "ext": "Oxford United",
+    "ext_id": 1338
+   },
+   {
+    "id": 1564465,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Blackpool",
+    "dom_id": 1356,
+    "ext": "Burton Albion",
+    "ext_id": 748
+   },
+   {
+    "id": 1564466,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Bromley",
+    "dom_id": 1832,
+    "ext": "Bradford",
+    "ext_id": 1343
+   },
+   {
+    "id": 1564468,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Leyton Orient",
+    "dom_id": 1373,
+    "ext": "Notts County",
+    "ext_id": 1376
+   },
+   {
+    "id": 1564469,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Plymouth",
+    "dom_id": 1357,
+    "ext": "Mansfield Town",
+    "ext_id": 1374
+   },
+   {
+    "id": 1564470,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Reading",
+    "dom_id": 53,
+    "ext": "Leicester",
+    "ext_id": 46
+   },
+   {
+    "id": 1564472,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Stockport County",
+    "dom_id": 4686,
+    "ext": "Milton Keynes Dons",
+    "ext_id": 1348
+   },
+   {
+    "id": 1564473,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Wigan",
+    "dom_id": 61,
+    "ext": "Peterborough",
+    "ext_id": 1350
+   },
+   {
+    "id": 1564474,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 41,
+    "saison": 2026,
+    "dom": "Wycombe",
+    "dom_id": 1358,
+    "ext": "Doncaster",
+    "ext_id": 1354
+   },
+   {
+    "id": 1564966,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 407,
+    "saison": 2026,
+    "dom": "Ards",
+    "dom_id": 5338,
+    "ext": "Annagh United",
+    "ext_id": 11109
+   },
+   {
+    "id": 1564967,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 407,
+    "saison": 2026,
+    "dom": "Armagh City",
+    "dom_id": 11110,
+    "ext": "Warrenpoint Town",
+    "ext_id": 5355
+   },
+   {
+    "id": 1564969,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 407,
+    "saison": 2026,
+    "dom": "H&W Welders",
+    "dom_id": 5343,
+    "ext": "Institute",
+    "ext_id": 5353
+   },
+   {
+    "id": 1564970,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 407,
+    "saison": 2026,
+    "dom": "Loughgall",
+    "dom_id": 5345,
+    "ext": "Rathfriland",
+    "ext_id": 17241
+   },
+   {
+    "id": 1564971,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 407,
+    "saison": 2026,
+    "dom": "Moyola Park",
+    "dom_id": 11117,
+    "ext": "Dundela",
+    "ext_id": 5342
+   },
+   {
+    "id": 1572171,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Real Oviedo II",
+    "dom_id": 9576,
+    "ext": "Ourense CF",
+    "ext_id": 9612
+   },
+   {
+    "id": 1572472,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 876,
+    "saison": 2026,
+    "dom": "Ebro",
+    "dom_id": 5261,
+    "ext": "Barbastro",
+    "ext_id": 9879
+   },
+   {
+    "id": 1572474,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 876,
+    "saison": 2026,
+    "dom": "Girona II",
+    "dom_id": 15343,
+    "ext": "Reddis",
+    "ext_id": 22136
+   },
+   {
+    "id": 1573084,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 878,
+    "saison": 2026,
+    "dom": "Real Betis II",
+    "dom_id": 9765,
+    "ext": "Sevilla Atletico",
+    "ext_id": 730
+   },
+   {
+    "id": 1578801,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 731,
+    "saison": 2026,
+    "dom": "Troon FC",
+    "dom_id": 27926,
+    "ext": "Celtic II",
+    "ext_id": 16845
+   },
+   {
+    "id": 1578844,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 731,
+    "saison": 2026,
+    "dom": "Beith",
+    "dom_id": 21900,
+    "ext": "Renfrew",
+    "ext_id": 27925
+   },
+   {
+    "id": 1587957,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "AFC Telford United",
+    "dom_id": 4688,
+    "ext": "Worksop Town",
+    "ext_id": 7266
+   },
+   {
+    "id": 1587958,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Buxton",
+    "dom_id": 7706,
+    "ext": "Southport",
+    "ext_id": 1826
+   },
+   {
+    "id": 1587959,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Chorley",
+    "dom_id": 4679,
+    "ext": "South Shields",
+    "ext_id": 7746
+   },
+   {
+    "id": 1587960,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Darlington 1883",
+    "dom_id": 10157,
+    "ext": "Bedford Town",
+    "ext_id": 7616
+   },
+   {
+    "id": 1587961,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Hebburn Town",
+    "dom_id": 8822,
+    "ext": "Brackley Town",
+    "ext_id": 4701
+   },
+   {
+    "id": 1587962,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "King's Lynn Town",
+    "dom_id": 8655,
+    "ext": "Chester",
+    "ext_id": 1820
+   },
+   {
+    "id": 1587963,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Marine",
+    "dom_id": 7656,
+    "ext": "Hereford",
+    "ext_id": 4692
+   },
+   {
+    "id": 1587964,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Merthyr Town",
+    "dom_id": 7732,
+    "ext": "Spennymoor Town",
+    "ext_id": 4707
+   },
+   {
+    "id": 1587965,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Morecambe",
+    "dom_id": 1375,
+    "ext": "Harborough Town",
+    "ext_id": 8812
+   },
+   {
+    "id": 1587966,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Oxford City",
+    "dom_id": 4684,
+    "ext": "Spalding United",
+    "ext_id": 7671
+   },
+   {
+    "id": 1587967,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Radcliffe",
+    "dom_id": 7740,
+    "ext": "Macclesfield",
+    "ext_id": 1380
+   },
+   {
+    "id": 1587968,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 50,
+    "saison": 2026,
+    "dom": "Scarborough Athletic",
+    "dom_id": 7745,
+    "ext": "Hednesford Town",
+    "ext_id": 7721
+   },
+   {
+    "id": 1588509,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Billericay Town",
+    "dom_id": 4678,
+    "ext": "AFC Totton",
+    "ext_id": 7612
+   },
+   {
+    "id": 1588510,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Chesham United",
+    "dom_id": 4702,
+    "ext": "Braintree",
+    "ext_id": 1831
+   },
+   {
+    "id": 1588511,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Dorking Wanderers",
+    "dom_id": 8659,
+    "ext": "Maidenhead",
+    "ext_id": 1838
+   },
+   {
+    "id": 1588512,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Farnham Town",
+    "dom_id": 8783,
+    "ext": "Dagenham & Redbridge",
+    "ext_id": 1821
+   },
+   {
+    "id": 1588513,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Folkestone Invicta",
+    "dom_id": 7716,
+    "ext": "Ebbsfleet United",
+    "ext_id": 1840
+   },
+   {
+    "id": 1588514,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Hampton & Richmond",
+    "dom_id": 4680,
+    "ext": "Weston-super-Mare",
+    "ext_id": 4687
+   },
+   {
+    "id": 1588515,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Hemel Hempstead Town",
+    "dom_id": 8660,
+    "ext": "Farnborough",
+    "ext_id": 7715
+   },
+   {
+    "id": 1588516,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Maidstone Utd",
+    "dom_id": 1825,
+    "ext": "Walton & Hersham",
+    "ext_id": 8986
+   },
+   {
+    "id": 1588517,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Salisbury",
+    "dom_id": 7744,
+    "ext": "Horsham",
+    "ext_id": 7723
+   },
+   {
+    "id": 1588518,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Slough Town",
+    "dom_id": 4685,
+    "ext": "Dover",
+    "ext_id": 1829
+   },
+   {
+    "id": 1588519,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Torquay",
+    "dom_id": 1827,
+    "ext": "Tonbridge Angels",
+    "ext_id": 8662
+   },
+   {
+    "id": 1588520,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 51,
+    "saison": 2026,
+    "dom": "Truro City",
+    "dom_id": 4699,
+    "ext": "Chelmsford City",
+    "ext_id": 4689
+   },
+   {
+    "id": 1590123,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 310,
+    "saison": 2026,
+    "dom": "Skenderbeu Korce",
+    "dom_id": 605,
+    "ext": "Partizani",
+    "ext_id": 708
+   },
+   {
+    "id": 1592099,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Alverca U19",
+    "dom_id": 22506,
+    "ext": "União Leiria U19",
+    "ext_id": 26302
+   },
+   {
+    "id": 1592101,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Mafra U19",
+    "dom_id": 24444,
+    "ext": "Sporting CP U19",
+    "ext_id": 7997
+   },
+   {
+    "id": 1592103,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Rio Ave U19",
+    "dom_id": 22517,
+    "ext": "Famalicão U19",
+    "ext_id": 22394
+   },
+   {
+    "id": 1592104,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "SC Farense U19",
+    "dom_id": 22518,
+    "ext": "Casa Pia U19",
+    "ext_id": 24442
+   },
+   {
+    "id": 1592105,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Vitoria Guimaraes U19",
+    "dom_id": 22520,
+    "ext": "Gil Vicente U19",
+    "ext_id": 22512
+   },
+   {
+    "id": 1592106,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Vizela U19",
+    "dom_id": 22522,
+    "ext": "Feirense U19",
+    "ext_id": 24443
+   },
+   {
+    "id": 1592140,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1041,
+    "saison": 2026,
+    "dom": "Torreense U19",
+    "dom_id": 22519,
+    "ext": "Oriental U19",
+    "ext_id": 28000
+   },
+   {
+    "id": 1593393,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 197,
+    "saison": 2026,
+    "dom": "Volos NFC",
+    "dom_id": 2110,
+    "ext": "Levadiakos",
+    "ext_id": 957
+   },
+   {
+    "id": 1596122,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Aveley",
+    "dom_id": 7207,
+    "ext": "Cray Wanderers",
+    "ext_id": 7711
+   },
+   {
+    "id": 1596123,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Burgess Hill Town",
+    "dom_id": 7217,
+    "ext": "Lewes",
+    "ext_id": 7728
+   },
+   {
+    "id": 1596124,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Carshalton Athletic",
+    "dom_id": 7707,
+    "ext": "Whitehawk",
+    "ext_id": 4713
+   },
+   {
+    "id": 1596125,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Chatham Town",
+    "dom_id": 8737,
+    "ext": "Stanway Rovers",
+    "ext_id": 8950
+   },
+   {
+    "id": 1596126,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Dulwich Hamlet",
+    "dom_id": 8149,
+    "ext": "Ramsgate",
+    "ext_id": 7665
+   },
+   {
+    "id": 1596127,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Eastbourne Borough",
+    "dom_id": 4704,
+    "ext": "Wingate & Finchley",
+    "ext_id": 7759
+   },
+   {
+    "id": 1596128,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Enfield Town",
+    "dom_id": 7714,
+    "ext": "Leatherhead",
+    "ext_id": 4696
+   },
+   {
+    "id": 1596129,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Maldon & Tiptree",
+    "dom_id": 7654,
+    "ext": "Cheshunt",
+    "ext_id": 7708
+   },
+   {
+    "id": 1596130,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "St Albans City",
+    "dom_id": 4708,
+    "ext": "Dartford",
+    "ext_id": 4690
+   },
+   {
+    "id": 1596132,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 58,
+    "saison": 2026,
+    "dom": "Whyteleafe",
+    "dom_id": 7262,
+    "ext": "Three Bridges",
+    "ext_id": 7676
+   },
+   {
+    "id": 1596595,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Alfreton Town",
+    "dom_id": 4677,
+    "ext": "Lancaster City",
+    "ext_id": 7726
+   },
+   {
+    "id": 1596596,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Ashton United",
+    "dom_id": 7693,
+    "ext": "United of Manchester",
+    "ext_id": 7754
+   },
+   {
+    "id": 1596598,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Bamber Bridge",
+    "dom_id": 7695,
+    "ext": "Ilkeston Town",
+    "ext_id": 7236
+   },
+   {
+    "id": 1596599,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Bury",
+    "dom_id": 1344,
+    "ext": "Whitby Town",
+    "ext_id": 7757
+   },
+   {
+    "id": 1596600,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Cleethorpes Town",
+    "dom_id": 7631,
+    "ext": "Leek Town",
+    "ext_id": 7239
+   },
+   {
+    "id": 1596601,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Guiseley AFC",
+    "dom_id": 1824,
+    "ext": "Hyde United",
+    "ext_id": 4694
+   },
+   {
+    "id": 1596602,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Quorn",
+    "dom_id": 8903,
+    "ext": "AFC Emley",
+    "ext_id": 11936
+   },
+   {
+    "id": 1596603,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Redcar Athletic",
+    "dom_id": 16994,
+    "ext": "Gainsborough Trinity",
+    "ext_id": 4691
+   },
+   {
+    "id": 1596604,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Warrington Town",
+    "dom_id": 7756,
+    "ext": "Stockton Town",
+    "ext_id": 8953
+   },
+   {
+    "id": 1596605,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 59,
+    "saison": 2026,
+    "dom": "Workington",
+    "dom_id": 7265,
+    "ext": "Curzon Ashton",
+    "ext_id": 4703
+   },
+   {
+    "id": 1597057,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Alvechurch",
+    "dom_id": 7692,
+    "ext": "Stratford Town",
+    "ext_id": 7750
+   },
+   {
+    "id": 1597058,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Banbury United",
+    "dom_id": 7696,
+    "ext": "Redditch United",
+    "ext_id": 7741
+   },
+   {
+    "id": 1597059,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Bishop's Stortford",
+    "dom_id": 7701,
+    "ext": "Worcester City",
+    "ext_id": 9010
+   },
+   {
+    "id": 1597060,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Bromsgrove Sporting",
+    "dom_id": 7705,
+    "ext": "Stamford",
+    "ext_id": 4709
+   },
+   {
+    "id": 1597061,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Halesowen Town",
+    "dom_id": 7644,
+    "ext": "Leiston",
+    "ext_id": 7727
+   },
+   {
+    "id": 1597062,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Hitchin Town",
+    "dom_id": 4682,
+    "ext": "Leamington",
+    "ext_id": 8656
+   },
+   {
+    "id": 1597063,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Kettering Town",
+    "dom_id": 8654,
+    "ext": "Bury Town",
+    "ext_id": 7622
+   },
+   {
+    "id": 1597064,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Needham Market",
+    "dom_id": 7735,
+    "ext": "Rushall Olympic",
+    "ext_id": 7743
+   },
+   {
+    "id": 1597065,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Peterborough Sports",
+    "dom_id": 7737,
+    "ext": "Leighton Town",
+    "ext_id": 8846
+   },
+   {
+    "id": 1597066,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Racing Club Warwick",
+    "dom_id": 8904,
+    "ext": "Stourbridge",
+    "ext_id": 4710
+   },
+   {
+    "id": 1597067,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 931,
+    "saison": 2026,
+    "dom": "Real Bedford",
+    "dom_id": 21712,
+    "ext": "Anstey Nomads",
+    "ext_id": 8681
+   },
+   {
+    "id": 1597519,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Bath City",
+    "dom_id": 8657,
+    "ext": "Chertsey Town",
+    "ext_id": 7627
+   },
+   {
+    "id": 1597521,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Frome Town",
+    "dom_id": 7226,
+    "ext": "Basingstoke Town",
+    "ext_id": 7615
+   },
+   {
+    "id": 1597522,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Gosport Borough",
+    "dom_id": 7717,
+    "ext": "Plymouth Parkway",
+    "ext_id": 8899
+   },
+   {
+    "id": 1597523,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Hanwell Town",
+    "dom_id": 7645,
+    "ext": "Bracknell Town",
+    "ext_id": 7619
+   },
+   {
+    "id": 1597524,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Hanworth Villa",
+    "dom_id": 8811,
+    "ext": "Uxbridge",
+    "ext_id": 7257
+   },
+   {
+    "id": 1597525,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Havant & Wville",
+    "dom_id": 1843,
+    "ext": "Evesham United",
+    "ext_id": 7640
+   },
+   {
+    "id": 1597526,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Poole Town",
+    "dom_id": 7738,
+    "ext": "Gloucester City",
+    "ext_id": 8653
+   },
+   {
+    "id": 1597527,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Taunton Town",
+    "dom_id": 4711,
+    "ext": "Chippenham Town",
+    "ext_id": 8147
+   },
+   {
+    "id": 1597528,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Wimborne Town",
+    "dom_id": 7758,
+    "ext": "Sholing",
+    "ext_id": 7668
+   },
+   {
+    "id": 1597529,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 60,
+    "saison": 2026,
+    "dom": "Yate Town",
+    "dom_id": 7762,
+    "ext": "Chichester City",
+    "ext_id": 7628
+   },
+   {
+    "id": 1597849,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 865,
+    "saison": 2026,
+    "dom": "AD Marco 09",
+    "dom_id": 22089,
+    "ext": "São João Ver",
+    "ext_id": 6367
+   },
+   {
+    "id": 1597850,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 865,
+    "saison": 2026,
+    "dom": "Caldas",
+    "dom_id": 4733,
+    "ext": "União Santarém",
+    "ext_id": 6369
+   },
+   {
+    "id": 1597852,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 865,
+    "saison": 2026,
+    "dom": "Lusitano Évora 1911",
+    "dom_id": 15207,
+    "ext": "Louletano",
+    "ext_id": 4758
+   },
+   {
+    "id": 1597857,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 865,
+    "saison": 2026,
+    "dom": "Trofense",
+    "dom_id": 4801,
+    "ext": "Guimaraes B",
+    "ext_id": 232
+   },
+   {
+    "id": 1603644,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 318,
+    "saison": 2026,
+    "dom": "Karmiotissa",
+    "dom_id": 3413,
+    "ext": "Omonia 29is Maiou",
+    "ext_id": 14126
+   },
+   {
+    "id": 1605456,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 457,
+    "saison": 2026,
+    "dom": "Vila Meã",
+    "dom_id": 15211,
+    "ext": "Tirsense",
+    "ext_id": 15128
+   },
+   {
+    "id": 1610760,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 948,
+    "saison": 2026,
+    "dom": "Marítimo W",
+    "dom_id": 20510,
+    "ext": "Rio Ave W",
+    "ext_id": 26783
+   },
+   {
+    "id": 1614369,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Atzeneta",
+    "dom_id": 9688,
+    "ext": "Jove Español",
+    "ext_id": 9694
+   },
+   {
+    "id": 1614372,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Hércules II",
+    "dom_id": 9693,
+    "ext": "Crevillente",
+    "ext_id": 9690
+   },
+   {
+    "id": 1614679,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 445,
+    "saison": 2026,
+    "dom": "Rayo Vallecano II",
+    "dom_id": 9715,
+    "ext": "Real Aranjuez",
+    "ext_id": 15352
+   },
+   {
+    "id": 1614983,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "Cultural Leonesa II",
+    "dom_id": 9729,
+    "ext": "Arandina",
+    "ext_id": 9722
+   },
+   {
+    "id": 1614986,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "Salamanca II",
+    "dom_id": 9737,
+    "ext": "Atlético Mansillés",
+    "ext_id": 17502
+   },
+   {
+    "id": 1614988,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "Turégano",
+    "dom_id": 20449,
+    "ext": "Cristo Atlético",
+    "ext_id": 9728
+   },
+   {
+    "id": 1615299,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 447,
+    "saison": 2026,
+    "dom": "Granada II",
+    "dom_id": 9599,
+    "ext": "Malaga City",
+    "ext_id": 24962
+   },
+   {
+    "id": 1615601,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 448,
+    "saison": 2026,
+    "dom": "Cádiz II",
+    "dom_id": 9598,
+    "ext": "Chiclana",
+    "ext_id": 21905
+   },
+   {
+    "id": 1615899,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 449,
+    "saison": 2026,
+    "dom": "Cardassar",
+    "dom_id": 15311,
+    "ext": "Arenal",
+    "ext_id": 22147
+   },
+   {
+    "id": 1616511,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 451,
+    "saison": 2026,
+    "dom": "Algar",
+    "dom_id": 20438,
+    "ext": "UCAM Murcia II",
+    "ext_id": 9822
+   },
+   {
+    "id": 1616518,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 451,
+    "saison": 2026,
+    "dom": "Santomera",
+    "dom_id": 24655,
+    "ext": "Unión Molinense",
+    "ext_id": 20278
+   },
+   {
+    "id": 1616823,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 452,
+    "saison": 2026,
+    "dom": "Plasencia",
+    "dom_id": 9838,
+    "ext": "Jaraíz",
+    "ext_id": 18094
+   },
+   {
+    "id": 1617127,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 453,
+    "saison": 2026,
+    "dom": "Huarte",
+    "dom_id": 9851,
+    "ext": "Beti Onak",
+    "ext_id": 9845
+   },
+   {
+    "id": 1617429,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 454,
+    "saison": 2026,
+    "dom": "Berceo",
+    "dom_id": 9863,
+    "ext": "Varea",
+    "ext_id": 9873
+   },
+   {
+    "id": 1617736,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 455,
+    "saison": 2026,
+    "dom": "Belchite 97",
+    "dom_id": 9880,
+    "ext": "Épila",
+    "ext_id": 15329
+   },
+   {
+    "id": 1620770,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 415,
+    "saison": 2026,
+    "dom": "Bani Gansè",
+    "dom_id": 20668,
+    "ext": "Kraké",
+    "ext_id": 25025
+   },
+   {
+    "id": 1620771,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 415,
+    "saison": 2026,
+    "dom": "Buffles",
+    "dom_id": 5457,
+    "ext": "Dragons",
+    "ext_id": 5459
+   },
+   {
+    "id": 1620772,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 415,
+    "saison": 2026,
+    "dom": "Damissa",
+    "dom_id": 16422,
+    "ext": "Loto Popo",
+    "ext_id": 18114
+   },
+   {
+    "id": 1620773,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 415,
+    "saison": 2026,
+    "dom": "Espoir Savalou",
+    "dom_id": 16425,
+    "ext": "Djeffa",
+    "ext_id": 16423
+   },
+   {
+    "id": 1620774,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 415,
+    "saison": 2026,
+    "dom": "Hodio",
+    "dom_id": 16427,
+    "ext": "Coton Sport Ouidah",
+    "ext_id": 18113
+   },
+   {
+    "id": 1623732,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 706,
+    "saison": 2026,
+    "dom": "Lecco U19",
+    "dom_id": 26372,
+    "ext": "Virtus Entella U19",
+    "ext_id": 15688
+   },
+   {
+    "id": 1631046,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "Bectero Sasana",
+    "dom_id": 28282,
+    "ext": "Yapei",
+    "ext_id": 26809
+   },
+   {
+    "id": 1631048,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "Ebiemo FC",
+    "dom_id": 28283,
+    "ext": "Soccer Intellectuals",
+    "ext_id": 22777
+   },
+   {
+    "id": 1631053,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "Hakla SC",
+    "dom_id": 26799,
+    "ext": "Attram de Visser",
+    "ext_id": 22761
+   },
+   {
+    "id": 1631057,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "New Edubiase",
+    "dom_id": 13879,
+    "ext": "Rospak",
+    "ext_id": 22776
+   },
+   {
+    "id": 1631060,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "Sankara Nationals",
+    "dom_id": 26806,
+    "ext": "Northern City",
+    "ext_id": 22775
+   },
+   {
+    "id": 1631062,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "Steadfast",
+    "dom_id": 21092,
+    "ext": "Kalibi SC",
+    "ext_id": 28285
+   },
+   {
+    "id": 1631065,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "VC Warriors",
+    "dom_id": 26808,
+    "ext": "KAC Soccer",
+    "ext_id": 26800
+   },
+   {
+    "id": 1631067,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1196,
+    "saison": 2026,
+    "dom": "Wa Power",
+    "dom_id": 21098,
+    "ext": "Berekum City",
+    "ext_id": 22764
+   },
+   {
+    "id": 1637023,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 494,
+    "saison": 2026,
+    "dom": "Anagennisi Karditsas",
+    "dom_id": 2094,
+    "ext": "Larisa",
+    "ext_id": 953
+   },
+   {
+    "id": 1641388,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 363,
+    "saison": 2026,
+    "dom": "Awassa Kenema",
+    "dom_id": 4111,
+    "ext": "Kedus Giorgis",
+    "ext_id": 4119
+   },
+   {
+    "id": 1649315,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 584,
+    "saison": 2026,
+    "dom": "Al-Magd",
+    "dom_id": 25455,
+    "ext": "Assabah SC",
+    "ext_id": 27454
+   },
+   {
+    "id": 1649753,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 844,
+    "saison": 2026,
+    "dom": "Nouvelle Génération",
+    "dom_id": 18188,
+    "ext": "Red Stars",
+    "ext_id": 26606
+   },
+   {
+    "id": 1651289,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1049,
+    "saison": 2026,
+    "dom": "Al-Hidd",
+    "dom_id": 5483,
+    "ext": "Malkiya",
+    "ext_id": 5486
+   },
+   {
+    "id": 1651290,
+    "date": "2026-12-19T16:00:00+01:00",
+    "ligue": 1049,
+    "saison": 2026,
+    "dom": "Al Shabab",
+    "dom_id": 5480,
+    "ext": "Al Hala",
+    "ext_id": 5481
+   },
+   {
+    "id": 1570075,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 141,
+    "saison": 2026,
+    "dom": "AD Ceuta FC",
+    "dom_id": 10139,
+    "ext": "Eibar",
+    "ext_id": 545
+   },
+   {
+    "id": 1570502,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 140,
+    "saison": 2026,
+    "dom": "Valencia",
+    "dom_id": 532,
+    "ext": "Espanyol",
+    "ext_id": 540
+   },
+   {
+    "id": 1613455,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 441,
+    "saison": 2026,
+    "dom": "Selaya",
+    "dom_id": 9645,
+    "ext": "Solares",
+    "ext_id": 9647
+   },
+   {
+    "id": 1613456,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 441,
+    "saison": 2026,
+    "dom": "Torina",
+    "dom_id": 9650,
+    "ext": "Tropezón",
+    "ext_id": 9651
+   },
+   {
+    "id": 1614987,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "UD Santa Marta",
+    "dom_id": 9738,
+    "ext": "La Virgen del Camino",
+    "ext_id": 9732
+   },
+   {
+    "id": 1616514,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 451,
+    "saison": 2026,
+    "dom": "Mazarrón FC",
+    "dom_id": 9816,
+    "ext": "Águilas II",
+    "ext_id": 24656
+   },
+   {
+    "id": 1616818,
+    "date": "2026-12-19T16:15:00+01:00",
+    "ligue": 452,
+    "saison": 2026,
+    "dom": "Llerenense",
+    "dom_id": 9833,
+    "ext": "Cabeza Buey",
+    "ext_id": 26552
+   },
+   {
+    "id": 1551935,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 89,
+    "saison": 2026,
+    "dom": "VVV Venlo",
+    "dom_id": 204,
+    "ext": "Jong Utrecht",
+    "ext_id": 428
+   },
+   {
+    "id": 1552262,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 88,
+    "saison": 2026,
+    "dom": "Excelsior",
+    "dom_id": 196,
+    "ext": "AZ Alkmaar",
+    "ext_id": 201
+   },
+   {
+    "id": 1571256,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 436,
+    "saison": 2026,
+    "dom": "Alcorcon",
+    "dom_id": 711,
+    "ext": "Rayo Majadahonda",
+    "ext_id": 861
+   },
+   {
+    "id": 1571265,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 436,
+    "saison": 2026,
+    "dom": "Zaragoza",
+    "dom_id": 732,
+    "ext": "Hércules",
+    "ext_id": 4666
+   },
+   {
+    "id": 1572166,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Atlético Astorga",
+    "dom_id": 9723,
+    "ext": "Gimnástica Torrelavega",
+    "ext_id": 5264
+   },
+   {
+    "id": 1584118,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 80,
+    "saison": 2026,
+    "dom": "SV Meppen",
+    "dom_id": 1318,
+    "ext": "FC Ingolstadt 04",
+    "ext_id": 184
+   },
+   {
+    "id": 1613761,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Pasaia KE",
+    "dom_id": 9661,
+    "ext": "Deportivo Alavés III",
+    "ext_id": 22134
+   },
+   {
+    "id": 1613763,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Touring",
+    "dom_id": 20261,
+    "ext": "Santurtzi",
+    "ext_id": 9664
+   },
+   {
+    "id": 1614368,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Acero",
+    "dom_id": 9685,
+    "ext": "Ontinyent 1931",
+    "ext_id": 22139
+   },
+   {
+    "id": 1614376,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Vall de Uxó",
+    "dom_id": 24779,
+    "ext": "Villarreal III",
+    "ext_id": 9702
+   },
+   {
+    "id": 1614677,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 445,
+    "saison": 2026,
+    "dom": "Galapagar",
+    "dom_id": 17516,
+    "ext": "Villanueva Pardillo",
+    "ext_id": 15353
+   },
+   {
+    "id": 1614980,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "Almazán",
+    "dom_id": 9721,
+    "ext": "Guijuelo",
+    "ext_id": 9388
+   },
+   {
+    "id": 1616510,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 451,
+    "saison": 2026,
+    "dom": "Bullas Deportivo",
+    "dom_id": 28115,
+    "ext": "SFC Minerva",
+    "ext_id": 9821
+   },
+   {
+    "id": 1616822,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 452,
+    "saison": 2026,
+    "dom": "Quintana",
+    "dom_id": 28119,
+    "ext": "Villanovense",
+    "ext_id": 5282
+   },
+   {
+    "id": 1617428,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 454,
+    "saison": 2026,
+    "dom": "Agoncillo",
+    "dom_id": 15323,
+    "ext": "Calasancio",
+    "ext_id": 9865
+   },
+   {
+    "id": 1617435,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 454,
+    "saison": 2026,
+    "dom": "San Marcial",
+    "dom_id": 26554,
+    "ext": "Calahorra",
+    "ext_id": 9581
+   },
+   {
+    "id": 1618040,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 456,
+    "saison": 2026,
+    "dom": "CD Villa",
+    "dom_id": 28123,
+    "ext": "Illescas",
+    "ext_id": 9901
+   },
+   {
+    "id": 1618042,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 456,
+    "saison": 2026,
+    "dom": "La Solana",
+    "dom_id": 9903,
+    "ext": "Villacañas",
+    "ext_id": 9910
+   },
+   {
+    "id": 1618044,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 456,
+    "saison": 2026,
+    "dom": "Noblejas",
+    "dom_id": 24653,
+    "ext": "Huracán Balazote",
+    "ext_id": 15330
+   },
+   {
+    "id": 1618047,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 456,
+    "saison": 2026,
+    "dom": "Tarancón",
+    "dom_id": 9907,
+    "ext": "Toledo",
+    "ext_id": 9908
+   },
+   {
+    "id": 1619787,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 758,
+    "saison": 2026,
+    "dom": "Europa",
+    "dom_id": 10125,
+    "ext": "St Joseph S Fc",
+    "ext_id": 698
+   },
+   {
+    "id": 1639153,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 677,
+    "saison": 2026,
+    "dom": "Al Wakrah",
+    "dom_id": 2900,
+    "ext": "Al-Khor",
+    "ext_id": 2901
+   },
+   {
+    "id": 1648555,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 423,
+    "saison": 2026,
+    "dom": "FocuSport",
+    "dom_id": 28437,
+    "ext": "Réal du Faso",
+    "ext_id": 20029
+   },
+   {
+    "id": 1648556,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 423,
+    "saison": 2026,
+    "dom": "RCK",
+    "dom_id": 8561,
+    "ext": "Majestic",
+    "ext_id": 8566
+   },
+   {
+    "id": 1648557,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 423,
+    "saison": 2026,
+    "dom": "Maya",
+    "dom_id": 28438,
+    "ext": "Vitesse",
+    "ext_id": 17923
+   },
+   {
+    "id": 1648558,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 423,
+    "saison": 2026,
+    "dom": "Salitas",
+    "dom_id": 8072,
+    "ext": "Comoé",
+    "ext_id": 25180
+   },
+   {
+    "id": 1648559,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 423,
+    "saison": 2026,
+    "dom": "Sporting Cascades",
+    "dom_id": 22017,
+    "ext": "USFA",
+    "ext_id": 8570
+   },
+   {
+    "id": 1651643,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Floriana",
+    "dom_id": 4625,
+    "ext": "Sirens",
+    "ext_id": 4619
+   },
+   {
+    "id": 1651644,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Hibernians",
+    "dom_id": 3884,
+    "ext": "Xewkija Tigers",
+    "ext_id": 16544
+   },
+   {
+    "id": 1654176,
+    "date": "2026-12-19T16:30:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Fgura United",
+    "dom_id": 4602,
+    "ext": "Kercem Ajax",
+    "ext_id": 16535
+   },
+   {
+    "id": 1617735,
+    "date": "2026-12-19T16:45:00+01:00",
+    "ligue": 455,
+    "saison": 2026,
+    "dom": "Andorra CF",
+    "dom_id": 17498,
+    "ext": "Huesca II",
+    "ext_id": 15327
+   },
+   {
+    "id": 1555580,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 383,
+    "saison": 2026,
+    "dom": "Ironi Tiberias",
+    "dom_id": 6181,
+    "ext": "Ironi Kiryat Shmona",
+    "ext_id": 4510
+   },
+   {
+    "id": 1555582,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 383,
+    "saison": 2026,
+    "dom": "Maccabi Petah Tikva",
+    "dom_id": 4495,
+    "ext": "Bnei Sakhnin",
+    "ext_id": 4481
+   },
+   {
+    "id": 1572167,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Coruxo",
+    "dom_id": 9385,
+    "ext": "Basconia",
+    "ext_id": 9656
+   },
+   {
+    "id": 1572168,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Gernika",
+    "dom_id": 5263,
+    "ext": "Compostela",
+    "ext_id": 5256
+   },
+   {
+    "id": 1572779,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 877,
+    "saison": 2026,
+    "dom": "Elche II",
+    "dom_id": 9691,
+    "ext": "La Nucía",
+    "ext_id": 9393
+   },
+   {
+    "id": 1573397,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 879,
+    "saison": 2026,
+    "dom": "SS Reyes",
+    "dom_id": 9412,
+    "ext": "Guadalajara",
+    "ext_id": 9900
+   },
+   {
+    "id": 1582977,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 148,
+    "saison": 2026,
+    "dom": "RUS Binche",
+    "dom_id": 20403,
+    "ext": "AS Eupen II",
+    "ext_id": 24386
+   },
+   {
+    "id": 1584505,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 203,
+    "saison": 2026,
+    "dom": "Galatasaray",
+    "dom_id": 645,
+    "ext": "Alanyaspor",
+    "ext_id": 996
+   },
+   {
+    "id": 1585874,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 204,
+    "saison": 2026,
+    "dom": "Fatih Karagümrük",
+    "dom_id": 3589,
+    "ext": "Bodrum FK",
+    "ext_id": 3583
+   },
+   {
+    "id": 1600404,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 288,
+    "saison": 2026,
+    "dom": "Amazulu",
+    "dom_id": 2669,
+    "ext": "Kruger United",
+    "ext_id": 24759
+   },
+   {
+    "id": 1612840,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 439,
+    "saison": 2026,
+    "dom": "Celtiga",
+    "dom_id": 26533,
+    "ext": "Atlético Arteixo",
+    "ext_id": 19650
+   },
+   {
+    "id": 1612841,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 439,
+    "saison": 2026,
+    "dom": "Estradense",
+    "dom_id": 9611,
+    "ext": "Pontevedra II",
+    "ext_id": 22129
+   },
+   {
+    "id": 1612845,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 439,
+    "saison": 2026,
+    "dom": "Somozas",
+    "dom_id": 9616,
+    "ext": "Arenteiro",
+    "ext_id": 9604
+   },
+   {
+    "id": 1613149,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 440,
+    "saison": 2026,
+    "dom": "L'Entregu",
+    "dom_id": 9625,
+    "ext": "Praviano",
+    "ext_id": 9631
+   },
+   {
+    "id": 1613450,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 441,
+    "saison": 2026,
+    "dom": "Atlético Mineros",
+    "dom_id": 22132,
+    "ext": "Vimenor",
+    "ext_id": 9652
+   },
+   {
+    "id": 1613451,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 441,
+    "saison": 2026,
+    "dom": "Bezana",
+    "dom_id": 9639,
+    "ext": "Castro",
+    "ext_id": 15336
+   },
+   {
+    "id": 1613454,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 441,
+    "saison": 2026,
+    "dom": "Laredo",
+    "dom_id": 9394,
+    "ext": "Revilla",
+    "ext_id": 15337
+   },
+   {
+    "id": 1613758,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Durango",
+    "dom_id": 5260,
+    "ext": "Leioa",
+    "ext_id": 9397
+   },
+   {
+    "id": 1614373,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Roda",
+    "dom_id": 9684,
+    "ext": "Saguntino",
+    "ext_id": 9699
+   },
+   {
+    "id": 1614982,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 446,
+    "saison": 2026,
+    "dom": "Calasanz de Soria",
+    "dom_id": 28106,
+    "ext": "Bembibre",
+    "ext_id": 9725
+   },
+   {
+    "id": 1615297,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 447,
+    "saison": 2026,
+    "dom": "Cantoria",
+    "dom_id": 28108,
+    "ext": "UD San Pedro",
+    "ext_id": 17562
+   },
+   {
+    "id": 1615300,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 447,
+    "saison": 2026,
+    "dom": "Málaga II",
+    "dom_id": 9752,
+    "ext": "Alhaurino",
+    "ext_id": 15357
+   },
+   {
+    "id": 1615905,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 449,
+    "saison": 2026,
+    "dom": "Santanyí",
+    "dom_id": 9789,
+    "ext": "Inter Ibiza",
+    "ext_id": 17598
+   },
+   {
+    "id": 1616210,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 450,
+    "saison": 2026,
+    "dom": "San Miguel",
+    "dom_id": 27623,
+    "ext": "Playas Sotavento",
+    "ext_id": 25036
+   },
+   {
+    "id": 1616211,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 450,
+    "saison": 2026,
+    "dom": "Tenerife C",
+    "dom_id": 26851,
+    "ext": "Estrella",
+    "ext_id": 20275
+   },
+   {
+    "id": 1616820,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 452,
+    "saison": 2026,
+    "dom": "Puebla Calzada",
+    "dom_id": 24613,
+    "ext": "Santa Amalia",
+    "ext_id": 20448
+   },
+   {
+    "id": 1617130,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 453,
+    "saison": 2026,
+    "dom": "Cirbonero",
+    "dom_id": 9847,
+    "ext": "Beti Kozkor",
+    "ext_id": 9844
+   },
+   {
+    "id": 1617430,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 454,
+    "saison": 2026,
+    "dom": "La Calzada",
+    "dom_id": 9867,
+    "ext": "Haro Deportivo",
+    "ext_id": 9389
+   },
+   {
+    "id": 1618043,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 456,
+    "saison": 2026,
+    "dom": "Marchamalo",
+    "dom_id": 15332,
+    "ext": "Torrijos",
+    "ext_id": 9909
+   },
+   {
+    "id": 1635375,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 585,
+    "saison": 2026,
+    "dom": "UPDF",
+    "dom_id": 12466,
+    "ext": "Blacks Power",
+    "ext_id": 20297
+   },
+   {
+    "id": 1647270,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 636,
+    "saison": 2026,
+    "dom": "Altyn Asyr",
+    "dom_id": 8023,
+    "ext": "Merw",
+    "ext_id": 13158
+   },
+   {
+    "id": 1647688,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 12,
+    "saison": 2026,
+    "dom": "Club Africain",
+    "dom_id": 988,
+    "ext": "MC Alger",
+    "ext_id": 906
+   },
+   {
+    "id": 1647694,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 12,
+    "saison": 2026,
+    "dom": "Zamalek SC",
+    "dom_id": 1040,
+    "ext": "Young Africans",
+    "ext_id": 5370
+   },
+   {
+    "id": 1647734,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 20,
+    "saison": 2026,
+    "dom": "Durban City",
+    "dom_id": 24757,
+    "ext": "Al Ahli Tripoli",
+    "ext_id": 12424
+   },
+   {
+    "id": 1647736,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 20,
+    "saison": 2026,
+    "dom": "1º de Agosto",
+    "dom_id": 4913,
+    "ext": "ASC Kara",
+    "ext_id": 6424
+   },
+   {
+    "id": 1649319,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 584,
+    "saison": 2026,
+    "dom": "Al-Nasr",
+    "dom_id": 6410,
+    "ext": "Al-Tahaddi",
+    "ext_id": 12431
+   },
+   {
+    "id": 1651115,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 1123,
+    "saison": 2027,
+    "dom": "Al-Rayyan SC",
+    "dom_id": 2897,
+    "ext": "Al Wahda FC",
+    "ext_id": 2875
+   },
+   {
+    "id": 1657495,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 200,
+    "saison": 2026,
+    "dom": "Ittihad Tanger",
+    "dom_id": 974,
+    "ext": "UTS Rabat",
+    "ext_id": 14806
+   },
+   {
+    "id": 1657650,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 598,
+    "saison": 2026,
+    "dom": "Djoliba",
+    "dom_id": 8060,
+    "ext": "AS Kayes",
+    "ext_id": 28593
+   },
+   {
+    "id": 1658604,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 826,
+    "saison": 2027,
+    "dom": "Al-Qadisiyah FC",
+    "dom_id": 2933,
+    "ext": "Al-Ahli Jeddah",
+    "ext_id": 2929
+   },
+   {
+    "id": 1658919,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "EsPa",
+    "dom_id": 9210,
+    "ext": "RiPS",
+    "ext_id": 13510
+   },
+   {
+    "id": 1658934,
+    "date": "2026-12-19T17:00:00+01:00",
+    "ligue": 863,
+    "saison": 2026,
+    "dom": "Al Hussein",
+    "dom_id": 4532,
+    "ext": "Al Buqa'a",
+    "ext_id": 4530
+   },
+   {
+    "id": 1601667,
+    "date": "2026-12-19T17:15:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Empoli",
+    "dom_id": 511,
+    "ext": "Sampdoria",
+    "ext_id": 498
+   },
+   {
+    "id": 1613760,
+    "date": "2026-12-19T17:15:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Lagun Onak",
+    "dom_id": 9660,
+    "ext": "Sodupe",
+    "ext_id": 9666
+   },
+   {
+    "id": 1572785,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 877,
+    "saison": 2026,
+    "dom": "Yeclano",
+    "dom_id": 5283,
+    "ext": "Lorca Deportiva",
+    "ext_id": 9400
+   },
+   {
+    "id": 1608791,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 942,
+    "saison": 2026,
+    "dom": "Campobasso FC",
+    "dom_id": 9510,
+    "ext": "Reggiana",
+    "ext_id": 880
+   },
+   {
+    "id": 1608794,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 942,
+    "saison": 2026,
+    "dom": "Livorno",
+    "dom_id": 868,
+    "ext": "Gubbio",
+    "ext_id": 866
+   },
+   {
+    "id": 1608796,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 942,
+    "saison": 2026,
+    "dom": "Pescara",
+    "dom_id": 525,
+    "ext": "Latina",
+    "ext_id": 804
+   },
+   {
+    "id": 1608800,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 942,
+    "saison": 2026,
+    "dom": "Vado",
+    "dom_id": 9442,
+    "ext": "Pineto",
+    "ext_id": 9514
+   },
+   {
+    "id": 1609172,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 943,
+    "saison": 2026,
+    "dom": "Audace Cerignola",
+    "dom_id": 9539,
+    "ext": "Bari",
+    "ext_id": 508
+   },
+   {
+    "id": 1609173,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 943,
+    "saison": 2026,
+    "dom": "Casertana",
+    "dom_id": 885,
+    "ext": "Crotone",
+    "ext_id": 501
+   },
+   {
+    "id": 1613757,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Derio",
+    "dom_id": 22135,
+    "ext": "Erandio",
+    "ext_id": 28099
+   },
+   {
+    "id": 1614062,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 443,
+    "saison": 2026,
+    "dom": "Europa II",
+    "dom_id": 24575,
+    "ext": "Badalona",
+    "ext_id": 5250
+   },
+   {
+    "id": 1615901,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 449,
+    "saison": 2026,
+    "dom": "Llosetense",
+    "dom_id": 9782,
+    "ext": "Platges Calvià",
+    "ext_id": 9785
+   },
+   {
+    "id": 1616821,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 452,
+    "saison": 2026,
+    "dom": "Atlético Pueblonuevo",
+    "dom_id": 20279,
+    "ext": "Guadiana",
+    "ext_id": 28117
+   },
+   {
+    "id": 1632584,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 405,
+    "saison": 2026,
+    "dom": "APR",
+    "dom_id": 5309,
+    "ext": "Al Merreikh",
+    "ext_id": 5239
+   },
+   {
+    "id": 1657662,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 845,
+    "saison": 2026,
+    "dom": "BST Galaxy",
+    "dom_id": 22706,
+    "ext": "Bombada",
+    "ext_id": 22707
+   },
+   {
+    "id": 1657663,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 845,
+    "saison": 2026,
+    "dom": "Fortune",
+    "dom_id": 16801,
+    "ext": "GPA",
+    "ext_id": 8102
+   },
+   {
+    "id": 1657664,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 845,
+    "saison": 2026,
+    "dom": "Medina United",
+    "dom_id": 27264,
+    "ext": "Greater Tomorrow",
+    "ext_id": 20811
+   },
+   {
+    "id": 1657665,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 845,
+    "saison": 2026,
+    "dom": "Real de Banjul",
+    "dom_id": 16804,
+    "ext": "Team Rhino",
+    "ext_id": 18109
+   },
+   {
+    "id": 1657753,
+    "date": "2026-12-19T17:30:00+01:00",
+    "ligue": 845,
+    "saison": 2026,
+    "dom": "Dutch Lions",
+    "dom_id": 25419,
+    "ext": "Kanifing East",
+    "ext_id": 28760
+   },
+   {
+    "id": 1548584,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 210,
+    "saison": 2026,
+    "dom": "HNK Rijeka",
+    "dom_id": 561,
+    "ext": "NK Slaven Belupo",
+    "ext_id": 1018
+   },
+   {
+    "id": 1550237,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 135,
+    "saison": 2026,
+    "dom": "AC Milan",
+    "dom_id": 489,
+    "ext": "Como",
+    "ext_id": 895
+   },
+   {
+    "id": 1555103,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 208,
+    "saison": 2026,
+    "dom": "SC Kriens",
+    "dom_id": 2186,
+    "ext": "Neuchatel Xamax FC",
+    "ext_id": 1015
+   },
+   {
+    "id": 1555450,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 207,
+    "saison": 2026,
+    "dom": "Grasshoppers",
+    "dom_id": 1013,
+    "ext": "FC Luzern",
+    "ext_id": 644
+   },
+   {
+    "id": 1555451,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 207,
+    "saison": 2026,
+    "dom": "Lausanne",
+    "dom_id": 1014,
+    "ext": "FC ST. Gallen",
+    "ext_id": 1011
+   },
+   {
+    "id": 1557329,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 146,
+    "saison": 2026,
+    "dom": "RAAL La Louviere W",
+    "dom_id": 27853,
+    "ext": "Anderlecht W",
+    "ext_id": 1792
+   },
+   {
+    "id": 1565338,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 283,
+    "saison": 2026,
+    "dom": "FC Botosani",
+    "dom_id": 2581,
+    "ext": "FCSB",
+    "ext_id": 559
+   },
+   {
+    "id": 1572173,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 875,
+    "saison": 2026,
+    "dom": "Sestao River",
+    "dom_id": 9413,
+    "ext": "Portugalete",
+    "ext_id": 9408
+   },
+   {
+    "id": 1573389,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 879,
+    "saison": 2026,
+    "dom": "Real Madrid III",
+    "dom_id": 22142,
+    "ext": "Calvo Sotelo",
+    "ext_id": 9899
+   },
+   {
+    "id": 1580965,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 64,
+    "saison": 2026,
+    "dom": "Strasbourg W",
+    "dom_id": 24514,
+    "ext": "Paris Saint Germain W",
+    "ext_id": 1667
+   },
+   {
+    "id": 1581018,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 64,
+    "saison": 2026,
+    "dom": "Le Havre W",
+    "dom_id": 14006,
+    "ext": "Toulouse W",
+    "ext_id": 27933
+   },
+   {
+    "id": 1581019,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 64,
+    "saison": 2026,
+    "dom": "Nantes W",
+    "dom_id": 24513,
+    "ext": "Saint-Malo W",
+    "ext_id": 27932
+   },
+   {
+    "id": 1585120,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 64,
+    "saison": 2026,
+    "dom": "Lens W",
+    "dom_id": 26234,
+    "ext": "Paris FC W",
+    "ext_id": 1676
+   },
+   {
+    "id": 1603643,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 318,
+    "saison": 2026,
+    "dom": "Anorthosis",
+    "dom_id": 2269,
+    "ext": "Apollon Limassol",
+    "ext_id": 602
+   },
+   {
+    "id": 1613756,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Beasain",
+    "dom_id": 9657,
+    "ext": "Real Sociedad III",
+    "ext_id": 9662
+   },
+   {
+    "id": 1613759,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 442,
+    "saison": 2026,
+    "dom": "Eibar III",
+    "dom_id": 25023,
+    "ext": "Amurrio Club",
+    "ext_id": 17315
+   },
+   {
+    "id": 1614370,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Buñol",
+    "dom_id": 15524,
+    "ext": "Torrellano",
+    "ext_id": 17559
+   },
+   {
+    "id": 1614676,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 445,
+    "saison": 2026,
+    "dom": "Colonia Moscardó",
+    "dom_id": 17589,
+    "ext": "Alcobendas Sport",
+    "ext_id": 9705
+   },
+   {
+    "id": 1615898,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 449,
+    "saison": 2026,
+    "dom": "Alcúdia",
+    "dom_id": 9773,
+    "ext": "Andratx",
+    "ext_id": 8151
+   },
+   {
+    "id": 1616204,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 450,
+    "saison": 2026,
+    "dom": "Anaza",
+    "dom_id": 28113,
+    "ext": "Unión Sur Yaiza",
+    "ext_id": 17605
+   },
+   {
+    "id": 1616208,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 450,
+    "saison": 2026,
+    "dom": "San Bartolomé",
+    "dom_id": 22148,
+    "ext": "Real Unión de Tenerife",
+    "ext_id": 20375
+   },
+   {
+    "id": 1616516,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 451,
+    "saison": 2026,
+    "dom": "Atlético Pulpileño",
+    "dom_id": 9808,
+    "ext": "Los Garres",
+    "ext_id": 9814
+   },
+   {
+    "id": 1617126,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 453,
+    "saison": 2026,
+    "dom": "Gazte Berriak",
+    "dom_id": 28121,
+    "ext": "Txantrea",
+    "ext_id": 9857
+   },
+   {
+    "id": 1628641,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 399,
+    "saison": 2027,
+    "dom": "Ikorodu City",
+    "dom_id": 24512,
+    "ext": "Nasarawa United",
+    "ext_id": 5188
+   },
+   {
+    "id": 1634158,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 412,
+    "saison": 2026,
+    "dom": "Extension Gunners",
+    "dom_id": 5420,
+    "ext": "Enesia",
+    "ext_id": 28287
+   },
+   {
+    "id": 1634159,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 412,
+    "saison": 2026,
+    "dom": "Galaxy",
+    "dom_id": 5422,
+    "ext": "Tonota",
+    "ext_id": 28296
+   },
+   {
+    "id": 1634163,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 412,
+    "saison": 2026,
+    "dom": "Gaborone United",
+    "dom_id": 5421,
+    "ext": "Township Rollers",
+    "ext_id": 5431
+   },
+   {
+    "id": 1653652,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Châteaubriant",
+    "dom_id": 9272,
+    "ext": "Stade Brestois 29",
+    "ext_id": 106
+   },
+   {
+    "id": 1653654,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Union Cosnoise",
+    "dom_id": 16417,
+    "ext": "Auxerre",
+    "ext_id": 108
+   },
+   {
+    "id": 1653656,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Lannion",
+    "dom_id": 3067,
+    "ext": "Le Mans",
+    "ext_id": 1298
+   },
+   {
+    "id": 1653667,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Racing Colombes 92",
+    "dom_id": 3218,
+    "ext": "Le Havre",
+    "ext_id": 111
+   },
+   {
+    "id": 1653673,
+    "date": "2026-12-19T18:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Saint Paul en Jarez",
+    "dom_id": 28646,
+    "ext": "Estac Troyes",
+    "ext_id": 110
+   },
+   {
+    "id": 1558709,
+    "date": "2026-12-19T18:15:00+01:00",
+    "ligue": 144,
+    "saison": 2026,
+    "dom": "Cercle Brugge",
+    "dom_id": 741,
+    "ext": "Zulte Waregem",
+    "ext_id": 600
+   },
+   {
+    "id": 1555583,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 383,
+    "saison": 2026,
+    "dom": "Maccabi Netanya",
+    "dom_id": 4505,
+    "ext": "Beitar Jerusalem",
+    "ext_id": 657
+   },
+   {
+    "id": 1557523,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 39,
+    "saison": 2026,
+    "dom": "Liverpool",
+    "dom_id": 40,
+    "ext": "Tottenham",
+    "ext_id": 47
+   },
+   {
+    "id": 1560308,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 271,
+    "saison": 2026,
+    "dom": "Ujpest",
+    "dom_id": 2255,
+    "ext": "Ferencvarosi TC",
+    "ext_id": 651
+   },
+   {
+    "id": 1570072,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 141,
+    "saison": 2026,
+    "dom": "Burgos",
+    "dom_id": 9580,
+    "ext": "Girona",
+    "ext_id": 547
+   },
+   {
+    "id": 1570077,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 141,
+    "saison": 2026,
+    "dom": "Real Sociedad II",
+    "dom_id": 9585,
+    "ext": "Cordoba",
+    "ext_id": 713
+   },
+   {
+    "id": 1570499,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 140,
+    "saison": 2026,
+    "dom": "Osasuna",
+    "dom_id": 727,
+    "ext": "Villarreal",
+    "ext_id": 533
+   },
+   {
+    "id": 1575258,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 78,
+    "saison": 2026,
+    "dom": "RB Leipzig",
+    "dom_id": 173,
+    "ext": "Borussia Dortmund",
+    "ext_id": 165
+   },
+   {
+    "id": 1585406,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Altrincham",
+    "dom_id": 4700,
+    "ext": "Boreham Wood",
+    "ext_id": 1830
+   },
+   {
+    "id": 1585407,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Forest Green",
+    "dom_id": 1378,
+    "ext": "Scunthorpe",
+    "ext_id": 1340
+   },
+   {
+    "id": 1585408,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Worthing",
+    "dom_id": 7761,
+    "ext": "Gateshead",
+    "ext_id": 1823
+   },
+   {
+    "id": 1590120,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 310,
+    "saison": 2026,
+    "dom": "AF Elbasani",
+    "dom_id": 20406,
+    "ext": "Teuta Durrës",
+    "ext_id": 3320
+   },
+   {
+    "id": 1593388,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 197,
+    "saison": 2026,
+    "dom": "Asteras Tripolis",
+    "dom_id": 955,
+    "ext": "PAOK",
+    "ext_id": 619
+   },
+   {
+    "id": 1613148,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 440,
+    "saison": 2026,
+    "dom": "Gijón Industrial",
+    "dom_id": 9624,
+    "ext": "Colunga",
+    "ext_id": 9621
+   },
+   {
+    "id": 1614064,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 443,
+    "saison": 2026,
+    "dom": "Vilanova",
+    "dom_id": 26542,
+    "ext": "Atlètic Lleida",
+    "ext_id": 24574
+   },
+   {
+    "id": 1616212,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 450,
+    "saison": 2026,
+    "dom": "Villaverde Norte",
+    "dom_id": 28114,
+    "ext": "Laguna de Duero",
+    "ext_id": 22143
+   },
+   {
+    "id": 1617436,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 454,
+    "saison": 2026,
+    "dom": "Yagüe",
+    "dom_id": 9876,
+    "ext": "Comillas",
+    "ext_id": 8154
+   },
+   {
+    "id": 1617737,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 455,
+    "saison": 2026,
+    "dom": "Caspe",
+    "dom_id": 17615,
+    "ext": "Robres",
+    "ext_id": 9888
+   },
+   {
+    "id": 1621719,
+    "date": "2026-12-19T18:30:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Tzeirey Tira",
+    "dom_id": 7609,
+    "ext": "Hapoel Ramat HaSharon",
+    "ext_id": 4490
+   },
+   {
+    "id": 1552267,
+    "date": "2026-12-19T18:45:00+01:00",
+    "ligue": 88,
+    "saison": 2026,
+    "dom": "Fortuna Sittard",
+    "dom_id": 205,
+    "ext": "Sparta Rotterdam",
+    "ext_id": 426
+   },
+   {
+    "id": 1570878,
+    "date": "2026-12-19T18:45:00+01:00",
+    "ligue": 435,
+    "saison": 2026,
+    "dom": "Cacereño",
+    "dom_id": 9384,
+    "ext": "CD Coria",
+    "ext_id": 9827
+   },
+   {
+    "id": 1570879,
+    "date": "2026-12-19T18:45:00+01:00",
+    "ligue": 435,
+    "saison": 2026,
+    "dom": "Cultural Leonesa",
+    "dom_id": 725,
+    "ext": "Real Avilés",
+    "ext_id": 9632
+   },
+   {
+    "id": 1570885,
+    "date": "2026-12-19T18:45:00+01:00",
+    "ligue": 435,
+    "saison": 2026,
+    "dom": "UD Ourense",
+    "dom_id": 9617,
+    "ext": "Deportivo La Coruña II",
+    "ext_id": 9610
+   },
+   {
+    "id": 1571261,
+    "date": "2026-12-19T18:45:00+01:00",
+    "ligue": 436,
+    "saison": 2026,
+    "dom": "Real Jaén",
+    "dom_id": 5274,
+    "ext": "Juventud Torremolinos",
+    "ext_id": 15359
+   },
+   {
+    "id": 1555581,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 383,
+    "saison": 2026,
+    "dom": "Maccabi Haifa",
+    "dom_id": 4195,
+    "ext": "Maccabi Tel Aviv",
+    "ext_id": 604
+   },
+   {
+    "id": 1572473,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 876,
+    "saison": 2026,
+    "dom": "Espanyol II",
+    "dom_id": 9590,
+    "ext": "Manresa",
+    "ext_id": 9675
+   },
+   {
+    "id": 1572479,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 876,
+    "saison": 2026,
+    "dom": "Terrassa",
+    "dom_id": 9681,
+    "ext": "Utebo",
+    "ext_id": 9891
+   },
+   {
+    "id": 1573392,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 879,
+    "saison": 2026,
+    "dom": "Conquense",
+    "dom_id": 5257,
+    "ext": "Atlético Tordesillas",
+    "ext_id": 9724
+   },
+   {
+    "id": 1575572,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 94,
+    "saison": 2026,
+    "dom": "Alverca",
+    "dom_id": 4724,
+    "ext": "GIL Vicente",
+    "ext_id": 762
+   },
+   {
+    "id": 1593389,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 197,
+    "saison": 2026,
+    "dom": "Kifisia",
+    "dom_id": 5050,
+    "ext": "Atromitos",
+    "ext_id": 12260
+   },
+   {
+    "id": 1614375,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 444,
+    "saison": 2026,
+    "dom": "Torrent",
+    "dom_id": 15348,
+    "ext": "Utiel",
+    "ext_id": 22141
+   },
+   {
+    "id": 1621712,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Hapoel Mahane Yehuda",
+    "dom_id": 6163,
+    "ext": "Nordia Jerusalem",
+    "ext_id": 6201
+   },
+   {
+    "id": 1621716,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Hapoel Herzliya",
+    "dom_id": 6153,
+    "ext": "Hapoel Marmorek",
+    "ext_id": 4498
+   },
+   {
+    "id": 1651642,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Birzebbuga",
+    "dom_id": 16533,
+    "ext": "St. Andrews",
+    "ext_id": 4610
+   },
+   {
+    "id": 1651651,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 821,
+    "saison": 2026,
+    "dom": "Zabbar St. Patrick",
+    "dom_id": 4622,
+    "ext": "Gudja United",
+    "ext_id": 4616
+   },
+   {
+    "id": 1657485,
+    "date": "2026-12-19T19:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "Gama",
+    "dom_id": 1222,
+    "ext": "Uniao Trabalhadores",
+    "ext_id": 2228
+   },
+   {
+    "id": 1600405,
+    "date": "2026-12-19T19:15:00+01:00",
+    "ligue": 288,
+    "saison": 2026,
+    "dom": "Orlando Pirates",
+    "dom_id": 2700,
+    "ext": "Polokwane City",
+    "ext_id": 2693
+   },
+   {
+    "id": 1621425,
+    "date": "2026-12-19T19:15:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Hapoel Beit Shean",
+    "dom_id": 6330,
+    "ext": "Maccabi Neve Sha'anan",
+    "ext_id": 6197
+   },
+   {
+    "id": 1621711,
+    "date": "2026-12-19T19:15:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Hapoel Azor",
+    "dom_id": 6146,
+    "ext": "Kfar Saba 1928",
+    "ext_id": 24788
+   },
+   {
+    "id": 1658920,
+    "date": "2026-12-19T19:15:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "Penedense",
+    "dom_id": 22822,
+    "ext": "CRB",
+    "ext_id": 146
+   },
+   {
+    "id": 1578429,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 150,
+    "saison": 2026,
+    "dom": "Hades",
+    "dom_id": 5815,
+    "ext": "Racing Mechelen",
+    "ext_id": 5906
+   },
+   {
+    "id": 1582971,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 148,
+    "saison": 2026,
+    "dom": "Huy",
+    "dom_id": 5832,
+    "ext": "Stockay-Warfusée",
+    "ext_id": 5942
+   },
+   {
+    "id": 1582972,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 148,
+    "saison": 2026,
+    "dom": "La Calamine",
+    "dom_id": 8461,
+    "ext": "Crossing Schaerbeek",
+    "ext_id": 5770
+   },
+   {
+    "id": 1582975,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 148,
+    "saison": 2026,
+    "dom": "Stade Verviers",
+    "dom_id": 22256,
+    "ext": "Acren-Lessines",
+    "ext_id": 5737
+   },
+   {
+    "id": 1601663,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 136,
+    "saison": 2026,
+    "dom": "Ascoli",
+    "dom_id": 507,
+    "ext": "Modena",
+    "ext_id": 899
+   },
+   {
+    "id": 1614674,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 445,
+    "saison": 2026,
+    "dom": "Cala Pozuelo",
+    "dom_id": 24709,
+    "ext": "Pozuelo Alarcón",
+    "ext_id": 9713
+   },
+   {
+    "id": 1619788,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 758,
+    "saison": 2026,
+    "dom": "Lions Gibraltar",
+    "dom_id": 16133,
+    "ext": "Europa Point",
+    "ext_id": 16131
+   },
+   {
+    "id": 1621427,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 496,
+    "saison": 2026,
+    "dom": "Hapoel Tirat HaCarmel",
+    "dom_id": 6169,
+    "ext": "Ironi Nesher",
+    "ext_id": 4502
+   },
+   {
+    "id": 1657486,
+    "date": "2026-12-19T19:30:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "Botafogo PB",
+    "dom_id": 1197,
+    "ext": "Atlético PE",
+    "ext_id": 7853
+   },
+   {
+    "id": 1551927,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 89,
+    "saison": 2026,
+    "dom": "Almere City FC",
+    "dom_id": 419,
+    "ext": "Vitesse",
+    "ext_id": 200
+   },
+   {
+    "id": 1559226,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 145,
+    "saison": 2026,
+    "dom": "Club Brugge II",
+    "dom_id": 14130,
+    "ext": "Francs Borains",
+    "ext_id": 5805
+   },
+   {
+    "id": 1578127,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 149,
+    "saison": 2026,
+    "dom": "Eendracht Aalst",
+    "dom_id": 5783,
+    "ext": "Diksmuide",
+    "ext_id": 14157
+   },
+   {
+    "id": 1582973,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 148,
+    "saison": 2026,
+    "dom": "Richelle United",
+    "dom_id": 5913,
+    "ext": "Braine",
+    "ext_id": 5764
+   },
+   {
+    "id": 1582974,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 148,
+    "saison": 2026,
+    "dom": "Stade Mouscronnois",
+    "dom_id": 24556,
+    "ext": "SG-Tertre-Hautrage",
+    "ext_id": 5917
+   },
+   {
+    "id": 1626628,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 432,
+    "saison": 2026,
+    "dom": "Unipomezia",
+    "dom_id": 17834,
+    "ext": "Sarnese",
+    "ext_id": 24700
+   },
+   {
+    "id": 1647687,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 12,
+    "saison": 2026,
+    "dom": "Renaissance Berkane",
+    "dom_id": 962,
+    "ext": "Simba",
+    "ext_id": 6432
+   },
+   {
+    "id": 1647691,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 12,
+    "saison": 2026,
+    "dom": "Maghreb Fès",
+    "dom_id": 3453,
+    "ext": "Horoya",
+    "ext_id": 4417
+   },
+   {
+    "id": 1647735,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 20,
+    "saison": 2026,
+    "dom": "FAR Rabat",
+    "dom_id": 969,
+    "ext": "Azam",
+    "ext_id": 8057
+   },
+   {
+    "id": 1657922,
+    "date": "2026-12-19T20:00:00+01:00",
+    "ligue": 568,
+    "saison": 2026,
+    "dom": "Coronie Boys",
+    "dom_id": 28523,
+    "ext": "PVV",
+    "ext_id": 12217
+   },
+   {
+    "id": 1555449,
+    "date": "2026-12-19T20:30:00+01:00",
+    "ligue": 207,
+    "saison": 2026,
+    "dom": "FC Basel 1893",
+    "dom_id": 551,
+    "ext": "FC Zurich",
+    "ext_id": 783
+   },
+   {
+    "id": 1576269,
+    "date": "2026-12-19T20:30:00+01:00",
+    "ligue": 79,
+    "saison": 2026,
+    "dom": "VfL Bochum",
+    "dom_id": 176,
+    "ext": "1. FC Magdeburg",
+    "ext_id": 179
+   },
+   {
+    "id": 1550238,
+    "date": "2026-12-19T20:45:00+01:00",
+    "ligue": 135,
+    "saison": 2026,
+    "dom": "AS Roma",
+    "dom_id": 497,
+    "ext": "Juventus",
+    "ext_id": 496
+   },
+   {
+    "id": 1558710,
+    "date": "2026-12-19T20:45:00+01:00",
+    "ligue": 144,
+    "saison": 2026,
+    "dom": "Charleroi",
+    "dom_id": 736,
+    "ext": "Genk",
+    "ext_id": 742
+   },
+   {
+    "id": 1558711,
+    "date": "2026-12-19T20:45:00+01:00",
+    "ligue": 144,
+    "saison": 2026,
+    "dom": "Lommel United",
+    "dom_id": 259,
+    "ext": "RAAL La Louvière",
+    "ext_id": 5902
+   },
+   {
+    "id": 1585409,
+    "date": "2026-12-19T20:45:00+01:00",
+    "ligue": 43,
+    "saison": 2026,
+    "dom": "Tamworth",
+    "dom_id": 7752,
+    "ext": "Hartlepool",
+    "ext_id": 1366
+   },
+   {
+    "id": 1552269,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 88,
+    "saison": 2026,
+    "dom": "Utrecht",
+    "dom_id": 207,
+    "ext": "Heerenveen",
+    "ext_id": 210
+   },
+   {
+    "id": 1570070,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 141,
+    "saison": 2026,
+    "dom": "Almeria",
+    "dom_id": 723,
+    "ext": "Valladolid",
+    "ext_id": 720
+   },
+   {
+    "id": 1570495,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 140,
+    "saison": 2026,
+    "dom": "Barcelona",
+    "dom_id": 529,
+    "ext": "Real Sociedad",
+    "ext_id": 548
+   },
+   {
+    "id": 1570880,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 435,
+    "saison": 2026,
+    "dom": "Lugo",
+    "dom_id": 716,
+    "ext": "Barakaldo",
+    "ext_id": 5251
+   },
+   {
+    "id": 1580963,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 64,
+    "saison": 2026,
+    "dom": "Lyon W",
+    "dom_id": 1674,
+    "ext": "FC Fleury 91 W",
+    "ext_id": 1677
+   },
+   {
+    "id": 1610893,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 948,
+    "saison": 2026,
+    "dom": "Sporting Braga W",
+    "dom_id": 10905,
+    "ext": "Vitoria Guimaraes W",
+    "ext_id": 26784
+   },
+   {
+    "id": 1653661,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 66,
+    "saison": 2026,
+    "dom": "Saint-Pierre Milizac",
+    "dom_id": 9309,
+    "ext": "Paris Saint Germain",
+    "ext_id": 85
+   },
+   {
+    "id": 1655911,
+    "date": "2026-12-19T21:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "ASA",
+    "dom_id": 1207,
+    "ext": "Acadêmica Vitória",
+    "ext_id": 7818
+   },
+   {
+    "id": 1575573,
+    "date": "2026-12-19T21:30:00+01:00",
+    "ligue": 94,
+    "saison": 2026,
+    "dom": "Arouca",
+    "dom_id": 240,
+    "ext": "Casa Pia",
+    "ext_id": 4716
+   },
+   {
+    "id": 1654482,
+    "date": "2026-12-19T21:30:00+01:00",
+    "ligue": 129,
+    "saison": 2026,
+    "dom": "Deportivo Madryn",
+    "dom_id": 1929,
+    "ext": "Colon Santa Fe",
+    "ext_id": 448
+   },
+   {
+    "id": 1657923,
+    "date": "2026-12-19T21:30:00+01:00",
+    "ligue": 568,
+    "saison": 2026,
+    "dom": "Transvaal",
+    "dom_id": 12219,
+    "ext": "Flora",
+    "ext_id": 23429
+   },
+   {
+    "id": 1650031,
+    "date": "2026-12-19T22:00:00+01:00",
+    "ligue": 1048,
+    "saison": 2026,
+    "dom": "Old Road",
+    "dom_id": 22797,
+    "ext": "Green City",
+    "ext_id": 22794
+   },
+   {
+    "id": 1658921,
+    "date": "2026-12-19T22:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "ABC",
+    "dom_id": 754,
+    "ext": "Retrô",
+    "ext_id": 13098
+   },
+   {
+    "id": 1658922,
+    "date": "2026-12-19T22:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "Cruz Azul",
+    "dom_id": 2295,
+    "ext": "Necaxa",
+    "ext_id": 2288
+   },
+   {
+    "id": 1658923,
+    "date": "2026-12-19T22:00:00+01:00",
+    "ligue": 667,
+    "saison": 2026,
+    "dom": "Democrata SL",
+    "dom_id": 13081,
+    "ext": "America Mineiro",
+    "ext_id": 125
+   },
+   {
+    "id": 1647149,
+    "date": "2026-12-19T23:30:00+01:00",
+    "ligue": 421,
+    "saison": 2026,
+    "dom": "Sporting",
+    "dom_id": 26895,
+    "ext": "La Fama",
+    "ext_id": 8239
+   },
+   {
+    "id": 1657303,
+    "date": "2026-12-19T23:30:00+01:00",
+    "ligue": 517,
+    "saison": 2027,
+    "dom": "River Plate",
+    "dom_id": 435,
+    "ext": "Belgrano Cordoba",
+    "ext_id": 440
+   }
   ]
  },
  "semaine": {
@@ -6499,6 +14181,150 @@
   "coach:62": {
    "quand": "2026-12-17T06:00:18.863163+00:00",
    "val": "C. Wilder"
+  },
+  "coach:512": {
+   "quand": "2026-12-18T05:58:01.996291+00:00",
+   "val": "M. Alvini"
+  },
+  "coach:487": {
+   "quand": "2026-12-18T05:58:08.222890+00:00",
+   "val": "G. Gattuso"
+  },
+  "coach:1603": {
+   "quand": "2026-12-18T05:59:06.723577+00:00",
+   "val": "C. Dalrymple"
+  },
+  "coach:1609": {
+   "quand": "2026-12-18T05:59:13.226993+00:00",
+   "val": "J. Heaps"
+  },
+  "coach:301": {
+   "quand": "2026-12-18T05:59:26.244626+00:00",
+   "val": "A. Ejiri"
+  },
+  "coach:291": {
+   "quand": "2026-12-18T05:59:32.723515+00:00",
+   "val": "Levir Culpi"
+  },
+  "coach:302": {
+   "quand": "2026-12-18T05:59:45.730815+00:00",
+   "val": "Cho Kwi-Jea"
+  },
+  "coach:310": {
+   "quand": "2026-12-18T05:59:52.230894+00:00",
+   "val": "T. Kiyama"
+  },
+  "coach:305": {
+   "quand": "2026-12-18T06:00:05.376483+00:00",
+   "val": "N. Mori"
+  },
+  "coach:292": {
+   "quand": "2026-12-18T06:00:11.737941+00:00",
+   "val": "R. Matsuhashi"
+  },
+  "coach:290": {
+   "quand": "2026-12-18T06:00:24.826817+00:00",
+   "val": "T. Oniki"
+  },
+  "coach:306": {
+   "quand": "2026-12-18T06:00:31.231277+00:00",
+   "val": "H. Jofuku"
+  },
+  "coach:289": {
+   "quand": "2026-12-18T06:00:44.247896+00:00",
+   "val": "M. Skibbe"
+  },
+  "coach:296": {
+   "quand": "2026-12-18T06:00:51.228544+00:00",
+   "val": "S. Corica"
+  },
+  "coach:607": {
+   "quand": "2026-12-18T06:01:03.733013+00:00",
+   "val": "R. Uçar"
+  },
+  "coach:3588": {
+   "quand": "2026-12-18T06:01:10.229311+00:00",
+   "val": "B. Şar"
+  },
+  "coach:161": {
+   "quand": "2026-12-18T06:01:23.243339+00:00",
+   "val": "T. Strobl"
+  },
+  "coach:188": {
+   "quand": "2026-12-18T06:01:29.736479+00:00",
+   "val": "Oliver Kirch"
+  },
+  "coach:785": {
+   "quand": "2026-12-18T06:01:42.733648+00:00",
+   "val": "C. Eichner"
+  },
+  "coach:183": {
+   "quand": "2026-12-18T06:01:49.229989+00:00",
+   "val": "M. Walpurgis"
+  },
+  "coach:56": {
+   "quand": "2026-12-18T06:02:02.237777+00:00",
+   "val": "G. Struber"
+  },
+  "coach:43": {
+   "quand": "2026-12-18T06:02:08.834485+00:00",
+   "val": "B. Barry-Murphy"
+  },
+  "coach:58": {
+   "quand": "2026-12-18T06:02:21.748699+00:00",
+   "val": "A. Neil"
+  },
+  "coach:1335": {
+   "quand": "2026-12-18T06:02:28.236018+00:00",
+   "val": "N. Jones"
+  },
+  "coach:9593": {
+   "quand": "2026-12-18T06:02:41.239214+00:00",
+   "val": "David Movilla"
+  },
+  "coach:534": {
+   "quand": "2026-12-18T06:02:47.738897+00:00",
+   "val": "Diego Martínez"
+  },
+  "coach:488": {
+   "quand": "2026-12-18T06:03:00.745668+00:00",
+   "val": "A. Aquilani"
+  },
+  "coach:523": {
+   "quand": "2026-12-18T06:03:07.238415+00:00",
+   "val": "A. Gilardino"
+  },
+  "coach:1581": {
+   "quand": "2026-12-18T06:03:20.240473+00:00",
+   "val": "A. Calabro"
+  },
+  "coach:528": {
+   "quand": "2026-12-18T06:03:26.745095+00:00",
+   "val": "G. Ignoffo"
+  },
+  "coach:164": {
+   "quand": "2026-12-18T06:03:39.742308+00:00",
+   "val": "U. Fischer"
+  },
+  "coach:192": {
+   "quand": "2026-12-18T06:03:46.255692+00:00",
+   "val": "L. Kwasniok"
+  },
+  "coach:1660": {
+   "quand": "2026-12-18T06:03:59.251115+00:00",
+   "val": "V. Wagner"
+  },
+  "coach:175": {
+   "quand": "2026-12-18T06:04:05.793931+00:00",
+   "val": "M. Polzin"
+  },
+  "coach:738": {
+   "quand": "2026-12-18T06:04:18.745740+00:00",
+   "val": "M. Reedijk"
+  },
+  "coach:266": {
+   "quand": "2026-12-18T06:04:25.251229+00:00",
+   "val": "F. Vanderbiest"
   }
  }
 }

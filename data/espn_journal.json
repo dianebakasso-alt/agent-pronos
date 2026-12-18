@@ -1,9 +1,6 @@
 {
  "ligues": {
-  "soccer_saudi_arabia_pro_league": 6,
-  "soccer_spain_copa_del_rey": 4,
-  "soccer_poland_ekstraklasa": "erreur HTTP 400 \u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000��VJ�OIU�210�Q�M-.NL\u0007��\u00123sRS\u0014J�\u0015�SK\u0014R�R�J�\u0015R�R\n�3�J��j\u0001\u0000\u0000\u0000��\u0003\u0000�,\u0003�7\u0000\u0000\u0000",
-  "soccer_uefa_europa_conference_league": 18,
+  "soccer_saudi_arabia_pro_league": 4,
   "soccer_turkey_super_league": 9,
   "soccer_italy_serie_a": 10,
   "soccer_germany_bundesliga2": 9,
@@ -15,10 +12,17 @@
   "soccer_usa_mls": 1,
   "soccer_japan_j_league": 10,
   "soccer_spain_segunda_division": 11,
-  "soccer_greece_super_league": 8
+  "soccer_greece_super_league": 8,
+  "soccer_switzerland_superleague": 0
  },
- "relies": 129,
- "manques": [],
+ "relies": 110,
+ "manques": [
+  "soccer_switzerland_superleague: FC Lausanne-Sport - FC St Gallen",
+  "soccer_switzerland_superleague: Grasshopper Zürich - FC Luzern",
+  "soccer_switzerland_superleague: FC Vaduz - FC Lugano",
+  "soccer_switzerland_superleague: Servette - BSC Young Boys",
+  "soccer_switzerland_superleague: FC Thun - FC Sion"
+ ],
  "europe": 18,
- "fatigue": 6
+ "fatigue": 8
 }

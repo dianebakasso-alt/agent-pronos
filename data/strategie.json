@@ -1,235 +1,175 @@
 {
- "jour": "2026-12-17",
+ "jour": "2026-12-18",
  "budget": 10.0,
  "engage": 5.0,
  "reserve": 5.0,
  "bataille": {
-  "cle": "mixte:2026-12-17",
-  "nom": "Mixte",
-  "style": "mixte",
-  "cote": 1.84,
-  "proba": 0.572,
+  "cle": "buts:2026-12-18",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 2.62,
+  "proba": 0.4001,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
-  "terrain_n": 55,
-  "terrain_roi": 0.103,
+  "terrain_n": 38,
+  "terrain_roi": 0.049,
   "ids": [
-   "10fd5c497504ede7ee05ca45e9a5beef",
-   "ed54680a77b530cac7b71cd152fb638d",
-   "f795e73880f0d8a14076876609f5157b"
+   "f29d1de5158ec45a01d328bf59624bf1",
+   "55a14bce29704111c3648050324caa1f"
   ],
   "matchs": [
    {
-    "nom": "FC Nordsjaelland–KuPS Kuopio",
-    "pari": "Victoire FC Nordsjaelland",
-    "debut": "2026-12-17T20:00:00Z"
+    "nom": "Kasimpasa SK–Fenerbahce",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-18T17:00:00Z"
    },
    {
-    "nom": "AS Monaco–Lincoln Red Imps FC",
-    "pari": "Plus de 2,5 buts",
-    "debut": "2026-12-17T20:00:00Z"
-   },
-   {
-    "nom": "Al-Hilal–Abha Club",
-    "pari": "Plus de 2,5 buts",
-    "debut": "2026-12-17T16:00:00Z"
+    "nom": "FC Energie Cottbus–Holstein Kiel",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-18T17:30:00Z"
    }
   ],
-  "debut": "2026-12-17T16:00:00Z",
+  "debut": "2026-12-18T17:00:00Z",
   "refus": null,
   "role": "bataille",
   "mise": 5.0
  },
  "candidat_bataille": {
-  "cle": "mixte:2026-12-17",
-  "nom": "Mixte",
-  "style": "mixte",
-  "cote": 1.84,
-  "proba": 0.572,
+  "cle": "buts:2026-12-18",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 2.62,
+  "proba": 0.4001,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
-  "terrain_n": 55,
-  "terrain_roi": 0.103,
+  "terrain_n": 38,
+  "terrain_roi": 0.049,
   "ids": [
-   "10fd5c497504ede7ee05ca45e9a5beef",
-   "ed54680a77b530cac7b71cd152fb638d",
-   "f795e73880f0d8a14076876609f5157b"
+   "f29d1de5158ec45a01d328bf59624bf1",
+   "55a14bce29704111c3648050324caa1f"
   ],
   "matchs": [
    {
-    "nom": "FC Nordsjaelland–KuPS Kuopio",
-    "pari": "Victoire FC Nordsjaelland",
-    "debut": "2026-12-17T20:00:00Z"
+    "nom": "Kasimpasa SK–Fenerbahce",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-18T17:00:00Z"
    },
    {
-    "nom": "AS Monaco–Lincoln Red Imps FC",
-    "pari": "Plus de 2,5 buts",
-    "debut": "2026-12-17T20:00:00Z"
-   },
-   {
-    "nom": "Al-Hilal–Abha Club",
-    "pari": "Plus de 2,5 buts",
-    "debut": "2026-12-17T16:00:00Z"
+    "nom": "FC Energie Cottbus–Holstein Kiel",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-18T17:30:00Z"
    }
   ],
-  "debut": "2026-12-17T16:00:00Z",
+  "debut": "2026-12-18T17:00:00Z",
   "refus": null
  },
  "plan": [
   {
-   "cle": "mixte:2026-12-17",
-   "nom": "Mixte",
-   "style": "mixte",
-   "cote": 1.84,
-   "proba": 0.572,
+   "cle": "buts:2026-12-18",
+   "nom": "Buts",
+   "style": "buts",
+   "cote": 2.62,
+   "proba": 0.4001,
    "retour": 1.05,
-   "avis": "joue",
+   "avis": "petit",
    "eviter": [],
-   "terrain_n": 55,
-   "terrain_roi": 0.103,
+   "terrain_n": 38,
+   "terrain_roi": 0.049,
    "ids": [
-    "10fd5c497504ede7ee05ca45e9a5beef",
-    "ed54680a77b530cac7b71cd152fb638d",
-    "f795e73880f0d8a14076876609f5157b"
+    "f29d1de5158ec45a01d328bf59624bf1",
+    "55a14bce29704111c3648050324caa1f"
    ],
    "matchs": [
     {
-     "nom": "FC Nordsjaelland–KuPS Kuopio",
-     "pari": "Victoire FC Nordsjaelland",
-     "debut": "2026-12-17T20:00:00Z"
+     "nom": "Kasimpasa SK–Fenerbahce",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-18T17:00:00Z"
     },
     {
-     "nom": "AS Monaco–Lincoln Red Imps FC",
-     "pari": "Plus de 2,5 buts",
-     "debut": "2026-12-17T20:00:00Z"
-    },
-    {
-     "nom": "Al-Hilal–Abha Club",
-     "pari": "Plus de 2,5 buts",
-     "debut": "2026-12-17T16:00:00Z"
+     "nom": "FC Energie Cottbus–Holstein Kiel",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-18T17:30:00Z"
     }
    ],
-   "debut": "2026-12-17T16:00:00Z",
+   "debut": "2026-12-18T17:00:00Z",
    "refus": null,
    "role": "bataille",
    "mise": 5.0
   }
  ],
  "retraite": false,
- "semaine": 2.15,
+ "semaine": -2.85,
  "ecartes": [
   {
    "nom": "Gros gain",
-   "cote": 8.72,
-   "raison": "ce type de ticket perd sur la durée (-11 %)"
+   "cote": 8.38,
+   "raison": "ce type de ticket perd sur la durée (-14 %)"
   },
   {
    "nom": "Gros gain n°2",
-   "cote": 7.61,
-   "raison": "ce type de ticket perd sur la durée (-11 %)"
+   "cote": 5.92,
+   "raison": "ce type de ticket perd sur la durée (-14 %)"
   },
   {
    "nom": "Équilibré",
-   "cote": 3.31,
-   "raison": "le prix ne paie pas assez le risque (0,85 € rendus pour 1 €)"
+   "cote": 3.37,
+   "raison": "le prix ne paie pas assez le risque (0,79 € rendus pour 1 €)"
   },
   {
    "nom": "Prudent",
-   "cote": 1.13,
-   "raison": "ce type de ticket perd sur la durée (-1 %)"
+   "cote": 2.12,
+   "raison": "ce type de ticket perd sur la durée (-0 %)"
   },
   {
    "nom": "Système 2 sur 3",
-   "cote": 2.0,
-   "raison": "ce type de ticket perd sur la durée (-9 %)"
+   "cote": 1.96,
+   "raison": "ce type de ticket perd sur la durée (-6 %)"
   }
  ],
  "favoris": [
   {
-   "nom": "PFC CSKA Sofia–FC Thun",
-   "pari": "Nul ou PFC CSKA Sofia",
-   "note": 8.0,
-   "cote": 1.17,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.796,
-   "debut": "2026-12-17T20:00:00Z"
-  },
-  {
-   "nom": "Gent–SK Brann",
-   "pari": "Nul ou Gent",
-   "note": 7.9,
-   "cote": 1.18,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.794,
-   "debut": "2026-12-17T20:00:00Z"
-  },
-  {
-   "nom": "FK Borac Banja Luka–Riga FC",
-   "pari": "Nul ou FK Borac Banja Luka",
-   "note": 7.5,
+   "nom": "Al-Taawoun–Al-Faisaly KSA FC",
+   "pari": "Nul ou Al-Taawoun",
+   "note": 7.3,
    "cote": 1.24,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.748,
-   "debut": "2026-12-17T20:00:00Z"
+   "proba": 0.734,
+   "debut": "2026-12-18T14:45:00Z"
+  },
+  {
+   "nom": "West Bromwich Albion–Sheffield United",
+   "pari": "Nul ou West Bromwich Albion",
+   "note": 7.3,
+   "cote": 1.22,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.734,
+   "debut": "2026-12-18T20:00:00Z"
   }
  ],
  "avance": [
   {
-   "jour": "2026-12-18",
-   "nom_jour": "vendredi",
-   "coup": {
-    "nom": "Mixte",
-    "cote": 3.84,
-    "proba": 0.2734,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Lecce–Inter Milan",
-      "pari": "Victoire Inter Milan",
-      "debut": "2026-12-18T19:45:00Z"
-     },
-     {
-      "nom": "Kasimpasa SK–Fenerbahce",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-18T17:00:00Z"
-     },
-     {
-      "nom": "FC Energie Cottbus–Holstein Kiel",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-18T17:30:00Z"
-     }
-    ],
-    "debut": "2026-12-18T17:00:00Z"
-   }
-  },
-  {
    "jour": "2026-12-19",
    "nom_jour": "samedi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.49,
-    "proba": 0.301,
-    "retour": 1.05,
+    "nom": "Équilibré",
+    "cote": 5.06,
+    "proba": 0.2232,
+    "retour": 1.129,
     "matchs": [
      {
-      "nom": "Mito HollyHock–FC Tokyo",
-      "pari": "Victoire FC Tokyo",
-      "debut": "2026-12-19T05:00:00Z"
+      "nom": "Cercle Brugge KSV–SV Zulte-Waregem",
+      "pari": "Victoire Cercle Brugge KSV",
+      "debut": "2026-12-19T17:15:00Z"
      },
      {
-      "nom": "Real Sociedad B–Córdoba",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-19T17:30:00Z"
-     },
-     {
-      "nom": "Bristol City–Cardiff City",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-19T12:30:00Z"
+      "nom": "JEF United Chiba–Cerezo Osaka",
+      "pari": "Victoire JEF United Chiba",
+      "debut": "2026-12-19T04:00:00Z"
      }
     ],
-    "debut": "2026-12-19T05:00:00Z"
+    "debut": "2026-12-19T04:00:00Z"
    }
   },
   {
@@ -237,33 +177,56 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.87,
-    "proba": 0.3662,
+    "cote": 2.64,
+    "proba": 0.397,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Olympiakos Piraeus–Panetolikos Agrinio",
-      "pari": "Victoire Olympiakos Piraeus",
-      "debut": "2026-12-20T15:00:00Z"
+      "nom": "Panathinaikos–Iraklis FC",
+      "pari": "Victoire Panathinaikos",
+      "debut": "2026-12-20T15:30:00Z"
      },
      {
-      "nom": "1. FC Heidenheim–Eintracht Braunschweig",
+      "nom": "FC Thun–FC Sion",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T12:30:00Z"
+      "debut": "2026-12-20T15:30:00Z"
      },
      {
-      "nom": "Hannover 96–1. FC Kaiserslautern",
+      "nom": "Besiktas JK–Çaykur Rizespor",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T12:30:00Z"
+      "debut": "2026-12-20T16:00:00Z"
      }
     ],
-    "debut": "2026-12-20T12:30:00Z"
+    "debut": "2026-12-20T15:30:00Z"
    }
   },
   {
    "jour": "2026-12-21",
    "nom_jour": "lundi",
-   "coup": null
+   "coup": {
+    "nom": "Buts",
+    "cote": 3.4,
+    "proba": 0.3084,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Al-Riyadh–Al-Hilal",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2026-12-21T14:45:00Z"
+     },
+     {
+      "nom": "Al-Ittihad–Al-Shabab",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-21T17:00:00Z"
+     },
+     {
+      "nom": "Trabzonspor–Kocaelispor",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-21T17:00:00Z"
+     }
+    ],
+    "debut": "2026-12-21T14:45:00Z"
+   }
   },
   {
    "jour": "2026-12-22",
@@ -274,27 +237,32 @@
    "jour": "2026-12-23",
    "nom_jour": "mercredi",
    "coup": null
+  },
+  {
+   "jour": "2026-12-24",
+   "nom_jour": "jeudi",
+   "coup": null
   }
  ],
  "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
- "reste_semaine": 67.15,
+ "reste_semaine": 62.15,
  "favoris_bilan": {
-  "n": 158,
-  "gagnes": 119,
-  "roi": -0.082
+  "n": 163,
+  "gagnes": 123,
+  "roi": -0.08
  },
  "bilan": {
   "plan": {
-   "n": 2,
+   "n": 3,
    "gagnes": 1,
-   "mises": 10.0,
-   "gains": 2.15
+   "mises": 15.0,
+   "gains": -2.85
   },
   "bataille": {
-   "n": 2,
+   "n": 3,
    "gagnes": 1,
-   "mises": 10.0,
-   "gains": 2.15
+   "mises": 15.0,
+   "gains": -2.85
   }
  },
  "historique": [
@@ -350,10 +318,25 @@
      "role": "bataille",
      "mise": 5.0,
      "cote": 1.84,
-     "debut": "2026-12-17T16:00:00Z"
+     "debut": "2026-12-17T16:00:00Z",
+     "statut": "perdu",
+     "gain": -5.0
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-18",
+   "lignes": [
+    {
+     "cle": "buts:2026-12-18",
+     "nom": "Buts",
+     "role": "bataille",
+     "mise": 5.0,
+     "cote": 2.62,
+     "debut": "2026-12-18T17:00:00Z"
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 1,84 : FC Nordsjaelland, AS Monaco, Al-Hilal), 5 €, avant 17 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Buts (cote 2,62 : Kasimpasa SK, FC Energie Cottbus), 5 €, avant 18 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }
