@@ -627,6 +627,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         if x.get("atouts"):   # 🏰 forteresse / 🎯 bête noire : suivis pour savoir s'ils comptent vraiment
             jb["atouts"] = sorted(x["atouts"])
         carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
+        cles.add(cle)   # pas de doublon (ex. le même pari conseillé pour deux bonus)
         if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
             carnet[-1]["prix_ok"] = x["prix_ok"]
         for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type", "faute"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
