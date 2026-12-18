@@ -964,7 +964,11 @@ def main():
                 ids_auj = {a["id"] for a in jouables_auj}
                 # tous les matchs des combinés d'abord (les plus rentables en premier) : l'IA confirme ou signale un doute
                 # 🤝 d'abord les matchs où Pinnacle dit qu'une équipe gagne (le duo Pinnacle + IA), les plus nets en premier
-                ordre = [m["id"] for _, _, m in moteur.duo_candidats(jouables_auj)]
+                # tour à tour : un favori du duo, un pari maison, un pari bonus… (le budget IA couvre ~6 matchs par jour)
+                _duo = [m["id"] for _, _, m in moteur.duo_candidats(jouables_auj)]
+                _mai = [m["id"] for p, c, m in moteur.duo_candidats(jouables_auj) if c == "1" and p <= 0.56]
+                _bo = [m["id"] for k in ("rembourse", "freebet") for _, m, _ in moteur.bonus_options(jouables_auj, n=2).get(k, [])]
+                ordre = [x for t in __import__("itertools").zip_longest(_duo, _mai, _bo) for x in t if x]
                 ordre += [j["match"]["id"] for c in sorted(jours[0].get("combos") or [],
                                                           key=lambda c: -moteur.ORDRE_ROI.get(c.get("style"), 0))
                          if c.get("style") != "verifie" for j in c["jambes"]]
@@ -1131,7 +1135,7 @@ def main():
         except Exception as ex:
             print(f"  ! crible : {ex}")
             j["crible"], j["crible_jouer"] = [], []
-        j["bonus"] = moteur.bonus_conseils(j["analyses"])     # 🎁 où jouer un bonus de bienvenue
+        j["bonus"] = moteur.bonus_duo(j["analyses"])          # 🎁🤝 bonus de bienvenue : Pinnacle + l'IA d'accord
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
         j["prudence_combi"] = prudence.combine(j["prudence"])   # 2 doubles chances chez un seul bookmaker
         j["prudence_gros"] = prudence.gros_combine(j["prudence"])   # grosse cote : 3 à 6 doubles chances
@@ -1149,6 +1153,7 @@ def main():
         for j in jours:   # pari maison et bons prix : suivis dans le carnet (fictif)
             expert.noter_simples(carnet, "maison", j["cle"], j.get("maison") or [], maintenant)
             expert.noter_simples(carnet, "duo", j["cle"], j.get("duo") or [], maintenant)
+            expert.noter_simples(carnet, "bonus", j["cle"], [b for b in (j.get("bonus") or {}).values() if b], maintenant)
             expert.noter_simples(carnet, "bonprix", j["cle"], j.get("bonprix") or [], maintenant)
             expert.noter_simples(carnet, "crible", j["cle"], j.get("crible_jouer") or [], maintenant)
         try:   # 1re lecture des cotes ESPN pour les pronos qu'on vient de noter

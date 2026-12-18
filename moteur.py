@@ -775,6 +775,26 @@ def duo(analyses, p_min=0.50, fort=0.60):
     return sorted(out, key=lambda x: (rang[x["duo"]["accord"]], x["duo"]["confiance"] != "forte", -x["proba"]))
 
 
+def accord_duo(m, court, p_min=0.50, fort=0.60, exiger_pin=True):
+    """🤝 Pinnacle et l'IA sont-ils d'accord sur cette issue ? (« oui » / « non » / « attente » + confiance)"""
+    pin = ((m.get("probas_bk") or {}).get("pinnacle") or {}).get(court)
+    v = m.get("verdict_ia") or {}
+    d = {"p_pinnacle": round(pin, 4) if pin else None, "ia": v.get("verdict"), "ia_pari": v.get("pari"),
+         "raison": v.get("raison"), "confiance": None}
+    if exiger_pin and (not pin or pin < p_min):
+        d["accord"] = "non"
+        d["pourquoi"] = "Pinnacle ne la donne pas gagnante" if pin else "pas de cote Pinnacle"
+    elif not v:
+        d["accord"] = "attente"
+    elif v.get("verdict") in ("jouer", "prudence") and v.get("pari") == court:
+        d["accord"] = "oui"
+        d["confiance"] = "forte" if (pin and pin >= fort and v["verdict"] == "jouer") else "moyenne"
+    else:
+        d["accord"] = "non"
+        d["pourquoi"] = "l'IA dit d'éviter" if v.get("verdict") == "eviter" else "l'IA voit une autre issue"
+    return d
+
+
 FAUTES_SURVEILLEES = {
     "piege": "alerte « match piège »",
     "force_pour": "favori confirmé par la note de force",
@@ -955,13 +975,11 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                 if pp:
                     x["p_pinnacle"] = round(pp, 4)
                     x["cote_min_pin"] = round(1 / (pp * pin["facteur"]), 2)
-                    if x["cote"] < x["cote_min_pin"] - 1e-9:
-                        x["prix_ok"] = False
-                        x["faute"] = (x.get("faute") or []) + [
-                            f"cote sous le prix juste de Pinnacle (il faut {x['cote_min_pin']:.2f})".replace(".", ",")]
-                else:
+                    x["prix_pin_ok"] = x["cote"] >= x["cote_min_pin"] - 1e-9   # pour info : la cote n'est plus un critère
+                # 🤝 duo Pinnacle + IA (18/12) : à jouer seulement si Pinnacle la donne gagnante (≥ 50 %) et l'IA est d'accord
+                x["duo"] = accord_duo(m, "1")
+                if x["duo"]["accord"] != "oui":
                     x["prix_ok"] = False
-                    x["faute"] = (x.get("faute") or []) + ["pas de cote Pinnacle pour vérifier le prix"]
             out.append(x)
     return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
 
@@ -1021,3 +1039,45 @@ def bonus_conseils(analyses):
     # remboursé en freebet (valeur ~ 70 % de la mise) si perdu
     rembourse = choisir(2.5, 4.0, lambda i: i["proba"] * (i["cote"] - 1) - (1 - i["proba"]) * 0.30)
     return {"freebet": freebet, "rembourse": rembourse}
+
+
+BONUS_BANDES = {"rembourse": (2.5, 4.0), "freebet": (3.0, 7.0)}
+
+
+def _pin_issue(m, court):
+    return ((m.get("probas_bk") or {}).get("pinnacle") or {}).get(court)
+
+
+def bonus_options(analyses, n=2):
+    """🎁 Les meilleurs paris pour chaque bonus, chances lues chez Pinnacle (le plus fiable) : {type: [(valeur, match, issue)]}."""
+    out = {}
+    for k, (cmin, cmax) in BONUS_BANDES.items():
+        c = []
+        for m in analyses:
+            if m.get("deja_commence") or _sans_donnees(m) or m.get("nb_bookmakers", 0) < 5:
+                continue
+            for i in m["issues"]:
+                p = _pin_issue(m, i["court"])
+                if p and i.get("cote") and cmin <= i["cote"] <= cmax and -0.08 < p * i["cote"] - 1 <= 0.12:
+                    v = p * (i["cote"] - 1) - ((1 - p) * 0.30 if k == "rembourse" else 0)
+                    c.append((v, m, i))
+        out[k] = sorted(c, key=lambda t: -t[0])[:n] if n else sorted(c, key=lambda t: -t[0])
+    return out
+
+
+def bonus_duo(analyses):
+    """🎁🤝 Bonus de bienvenue avec le duo Pinnacle + IA (18/12) : chances de Pinnacle, et l'IA doit être d'accord
+    sur la même issue (« jouer » ou « prudence »). Le pari d'accord le plus rentable passe en premier ;
+    sans accord, on montre le meilleur pari selon Pinnacle en disant que l'IA n'a pas confirmé."""
+    res = {}
+    for k, opts in bonus_options(analyses, n=0).items():
+        if not opts:
+            res[k] = None
+            continue
+        avec = [(v, m, i, accord_duo(m, i["court"], exiger_pin=False)) for v, m, i in opts]
+        ok = [t for t in avec if t[3]["accord"] == "oui"]
+        v, m, i, d = (ok or avec)[0]
+        res[k] = {"match": m, "issue": i["issue"], "court": i["court"], "cote": i["cote"], "bookmaker": i.get("bookmaker"),
+                  "proba": d["p_pinnacle"] or i["proba"], "valeur": v, "duo": d, "bonus_type": k,
+                  "prix_ok": d["accord"] == "oui"}
+    return res

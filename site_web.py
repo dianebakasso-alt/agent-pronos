@@ -1010,11 +1010,18 @@ def _verdict_simple(x):
     if not an:
         return ""
     raisons = list(dict.fromkeys((an.get("contre") or []) + list(x.get("faute") or [])))
+    du = x.get("duo")
+    if du and du.get("accord") != "oui":   # 🤝 duo Pinnacle + IA : la première raison
+        raisons.insert(0, "l'IA n'a pas encore donné son avis" if du["accord"] == "attente"
+                       else f"pas d'accord Pinnacle + IA ({du.get('pourquoi') or 'désaccord'})")
     if an["verdict"] == "retire":
         return f'<small class="vd vd-non">⛔ Retiré : {e(raisons[0]) if raisons else ""}</small>'
     if raisons or x.get("prix_ok") is False:
         r = raisons[0] if raisons else "cote trop basse pour le pari maison"
         return f'<small class="vd vd-mid">👀 À surveiller, pas à jouer : {e(r)}</small>'
+    if du and du.get("accord") == "oui":
+        return ('<small class="vd vd-ok">✅ À jouer : 🤝 Pinnacle et l\'IA sont d\'accord'
+                + (" ⭐ confiance forte" if du.get("confiance") == "forte" else "") + '</small>')
     return '<small class="vd vd-ok">✅ À jouer : tout est au vert</small>'
 
 
@@ -1058,7 +1065,7 @@ def _ligne_simple(x, extra=""):
 def _mini_pin(x):
     """📌 La cote minimum du pari selon Pinnacle."""
     c = x.get("cote_min_pin")
-    return f' · 📌 joue à <b>{c:.2f}</b> minimum'.replace(".", ",") if c else ""
+    return f' · 📌 prix juste Pinnacle {c:.2f}'.replace(".", ",") if c else ""
 
 
 def _ligne_duo(x):
@@ -1073,6 +1080,19 @@ def _ligne_duo(x):
     if d.get("raison"):
         t += f'<br><small class="car">🧠 IA : {e(d["raison"])}</small>'
     return _ligne_simple(x, f" selon Pinnacle{t}")
+
+
+def _duo_txt(x):
+    d = x.get("duo") or {}
+    if d.get("accord") == "oui":
+        t = " · <strong class=vert>🤝 l'IA est d'accord</strong>"
+    elif d.get("accord") == "attente":
+        t = " · ⏳ l'IA n'a pas encore vérifié ce match"
+    elif d:
+        t = " · ✘ l'IA ne confirme pas"
+    else:
+        return ""
+    return t + (f'<br><small class="car">🧠 IA : {e(d["raison"])}</small>' if d.get("raison") else "")
 
 
 def section_duo(j):
@@ -1098,7 +1118,7 @@ def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
     out = section_duo(j)
     mai = j.get("maison") or []
-    out += '<h2>🏠 Le pari maison <small>en simple, au bon prix Betclic, sans alerte rouge</small></h2>'
+    out += '<h2>🏠 Le pari maison <small>en simple, Pinnacle et l\'IA d\'accord, sans alerte rouge</small></h2>'
     rg = j.get("maison_reglage")
     if rg:
         cm = f'{rg["cote_mini"]:.2f}'.replace(".", ",")
@@ -1108,17 +1128,9 @@ def section_pistes(j):
                 f'elle gagne <b>{r["gagnes"] / max(1, r["n"]) * 100:.0f} %</b> du temps, plus que ce qu\'annoncent les bookmakers. '
                 f'Mais ça ne paie que si la cote est assez haute : <b>à {cm} ou plus, {sg(ok)}</b> ({ok["n"]} paris) ; '
                 f'en dessous, {sg(bas)} ({bas["n"]} paris).</p>')
-        pn = j.get("maison_pin")
-        if pn:
-            fx = f'{(pn["facteur"] - 1) * 100:+.0f} %'.replace("+", "+").replace("-", "−")
-            out += (f'<p class="note">📌 <b>Règle Pinnacle (depuis le 18/12)</b> : chaque pari a sa propre cote minimum, '
-                    f'calculée sur le prix juste de Pinnacle (le bookmaker le plus fiable), corrigé de {fx} '
-                    f'car l\'équipe qui reçoit gagne un peu plus que prévu '
-                    + (f'({pn["reel"] * 100:.0f} % réels pour {pn["annonce"] * 100:.0f} % annoncés sur {pn["n"]} matchs, correction prudente). '
-                       if pn["n"] else '(pas encore mesuré). ')
-                    + '<b>Ne joue que si ta cote Betclic atteint la cote minimum affichée</b>, et joue-le <b>dès le matin</b> : '
-                      'quand Betclic paie trop, il corrige souvent dans la journée (semaine du 12/12 : Midtjylland 1,82 → 1,51). '
-                      'En dessous de la cote minimum, passe.</p>')
+        out += ('<p class="note">🤝 <b>Depuis le 18/12, le pari maison suit le duo Pinnacle + IA</b> : il n\'est à jouer que si '
+                'Pinnacle donne l\'équipe qui reçoit gagnante (au moins 50 % de chances) <b>et</b> que l\'IA, après avoir lu l\'actu, '
+                'est d\'accord. La cote n\'est plus un critère (le prix juste de Pinnacle reste affiché pour info).</p>')
         sv, so, dj = rg["suivi"], rg["suivi_ok"], rg.get("dernier")
         if sv["n"]:
             out += (f'<p class="note">🧪 Suivi depuis le 12/12 : <b>{sv["gagnes"]} passés sur {sv["n"]}</b> ({sg(sv)})'
@@ -1149,7 +1161,7 @@ def section_pistes(j):
                 if bons else '<p class="vide">Aucun pari maison au bon prix ce jour-là : on passe.</p>')
         if bas_l:
             out += (f'<details class="maison-bas"><summary>{len(bas_l)} autre{"s" if len(bas_l) > 1 else ""} écarté{"s" if len(bas_l) > 1 else ""} '
-                    f'(cote sous le prix Pinnacle ou faute connue)</summary><ul class="jambes simples">'
+                    f'(pas d\'accord Pinnacle + IA ou faute connue)</summary><ul class="jambes simples">'
                     f'{"".join(_ligne_simple(x, (" · 🕵️ " + e("; ".join(x["faute"])) if x.get("faute") else f" · ⚠️ il faudrait {cm}") + _mini_pin(x)) for x in bas_l[:8])}</ul></details>')
         return out + _pistes_suite(j)
     out += ('<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 % : la seule piste restée positive avant '
@@ -1250,9 +1262,11 @@ def _pistes_suite(j):
                 'Vérifie l\'offre exacte et ses conditions sur le site du bookmaker. Réservé aux majeurs. '
                 'Joue-le sur le bon match pour en garder le maximum :</p><ul class="jambes simples">')
         if rb:
-            out += _ligne_simple(rb, " · <strong>1er pari remboursé</strong> : vise ce pari ; s'il perd, tu récupères ta mise en freebet")
+            out += _ligne_simple(rb, " selon Pinnacle · <strong>1er pari remboursé</strong> : vise ce pari ; s'il perd, tu récupères ta mise en freebet"
+                                 + _duo_txt(rb))
         if fb:
-            out += _ligne_simple(fb, f' · <strong>freebet</strong> : tu gardes en moyenne <strong class="vert">{fb["valeur"] * 100:.0f} %</strong> de sa valeur')
+            out += _ligne_simple(fb, f' selon Pinnacle · <strong>freebet</strong> : tu gardes en moyenne <strong class="vert">{fb["valeur"] * 100:.0f} %</strong> de sa valeur'
+                                 + _duo_txt(fb))
         out += '</ul><p class="note">Un freebet ne rend pas la mise : on le joue sur une cote de 3 à 7, pas sur un favori. Ouvre un compte à la fois, et ne remets jamais plus que le dépôt minimum.</p>'
     return out
 
