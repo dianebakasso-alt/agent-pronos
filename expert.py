@@ -608,6 +608,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
                 for k in ("p_pinnacle", "cote_min_pin"):
                     if k in x:
                         p[k] = x[k]
+                p["faute"] = list(x.get("faute") or [])   # pourquoi il n'est pas à jouer (alertes)
                 p["maj_prix"] = maintenant.isoformat(timespec="minutes")
             continue
         if cle in cles and "cote_min_pin" in x and _dt(m["debut"]) > maintenant:
@@ -628,7 +629,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
         if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
             carnet[-1]["prix_ok"] = x["prix_ok"]
-        for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
+        for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type", "faute"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
             if k in x:
                 carnet[-1][k] = x[k]
     if cat == "maison" and any("cote_min_pin" in x for x in paris):
