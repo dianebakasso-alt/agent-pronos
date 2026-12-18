@@ -1,166 +1,42 @@
 {
  "jour": "2026-12-18",
  "budget": 10.0,
- "engage": 5.0,
- "reserve": 5.0,
- "bataille": {
-  "cle": "buts:2026-12-18",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 2.62,
-  "proba": 0.4001,
-  "retour": 1.05,
-  "avis": "joue",
-  "eviter": [],
-  "terrain_n": 38,
-  "terrain_roi": 0.049,
-  "ids": [
-   "f29d1de5158ec45a01d328bf59624bf1",
-   "55a14bce29704111c3648050324caa1f"
-  ],
-  "matchs": [
-   {
-    "nom": "Kasimpasa SK–Fenerbahce",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-18T17:00:00Z"
-   },
-   {
-    "nom": "FC Energie Cottbus–Holstein Kiel",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-18T17:30:00Z"
-   }
-  ],
-  "debut": "2026-12-18T17:00:00Z",
-  "refus": null,
-  "role": "bataille",
-  "mise": 5.0
- },
- "candidat_bataille": {
-  "cle": "buts:2026-12-18",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 2.62,
-  "proba": 0.4001,
-  "retour": 1.05,
-  "avis": "joue",
-  "eviter": [],
-  "terrain_n": 38,
-  "terrain_roi": 0.049,
-  "ids": [
-   "f29d1de5158ec45a01d328bf59624bf1",
-   "55a14bce29704111c3648050324caa1f"
-  ],
-  "matchs": [
-   {
-    "nom": "Kasimpasa SK–Fenerbahce",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-18T17:00:00Z"
-   },
-   {
-    "nom": "FC Energie Cottbus–Holstein Kiel",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-18T17:30:00Z"
-   }
-  ],
-  "debut": "2026-12-18T17:00:00Z",
-  "refus": null
- },
- "plan": [
-  {
-   "cle": "buts:2026-12-18",
-   "nom": "Buts",
-   "style": "buts",
-   "cote": 2.62,
-   "proba": 0.4001,
-   "retour": 1.05,
-   "avis": "joue",
-   "eviter": [],
-   "terrain_n": 38,
-   "terrain_roi": 0.049,
-   "ids": [
-    "f29d1de5158ec45a01d328bf59624bf1",
-    "55a14bce29704111c3648050324caa1f"
-   ],
-   "matchs": [
-    {
-     "nom": "Kasimpasa SK–Fenerbahce",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-18T17:00:00Z"
-    },
-    {
-     "nom": "FC Energie Cottbus–Holstein Kiel",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-18T17:30:00Z"
-    }
-   ],
-   "debut": "2026-12-18T17:00:00Z",
-   "refus": null,
-   "role": "bataille",
-   "mise": 5.0
-  }
- ],
+ "engage": 0,
+ "reserve": 10.0,
+ "bataille": null,
+ "candidat_bataille": null,
+ "plan": [],
  "retraite": false,
  "semaine": -2.85,
- "ecartes": [
-  {
-   "nom": "Équilibré",
-   "cote": 2.89,
-   "raison": "l'IA dit d'éviter Hellas Verona–Cremonese"
-  },
-  {
-   "nom": "Mixte",
-   "cote": 3.81,
-   "raison": "l'IA dit d'éviter Lecce–Inter Milan"
-  },
-  {
-   "nom": "Prudent",
-   "cote": 2.12,
-   "raison": "l'IA dit d'éviter Lecce–Inter Milan"
-  },
-  {
-   "nom": "Gros gain",
-   "cote": 7.44,
-   "raison": "l'IA dit d'éviter West Bromwich Albion–Sheffield United et Hellas Verona–Cremonese"
-  },
-  {
-   "nom": "Système 2 sur 3",
-   "cote": 1.82,
-   "raison": "l'IA dit d'éviter West Bromwich Albion–Sheffield United et Hellas Verona–Cremonese"
-  }
- ],
- "favoris": [
-  {
-   "nom": "West Bromwich Albion–Sheffield United",
-   "pari": "Nul ou West Bromwich Albion",
-   "note": 7.3,
-   "cote": 1.22,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.734,
-   "debut": "2026-12-18T20:00:00Z"
-  }
- ],
+ "ecartes": [],
+ "favoris": [],
  "avance": [
   {
    "jour": "2026-12-19",
    "nom_jour": "samedi",
    "coup": {
-    "nom": "Équilibré",
-    "cote": 5.06,
-    "proba": 0.2233,
-    "retour": 1.129,
+    "nom": "Mixte",
+    "cote": 3.48,
+    "proba": 0.3021,
+    "retour": 1.05,
     "matchs": [
      {
-      "nom": "Cercle Brugge KSV–SV Zulte-Waregem",
-      "pari": "Victoire Cercle Brugge KSV",
-      "debut": "2026-12-19T17:15:00Z"
+      "nom": "Mito HollyHock–FC Tokyo",
+      "pari": "Victoire FC Tokyo",
+      "debut": "2026-12-19T05:00:00Z"
      },
      {
-      "nom": "JEF United Chiba–Cerezo Osaka",
-      "pari": "Victoire JEF United Chiba",
-      "debut": "2026-12-19T04:00:00Z"
+      "nom": "Real Sociedad B–Córdoba",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-19T17:30:00Z"
+     },
+     {
+      "nom": "Bristol City–Cardiff City",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-19T12:30:00Z"
      }
     ],
-    "debut": "2026-12-19T04:00:00Z"
+    "debut": "2026-12-19T05:00:00Z"
    }
   },
   {
@@ -235,25 +111,25 @@
    "coup": null
   }
  ],
- "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
+ "conseil_avance": "le prochain bon coup est samedi : garde tes munitions pour lui",
  "reste_semaine": 62.15,
  "favoris_bilan": {
-  "n": 163,
-  "gagnes": 123,
-  "roi": -0.08
+  "n": 164,
+  "gagnes": 124,
+  "roi": -0.078
  },
  "bilan": {
   "plan": {
-   "n": 3,
+   "n": 4,
    "gagnes": 1,
-   "mises": 15.0,
-   "gains": -2.85
+   "mises": 20.0,
+   "gains": -7.85
   },
   "bataille": {
-   "n": 3,
+   "n": 4,
    "gagnes": 1,
-   "mises": 15.0,
-   "gains": -2.85
+   "mises": 20.0,
+   "gains": -7.85
   }
  },
  "historique": [
@@ -324,10 +200,12 @@
      "role": "bataille",
      "mise": 5.0,
      "cote": 2.62,
-     "debut": "2026-12-18T17:00:00Z"
+     "debut": "2026-12-18T17:00:00Z",
+     "statut": "perdu",
+     "gain": -5.0
     }
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Buts (cote 2,62 : Kasimpasa SK, FC Energie Cottbus), 5 €, avant 18 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est samedi : garde tes munitions pour lui."
 }

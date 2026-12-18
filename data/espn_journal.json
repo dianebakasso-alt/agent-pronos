@@ -1,21 +1,21 @@
 {
  "ligues": {
+  "soccer_usa_mls": 1,
+  "soccer_japan_j_league": 10,
   "soccer_turkey_super_league": 9,
-  "soccer_italy_serie_a": 10,
   "soccer_germany_bundesliga2": 9,
-  "soccer_netherlands_eredivisie": 9,
+  "soccer_efl_champ": 12,
+  "soccer_spain_segunda_division": 11,
+  "soccer_italy_serie_a": 10,
   "soccer_italy_serie_b": 10,
   "soccer_germany_bundesliga": 9,
   "soccer_belgium_first_div": 9,
-  "soccer_efl_champ": 12,
-  "soccer_usa_mls": 1,
-  "soccer_japan_j_league": 10,
-  "soccer_spain_segunda_division": 11,
   "soccer_greece_super_league": 8,
+  "soccer_netherlands_eredivisie": 9,
   "soccer_switzerland_superleague": 0,
   "soccer_saudi_arabia_pro_league": 4
  },
- "relies": 109,
+ "relies": 98,
  "manques": [
   "soccer_switzerland_superleague: FC Lausanne-Sport - FC St Gallen",
   "soccer_switzerland_superleague: Grasshopper Zürich - FC Luzern",

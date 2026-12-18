@@ -1,24 +1,22 @@
 {
  "ligues_ok": [
+  "soccer_usa_mls",
+  "soccer_japan_j_league",
   "soccer_turkey_super_league",
-  "soccer_italy_serie_a",
   "soccer_germany_bundesliga2",
-  "soccer_netherlands_eredivisie",
+  "soccer_efl_champ",
+  "soccer_spain_segunda_division",
+  "soccer_italy_serie_a",
   "soccer_italy_serie_b",
   "soccer_germany_bundesliga",
   "soccer_belgium_first_div",
-  "soccer_efl_champ",
-  "soccer_usa_mls",
-  "soccer_japan_j_league",
-  "soccer_spain_segunda_division",
   "soccer_greece_super_league",
+  "soccer_netherlands_eredivisie",
   "soccer_switzerland_superleague"
  ],
  "ligues_ko": [
   "soccer_saudi_arabia_pro_league"
  ],
- "equipes_trouvees": 223,
- "equipes_manquees": [
-  "soccer_turkey_super_league: Amed SK"
- ]
+ "equipes_trouvees": 202,
+ "equipes_manquees": []
 }

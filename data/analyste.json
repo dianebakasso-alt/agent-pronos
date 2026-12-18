@@ -1,48 +1,11 @@
 {
  "jour": "2026-12-18",
- "tickets": [
-  {
-   "ticket": "Équilibré",
-   "cote": 2.89,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Hellas Verona–Cremonese."
-  },
-  {
-   "ticket": "Mixte",
-   "cote": 3.81,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Lecce–Inter Milan."
-  },
-  {
-   "ticket": "Buts",
-   "cote": 2.62,
-   "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
-  },
-  {
-   "ticket": "Prudent",
-   "cote": 2.12,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Lecce–Inter Milan."
-  },
-  {
-   "ticket": "Gros gain",
-   "cote": 7.44,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter West Bromwich Albion–Sheffield United ; l'IA dit d'éviter Hellas Verona–Cremonese."
-  },
-  {
-   "ticket": "Système 2 sur 3",
-   "cote": 1.82,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter West Bromwich Albion–Sheffield United ; l'IA dit d'éviter Hellas Verona–Cremonese."
-  }
- ],
+ "tickets": [],
  "bilan": {
   "joue": {
-   "n": 29,
+   "n": 30,
    "gagnes": 7,
-   "roi": -0.361
+   "roi": -0.382
   },
   "petit": {
    "n": 23,
@@ -50,9 +13,9 @@
    "roi": -0.267
   },
   "passe": {
-   "n": 50,
+   "n": 52,
    "gagnes": 11,
-   "roi": -0.223
+   "roi": -0.253
   }
  }
 }
