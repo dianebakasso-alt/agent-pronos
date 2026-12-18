@@ -1195,6 +1195,13 @@ def _ligne_crible(x):
     mem = " · ".join(f'{e(v["lib"])} : passé {v["reel"] * 100:.0f} % ({v["n"]} paris, {v["roi"] * 100:+.0f} %)'
                      for v in (mt, mc) if v)
     lab = (f' · 📚 {mem}' if mem else "") + f' · {"rapporte" if round((x["retour"] - 1) * 100) >= 0 else "perd"} <strong class="{"vert" if x["retour"] >= 1 else ""}">{abs(round((x["retour"] - 1) * 100))} %</strong> en moyenne à cette cote'
+    du = x.get("duo") or {}
+    if du.get("p_pinnacle"):
+        lab += f' · 📌 Pinnacle {du["p_pinnacle"] * 100:.0f} %'
+    if du.get("accord") == "oui":
+        lab += " · 🤝 l'IA est d'accord" + (" ⭐" if du.get("confiance") == "forte" else "")
+    elif du.get("accord") == "non" and du.get("ia"):
+        lab += " · ✘ l'IA ne confirme pas"
     if x["jouer"]:
         lab += " · <strong class=vert>✅ à jouer</strong>" + (" (🏠 pari maison)" if x.get("maison") else "")
     elif x["alertes"]:
@@ -1225,10 +1232,11 @@ def section_crible(j):
     nm = len({x["match"]["id"] for x in cr})
     out = (f'<h2>🔎 Tous les matchs au crible Betclic <small>{nm} match{"s" if nm > 1 else ""}, jugés par la mémoire</small></h2>'
            + _lecons_crible()
-           + '<p class="note"><b>✅ À jouer</b> = au moins 40 % de chances, et d\'après ce qui est vraiment passé dans le carnet, '
-             'la cote Betclic rapporte sur la durée, sans alerte rouge (mêmes règles que le pari maison). En simple, petite mise.</p>' + _suivi("crible", "15/12"))
+           + '<p class="note"><b>✅ À jouer</b> = 🤝 le duo Pinnacle + IA est d\'accord : Pinnacle donne cette issue gagnante '
+             '(au moins 50 %) et l\'IA, après avoir lu l\'actu, confirme ; sans alerte rouge (mêmes règles que le pari maison). '
+             'La cote n\'est plus un critère (le rendement reste affiché pour info). En simple, petite mise.</p>' + _suivi("crible", "15/12"))
     out += (f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in jouer[:12])}</ul>' if jouer
-            else '<p class="vide">Aucun pari sûr et rentable d\'après la mémoire ce jour-là : on passe.</p>')
+            else '<p class="vide">Aucun accord Pinnacle + IA sans alerte ce jour-là : on passe.</p>')
     if presque:
         out += (f'<details class="maison-bas" open><summary>🟡 {len(presque)} presque (la cote Betclic doit monter un peu)</summary>'
                 f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in presque[:10])}</ul></details>')

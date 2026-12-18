@@ -107,7 +107,11 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
                 except Exception:
                     an = None
             retour = p * c
-            jouer = retour >= RETOUR_MIN and not al and p >= SEUIL_SUR
+            # 🤝 duo Pinnacle + IA (18/12) : à jouer seulement si Pinnacle donne cette issue gagnante (≥ 50 %)
+            # et que l'IA est d'accord ; la cote n'est plus un critère (le retour reste affiché pour info)
+            import moteur
+            duo = moteur.accord_duo(m, i["court"])
+            jouer = duo["accord"] == "oui" and not al
             mx = maison_ids.get((m["id"], i["court"]))
             if mx is not None:   # 🏠 même règle que le pari maison (cote minimum + fautes) : jamais deux avis contraires
                 duo = "duo" in mx   # 🤝 duo Pinnacle + IA (18/12) : la cote n'est plus un critère
@@ -120,7 +124,7 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
             out.append({"match": m, "court": i["court"], "issue": i["issue"], "cote": c, "bookmaker": "Betclic",
                         "proba": p, "proba_bk": i.get("proba_marche") or i["proba"], "retour": retour,
                         "alertes": al, "risque": p < SEUIL_SUR,
-                        "jouer": jouer, "maison": mx is not None, "analyse": an,
+                        "jouer": jouer, "maison": mx is not None, "analyse": an, "duo": duo,
                         "mem_type": st and st["n"] >= 20 and {"n": st["n"], "reel": st["reel"], "roi": st["roi"],
                                             "lib": f'{NOM_TYPE[i["court"]]} annoncée {_lib_tranche(_tranche(i.get("proba_marche") or i["proba"]))}'},
                         "mem_champ": sc and sc["n"] >= 15 and p >= SEUIL_SUR and {"n": sc["n"], "reel": sc["reel"], "roi": sc["roi"],
