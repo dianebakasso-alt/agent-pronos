@@ -1131,6 +1131,13 @@ def main():
                 x["prix_ok"] = False
                 x["faute"] = (x.get("faute") or []) + al
         j["duo"] = moteur.duo(j["analyses"])                  # 🤝 Pinnacle dit qui gagne + l'IA d'accord
+        for x in j["duo"]:   # 🛑 + les alertes rouges (série noire, aucune victoire à domicile…) : le crible avait vu juste le 18/12
+            al = [ALERTES_ROUGES[t] for t in autopsie.traits_jambe({"court": x["court"], "cote": x["cote"], "proba": x["proba"]}, x["match"])
+                  if t in ALERTES_ROUGES]
+            if al:
+                x["faute"] = al
+                if x["prix_ok"]:
+                    x["prix_ok"] = False
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
         # 🔎 crible Betclic branché sur la mémoire du carnet + les mêmes alertes que le pari maison
         try:

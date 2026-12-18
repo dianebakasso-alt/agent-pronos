@@ -775,12 +775,29 @@ def duo(analyses, p_min=0.50, fort=0.60):
     return sorted(out, key=lambda x: (rang[x["duo"]["accord"]], x["duo"]["confiance"] != "forte", -x["proba"]))
 
 
-def accord_duo(m, court, p_min=0.50, fort=0.60, exiger_pin=True):
-    """🤝 Pinnacle et l'IA sont-ils d'accord sur cette issue ? (« oui » / « non » / « attente » + confiance)"""
-    pin = ((m.get("probas_bk") or {}).get("pinnacle") or {}).get(court)
+def accord_duo(m, court, p_min=0.50, fort=0.60, exiger_pin=True, pas_contre=False):
+    """🤝 Pinnacle et l'IA sont-ils d'accord sur cette issue ? (« oui » / « non » / « attente » + confiance)
+    pas_contre=True (pari maison, crible : ce qui est rentable) : on joue s'ils ne sont PAS contre.
+    Pinnacle est d'accord si cette issue est son favori (sa plus grosse chance) ; l'IA est d'accord si elle dit
+    « jouer » ou « prudence » sur cette issue. L'un des deux contre (autre favori, « éviter », autre issue) = on ne joue pas.
+    L'IA pas encore passée : Pinnacle seul décide (« Pinnacle seul »)."""
+    pins = (m.get("probas_bk") or {}).get("pinnacle") or {}
+    pin = pins.get(court)
     v = m.get("verdict_ia") or {}
     d = {"p_pinnacle": round(pin, 4) if pin else None, "ia": v.get("verdict"), "ia_pari": v.get("pari"),
          "raison": v.get("raison"), "confiance": None}
+    if pas_contre:
+        if not pin:
+            d["accord"], d["pourquoi"] = "non", "pas de cote Pinnacle"
+        elif pin < max(pins.values()) - 1e-9:
+            d["accord"], d["pourquoi"] = "non", "Pinnacle voit une autre issue devant"
+        elif v and not (v.get("verdict") in ("jouer", "prudence") and v.get("pari") == court):
+            d["accord"] = "non"
+            d["pourquoi"] = "l'IA dit d'éviter" if v.get("verdict") == "eviter" else "l'IA voit une autre issue"
+        else:
+            d["accord"] = "oui"
+            d["confiance"] = "forte" if v else "pinnacle_seul"
+        return d
     if exiger_pin and (not pin or pin < p_min):
         d["accord"] = "non"
         d["pourquoi"] = "Pinnacle ne la donne pas gagnante" if pin else "pas de cote Pinnacle"
@@ -976,8 +993,8 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                     x["p_pinnacle"] = round(pp, 4)
                     x["cote_min_pin"] = round(1 / (pp * pin["facteur"]), 2)
                     x["prix_pin_ok"] = x["cote"] >= x["cote_min_pin"] - 1e-9   # pour info : la cote n'est plus un critère
-                # 🤝 duo Pinnacle + IA (18/12) : à jouer seulement si Pinnacle la donne gagnante (≥ 50 %) et l'IA est d'accord
-                x["duo"] = accord_duo(m, "1")
+                # 🤝 Pinnacle + IA (18/12) : le pari maison (rentable) se joue seulement s'ils ne sont pas contre
+                x["duo"] = accord_duo(m, "1", pas_contre=True)   # rentable + pas de désaccord Pinnacle / IA
                 if x["duo"]["accord"] != "oui":
                     x["prix_ok"] = False
             out.append(x)

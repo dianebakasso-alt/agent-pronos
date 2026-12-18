@@ -1020,6 +1020,8 @@ def _verdict_simple(x):
         r = raisons[0] if raisons else "cote trop basse pour le pari maison"
         return f'<small class="vd vd-mid">👀 À surveiller, pas à jouer : {e(r)}</small>'
     if du and du.get("accord") == "oui":
+        if du.get("confiance") == "pinnacle_seul":
+            return '<small class="vd vd-ok">✅ À jouer : 📌 Pinnacle d\'accord (l\'IA n\'a pas encore lu ce match)</small>'
         return ('<small class="vd vd-ok">✅ À jouer : 🤝 Pinnacle et l\'IA sont d\'accord'
                 + (" ⭐ confiance forte" if du.get("confiance") == "forte" else "") + '</small>')
     return '<small class="vd vd-ok">✅ À jouer : tout est au vert</small>'
@@ -1128,9 +1130,9 @@ def section_pistes(j):
                 f'elle gagne <b>{r["gagnes"] / max(1, r["n"]) * 100:.0f} %</b> du temps, plus que ce qu\'annoncent les bookmakers. '
                 f'Mais ça ne paie que si la cote est assez haute : <b>à {cm} ou plus, {sg(ok)}</b> ({ok["n"]} paris) ; '
                 f'en dessous, {sg(bas)} ({bas["n"]} paris).</p>')
-        out += ('<p class="note">🤝 <b>Depuis le 18/12, le pari maison suit le duo Pinnacle + IA</b> : il n\'est à jouer que si '
-                'Pinnacle donne l\'équipe qui reçoit gagnante (au moins 50 % de chances) <b>et</b> que l\'IA, après avoir lu l\'actu, '
-                'est d\'accord. La cote n\'est plus un critère (le prix juste de Pinnacle reste affiché pour info).</p>')
+        out += ('<p class="note">🤝 <b>Pinnacle + IA doivent être d\'accord</b> : le pari maison (la méthode rentable) ne se joue que si '
+                'Pinnacle met l\'équipe qui reçoit devant (sa plus grosse chance) <b>et</b> que l\'IA, si elle a lu l\'actu, ne dit pas le contraire. '
+                'L\'un des deux contre = on ne joue pas. Les alertes rouges restent. La cote n\'est pas un critère.</p>')
         sv, so, dj = rg["suivi"], rg["suivi_ok"], rg.get("dernier")
         if sv["n"]:
             out += (f'<p class="note">🧪 Suivi depuis le 12/12 : <b>{sv["gagnes"]} passés sur {sv["n"]}</b> ({sg(sv)})'
@@ -1232,11 +1234,11 @@ def section_crible(j):
     nm = len({x["match"]["id"] for x in cr})
     out = (f'<h2>🔎 Tous les matchs au crible Betclic <small>{nm} match{"s" if nm > 1 else ""}, jugés par la mémoire</small></h2>'
            + _lecons_crible()
-           + '<p class="note"><b>✅ À jouer</b> = 🤝 le duo Pinnacle + IA est d\'accord : Pinnacle donne cette issue gagnante '
-             '(au moins 50 %) et l\'IA, après avoir lu l\'actu, confirme ; sans alerte rouge (mêmes règles que le pari maison). '
-             'La cote n\'est plus un critère (le rendement reste affiché pour info). En simple, petite mise.</p>' + _suivi("crible", "15/12"))
+           + '<p class="note"><b>✅ À jouer</b> = rentable d\'après la mémoire du carnet (au moins 40 % de chances, la cote Betclic rapporte), '
+             'sans alerte rouge, <b>et 🤝 Pinnacle + IA d\'accord</b> : Pinnacle met cette issue devant et l\'IA, si elle a lu l\'actu, '
+             'ne dit pas le contraire. En simple, petite mise.</p>' + _suivi("crible", "15/12"))
     out += (f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in jouer[:12])}</ul>' if jouer
-            else '<p class="vide">Aucun accord Pinnacle + IA sans alerte ce jour-là : on passe.</p>')
+            else '<p class="vide">Aucun pari rentable avec l\'accord Pinnacle + IA ce jour-là : on passe.</p>')
     if presque:
         out += (f'<details class="maison-bas" open><summary>🟡 {len(presque)} presque (la cote Betclic doit monter un peu)</summary>'
                 f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in presque[:10])}</ul></details>')

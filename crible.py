@@ -110,8 +110,9 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
             # 🤝 duo Pinnacle + IA (18/12) : à jouer seulement si Pinnacle donne cette issue gagnante (≥ 50 %)
             # et que l'IA est d'accord ; la cote n'est plus un critère (le retour reste affiché pour info)
             import moteur
-            duo = moteur.accord_duo(m, i["court"])
-            jouer = duo["accord"] == "oui" and not al
+            duo = moteur.accord_duo(m, i["court"], pas_contre=True)
+            # ce qui est rentable (mémoire du carnet) ET Pinnacle + IA pas contre
+            jouer = retour >= RETOUR_MIN and not al and p >= SEUIL_SUR and duo["accord"] == "oui"
             mx = maison_ids.get((m["id"], i["court"]))
             if mx is not None:   # 🏠 même règle que le pari maison (cote minimum + fautes) : jamais deux avis contraires
                 duo_m = "duo" in mx   # 🤝 duo Pinnacle + IA (18/12) : la cote n'est plus un critère
