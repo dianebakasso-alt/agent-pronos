@@ -600,6 +600,13 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
     for x in paris:
         m = x["match"]
         cle = f"{cat}:{m['id']}:{x['court']}"
+        if cle in cles and "duo" in x and _dt(m["debut"]) > maintenant:
+            p = par_cle[cle]   # 🤝 duo : l'avis de l'IA peut arriver plus tard dans la journée
+            if p.get("statut") == "en attente":
+                p["prix_ok"], p["duo"] = x["prix_ok"], x["duo"]
+                p["cote"] = p["jambes"][0]["cote"] = round(x["cote"], 2)
+                p["maj_prix"] = maintenant.isoformat(timespec="minutes")
+            continue
         if cle in cles and "cote_min_pin" in x and _dt(m["debut"]) > maintenant:
             # 📌 règle Pinnacle appliquée tout de suite : un pari maison pas encore commencé suit le dernier prix
             # (cote Betclic du moment, cote minimum Pinnacle, à jouer ou non) jusqu'au coup d'envoi
@@ -618,7 +625,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
         if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
             carnet[-1]["prix_ok"] = x["prix_ok"]
-        for k in ("p_pinnacle", "cote_min_pin"):   # 📌 règle Pinnacle : prix juste au moment du choix
+        for k in ("p_pinnacle", "cote_min_pin", "duo"):   # 📌 règle Pinnacle / 🤝 duo
             if k in x:
                 carnet[-1][k] = x[k]
     if cat == "maison" and any("cote_min_pin" in x for x in paris):

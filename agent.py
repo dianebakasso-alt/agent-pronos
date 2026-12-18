@@ -963,7 +963,9 @@ def main():
                 # les meilleurs candidats, puis les favoris les plus nets
                 ids_auj = {a["id"] for a in jouables_auj}
                 # tous les matchs des combinés d'abord (les plus rentables en premier) : l'IA confirme ou signale un doute
-                ordre = [j["match"]["id"] for c in sorted(jours[0].get("combos") or [],
+                # 🤝 d'abord les matchs où Pinnacle dit qu'une équipe gagne (le duo Pinnacle + IA), les plus nets en premier
+                ordre = [m["id"] for _, _, m in moteur.duo_candidats(jouables_auj)]
+                ordre += [j["match"]["id"] for c in sorted(jours[0].get("combos") or [],
                                                           key=lambda c: -moteur.ORDRE_ROI.get(c.get("style"), 0))
                          if c.get("style") != "verifie" for j in c["jambes"]]
                 ordre += [s["id"] for s in (tk0 or {}).get("jambes", [])]
@@ -1120,6 +1122,7 @@ def main():
             if al and x.get("prix_ok", True):
                 x["prix_ok"] = False
                 x["faute"] = (x.get("faute") or []) + al
+        j["duo"] = moteur.duo(j["analyses"])                  # 🤝 Pinnacle dit qui gagne + l'IA d'accord
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
         # 🔎 crible Betclic branché sur la mémoire du carnet + les mêmes alertes que le pari maison
         try:
@@ -1145,6 +1148,7 @@ def main():
         expert.noter_ticket(carnet, f"jour:{auj}", "jour", auj, jours[0].get("ticket"), analyses, maintenant)
         for j in jours:   # pari maison et bons prix : suivis dans le carnet (fictif)
             expert.noter_simples(carnet, "maison", j["cle"], j.get("maison") or [], maintenant)
+            expert.noter_simples(carnet, "duo", j["cle"], j.get("duo") or [], maintenant)
             expert.noter_simples(carnet, "bonprix", j["cle"], j.get("bonprix") or [], maintenant)
             expert.noter_simples(carnet, "crible", j["cle"], j.get("crible_jouer") or [], maintenant)
         try:   # 1re lecture des cotes ESPN pour les pronos qu'on vient de noter

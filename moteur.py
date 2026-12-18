@@ -735,6 +735,46 @@ def maison_pinnacle(carnet, p_min=0.45, p_max=0.55, n0=200, bornes=(0.95, 1.08))
     return {"n": n, "annonce": annonce, "reel": reel, "brut": round(brut, 3), "facteur": round(facteur, 3)}
 
 
+def duo_candidats(analyses, p_min=0.50):
+    """🤝 Les matchs où Pinnacle dit qu'une équipe gagne (au moins p_min de chances, marge retirée) : (proba, court, match)."""
+    out = []
+    for m in analyses:
+        if m.get("deja_commence") or _sans_donnees(m):
+            continue
+        pin = (m.get("probas_bk") or {}).get("pinnacle") or {}
+        c = max(("1", "2"), key=lambda k: pin.get(k, 0))
+        if pin.get(c, 0) >= p_min:
+            out.append((pin[c], c, m))
+    return sorted(out, key=lambda t: -t[0])
+
+
+def duo(analyses, p_min=0.50, fort=0.60):
+    """🤝 Le duo Pinnacle + IA (18/12/2026) : Pinnacle dit qui gagne, l'IA lit l'actu et dit si elle est d'accord.
+    À jouer seulement quand les deux sont d'accord sur la même équipe :
+    - Pinnacle lui donne au moins 50 % de chances (⭐ confiance forte à partir de 60 % si l'IA dit « jouer ») ;
+    - l'IA dit « jouer » ou « prudence » sur cette même équipe. « Éviter », une autre équipe ou pas d'avis = pas à jouer.
+    La cote n'entre pas dans la décision (elle est notée pour le suivi)."""
+    out = []
+    for p, c, m in duo_candidats(analyses, p_min):
+        i = next((x for x in m["issues"] if x["court"] == c), None)
+        if not i:
+            continue
+        v = m.get("verdict_ia") or {}
+        if not v:
+            accord, conf = "attente", None
+        elif v.get("verdict") in ("jouer", "prudence") and v.get("pari") == c:
+            accord = "oui"
+            conf = "forte" if (p >= fort and v["verdict"] == "jouer") else "moyenne"
+        else:
+            accord, conf = "non", None
+        out.append({"match": m, "court": c, "issue": i["issue"], "cote": i["cote"], "proba": p,
+                    "bookmaker": i.get("bookmaker"), "prix_ok": accord == "oui",
+                    "duo": {"accord": accord, "confiance": conf, "p_pinnacle": round(p, 4),
+                            "ia": v.get("verdict"), "ia_pari": v.get("pari"), "raison": v.get("raison")}})
+    rang = {"oui": 0, "attente": 1, "non": 2}
+    return sorted(out, key=lambda x: (rang[x["duo"]["accord"]], x["duo"]["confiance"] != "forte", -x["proba"]))
+
+
 FAUTES_SURVEILLEES = {
     "piege": "alerte « match piège »",
     "force_pour": "favori confirmé par la note de force",

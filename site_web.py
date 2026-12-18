@@ -1061,9 +1061,42 @@ def _mini_pin(x):
     return f' · 📌 joue à <b>{c:.2f}</b> minimum'.replace(".", ",") if c else ""
 
 
+def _ligne_duo(x):
+    d = x["duo"]
+    if d["accord"] == "oui":
+        t = (" · <strong class=vert>🤝 d'accord" + (" ⭐ confiance forte" if d["confiance"] == "forte" else " · confiance moyenne")
+             + "</strong>")
+    elif d["accord"] == "attente":
+        t = " · ⏳ l'IA n'a pas encore donné son avis"
+    else:
+        t = " · ✘ pas d'accord : l'IA dit " + e({"eviter": "d'éviter", "jouer": "autre chose", "prudence": "autre chose"}.get(d.get("ia"), "autre chose"))
+    if d.get("raison"):
+        t += f'<br><small class="car">🧠 IA : {e(d["raison"])}</small>'
+    return _ligne_simple(x, f" selon Pinnacle{t}")
+
+
+def section_duo(j):
+    """🤝 Le duo Pinnacle + IA : Pinnacle dit qui gagne, l'IA lit l'actu et confirme."""
+    du = j.get("duo")
+    if du is None:
+        return ""
+    ok = [x for x in du if x["duo"]["accord"] == "oui"]
+    reste = [x for x in du if x["duo"]["accord"] != "oui"]
+    out = ('<h2>🤝 Le duo Pinnacle + IA <small>Pinnacle dit qui gagne, l\'IA confirme</small></h2>'
+           '<p class="note">Pinnacle (le bookmaker le plus fiable) donne l\'équipe gagnante à au moins 50 % ; '
+           'l\'IA lit l\'actu (blessés, compos, forme) et doit être d\'accord sur la même équipe. '
+           '⭐ confiance forte : Pinnacle à 60 % ou plus et l\'IA dit « jouer ». Petite mise fixe, en simple.</p>')
+    out += (f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in ok[:10])}</ul>' if ok
+            else '<p class="vide">Pas encore d\'équipe où Pinnacle et l\'IA sont d\'accord ce jour-là.</p>')
+    if reste:
+        out += (f'<details class="maison-bas"><summary>{len(reste)} autre(s) favori(s) de Pinnacle sans accord de l\'IA</summary>'
+                f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in reste[:10])}</ul></details>')
+    return out
+
+
 def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
-    out = ""
+    out = section_duo(j)
     mai = j.get("maison") or []
     out += '<h2>🏠 Le pari maison <small>en simple, au bon prix Betclic, sans alerte rouge</small></h2>'
     rg = j.get("maison_reglage")
