@@ -607,6 +607,9 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
         if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
             carnet[-1]["prix_ok"] = x["prix_ok"]
+        for k in ("p_pinnacle", "cote_min_pin"):   # 📌 règle Pinnacle : prix juste au moment du choix
+            if k in x:
+                carnet[-1][k] = x[k]
 
 
 def maison_par_atout(carnet):

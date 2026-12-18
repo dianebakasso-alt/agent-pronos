@@ -707,6 +707,34 @@ def maison_reglage(carnet, p_min=0.45, p_max=0.55, n_min=100):
             "dernier": seg([p for p in vrais if p["jour"] == dernier]) if dernier else None}
 
 
+def maison_pinnacle(carnet, p_min=0.45, p_max=0.55, n0=200, bornes=(0.95, 1.08)):
+    """📌 La règle Pinnacle du pari maison (18/12/2026).
+    Pinnacle est le bookmaker le plus juste : sa probabilité (marge retirée) sert de référence.
+    Le pari maison repose sur une idée : l'équipe qui reçoit, donnée entre 45 et 55 %, gagne un peu plus souvent
+    que ce qu'annonce le marché. On le mesure sur le carnet (matchs avec Pinnacle et score connu) et on corrige
+    Pinnacle d'autant, mais prudemment : la mesure est « tirée » vers 1 tant qu'il y a peu de matchs (n0 matchs
+    fictifs sans écart), et bornée. Elle se recalcule chaque matin.
+    Cote minimum d'un pari = 1 / (proba Pinnacle x facteur). En dessous, le pari perd de l'argent sur la durée."""
+    vus = {}
+    for p in carnet:
+        for j in p.get("jambes") or []:
+            pin = (j.get("bk_p") or {}).get("pinnacle") or {}
+            sc = j.get("score")
+            if "1" in pin and sc and p_min <= pin["1"] <= p_max:
+                try:
+                    a, b = (int(v) for v in str(sc).split("-")[:2])
+                except ValueError:
+                    continue
+                vus[j["id"]] = (pin["1"], a > b)
+    n = len(vus)
+    annonce = sum(v[0] for v in vus.values()) / n if n else None
+    reel = sum(v[1] for v in vus.values()) / n if n else None
+    brut = reel / annonce if n and annonce else 1.0
+    facteur = 1 + (brut - 1) * n / (n + n0)
+    facteur = min(max(facteur, bornes[0]), bornes[1])
+    return {"n": n, "annonce": annonce, "reel": reel, "brut": round(brut, 3), "facteur": round(facteur, 3)}
+
+
 FAUTES_SURVEILLEES = {
     "piege": "alerte « match piège »",
     "force_pour": "favori confirmé par la note de force",
@@ -845,7 +873,7 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     return out
 
 
-def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, hist=None):
+def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, hist=None, pin=None):
     """🏠 Le pari maison : l'équipe à domicile donnée entre 45 et 55 %.
     Seule piste restée positive avant ET après le 24/11 (+5,6 % sur 221 paris) : en test fictif.
     Avec cote_mini : chaque pari dit si son prix suffit (prix_ok), les bons prix d'abord.
@@ -882,6 +910,18 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                         x["prix_ok"] = False
                 except Exception:
                     pass
+            if pin is not None:   # 📌 règle Pinnacle : la cote doit dépasser la cote juste de Pinnacle (corrigée)
+                pp = ((m.get("probas_bk") or {}).get("pinnacle") or {}).get("1")
+                if pp:
+                    x["p_pinnacle"] = round(pp, 4)
+                    x["cote_min_pin"] = round(1 / (pp * pin["facteur"]), 2)
+                    if x["cote"] < x["cote_min_pin"] - 1e-9:
+                        x["prix_ok"] = False
+                        x["faute"] = (x.get("faute") or []) + [
+                            f"cote sous le prix juste de Pinnacle (il faut {x['cote_min_pin']:.2f})".replace(".", ",")]
+                else:
+                    x["prix_ok"] = False
+                    x["faute"] = (x.get("faute") or []) + ["pas de cote Pinnacle pour vérifier le prix"]
             out.append(x)
     return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
 

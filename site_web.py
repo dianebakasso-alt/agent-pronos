@@ -1055,6 +1055,12 @@ def _ligne_simple(x, extra=""):
             f'<span class="j-cote">{x["cote"]:.2f}<small>{e(x.get("bookmaker") or "")}</small></span></li>')
 
 
+def _mini_pin(x):
+    """📌 La cote minimum du pari selon Pinnacle."""
+    c = x.get("cote_min_pin")
+    return f' · 📌 joue à <b>{c:.2f}</b> minimum'.replace(".", ",") if c else ""
+
+
 def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
     out = ""
@@ -1068,8 +1074,18 @@ def section_pistes(j):
         out += (f'<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 %. Rejoué sur le carnet ({r["n"]} matchs), '
                 f'elle gagne <b>{r["gagnes"] / max(1, r["n"]) * 100:.0f} %</b> du temps, plus que ce qu\'annoncent les bookmakers. '
                 f'Mais ça ne paie que si la cote est assez haute : <b>à {cm} ou plus, {sg(ok)}</b> ({ok["n"]} paris) ; '
-                f'en dessous, {sg(bas)} ({bas["n"]} paris). <b>Règle : ne le joue qu\'à {cm} minimum</b>, '
-                f'en simple et petite mise. Si ton bookmaker paie moins, regarde chez un autre ou passe.</p>')
+                f'en dessous, {sg(bas)} ({bas["n"]} paris).</p>')
+        pn = j.get("maison_pin")
+        if pn:
+            fx = f'{(pn["facteur"] - 1) * 100:+.0f} %'.replace("+", "+").replace("-", "−")
+            out += (f'<p class="note">📌 <b>Règle Pinnacle (depuis le 18/12)</b> : chaque pari a sa propre cote minimum, '
+                    f'calculée sur le prix juste de Pinnacle (le bookmaker le plus fiable), corrigé de {fx} '
+                    f'car l\'équipe qui reçoit gagne un peu plus que prévu '
+                    + (f'({pn["reel"] * 100:.0f} % réels pour {pn["annonce"] * 100:.0f} % annoncés sur {pn["n"]} matchs, correction prudente). '
+                       if pn["n"] else '(pas encore mesuré). ')
+                    + '<b>Ne joue que si ta cote Betclic atteint la cote minimum affichée</b>, et joue-le <b>dès le matin</b> : '
+                      'quand Betclic paie trop, il corrige souvent dans la journée (semaine du 12/12 : Midtjylland 1,82 → 1,51). '
+                      'En dessous de la cote minimum, passe.</p>')
         sv, so, dj = rg["suivi"], rg["suivi_ok"], rg.get("dernier")
         if sv["n"]:
             out += (f'<p class="note">🧪 Suivi depuis le 12/12 : <b>{sv["gagnes"]} passés sur {sv["n"]}</b> ({sg(sv)})'
@@ -1096,12 +1112,12 @@ def section_pistes(j):
                     f'sans atout : {fa_("sans_atout")}.</p>')
         bons = [x for x in mai if x.get("prix_ok", True)]
         bas_l = [x for x in mai if not x.get("prix_ok", True)]
-        out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · <strong class=vert>✅ bon prix</strong>") for x in bons[:8])}</ul>'
+        out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · <strong class=vert>✅ bon prix</strong>" + _mini_pin(x)) for x in bons[:8])}</ul>'
                 if bons else '<p class="vide">Aucun pari maison au bon prix ce jour-là : on passe.</p>')
         if bas_l:
             out += (f'<details class="maison-bas"><summary>{len(bas_l)} autre{"s" if len(bas_l) > 1 else ""} écarté{"s" if len(bas_l) > 1 else ""} '
-                    f'(cote sous {cm} ou faute connue)</summary><ul class="jambes simples">'
-                    f'{"".join(_ligne_simple(x, " · 🕵️ " + e("; ".join(x["faute"])) if x.get("faute") else f" · ⚠️ il faudrait {cm}") for x in bas_l[:8])}</ul></details>')
+                    f'(cote sous le prix Pinnacle ou faute connue)</summary><ul class="jambes simples">'
+                    f'{"".join(_ligne_simple(x, (" · 🕵️ " + e("; ".join(x["faute"])) if x.get("faute") else f" · ⚠️ il faudrait {cm}") + _mini_pin(x)) for x in bas_l[:8])}</ul></details>')
         return out + _pistes_suite(j)
     out += ('<p class="note">L\'équipe qui reçoit, donnée entre 45 et 55 % : la seule piste restée positive avant '
             'et après le 24 novembre (+5,6 % sur 221 paris). À jouer en simple, petite mise, seulement si le test confirme.</p>')

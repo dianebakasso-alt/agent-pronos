@@ -1108,8 +1108,9 @@ def main():
         j["pronos"] = {a["id"]: selection.avis_match(a) for a in j["analyses"]}
         j["maison_reglage"] = moteur.maison_reglage(carnet)   # 🏠 cote minimum mesurée sur le carnet
         j["maison_fautes"] = moteur.maison_fautes(carnet)       # 🕵️ les signaux qui font perdre (appris sur le carnet)
-        j["maison"] = moteur.pari_maison(j["analyses"], cote_mini=j["maison_reglage"]["cote_mini"],
-                                         fautes=j["maison_fautes"],
+        j["maison_pin"] = moteur.maison_pinnacle(carnet)        # 📌 règle Pinnacle : cote juste corrigée, mesurée sur le carnet
+        j["maison"] = moteur.pari_maison(j["analyses"], cote_mini=None,
+                                         fautes=j["maison_fautes"], pin=j["maison_pin"],
                                          hist=moteur.historique_scores(carnet))      # 🏠 test fictif
         # 🛑 le plus rentable seulement : un pari maison avec une alerte rouge (série noire, aucune victoire
         # à domicile, bas contre haut, joueur clé absent) n'est plus « à jouer » ; il reste suivi en fictif
