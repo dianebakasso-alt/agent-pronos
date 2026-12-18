@@ -596,9 +596,20 @@ def specialites(carnet, n_min=15):
 def noter_simples(carnet, cat, jour, paris, maintenant):
     """Pari maison / bons prix : chaque pari simple noté une fois (gardé même s'il disparaît ensuite)."""
     cles = {p["cle"] for p in carnet}
+    par_cle = {p["cle"]: p for p in carnet}
     for x in paris:
         m = x["match"]
         cle = f"{cat}:{m['id']}:{x['court']}"
+        if cle in cles and "cote_min_pin" in x and _dt(m["debut"]) > maintenant:
+            # 📌 règle Pinnacle appliquée tout de suite : un pari maison pas encore commencé suit le dernier prix
+            # (cote Betclic du moment, cote minimum Pinnacle, à jouer ou non) jusqu'au coup d'envoi
+            p = par_cle[cle]
+            if p.get("statut") == "en attente":
+                p["cote"] = round(x["cote"], 2)
+                p["jambes"][0]["cote"] = round(x["cote"], 2)
+                p["prix_ok"], p["cote_min_pin"], p["p_pinnacle"] = x["prix_ok"], x["cote_min_pin"], x["p_pinnacle"]
+                p["maj_prix"] = maintenant.isoformat(timespec="minutes")
+            continue
         if cle in cles or _dt(m["debut"]) <= maintenant:
             continue
         jb = _jambe(m, court=x["court"], pari=x["issue"], cote=x["cote"], proba=x["proba"])
@@ -610,6 +621,14 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         for k in ("p_pinnacle", "cote_min_pin"):   # 📌 règle Pinnacle : prix juste au moment du choix
             if k in x:
                 carnet[-1][k] = x[k]
+    if cat == "maison" and any("cote_min_pin" in x for x in paris):
+        # 📌 règle Pinnacle : un pari maison à venir qui n'a plus de prix Pinnacle vérifiable n'est plus « à jouer »
+        vus = {f"{cat}:{x['match']['id']}:{x['court']}" for x in paris}
+        for p in carnet:
+            if (p.get("cat") == cat and p.get("jour") == jour and p.get("statut") == "en attente" and p["cle"] not in vus
+                    and "cote_min_pin" not in p and p.get("prix_ok", True) and _dt(p["jambes"][0]["date"]) > maintenant):
+                p["prix_ok"] = False
+                p["maj_prix"] = maintenant.isoformat(timespec="minutes")
 
 
 def maison_par_atout(carnet):
