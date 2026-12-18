@@ -114,11 +114,11 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
             jouer = duo["accord"] == "oui" and not al
             mx = maison_ids.get((m["id"], i["court"]))
             if mx is not None:   # 🏠 même règle que le pari maison (cote minimum + fautes) : jamais deux avis contraires
-                duo = "duo" in mx   # 🤝 duo Pinnacle + IA (18/12) : la cote n'est plus un critère
-                jouer = bool(mx.get("prix_ok", True)) and not al and (duo or retour >= RETOUR_MIN)
+                duo_m = "duo" in mx   # 🤝 duo Pinnacle + IA (18/12) : la cote n'est plus un critère
+                jouer = bool(mx.get("prix_ok", True)) and not al and (duo_m or retour >= RETOUR_MIN)
                 if not mx.get("prix_ok", True) and not al:
-                    al = list(mx.get("faute") or []) or (["pas d'accord Pinnacle + IA"] if duo else ["cote sous la cote minimum du pari maison"])
-                elif mx.get("prix_ok", True) and not al and retour < RETOUR_MIN and not duo:
+                    al = list(mx.get("faute") or []) or (["pas d'accord Pinnacle + IA"] if duo_m else ["cote sous la cote minimum du pari maison"])
+                elif mx.get("prix_ok", True) and not al and retour < RETOUR_MIN and not duo_m:
                     al = ["d'après la mémoire, la cote Betclic ne rapporte pas assez"]
                 mx["prix_ok"], mx["faute"] = jouer, (mx.get("faute") or []) if jouer else list(dict.fromkeys((mx.get("faute") or []) + al))
             out.append({"match": m, "court": i["court"], "issue": i["issue"], "cote": c, "bookmaker": "Betclic",
