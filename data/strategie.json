@@ -103,16 +103,6 @@
  "semaine": -2.85,
  "ecartes": [
   {
-   "nom": "Gros gain",
-   "cote": 8.38,
-   "raison": "ce type de ticket perd sur la durée (-14 %)"
-  },
-  {
-   "nom": "Gros gain n°2",
-   "cote": 5.92,
-   "raison": "ce type de ticket perd sur la durée (-14 %)"
-  },
-  {
    "nom": "Équilibré",
    "cote": 3.37,
    "raison": "le prix ne paie pas assez le risque (0,79 € rendus pour 1 €)"
@@ -121,6 +111,16 @@
    "nom": "Prudent",
    "cote": 2.12,
    "raison": "ce type de ticket perd sur la durée (-0 %)"
+  },
+  {
+   "nom": "Gros gain",
+   "cote": 8.38,
+   "raison": "ce type de ticket perd sur la durée (-14 %)"
+  },
+  {
+   "nom": "Gros gain n°2",
+   "cote": 5.92,
+   "raison": "ce type de ticket perd sur la durée (-14 %)"
   },
   {
    "nom": "Système 2 sur 3",
