@@ -40,6 +40,10 @@
    "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
   },
   {
+   "pari": "Kashima Antlers - Tokyo Verdy : Victoire à domicile",
+   "raison": "la simulation le voit 12 points sous la cote (favori surcoté)"
+  },
+  {
    "pari": "Millwall - Charlton Athletic : Victoire à domicile",
    "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
   },
@@ -210,31 +214,18 @@
  ],
  "n_paris": 1797,
  "jour": "2026-12-18",
- "maj": "2026-12-18T14:42:40.188857+00:00",
+ "maj": "2026-12-18T14:45:16.544235+00:00",
  "tickets_du_jour": [
   {
    "style": "equilibre",
    "nom": "Équilibré",
    "num": 1,
-   "cote": 3.37,
-   "chance": 0.234,
-   "retour": 0.79,
+   "cote": 2.89,
+   "chance": 0.256,
+   "retour": 0.739,
    "conseille": false,
    "raison": "Le meilleur rapport valeur / chance du jour.",
    "jambes": [
-    {
-     "id": "031608049d93acb4e000b0a6b522003c",
-     "match": "Al-Taawoun - Al-Faisaly KSA FC",
-     "debut": "2026-12-18T14:45:00Z",
-     "pari": "Victoire Al-Taawoun",
-     "proba": 0.467,
-     "proba_marche": 0.467,
-     "pourquoi_perdre": {
-      "rouge": 0.101,
-      "penalty": 0.117,
-      "jour_sans": 0.298
-     }
-    },
     {
      "id": "47207b74621d2e64ed17987fcaf67b01",
      "match": "Hellas Verona - Cremonese",
@@ -246,6 +237,19 @@
       "rouge": 0.127,
       "penalty": 0.117,
       "jour_sans": 0.287
+     }
+    },
+    {
+     "id": "dabea24cefadb8aaa223153c97fa0eb7",
+     "match": "1. FC Nürnberg - VfL Osnabrück",
+     "debut": "2026-12-18T17:30:00Z",
+     "pari": "Victoire 1. FC Nürnberg",
+     "proba": 0.511,
+     "proba_marche": 0.52,
+     "pourquoi_perdre": {
+      "rouge": 0.13,
+      "penalty": 0.116,
+      "jour_sans": 0.288
      }
     }
    ]
@@ -365,25 +369,12 @@
    "style": "gros",
    "nom": "Gros gain",
    "num": 1,
-   "cote": 8.38,
-   "chance": 0.089,
-   "retour": 0.743,
+   "cote": 7.44,
+   "chance": 0.095,
+   "retour": 0.706,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-13 % sur 86 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
    "jambes": [
-    {
-     "id": "031608049d93acb4e000b0a6b522003c",
-     "match": "Al-Taawoun - Al-Faisaly KSA FC",
-     "debut": "2026-12-18T14:45:00Z",
-     "pari": "Victoire Al-Taawoun",
-     "proba": 0.467,
-     "proba_marche": 0.467,
-     "pourquoi_perdre": {
-      "rouge": 0.101,
-      "penalty": 0.117,
-      "jour_sans": 0.298
-     }
-    },
     {
      "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
      "match": "West Bromwich Albion - Sheffield United",
@@ -409,19 +400,7 @@
       "penalty": 0.124,
       "jour_sans": 0.275
      }
-    }
-   ]
-  },
-  {
-   "style": "gros",
-   "nom": "Gros gain n°2",
-   "num": 2,
-   "cote": 5.92,
-   "chance": 0.111,
-   "retour": 0.66,
-   "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-13 % sur 86 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
-   "jambes": [
+    },
     {
      "id": "47207b74621d2e64ed17987fcaf67b01",
      "match": "Hellas Verona - Cremonese",
@@ -434,32 +413,6 @@
       "penalty": 0.117,
       "jour_sans": 0.287
      }
-    },
-    {
-     "id": "a59c135ff20f24b122d68dc19653f8b5",
-     "match": "Frosinone - Lazio",
-     "debut": "2026-12-18T17:30:00Z",
-     "pari": "Victoire Lazio",
-     "proba": 0.436,
-     "proba_marche": 0.454,
-     "pourquoi_perdre": {
-      "rouge": 0.118,
-      "penalty": 0.129,
-      "jour_sans": 0.268
-     }
-    },
-    {
-     "id": "dabea24cefadb8aaa223153c97fa0eb7",
-     "match": "1. FC Nürnberg - VfL Osnabrück",
-     "debut": "2026-12-18T17:30:00Z",
-     "pari": "Victoire 1. FC Nürnberg",
-     "proba": 0.511,
-     "proba_marche": 0.52,
-     "pourquoi_perdre": {
-      "rouge": 0.13,
-      "penalty": 0.116,
-      "jour_sans": 0.288
-     }
     }
    ]
   },
@@ -467,25 +420,12 @@
    "style": "systeme",
    "nom": "Système 2 sur 3",
    "num": 1,
-   "cote": 1.96,
-   "chance": 0.419,
-   "retour": 0.82,
+   "cote": 1.82,
+   "chance": 0.436,
+   "retour": 0.793,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-6 % sur 22 tickets). Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
    "jambes": [
-    {
-     "id": "031608049d93acb4e000b0a6b522003c",
-     "match": "Al-Taawoun - Al-Faisaly KSA FC",
-     "debut": "2026-12-18T14:45:00Z",
-     "pari": "Victoire Al-Taawoun",
-     "proba": 0.467,
-     "proba_marche": 0.467,
-     "pourquoi_perdre": {
-      "rouge": 0.101,
-      "penalty": 0.117,
-      "jour_sans": 0.298
-     }
-    },
     {
      "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
      "match": "West Bromwich Albion - Sheffield United",
@@ -510,6 +450,19 @@
       "rouge": 0.112,
       "penalty": 0.124,
       "jour_sans": 0.275
+     }
+    },
+    {
+     "id": "47207b74621d2e64ed17987fcaf67b01",
+     "match": "Hellas Verona - Cremonese",
+     "debut": "2026-12-18T19:30:00Z",
+     "pari": "Victoire Hellas Verona",
+     "proba": 0.501,
+     "proba_marche": 0.494,
+     "pourquoi_perdre": {
+      "rouge": 0.127,
+      "penalty": 0.117,
+      "jour_sans": 0.287
      }
     }
    ]
