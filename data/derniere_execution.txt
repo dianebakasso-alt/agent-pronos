@@ -10,7 +10,7 @@
     direct : 110 matchs reliés aux scores en direct
     fatigue : 8 matchs avec une équipe qui joue en Europe à 3 jours
     stats : 223 équipes trouvées, 1 manquées
-    force : 111 matchs notés · pièges : 48 favoris en alerte
+    force : 111 matchs notés · pièges : 47 favoris en alerte
     paris de buts évités : [('btts', 0.65), ('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.958, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
@@ -21,11 +21,11 @@
     cotes de clôture suivies : 81 paris
     bookmakers les plus justes (mêmes matchs) : onexbet (-1.0, 519 matchs), pmu_fr (-0.7, 463 matchs), marathonbet (-0.6, 482 matchs)
     autopsies gratuites : 0
-    tickets par rendement : {'match': -0.02, 'prudent': -0.004, 'equilibre': 0.157, 'gros': -0.135, 'buts': 0.049, 'mixte': 0.083, 'mixte_gros': 0.158, 'systeme': -0.061, 'maison': 0.072, 'jour': -0.02, 'prudence': -0.08, 'prudence_combi': -0.25, 'prudence_gros': -0.663} · « à éviter » de l'IA affichés seulement (102 favoris écartés, 61 % gagnés pour 58 % prévus)
+    tickets par rendement : {'match': -0.02, 'prudent': -0.004, 'equilibre': 0.157, 'gros': -0.135, 'buts': 0.049, 'mixte': 0.083, 'mixte_gros': 0.158, 'systeme': -0.061, 'maison': 0.099, 'jour': -0.02, 'prudence': -0.08, 'prudence_combi': -0.25, 'prudence_gros': -0.663} · « à éviter » de l'IA affichés seulement (102 favoris écartés, 61 % gagnés pour 58 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
   ! IA verdicts (paquet 1) : plafond IA du mois atteint (1.00 €)
     classement et forme ESPN : 35 matchs
-    API-Football : 25 matchs enrichis, 25 requêtes (restantes aujourd'hui : 22)
+    API-Football : 3 matchs enrichis, 3 requêtes (restantes aujourd'hui : 10) · erreurs : ['quota API-Football du jour atteint']
   Archive des résultats : {'lus': 541, 'total': 20730, 'joues': 20174, 'erreurs': 0}
   Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6459}
   ⚔️ Bataille du jour : Buts (cote 2,62 : Kasimpasa SK, FC Energie Cottbus), 5 €, avant 18 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.

@@ -119053,7 +119053,10 @@
     "p_espn_matin": 0.5562,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
     "p_espn_tard": 0.5724,
-    "p_espn_tard_quand": "2026-12-18T05:56:00.558696+00:00"
+    "p_espn_tard_quand": "2026-12-18T05:56:00.558696+00:00",
+    "score": "2-1",
+    "ok": true,
+    "clv": 0.0162
    }
   ],
   "cote": 1.65,
@@ -119061,8 +119064,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 6.5
  },
  {
   "cle": "maison:96cbc54c1ea6c6e96fbd93cfab86b736:1",
@@ -119088,8 +119091,8 @@
     ],
     "p_espn_matin": 0.4681,
     "p_espn_matin_quand": "2026-12-12T20:08:29.715469+00:00",
-    "p_espn_tard": 0.4468,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.443,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.85,
@@ -123832,8 +123835,8 @@
     "traits": [],
     "p_espn_matin": 0.4727,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
-    "p_espn_tard": 0.4509,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.4394,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.87,
@@ -123868,8 +123871,8 @@
     ],
     "p_espn_matin": 0.4871,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
-    "p_espn_tard": 0.4905,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.4925,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.83,
@@ -123905,7 +123908,7 @@
      "piege"
     ],
     "p_espn_tard": 0.4953,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.71,
@@ -123941,7 +123944,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4845,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.89,
@@ -123976,8 +123979,8 @@
     ],
     "p_espn_matin": 0.5967,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
-    "p_espn_tard": 0.5999,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.6007,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.6,
@@ -124013,7 +124016,7 @@
     "p_espn_matin": 0.5166,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.5136,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.64,
@@ -125658,8 +125661,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.4796,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.4887,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.0,
@@ -125697,7 +125700,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4642,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.02,
@@ -125735,7 +125738,7 @@
     "p_espn_matin": 0.4735,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.477,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.83,
@@ -125770,7 +125773,7 @@
     "p_espn_matin": 0.2371,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2363,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 3.65,
@@ -125804,7 +125807,7 @@
     "p_espn_matin": 0.1773,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.1779,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 5.25,
@@ -125967,8 +125970,8 @@
     "p_espn_matin": 0.1656,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "traits": [],
-    "p_espn_tard": 0.168,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.1615,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 6.0,
@@ -126007,7 +126010,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3679,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.7,
@@ -126045,7 +126048,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4058,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.06,
@@ -126084,7 +126087,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4058,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.06,
@@ -126122,7 +126125,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4264,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.12,
@@ -126160,8 +126163,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.4226,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.4153,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.08,
@@ -126316,7 +126319,7 @@
     "p_espn_matin": 0.2594,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2612,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 3.55,
@@ -126355,7 +126358,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2438,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 4.0,
@@ -126426,7 +126429,7 @@
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "traits": [],
     "p_espn_tard": 0.53,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.64,
@@ -126497,7 +126500,7 @@
     "p_espn_matin": 0.4304,
     "p_espn_matin_quand": "2026-12-16T23:22:20.344538+00:00",
     "p_espn_tard": 0.4304,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.0,
@@ -126536,7 +126539,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4814,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.75,
@@ -126576,7 +126579,7 @@
     "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
     "traits": [],
     "p_espn_tard": 0.5332,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.58,
@@ -126616,7 +126619,7 @@
     "p_espn_matin": 0.5897,
     "p_espn_matin_quand": "2026-12-16T15:39:12.907074+00:00",
     "p_espn_tard": 0.5887,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.41,
@@ -127126,7 +127129,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4845,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.83,
@@ -127163,8 +127166,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.4796,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.4887,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.81,
@@ -127268,8 +127271,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.3846,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.3722,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.22,
@@ -127305,7 +127308,7 @@
     "p_espn_matin_quand": "2026-12-15T11:10:24.478970+00:00",
     "traits": [],
     "p_espn_tard": 0.4133,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.15,
@@ -127343,7 +127346,7 @@
      "piege"
     ],
     "p_espn_tard": 0.421,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.18,
@@ -127383,7 +127386,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4157,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.13,
@@ -127474,8 +127477,8 @@
      "serie_noire",
      "force_pour"
     ],
-    "p_espn_tard": 0.5072,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.517,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.64,
@@ -127513,8 +127516,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5121,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.5153,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.68,
@@ -127553,7 +127556,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2199,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 4.1,
@@ -127590,8 +127593,8 @@
     "traits": [
      "exterieur"
     ],
-    "p_espn_tard": 0.2341,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.235,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 3.9,
@@ -127666,8 +127669,8 @@
      "piege",
      "serie_noire"
     ],
-    "p_espn_tard": 0.5305,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.5181,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.5,
@@ -128635,7 +128638,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.1719,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 4.9,
@@ -130019,8 +130022,8 @@
      "serie_noire",
      "fragile_domicile"
     ],
-    "p_espn_tard": 0.5809,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.5652,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.64,
@@ -130056,8 +130059,8 @@
     "p_espn_matin": 0.4895,
     "p_espn_matin_quand": "2026-12-16T23:22:20.344538+00:00",
     "traits": [],
-    "p_espn_tard": 0.4854,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard": 0.5043,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.74,
@@ -130099,7 +130102,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5796,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.54,
@@ -130140,7 +130143,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5385,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.71,
@@ -130181,7 +130184,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.483,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.81,
@@ -130221,7 +130224,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5212,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.72,
@@ -130261,7 +130264,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2274,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 3.78,
@@ -130300,7 +130303,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2712,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 3.53,
@@ -130339,7 +130342,7 @@
      "piege"
     ],
     "p_espn_tard": 0.1986,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 4.3,
@@ -130380,7 +130383,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4264,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.97,
@@ -130420,7 +130423,7 @@
     "p_espn_matin": 0.4797,
     "p_espn_matin_quand": "2026-12-16T23:31:03.497706+00:00",
     "p_espn_tard": 0.4853,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.85,
@@ -130459,7 +130462,7 @@
     "p_espn_matin": 0.5292,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5287,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.61,
@@ -130499,7 +130502,7 @@
     "p_espn_matin": 0.3163,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.3163,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 2.83,
@@ -130538,7 +130541,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4465,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.98,
@@ -130576,7 +130579,7 @@
     "p_espn_matin": 0.1541,
     "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
     "p_espn_tard": 0.1541,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 5.6,
@@ -133832,7 +133835,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.789,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 1.15,
@@ -133872,7 +133875,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.1872,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00"
    }
   ],
   "cote": 5.0,
@@ -133948,8 +133951,8 @@
     },
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4509,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.4394,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    }
   ],
@@ -134130,8 +134133,8 @@
     },
     "p_espn_matin": 0.6427,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.6621,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.6744,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur",
      "force_contre"
@@ -134231,8 +134234,8 @@
     },
     "p_espn_matin": 0.4527,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4522,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.4605,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur"
     ]
@@ -134331,8 +134334,8 @@
     },
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.5072,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.517,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -134433,8 +134436,8 @@
     },
     "p_espn_matin": 0.5069,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.5069,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.5408,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur",
      "piege",
@@ -134535,13 +134538,12 @@
     },
     "p_espn_matin": 0.5337,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.5809,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.5652,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "piege",
      "serie_noire",
-     "fragile_domicile",
-     "absences_cles"
+     "fragile_domicile"
     ]
    }
   ],
@@ -134638,8 +134640,8 @@
     },
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4854,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.5043,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    }
   ],
@@ -134834,8 +134836,8 @@
     },
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.7232,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.7353,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -134938,7 +134940,7 @@
     "p_espn_matin": 0.362,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.3679,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur"
     ]
@@ -135037,8 +135039,8 @@
     },
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4468,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.443,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135075,8 +135077,8 @@
     "sim_d1": 0.0,
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4509,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.4394,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    },
    {
@@ -135097,8 +135099,8 @@
     "sim_d1": -0.0207,
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4468,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.443,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135154,8 +135156,8 @@
     "sim_d1": 0.0294,
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4854,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.5043,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    },
    {
@@ -135176,8 +135178,8 @@
     "sim_d1": -0.0734,
     "p_espn_matin": 0.4527,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4522,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.4605,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur"
     ]
@@ -135200,8 +135202,8 @@
     "sim_d1": -0.0373,
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.5072,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.517,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -135241,8 +135243,8 @@
     "sim_d1": 0.0,
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4509,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.4394,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    },
    {
@@ -135263,8 +135265,8 @@
     "sim_d1": 0.0294,
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4854,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.5043,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    }
   ],
@@ -135300,8 +135302,8 @@
     "sim_d1": -0.1896,
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.7232,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.7353,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -135327,8 +135329,8 @@
     "sim_d1": -0.0373,
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.5072,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.517,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -135368,8 +135370,8 @@
     "sim_d1": -0.1896,
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.7232,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.7353,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -135505,8 +135507,8 @@
     "sim_d1": 0.0,
     "p_espn_matin": 0.4701,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4509,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.4394,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": []
    },
    {
@@ -135527,8 +135529,8 @@
     "sim_d1": -0.0207,
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
-    "p_espn_tard": 0.4468,
-    "p_espn_tard_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_tard": 0.443,
+    "p_espn_tard_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "force_pour"
     ]
@@ -135582,8 +135584,8 @@
     },
     "p_marche": 0.7354,
     "sim_d1": -0.1896,
-    "p_espn_matin": 0.7232,
-    "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_matin": 0.7353,
+    "p_espn_matin_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -135594,40 +135596,6 @@
   ],
   "cote": 1.27,
   "proba": 0.8538,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
- },
- {
-  "cle": "crible:031608049d93acb4e000b0a6b522003c:1",
-  "jour": "2026-12-18",
-  "cat": "crible",
-  "jambes": [
-   {
-    "id": "031608049d93acb4e000b0a6b522003c",
-    "date": "2026-12-18T14:45:00Z",
-    "domicile": "Al-Taawoun",
-    "exterieur": "Al-Faisaly KSA FC",
-    "championnat": "Saudi Pro League",
-    "pari": "Victoire Al-Taawoun",
-    "cote": 1.95,
-    "proba": 0.5756,
-    "court": "1",
-    "espn": {
-     "ligue": "ksa.1",
-     "id": "401900846"
-    },
-    "p_marche": 0.4674,
-    "sim_d1": 0.0,
-    "p_espn_matin": 0.4509,
-    "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
-    "traits": []
-   }
-  ],
-  "cote": 1.95,
-  "proba": 0.5756,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -135647,7 +135615,7 @@
     "championnat": "Championship",
     "pari": "Victoire West Bromwich Albion",
     "cote": 2.0,
-    "proba": 0.5091,
+    "proba": 0.5104,
     "court": "1",
     "espn": {
      "ligue": "eng.2",
@@ -135655,15 +135623,15 @@
     },
     "p_marche": 0.4533,
     "sim_d1": -0.0207,
-    "p_espn_matin": 0.4468,
-    "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_matin": 0.443,
+    "p_espn_matin_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "force_pour"
     ]
    }
   ],
   "cote": 2.0,
-  "proba": 0.5091,
+  "proba": 0.5104,
   "estime": false,
   "conseille": null,
   "mise": 10.0,
@@ -135691,8 +135659,8 @@
     },
     "p_marche": 0.454,
     "sim_d1": -0.0734,
-    "p_espn_matin": 0.4522,
-    "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
+    "p_espn_matin": 0.4605,
+    "p_espn_matin_quand": "2026-12-18T14:00:44.784176+00:00",
     "traits": [
      "exterieur"
     ]
