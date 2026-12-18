@@ -4979,5 +4979,107 @@
    "N": 6.0,
    "2": 7.25
   }
+ },
+ "d1f98c3fc3a70c5b287e38df88abfb23": {
+  "jour": "2026-12-18",
+  "domicile": "Amed SK",
+  "exterieur": "Goztepe",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4229,
+   "N": 0.2689,
+   "2": 0.3082
+  },
+  "cotes": {
+   "1": 2.15,
+   "N": 3.38,
+   "2": 2.95
+  }
+ },
+ "a59c135ff20f24b122d68dc19653f8b5": {
+  "jour": "2026-12-18",
+  "domicile": "Frosinone",
+  "exterieur": "Lazio",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.3317,
+   "N": 0.2327,
+   "2": 0.4356
+  },
+  "cotes": {
+   "1": 3.1,
+   "N": 3.98,
+   "2": 2.05
+  }
+ },
+ "47207b74621d2e64ed17987fcaf67b01": {
+  "jour": "2026-12-18",
+  "domicile": "Hellas Verona",
+  "exterieur": "Cremonese",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.501,
+   "N": 0.266,
+   "2": 0.233
+  },
+  "cotes": {
+   "1": 1.73,
+   "N": 3.23,
+   "2": 3.93
+  }
+ },
+ "2d1953b6e59e78fc4fa48b33501f0ed4": {
+  "jour": "2026-12-18",
+  "domicile": "Lecce",
+  "exterieur": "Inter Milan",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.1389,
+   "N": 0.1731,
+   "2": 0.688
+  },
+  "cotes": {
+   "1": 8.25,
+   "N": 5.75,
+   "2": 1.27
+  }
+ },
+ "c4d61bd41d982c8374fd5c258c6e4a31": {
+  "jour": "2026-12-18",
+  "domicile": "Royal Antwerp",
+  "exterieur": "Leuven",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.3402,
+   "N": 0.2605,
+   "2": 0.3993
+  },
+  "cotes": {
+   "1": 2.33,
+   "N": 3.37,
+   "2": 2.53
+  }
+ },
+ "96cbc54c1ea6c6e96fbd93cfab86b736": {
+  "jour": "2026-12-18",
+  "domicile": "West Bromwich Albion",
+  "exterieur": "Sheffield United",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4481,
+   "N": 0.2855,
+   "2": 0.2664
+  },
+  "cotes": {
+   "1": 2.0,
+   "N": 3.15,
+   "2": 3.3
+  }
  }
 }

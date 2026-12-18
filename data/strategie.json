@@ -10,7 +10,7 @@
   "cote": 2.62,
   "proba": 0.4001,
   "retour": 1.05,
-  "avis": "petit",
+  "avis": "joue",
   "eviter": [],
   "terrain_n": 38,
   "terrain_roi": 0.049,
@@ -42,7 +42,7 @@
   "cote": 2.62,
   "proba": 0.4001,
   "retour": 1.05,
-  "avis": "petit",
+  "avis": "joue",
   "eviter": [],
   "terrain_n": 38,
   "terrain_roi": 0.049,
@@ -73,7 +73,7 @@
    "cote": 2.62,
    "proba": 0.4001,
    "retour": 1.05,
-   "avis": "petit",
+   "avis": "joue",
    "eviter": [],
    "terrain_n": 38,
    "terrain_roi": 0.049,
@@ -105,22 +105,27 @@
   {
    "nom": "Équilibré",
    "cote": 2.89,
-   "raison": "le prix ne paie pas assez le risque (0,74 € rendus pour 1 €)"
+   "raison": "l'IA dit d'éviter Hellas Verona–Cremonese"
+  },
+  {
+   "nom": "Mixte",
+   "cote": 3.81,
+   "raison": "l'IA dit d'éviter Lecce–Inter Milan"
   },
   {
    "nom": "Prudent",
    "cote": 2.12,
-   "raison": "ce type de ticket perd sur la durée (-0 %)"
+   "raison": "l'IA dit d'éviter Lecce–Inter Milan"
   },
   {
    "nom": "Gros gain",
    "cote": 7.44,
-   "raison": "ce type de ticket perd sur la durée (-14 %)"
+   "raison": "l'IA dit d'éviter West Bromwich Albion–Sheffield United et Hellas Verona–Cremonese"
   },
   {
    "nom": "Système 2 sur 3",
    "cote": 1.82,
-   "raison": "ce type de ticket perd sur la durée (-6 %)"
+   "raison": "l'IA dit d'éviter West Bromwich Albion–Sheffield United et Hellas Verona–Cremonese"
   }
  ],
  "favoris": [
@@ -139,28 +144,23 @@
    "jour": "2026-12-19",
    "nom_jour": "samedi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.48,
-    "proba": 0.3021,
-    "retour": 1.05,
+    "nom": "Équilibré",
+    "cote": 5.06,
+    "proba": 0.2233,
+    "retour": 1.129,
     "matchs": [
      {
-      "nom": "Mito HollyHock–FC Tokyo",
-      "pari": "Victoire FC Tokyo",
-      "debut": "2026-12-19T05:00:00Z"
+      "nom": "Cercle Brugge KSV–SV Zulte-Waregem",
+      "pari": "Victoire Cercle Brugge KSV",
+      "debut": "2026-12-19T17:15:00Z"
      },
      {
-      "nom": "Real Sociedad B–Córdoba",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-19T17:30:00Z"
-     },
-     {
-      "nom": "Bristol City–Cardiff City",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-19T12:30:00Z"
+      "nom": "JEF United Chiba–Cerezo Osaka",
+      "pari": "Victoire JEF United Chiba",
+      "debut": "2026-12-19T04:00:00Z"
      }
     ],
-    "debut": "2026-12-19T05:00:00Z"
+    "debut": "2026-12-19T04:00:00Z"
    }
   },
   {

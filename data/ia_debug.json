@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2112,
+  "fin": "rdict\": \"prudence\", \"pari\": \"2\", \"raison\": \"Anvers n'a gagné que trois de ses 14 premiers matchs de championnat, avec une défense qui encaisse 1,8 but par match et Somers incertain. Louvain a une meilleure forme récente (1,6 but marqué, 0,8 encaissé) mais perd Gil suspendu et plusieurs blessés, ce qui limite la confiance dans le 2 à 2,53.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas trouvé d'actualité fiable (blessés, suspendus, forme récente) pour West Bromwich Albion - Sheffield United, la recherche ayant échoué. Sans information, je ne joue pas ce match.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 53397,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 4099,
+   "output_tokens_details": {
+    "thinking_tokens": 2736
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]
