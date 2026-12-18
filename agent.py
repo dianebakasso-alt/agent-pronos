@@ -67,6 +67,10 @@ def charger_budget(cfg, maintenant):
                   depense_jour=b.get("depense_jour", 0.0) if b.get("jour") == jour else 0.0,
                   # plafond du jour : le budget du mois réparti sur tous les jours (les relances du jour comptent)
                   max_jour=round(mx / calendar.monthrange(maintenant.year, maintenant.month)[1], 4))
+    # exception pour un jour précis (demandée par l'utilisatrice) : le plafond du mois reste la limite
+    exc = (cfg.get("budget_ia_jour_exception") or {}).get(jour)
+    if exc:
+        BUDGET["max_jour"] = float(exc)
 
 
 def sauver_budget():

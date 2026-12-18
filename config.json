@@ -61,6 +61,7 @@
   "analyse_profonde_max": 0,
   "verdicts_max": 6,
   "budget_ia_mois_euros": 3.0,
+  "budget_ia_jour_exception": {"2026-12-18": 0.30},
   "prix_ia": {
     "entree_million": 1.0,
     "sortie_million": 5.0,
