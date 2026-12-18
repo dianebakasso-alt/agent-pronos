@@ -603,7 +603,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         if cle in cles and "duo" in x and _dt(m["debut"]) > maintenant:
             p = par_cle[cle]   # 🤝 duo : l'avis de l'IA peut arriver plus tard dans la journée
             if p.get("statut") == "en attente":
-                p["prix_ok"], p["duo"] = x["prix_ok"], x["duo"]
+                p["prix_ok"], p["duo"] = x.get("prix_ok", x.get("jouer", True)), x["duo"]
                 p["cote"] = p["jambes"][0]["cote"] = round(x["cote"], 2)
                 for k in ("p_pinnacle", "cote_min_pin"):
                     if k in x:
