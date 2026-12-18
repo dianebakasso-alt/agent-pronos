@@ -119092,7 +119092,7 @@
     "p_espn_matin": 0.4681,
     "p_espn_matin_quand": "2026-12-12T20:08:29.715469+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.85,
@@ -123840,7 +123840,7 @@
     "p_espn_matin": 0.4727,
     "p_espn_matin_quand": "2026-12-13T19:31:52.583392+00:00",
     "p_espn_tard": 0.4394,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.95,
@@ -123889,7 +123889,7 @@
     "p_espn_matin": 0.4871,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.4925,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.83,
@@ -123927,7 +123927,7 @@
      "piege"
     ],
     "p_espn_tard": 0.4953,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.85,
@@ -123940,7 +123940,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.89,
   "p_pinnacle": 0.5049,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5049,
    "ia": null,
@@ -123948,7 +123948,12 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "alerte « match piège »",
+   "série noire (3 défaites sur 5)",
+   "aucune victoire récente à domicile"
+  ]
  },
  {
   "cle": "maison:609b2e14389497dc5d19d823b8afba64:1",
@@ -123975,7 +123980,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4845,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.89,
@@ -123988,7 +123993,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.92,
   "p_pinnacle": 0.4948,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4948,
    "ia": null,
@@ -123997,7 +124002,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "maison:8ac5b003b54f97671b2b630b57721a36:1",
@@ -124024,7 +124032,7 @@
     "p_espn_matin": 0.5967,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.6007,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -124062,7 +124070,7 @@
     "p_espn_matin": 0.5166,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.5136,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.69,
@@ -124075,7 +124083,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.84,
   "p_pinnacle": 0.5179,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5179,
    "ia": null,
@@ -124083,7 +124091,10 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "prudence:54b31bc083b69dd4ee852c07153fc05c",
@@ -125720,7 +125731,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4887,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.84,
@@ -125733,7 +125744,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.96,
   "p_pinnacle": 0.4859,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4859,
    "ia": null,
@@ -125742,7 +125753,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "maison:e00b62b544ba4129ded230c9b0070d16:1",
@@ -125770,7 +125784,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4642,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.93,
@@ -125783,7 +125797,7 @@
   "prix_ok": false,
   "cote_min_pin": 2.03,
   "p_pinnacle": 0.4682,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4682,
    "ia": null,
@@ -125792,7 +125806,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "aucune victoire récente à domicile"
+  ]
  },
  {
   "cle": "maison:5a118f006649487735ad8541c4190c49:1",
@@ -125820,7 +125837,7 @@
     "p_espn_matin": 0.4735,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.477,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.79,
@@ -125833,7 +125850,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.96,
   "p_pinnacle": 0.4856,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4856,
    "ia": null,
@@ -125842,7 +125859,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "bonprix:28c7c49529a439ac71761a494d42a58f:N",
@@ -125867,7 +125887,7 @@
     "p_espn_matin": 0.2371,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2363,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.65,
@@ -125901,7 +125921,7 @@
     "p_espn_matin": 0.1773,
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "p_espn_tard": 0.1779,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 5.25,
@@ -126065,7 +126085,7 @@
     "p_espn_matin_quand": "2026-12-14T21:41:11.715186+00:00",
     "traits": [],
     "p_espn_tard": 0.1615,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 6.0,
@@ -126104,7 +126124,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3679,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.7,
@@ -126142,7 +126162,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4058,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.06,
@@ -126182,7 +126202,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4058,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.06,
@@ -126220,7 +126240,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4264,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.12,
@@ -126260,7 +126280,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4153,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.08,
@@ -126417,7 +126437,7 @@
     "p_espn_matin": 0.2594,
     "p_espn_matin_quand": "2026-12-15T09:23:08.290833+00:00",
     "p_espn_tard": 0.2612,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.55,
@@ -126456,7 +126476,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2438,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 4.0,
@@ -126503,7 +126523,7 @@
   "prix_ok": false,
   "cote_min_pin": 2.01,
   "p_pinnacle": 0.4745,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4745,
    "ia": null,
@@ -126512,7 +126532,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "maison:ffb15b17f355aa995e3429023e9f8a4e:1",
@@ -126539,7 +126562,7 @@
     "p_espn_matin_quand": "2026-12-15T05:55:55.511723+00:00",
     "traits": [],
     "p_espn_tard": 0.53,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.64,
@@ -126610,7 +126633,7 @@
     "p_espn_matin": 0.4304,
     "p_espn_matin_quand": "2026-12-16T23:22:20.344538+00:00",
     "p_espn_tard": 0.4304,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.98,
@@ -126623,7 +126646,7 @@
   "prix_ok": false,
   "cote_min_pin": 2.22,
   "p_pinnacle": 0.4293,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4293,
    "ia": null,
@@ -126632,7 +126655,11 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "📌 Pinnacle (le plus fiable) : 43% de chances, cote juste 2,33, rendement attendu à 1,98 : -15% — Pinnacle y croit nettement moins que les autres",
+   "aucune victoire récente à domicile"
+  ]
  },
  {
   "cle": "maison:355d1ad6db6267612a0c0d5e4c55351d:1",
@@ -126661,7 +126688,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4814,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.8,
@@ -126674,7 +126701,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.97,
   "p_pinnacle": 0.4833,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4833,
    "ia": null,
@@ -126683,7 +126710,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "alerte « match piège »"
+  ]
  },
  {
   "cle": "maison:2d570c6c039c264ed8f61c929c0d1788:1",
@@ -126713,7 +126743,7 @@
     "p_espn_matin_quand": "2026-12-15T10:42:55.774529+00:00",
     "traits": [],
     "p_espn_tard": 0.5332,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -126726,7 +126756,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.78,
   "p_pinnacle": 0.535,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.535,
    "ia": null,
@@ -126734,7 +126764,10 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "maison:48d2b1af534ebfc20c250fda88abd2dd:1",
@@ -126764,7 +126797,7 @@
     "p_espn_matin": 0.5897,
     "p_espn_matin_quand": "2026-12-16T15:39:12.907074+00:00",
     "p_espn_tard": 0.5887,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.44,
@@ -126777,7 +126810,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.61,
   "p_pinnacle": 0.593,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.593,
    "ia": null,
@@ -126785,7 +126818,10 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "match:170e32e5c0094c39ceb17301c4b73875",
@@ -127285,7 +127321,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4845,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.83,
@@ -127323,7 +127359,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4887,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.81,
@@ -127428,7 +127464,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3646,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.22,
@@ -127464,7 +127500,7 @@
     "p_espn_matin_quand": "2026-12-15T11:10:24.478970+00:00",
     "traits": [],
     "p_espn_tard": 0.4133,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.15,
@@ -127502,7 +127538,7 @@
      "piege"
     ],
     "p_espn_tard": 0.421,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.18,
@@ -127542,7 +127578,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4157,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.13,
@@ -127634,7 +127670,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.67,
@@ -127647,7 +127683,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.85,
   "p_pinnacle": 0.5155,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5155,
    "ia": "prudence",
@@ -127655,7 +127691,11 @@
    "raison": "Osnabrück n'a marqué qu'un but en six matchs (buteur Kyereh absent, blessé à l'entraînement) et n'a gagné aucun de ses 5 derniers déplacements. Nürnberg est en crise (3 défaites sur 5, Zoma absent), donc le 1 à 1,67 reste une victoire attendue sans avantage net sur la cote.",
    "confiance": "moyenne",
    "accord": "oui"
-  }
+  },
+  "faute": [
+   "alerte « match piège »",
+   "série noire (3 défaites sur 5)"
+  ]
  },
  {
   "cle": "maison:d68263f80e37846c3f4acd72ba4ce01f:1",
@@ -127684,7 +127724,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5153,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.68,
@@ -127697,7 +127737,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.83,
   "p_pinnacle": 0.5216,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5216,
    "ia": null,
@@ -127705,7 +127745,10 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "bonprix:5e68e61503ebe9d5f2e6705ca72f02e3:1",
@@ -127734,7 +127777,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2253,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 4.1,
@@ -127772,7 +127815,7 @@
      "exterieur"
     ],
     "p_espn_tard": 0.235,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.9,
@@ -127848,7 +127891,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.5181,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -127861,7 +127904,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.79,
   "p_pinnacle": 0.5332,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5332,
    "ia": null,
@@ -127869,7 +127912,11 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "alerte « match piège »",
+   "série noire (3 défaites sur 5)"
+  ]
  },
  {
   "cle": "match:5cf5b8bf9b3afa4fc78c205a510a5181",
@@ -128827,7 +128874,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.1719,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 4.9,
@@ -130212,7 +130259,7 @@
      "fragile_domicile"
     ],
     "p_espn_tard": 0.5652,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.64,
@@ -130225,7 +130272,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.81,
   "p_pinnacle": 0.5258,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5258,
    "ia": "eviter",
@@ -130234,7 +130281,15 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "l'IA dit d'éviter"
-  }
+  },
+  "faute": [
+   "l'IA a lu l'actu et dit d'éviter ce match",
+   "alerte « match piège »",
+   "série noire (3 défaites sur 5)",
+   "aucune victoire récente à domicile",
+   "l'IA dit d'éviter ce match",
+   "championnat perdant dans la mémoire (-23 % sur 30 paris)"
+  ]
  },
  {
   "cle": "maison:47207b74621d2e64ed17987fcaf67b01:1",
@@ -130261,7 +130316,7 @@
     "p_espn_matin_quand": "2026-12-16T23:22:20.344538+00:00",
     "traits": [],
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.73,
@@ -130274,7 +130329,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.92,
   "p_pinnacle": 0.4963,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4963,
    "ia": null,
@@ -130283,7 +130338,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "maison:02ace7616ffddd2ba9e6334067f28600:1",
@@ -130315,7 +130373,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5796,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.56,
@@ -130328,7 +130386,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.66,
   "p_pinnacle": 0.5726,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5726,
    "ia": null,
@@ -130336,7 +130394,10 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "maison:49b6a52e56428849ae93399bf72cae75:1",
@@ -130367,7 +130428,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5385,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.71,
@@ -130380,7 +130441,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.79,
   "p_pinnacle": 0.5324,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5324,
    "ia": null,
@@ -130388,7 +130449,11 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "alerte « match piège »",
+   "série noire (3 défaites sur 5)"
+  ]
  },
  {
   "cle": "maison:592b678b0f51776333175cc4990ca4fd:1",
@@ -130419,7 +130484,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.483,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.81,
@@ -130432,7 +130497,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.92,
   "p_pinnacle": 0.4963,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4963,
    "ia": null,
@@ -130441,7 +130506,11 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "alerte « match piège »",
+   "série noire (3 défaites sur 5)"
+  ]
  },
  {
   "cle": "maison:bab6fbb8177710d49f5fc7187ebc1dea:1",
@@ -130471,7 +130540,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5212,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.74,
@@ -130484,7 +130553,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.8,
   "p_pinnacle": 0.529,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.529,
    "ia": null,
@@ -130492,7 +130561,11 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "aucune victoire récente à domicile",
+   "la simulation le voit 6 points sous la cote (favori surcoté)"
+  ]
  },
  {
   "cle": "bonprix:bab6fbb8177710d49f5fc7187ebc1dea:2",
@@ -130522,7 +130595,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2274,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.78,
@@ -130561,7 +130634,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2712,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.53,
@@ -130600,7 +130673,7 @@
      "piege"
     ],
     "p_espn_tard": 0.1986,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 4.3,
@@ -130641,7 +130714,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4264,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.97,
@@ -130681,7 +130754,7 @@
     "p_espn_matin": 0.4797,
     "p_espn_matin_quand": "2026-12-16T23:31:03.497706+00:00",
     "p_espn_tard": 0.4853,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.85,
@@ -130694,7 +130767,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.94,
   "p_pinnacle": 0.4916,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.4916,
    "ia": null,
@@ -130703,7 +130776,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "alerte « match piège »"
+  ]
  },
  {
   "cle": "maison:895db0c9cbd7d637d1f638734de9a2de:1",
@@ -130732,7 +130808,7 @@
     "p_espn_matin": 0.5292,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5287,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -130745,7 +130821,7 @@
   "prix_ok": false,
   "cote_min_pin": 1.76,
   "p_pinnacle": 0.5397,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.5397,
    "ia": null,
@@ -130753,7 +130829,10 @@
    "raison": null,
    "confiance": null,
    "accord": "attente"
-  }
+  },
+  "faute": [
+   "pas d'accord Pinnacle + IA"
+  ]
  },
  {
   "cle": "bonprix:9900b61fc793825ddc8148f9efeb34ea:2",
@@ -130783,7 +130862,7 @@
     "p_espn_matin": 0.3163,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.3163,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 2.83,
@@ -130822,7 +130901,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4465,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.98,
@@ -130860,7 +130939,7 @@
     "p_espn_matin": 0.1541,
     "p_espn_matin_quand": "2026-12-18T10:49:12.863278+00:00",
     "p_espn_tard": 0.1541,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 5.6,
@@ -134088,7 +134167,7 @@
   "prix_ok": false,
   "cote_min_pin": 2.52,
   "p_pinnacle": 0.3772,
-  "maj_prix": "2026-12-18T14:45+00:00",
+  "maj_prix": "2026-12-18T14:47+00:00",
   "duo": {
    "p_pinnacle": 0.3772,
    "ia": null,
@@ -134097,7 +134176,10 @@
    "confiance": null,
    "accord": "non",
    "pourquoi": "Pinnacle ne la donne pas gagnante"
-  }
+  },
+  "faute": [
+   "📌 Pinnacle (le plus fiable) : 38% de chances, cote juste 2,65, rendement attendu à 2,32 : -12% — Pinnacle y croit nettement moins que les autres"
+  ]
  },
  {
   "cle": "crible:e94f5c71026ade0f402b327edd012325:1",
@@ -134128,7 +134210,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.789,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.15,
@@ -134168,7 +134250,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.1872,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 5.0,
@@ -134208,7 +134290,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.789,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.15,
@@ -134227,7 +134309,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:409fc477840fe4437aac6b3bc58de234:1",
@@ -134258,7 +134341,7 @@
      "piege"
     ],
     "p_espn_tard": 0.7254,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.27,
@@ -134277,7 +134360,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:db105e76eb13ff904ca46ec5c40a3edf:1",
@@ -134308,7 +134392,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6649,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.37,
@@ -134327,7 +134411,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:439982f89ee76381e6b9beec6f53e9a4:2",
@@ -134359,7 +134444,7 @@
      "piege"
     ],
     "p_espn_tard": 0.6622,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.29,
@@ -134378,7 +134463,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:93366399c3dcfe51628430ae56bb543d:1",
@@ -134409,7 +134495,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6394,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.4,
@@ -134428,7 +134514,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:8b39ae8fd52ae532abb73b1a5e6e51cc:1",
@@ -134473,7 +134560,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:605eac3313b1367fa84ee7bddc2e4fce:1",
@@ -134502,7 +134590,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.614,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.47,
@@ -134521,7 +134609,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:8ac5b003b54f97671b2b630b57721a36:1",
@@ -134550,7 +134639,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6007,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.49,
@@ -134569,7 +134658,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:75f214901f5d615ae831886dc97712c9:2",
@@ -134600,7 +134690,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.591,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.43,
@@ -134619,7 +134709,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:89ba6600a4435ce9f3105249d817181f:1",
@@ -134646,7 +134737,7 @@
     "p_espn_matin_quand": "2026-12-18T14:20:03.450003+00:00",
     "traits": [],
     "p_espn_tard": 0.5752,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.54,
@@ -134665,7 +134756,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:48d2b1af534ebfc20c250fda88abd2dd:1",
@@ -134694,7 +134786,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5887,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.44,
@@ -134713,7 +134805,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:02ace7616ffddd2ba9e6334067f28600:1",
@@ -134742,7 +134835,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5796,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.56,
@@ -134761,7 +134854,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:c3b729d69758eeea360eae18488197d5:2",
@@ -134803,7 +134897,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:49b6a52e56428849ae93399bf72cae75:1",
@@ -134834,7 +134929,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5385,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.71,
@@ -134853,7 +134948,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:5e68e61503ebe9d5f2e6705ca72f02e3:2",
@@ -134883,7 +134979,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5257,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.63,
@@ -134902,7 +134998,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:bab6fbb8177710d49f5fc7187ebc1dea:1",
@@ -134932,7 +135029,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5212,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.74,
@@ -134951,7 +135048,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:d68263f80e37846c3f4acd72ba4ce01f:1",
@@ -134980,7 +135078,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5153,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.68,
@@ -134999,7 +135097,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:4803af2228ffc2b4511612e2caea5f11:2",
@@ -135045,7 +135144,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:03d1f4b1fddf44d9feb5ef15bd00c6bb:1",
@@ -135074,7 +135174,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5136,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.69,
@@ -135093,7 +135193,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:b857ec611e5bcede079ed808e01ddc22:1",
@@ -135125,7 +135226,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4953,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.85,
@@ -135144,7 +135245,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:4458ac886f839280934619191faf76be:1",
@@ -135174,7 +135276,7 @@
      "favori_net"
     ],
     "p_espn_tard": 0.8581,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.05,
@@ -135193,7 +135295,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:64ebd69afb820c20cacf734c23e4325e:1",
@@ -135224,7 +135327,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.8396,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.08,
@@ -135243,7 +135346,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:8a01a3531f00891e2ebb38fa795d56af:1",
@@ -135274,7 +135378,7 @@
      "piege"
     ],
     "p_espn_tard": 0.8047,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.09,
@@ -135293,7 +135397,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:132facbf6ef2a7f8791d6a0b23353b2e:1",
@@ -135324,7 +135429,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6784,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.31,
@@ -135343,7 +135448,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:2ed4587d76b92c0a250224bcc074fdc9:1",
@@ -135374,7 +135480,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.67,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.33,
@@ -135393,7 +135499,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:4ecd47d7e9602493f6177baab8226f98:1",
@@ -135424,7 +135531,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6728,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.27,
@@ -135443,7 +135550,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:cfd920b2d2ab74a4aca0d260556fd330:1",
@@ -135474,7 +135582,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6452,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.38,
@@ -135493,7 +135601,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:a4ffd16f2876f9a4652014db1ab35f54:1",
@@ -135523,7 +135632,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6371,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.33,
@@ -135542,7 +135651,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:bfcd460f28a448ec83a6fc205ec7164d:2",
@@ -135573,7 +135683,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5889,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.5,
@@ -135592,7 +135702,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:a9d88281b1746b83bc9b7faa51689886:1",
@@ -135621,7 +135732,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5759,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.46,
@@ -135640,7 +135751,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:895db0c9cbd7d637d1f638734de9a2de:1",
@@ -135669,7 +135781,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5287,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -135688,7 +135800,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:2e239394231e332cde58e71075761dab:2",
@@ -135718,7 +135831,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5247,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.69,
@@ -135737,7 +135850,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:2d570c6c039c264ed8f61c929c0d1788:1",
@@ -135764,7 +135878,7 @@
     "p_espn_matin_quand": "2026-12-18T14:20:03.450003+00:00",
     "traits": [],
     "p_espn_tard": 0.5332,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -135783,7 +135897,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:f0911db757ebea907bf7ea4eef2884e8:1",
@@ -135814,7 +135929,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5181,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.6,
@@ -135833,7 +135948,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:e88854a881046ceb9af7bb36f2aa019d:2",
@@ -135873,7 +135989,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:a34902d071576b5059b122dc229ac959:2",
@@ -135915,7 +136032,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:64b116b5d88e3f17b44ba062770b5fce:2",
@@ -135945,7 +136063,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5071,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.69,
@@ -135964,7 +136082,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:9fbf405130be6425fe8c14643dcee1bd:2",
@@ -136010,7 +136129,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "duo:a05e3e42e31ae8552773d5590ecb1064:1",
@@ -136041,7 +136161,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6404,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 1.37,
@@ -136060,7 +136180,8 @@
    "ia_pari": null,
    "raison": null
   },
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "match:031608049d93acb4e000b0a6b522003c",
@@ -136186,7 +136307,7 @@
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": []
    }
   ],
@@ -136245,7 +136366,7 @@
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "force_pour"
     ]
@@ -136324,7 +136445,7 @@
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "force_pour"
     ]
@@ -136382,7 +136503,7 @@
     "p_espn_matin_quand": "2026-12-18T14:42:40.188857+00:00",
     "traits": [],
     "p_espn_tard": 0.2394,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 4.0,
@@ -136428,7 +136549,7 @@
     "p_espn_matin_quand": "2026-12-18T14:42:40.188857+00:00",
     "traits": [],
     "p_espn_tard": 0.2394,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 4.0,
@@ -136448,7 +136569,8 @@
    "accord": "attente"
   },
   "bonus_type": "freebet",
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "bonus:2e239394231e332cde58e71075761dab:1",
@@ -136477,7 +136599,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2543,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.8,
@@ -136525,7 +136647,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2543,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00"
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00"
    }
   ],
   "cote": 3.8,
@@ -136545,7 +136667,8 @@
    "accord": "attente"
   },
   "bonus_type": "freebet",
-  "maj_prix": "2026-12-18T14:45+00:00"
+  "maj_prix": "2026-12-18T14:47+00:00",
+  "faute": []
  },
  {
   "cle": "prudence:031608049d93acb4e000b0a6b522003c",
@@ -136803,7 +136926,7 @@
     "p_espn_matin": 0.6427,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.6744,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -136905,7 +137028,7 @@
     "p_espn_matin": 0.4527,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.4605,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur"
     ]
@@ -137005,7 +137128,7 @@
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "doute_ia",
      "piege",
@@ -137108,7 +137231,7 @@
     "p_espn_matin": 0.5069,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5408,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -137211,7 +137334,7 @@
     "p_espn_matin": 0.5337,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5652,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -137313,7 +137436,7 @@
     "p_espn_matin": 0.4854,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.5043,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": []
    }
   ],
@@ -137509,7 +137632,7 @@
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.7353,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -137612,7 +137735,7 @@
     "p_espn_matin": 0.362,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.3679,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur"
     ]
@@ -137712,7 +137835,7 @@
     "p_espn_matin": 0.4468,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.443,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "force_pour"
     ]
@@ -137750,7 +137873,7 @@
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.7353,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -137887,7 +138010,7 @@
     "p_espn_matin": 0.7236,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.7353,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -137914,7 +138037,7 @@
     "p_espn_matin": 0.5072,
     "p_espn_matin_quand": "2026-12-18T05:56:00.558696+00:00",
     "p_espn_tard": 0.517,
-    "p_espn_tard_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_tard_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "doute_ia",
      "piege",
@@ -137954,7 +138077,7 @@
     "p_marche": 0.6428,
     "sim_d1": -0.2729,
     "p_espn_matin": 0.6744,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "favori_net",
@@ -138002,7 +138125,7 @@
     "p_marche": 0.52,
     "sim_d1": -0.0373,
     "p_espn_matin": 0.517,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "doute_ia",
      "piege",
@@ -138050,7 +138173,7 @@
     "p_marche": 0.5019,
     "sim_d1": -0.024,
     "p_espn_matin": 0.5408,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "doute_ia",
@@ -138098,7 +138221,7 @@
     "p_marche": 0.7354,
     "sim_d1": -0.1896,
     "p_espn_matin": 0.7353,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -138191,7 +138314,7 @@
     "p_marche": 0.5362,
     "sim_d1": 0.0421,
     "p_espn_matin": 0.5652,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "piege",
      "serie_noire",
@@ -138238,7 +138361,7 @@
     "p_marche": 0.2407,
     "sim_d1": -0.0319,
     "p_espn_matin": 0.2424,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": []
    }
   ],
@@ -138325,7 +138448,7 @@
     "p_marche": 0.7354,
     "sim_d1": -0.1896,
     "p_espn_matin": 0.7353,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur",
      "petite_cote",
@@ -138364,7 +138487,7 @@
     "p_marche": 0.4533,
     "sim_d1": -0.0207,
     "p_espn_matin": 0.443,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "force_pour"
     ]
@@ -138400,7 +138523,7 @@
     "p_marche": 0.454,
     "sim_d1": -0.0734,
     "p_espn_matin": 0.4605,
-    "p_espn_matin_quand": "2026-12-18T14:45:16.544235+00:00",
+    "p_espn_matin_quand": "2026-12-18T14:47:17.239742+00:00",
     "traits": [
      "exterieur"
     ]
