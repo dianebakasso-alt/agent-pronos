@@ -12,21 +12,28 @@
     stats : 202 équipes trouvées, 0 manquées
     force : 101 matchs notés · pièges : 44 favoris en alerte
     paris de buts évités : [('btts', 0.65), ('plus25', 0.65), ('plus25', 0.7)]
-    calibrage buts : {'moins25': 0.816, 'plus25': 0.958, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
+    calibrage buts : {'moins25': 0.816, 'plus25': 0.958, 'btts': 1.03, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
     🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
-    🎲 Simulateur : poids de départ 25% (45 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul).
+    🎲 Simulateur : poids de départ 25% (55 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul).
     simulation : 103 matchs joués 10000 fois · poids du simulateur 25% · 2 interdictions, 1 corrections
     cotes de clôture suivies : 86 paris
     bookmakers les plus justes (mêmes matchs) : onexbet (-1.0, 525 matchs), pmu_fr (-0.8, 469 matchs), marathonbet (-0.6, 487 matchs)
-    autopsies gratuites : 7
+    autopsies gratuites : 0
     tickets par rendement : {'match': -0.02, 'prudent': -0.024, 'equilibre': 0.157, 'gros': -0.135, 'buts': 0.023, 'mixte': 0.064, 'mixte_gros': 0.158, 'systeme': -0.061, 'maison': 0.124, 'jour': -0.02, 'prudence': -0.078, 'prudence_combi': -0.25, 'prudence_gros': -0.663} · « à éviter » de l'IA affichés seulement (102 favoris écartés, 61 % gagnés pour 58 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
     combinés refaits avec 11 avis de l'IA
-    classement et forme ESPN : 30 matchs
+    classement et forme ESPN : 31 matchs
     API-Football : 0 matchs enrichis, 0 requêtes (restantes aujourd'hui : None) · erreurs : ['quota API-Football du jour atteint']
-  Archive des résultats : {'lus': 541, 'total': 20730, 'joues': 20187, 'erreurs': 0}
-  Caractère des équipes : {'lues': 1, 'vides': 0, 'erreurs': 0, 'passe': 1, 'lues_auj': 0, 'total': 6460}
-  🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est samedi : garde tes munitions pour lui.
-Site généré : site/index.html
+  Archive des résultats : {'lus': 541, 'total': 20730, 'joues': 20194, 'erreurs': 0}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6460}
+Traceback (most recent call last):
+  File "/home/runner/work/agent-pronos/agent-pronos/agent.py", line 1290, in <module>
+    main()
+  File "/home/runner/work/agent-pronos/agent-pronos/agent.py", line 1169, in main
+    expert.noter_simples(carnet, "crible", j["cle"], j.get("crible_jouer") or [], maintenant)
+  File "/home/runner/work/agent-pronos/agent-pronos/expert.py", line 606, in noter_simples
+    p["prix_ok"], p["duo"] = x["prix_ok"], x["duo"]
+                             ~^^^^^^^^^^^
+KeyError: 'prix_ok'
