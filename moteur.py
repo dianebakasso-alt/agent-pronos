@@ -832,6 +832,10 @@ FAUTES_SURVEILLEES = {
     "ext_sterile": "l'adversaire domine mais marque peu",
 }
 FAUTE_N_MIN, FAUTE_SE = 40, 2.5
+# 🧠 19/12 : « ne pas refaire les mêmes fautes ». Une faute vue sur les paris maison (preuve ≥ 2) est aussi
+# écartée si TOUT l'historique (tous les paris simples depuis le début) la confirme aussi (preuve ≥ 2, ≥ 100 paris).
+# Les deux preuves ensemble, chacune visible sur les deux moitiés de la période : une coïncidence est très peu probable.
+FAUTE_SE_MAISON, FAUTE_N_LARGE, FAUTE_SE_LARGE = 2.0, 100, 2.0
 
 
 def historique_scores(carnet):
@@ -906,6 +910,46 @@ def forme_comparee(hist, dom, ext, avant, espn=None):
     return {"dom": fd, "ext": fe, "source": src, "trait": "forme_pour" if fd["pts"] > fe["pts"] else "forme_contre"}
 
 
+def fautes_historique(carnet):
+    """🧠 Les fautes sur TOUT l'historique : chaque pari simple réglé (victoire ou nul), toutes catégories,
+    compté une fois par match et par pari, rendement AVEC le signal contre SANS. Confirmée si au moins
+    100 paris, perte d'argent, écart ≥ 2 fois le hasard et visible sur les deux moitiés de la période."""
+    vus = {}
+    for p in carnet:
+        if p.get("statut") not in ("gagné", "perdu") or len(p.get("jambes") or []) != 1 or not p.get("cote"):
+            continue
+        j = p["jambes"][0]
+        if j.get("court") not in ("1", "N", "2"):
+            continue
+        vus.setdefault((j.get("id") or (j.get("domicile"), (j.get("date") or "")[:10]), j.get("court")), p)
+    ps = sorted(vus.values(), key=lambda p: p.get("jour") or "")
+    r = lambda p: (p["cote"] - 1) if p["statut"] == "gagné" else -1.0
+
+    def seg(x):
+        v = [r(p) for p in x]
+        n = len(v)
+        moy = sum(v) / n if n else 0.0
+        var = sum((a - moy) ** 2 for a in v) / (n - 1) if n > 1 else 1.0
+        return n, moy, var
+    moitie = len(ps) // 2
+    out = {}
+    for t in FAUTES_SURVEILLEES:
+        a = [p for p in ps if t in (p["jambes"][0].get("traits") or [])]
+        s = [p for p in ps if t not in (p["jambes"][0].get("traits") or [])]
+        (na, ma, va), (ns, ms, vs) = seg(a), seg(s)
+        if na < 2 or ns < 2:
+            continue
+        se = (va / na + vs / ns) ** 0.5
+        deux = all(seg([p for p in h if t in (p["jambes"][0].get("traits") or [])])[1]
+                   < seg([p for p in h if t not in (p["jambes"][0].get("traits") or [])])[1]
+                   for h in (ps[:moitie], ps[moitie:]))
+        preuve = (ms - ma) / se if se else 0.0
+        out[t] = {"n": na, "roi": round(ma, 3), "roi_sans": round(ms, 3), "preuve": round(preuve, 1),
+                  "deux_moities": deux,
+                  "actif": na >= FAUTE_N_LARGE and ma < 0 and preuve >= FAUTE_SE_LARGE and deux}
+    return out
+
+
 def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     """🕵️ Le chasseur de fautes du pari maison : quels signaux d'avant-match font vraiment perdre ?
     Rejoué sur le carnet, pour chaque signal : rendement des paris AVEC contre SANS.
@@ -931,6 +975,7 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
         var = sum((v - moy) ** 2 for v in x) / (n - 1) if n > 1 else 1.0
         return {"n": n, "gagnes": sum(p["statut"] == "gagné" for p in ps), "roi": moy, "var": var}
     moitie = len(rej) // 2
+    large = fautes_historique(carnet)
     out = {}
     for t, nom in FAUTES_SURVEILLEES.items():
         a = [p for p in rej if t in traits[id(p)]]
@@ -944,9 +989,14 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
                    < seg([p for p in h if t not in traits[id(p)]])["roi"]
                    for h in (rej[:moitie], rej[moitie:]))
         actif = sa["n"] >= FAUTE_N_MIN and sa["roi"] < 0 and ecart >= FAUTE_SE * se and deux
+        lg = large.get(t)
+        confirme = bool(lg and lg["actif"])
+        if not actif and confirme and sa["n"] >= FAUTE_N_MIN and sa["roi"] < 0 and deux and se \
+                and ecart >= FAUTE_SE_MAISON * se:
+            actif = True
         out[t] = {"nom": nom, "n": sa["n"], "gagnes": sa["gagnes"], "roi": round(sa["roi"], 3),
                   "roi_sans": round(ss["roi"], 3), "preuve": round(ecart / se, 1) if se else 0.0,
-                  "deux_moities": deux, "actif": actif}
+                  "deux_moities": deux, "actif": actif, "historique": lg}
     return out
 
 
