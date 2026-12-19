@@ -12,8 +12,8 @@
   "retour": 1.05,
   "avis": "petit",
   "eviter": [],
-  "terrain_n": 57,
-  "terrain_roi": 0.064,
+  "terrain_n": 58,
+  "terrain_roi": 0.046,
   "ids": [
    "e94f5c71026ade0f402b327edd012325",
    "9789a7f8225a374b763c6b2b9c925168",
@@ -50,8 +50,8 @@
   "retour": 1.05,
   "avis": "petit",
   "eviter": [],
-  "terrain_n": 57,
-  "terrain_roi": 0.064,
+  "terrain_n": 58,
+  "terrain_roi": 0.046,
   "ids": [
    "e94f5c71026ade0f402b327edd012325",
    "9789a7f8225a374b763c6b2b9c925168",
@@ -87,8 +87,8 @@
    "retour": 1.05,
    "avis": "petit",
    "eviter": [],
-   "terrain_n": 57,
-   "terrain_roi": 0.064,
+   "terrain_n": 58,
+   "terrain_roi": 0.046,
    "ids": [
     "e94f5c71026ade0f402b327edd012325",
     "9789a7f8225a374b763c6b2b9c925168",
@@ -177,7 +177,7 @@
   {
    "nom": "Prudent",
    "cote": 1.46,
-   "raison": "ce type de ticket perd sur la durée (-2 %)"
+   "raison": "ce type de ticket perd sur la durée (-4 %)"
   },
   {
    "nom": "Gros gain",
@@ -316,16 +316,16 @@
  },
  "bilan": {
   "plan": {
-   "n": 4,
+   "n": 5,
    "gagnes": 1,
-   "mises": 20.0,
-   "gains": -7.85
+   "mises": 25.0,
+   "gains": -12.85
   },
   "bataille": {
-   "n": 4,
+   "n": 5,
    "gagnes": 1,
-   "mises": 20.0,
-   "gains": -7.85
+   "mises": 25.0,
+   "gains": -12.85
   }
  },
  "historique": [
@@ -411,7 +411,9 @@
      "role": "bataille",
      "mise": 5.0,
      "cote": 3.62,
-     "debut": "2026-12-19T05:00:00Z"
+     "debut": "2026-12-19T05:00:00Z",
+     "statut": "perdu",
+     "gain": -5.0
     },
     {
      "cle": "mixte_gros:2026-12-19:2",
