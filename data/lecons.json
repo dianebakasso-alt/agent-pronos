@@ -1,40 +1,6 @@
 [
  {
   "date": "2026-11-06",
-  "match": "Getafe - Rayo Vallecano",
-  "pari": "Victoire Rayo Vallecano",
-  "cote": 2.65,
-  "proba": 0.3612,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 12-21, cadrés 4-5, possession 32-68 %). Rayo Vallecano a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
-  "match": "Shakhtar Donetsk - AEK Athens",
-  "pari": "Victoire AEK Athens",
-  "cote": 2.53,
-  "proba": 0.3599,
-  "score": "3-1",
-  "pourquoi": "Score 3-1 (tirs 12-13, cadrés 4-3, possession 54-46 %). Shakhtar Donetsk a marqué sur penalty.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "penalty"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-06",
   "match": "Blackpool - Milton Keynes Dons",
   "pari": "Victoire Milton Keynes Dons",
   "cote": 2.65,
@@ -6652,6 +6618,39 @@
    "favori_surcote"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-19",
+  "match": "Hellas Verona - Cremonese",
+  "pari": "Victoire Hellas Verona",
+  "cote": 1.73,
+  "proba": 0.4976,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 21-13, cadrés 5-4, possession 58-42 %). Hellas Verona a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-19",
+  "match": "Royal Antwerp - Leuven",
+  "pari": "Victoire Leuven",
+  "cote": 2.7,
+  "proba": 0.3851,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 14-14, cadrés 2-3, possession 45-55 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]

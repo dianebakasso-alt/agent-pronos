@@ -2,19 +2,19 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 2362,
-  "fin": "matchs de championnat. Osimhen et Leao sont absents, mais le 1 est très probable ; à 1.15, la marge de gain est quasi nulle, donc pas de vraie valeur.\"},\n{\"n\": 6, \"verdict\": \"prudence\", \"pari\": \"1\", \"raison\": \"Je n'ai pas pu vérifier l'actu (blessés, suspensions, compositions) de ce match, faute de recherches disponibles : ce verdict repose uniquement sur les stats. Rome est en forme (4 victoires sur 5 à domicile, 0,8 but encaissé par match) face à une Juventus qui gagne rarement à l'extérieur (1 victoire sur 5), mais sans info sur les absents, le 1 à 1.89 reste à jouer avec prudence.\"}\n]}\n```",
+  "longueur": 2262,
+  "fin": "enberch est forfait et Ekitike, Bradley, Leoni sont absents. Tottenham, lui, a perdu 2-0 à Hull et n'a pas marqué lors de sa dernière sortie, avec Tonali et Van Hecke de retour à l'entraînement, ce qui limite le risque côté adverse.\"}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu récupérer l'actualité de ce match (limite de recherches atteinte), donc je ne peux pas valider l'état des effectifs. Avec une cote de 1.10 pour le Barça, la marge est nulle même si la série de Barcelone (5 victoires) et la crise de la Real Sociedad (4 défaites sur 5) vont dans son sens.\"}]}",
   "usage": {
-   "input_tokens": 56241,
+   "input_tokens": 52201,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 7008,
+   "output_tokens": 4306,
    "output_tokens_details": {
-    "thinking_tokens": 5505
+    "thinking_tokens": 2875
    },
    "service_tier": "standard",
    "inference_geo": "global",

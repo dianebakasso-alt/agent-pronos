@@ -1,16 +1,77 @@
 {
- "jour": "2026-12-18",
- "tickets": [],
+ "jour": "2026-12-19",
+ "tickets": [
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 6.36,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Mixte gros gain n°2",
+   "cote": 7.96,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Équilibré",
+   "cote": 4.59,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Mixte",
+   "cote": 3.62,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+  },
+  {
+   "ticket": "Vérifié",
+   "cote": 3.76,
+   "avis": "joue",
+   "phrase": "👍 Je joue : l'IA confirme 3 matchs sur 3."
+  },
+  {
+   "ticket": "Prudent",
+   "cote": 1.64,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 8.5,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Gros gain n°2",
+   "cote": 9.06,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 7.29,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Système 2 sur 3",
+   "cote": 2.02,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+  }
+ ],
  "bilan": {
   "joue": {
-   "n": 30,
-   "gagnes": 7,
-   "roi": -0.382
+   "n": 32,
+   "gagnes": 9,
+   "roi": -0.03
   },
   "petit": {
-   "n": 23,
+   "n": 24,
    "gagnes": 8,
-   "roi": -0.267
+   "roi": -0.298
   },
   "passe": {
    "n": 52,

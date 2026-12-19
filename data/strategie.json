@@ -1,46 +1,269 @@
 {
- "jour": "2026-12-18",
+ "jour": "2026-12-19",
  "budget": 10.0,
- "engage": 0,
- "reserve": 10.0,
- "bataille": null,
- "candidat_bataille": null,
- "plan": [],
- "retraite": false,
- "semaine": -2.85,
- "ecartes": [],
- "favoris": [],
- "avance": [
-  {
-   "jour": "2026-12-19",
-   "nom_jour": "samedi",
-   "coup": {
-    "nom": "Équilibré",
-    "cote": 5.06,
-    "proba": 0.2233,
-    "retour": 1.129,
-    "matchs": [
-     {
-      "nom": "Cercle Brugge KSV–SV Zulte-Waregem",
-      "pari": "Victoire Cercle Brugge KSV",
-      "debut": "2026-12-19T17:15:00Z"
-     },
-     {
-      "nom": "JEF United Chiba–Cerezo Osaka",
-      "pari": "Victoire JEF United Chiba",
-      "debut": "2026-12-19T04:00:00Z"
-     }
-    ],
-    "debut": "2026-12-19T04:00:00Z"
+ "engage": 10.0,
+ "reserve": 0.0,
+ "bataille": {
+  "cle": "mixte:2026-12-19",
+  "nom": "Mixte",
+  "style": "mixte",
+  "cote": 3.62,
+  "proba": 0.2904,
+  "retour": 1.05,
+  "avis": "joue",
+  "eviter": [],
+  "terrain_n": 57,
+  "terrain_roi": 0.064,
+  "ids": [
+   "439982f89ee76381e6b9beec6f53e9a4",
+   "f3b6e395fb327ab70a2c83978303586a",
+   "9789a7f8225a374b763c6b2b9c925168"
+  ],
+  "matchs": [
+   {
+    "nom": "Mito HollyHock–FC Tokyo",
+    "pari": "Victoire FC Tokyo",
+    "debut": "2026-12-19T05:00:00Z"
+   },
+   {
+    "nom": "Real Sociedad B–Córdoba",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-19T17:30:00Z"
+   },
+   {
+    "nom": "Bristol City–Cardiff City",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-19T12:30:00Z"
    }
+  ],
+  "debut": "2026-12-19T05:00:00Z",
+  "refus": null,
+  "role": "bataille",
+  "mise": 5.0
+ },
+ "candidat_bataille": {
+  "cle": "mixte:2026-12-19",
+  "nom": "Mixte",
+  "style": "mixte",
+  "cote": 3.62,
+  "proba": 0.2904,
+  "retour": 1.05,
+  "avis": "joue",
+  "eviter": [],
+  "terrain_n": 57,
+  "terrain_roi": 0.064,
+  "ids": [
+   "439982f89ee76381e6b9beec6f53e9a4",
+   "f3b6e395fb327ab70a2c83978303586a",
+   "9789a7f8225a374b763c6b2b9c925168"
+  ],
+  "matchs": [
+   {
+    "nom": "Mito HollyHock–FC Tokyo",
+    "pari": "Victoire FC Tokyo",
+    "debut": "2026-12-19T05:00:00Z"
+   },
+   {
+    "nom": "Real Sociedad B–Córdoba",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-19T17:30:00Z"
+   },
+   {
+    "nom": "Bristol City–Cardiff City",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-19T12:30:00Z"
+   }
+  ],
+  "debut": "2026-12-19T05:00:00Z",
+  "refus": null
+ },
+ "plan": [
+  {
+   "cle": "mixte:2026-12-19",
+   "nom": "Mixte",
+   "style": "mixte",
+   "cote": 3.62,
+   "proba": 0.2904,
+   "retour": 1.05,
+   "avis": "joue",
+   "eviter": [],
+   "terrain_n": 57,
+   "terrain_roi": 0.064,
+   "ids": [
+    "439982f89ee76381e6b9beec6f53e9a4",
+    "f3b6e395fb327ab70a2c83978303586a",
+    "9789a7f8225a374b763c6b2b9c925168"
+   ],
+   "matchs": [
+    {
+     "nom": "Mito HollyHock–FC Tokyo",
+     "pari": "Victoire FC Tokyo",
+     "debut": "2026-12-19T05:00:00Z"
+    },
+    {
+     "nom": "Real Sociedad B–Córdoba",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-19T17:30:00Z"
+    },
+    {
+     "nom": "Bristol City–Cardiff City",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-19T12:30:00Z"
+    }
+   ],
+   "debut": "2026-12-19T05:00:00Z",
+   "refus": null,
+   "role": "bataille",
+   "mise": 5.0
   },
+  {
+   "cle": "mixte_gros:2026-12-19:2",
+   "nom": "Mixte gros gain n°2",
+   "style": "mixte_gros",
+   "cote": 7.96,
+   "proba": 0.1319,
+   "retour": 1.05,
+   "avis": "joue",
+   "eviter": [],
+   "terrain_n": 52,
+   "terrain_roi": 0.158,
+   "ids": [
+    "8ac5b003b54f97671b2b630b57721a36",
+    "48d2b1af534ebfc20c250fda88abd2dd",
+    "02a309d2f49e07bee2584817a13e563e",
+    "1f28fe807b802cbad109dce6cc6c4d7c"
+   ],
+   "matchs": [
+    {
+     "nom": "Basaksehir–Erzurum BB",
+     "pari": "Victoire Basaksehir",
+     "debut": "2026-12-19T13:00:00Z"
+    },
+    {
+     "nom": "Kashima Antlers–Tokyo Verdy",
+     "pari": "Victoire Kashima Antlers",
+     "debut": "2026-12-19T06:00:00Z"
+    },
+    {
+     "nom": "FC Lausanne-Sport–FC St Gallen",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-19T17:00:00Z"
+    },
+    {
+     "nom": "Karlsruher SC–Dynamo Dresden",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-19T12:00:00Z"
+    }
+   ],
+   "debut": "2026-12-19T06:00:00Z",
+   "refus": null,
+   "role": "renfort",
+   "mise": 2.5
+  },
+  {
+   "cle": "equilibre:2026-12-19",
+   "nom": "Équilibré",
+   "style": "equilibre",
+   "cote": 4.59,
+   "proba": 0.2169,
+   "retour": 0.996,
+   "avis": "joue",
+   "eviter": [],
+   "terrain_n": 56,
+   "terrain_roi": 0.136,
+   "ids": [
+    "c3c8b5c72e53fb3d2c14c80f663a40d7",
+    "76c434b093cf6163bba4f0ae684cf239"
+   ],
+   "matchs": [
+    {
+     "nom": "JEF United Chiba–Cerezo Osaka",
+     "pari": "Victoire JEF United Chiba",
+     "debut": "2026-12-19T04:00:00Z"
+    },
+    {
+     "nom": "AE Kifisia FC–Atromitos Athens",
+     "pari": "Victoire AE Kifisia FC",
+     "debut": "2026-12-19T18:00:00Z"
+    }
+   ],
+   "debut": "2026-12-19T04:00:00Z",
+   "refus": "le prix ne paie pas assez le risque (1,00 € rendus pour 1 €)",
+   "role": "renfort",
+   "mise": 2.5
+  }
+ ],
+ "retraite": false,
+ "semaine": -7.85,
+ "ecartes": [
+  {
+   "nom": "Vérifié",
+   "cote": 3.76,
+   "raison": "terrain inconnu (trop peu de tickets de ce type réglés)"
+  },
+  {
+   "nom": "Prudent",
+   "cote": 1.64,
+   "raison": "ce type de ticket perd sur la durée (-2 %)"
+  },
+  {
+   "nom": "Gros gain",
+   "cote": 8.5,
+   "raison": "ce type de ticket perd sur la durée (-5 %)"
+  },
+  {
+   "nom": "Gros gain n°2",
+   "cote": 9.06,
+   "raison": "ce type de ticket perd sur la durée (-5 %)"
+  },
+  {
+   "nom": "Gros gain n°3",
+   "cote": 7.29,
+   "raison": "ce type de ticket perd sur la durée (-5 %)"
+  },
+  {
+   "nom": "Système 2 sur 3",
+   "cote": 2.02,
+   "raison": "le prix ne paie pas assez le risque (0,91 € rendus pour 1 €)"
+  }
+ ],
+ "favoris": [
+  {
+   "nom": "Augsburg–SC Paderborn",
+   "pari": "Nul ou Augsburg",
+   "note": 8.0,
+   "cote": 1.15,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.797,
+   "debut": "2026-12-19T14:30:00Z"
+  },
+  {
+   "nom": "Arouca–Casa Pia",
+   "pari": "Nul ou Arouca",
+   "note": 7.8,
+   "cote": 1.16,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.783,
+   "debut": "2026-12-19T20:30:00Z"
+  },
+  {
+   "nom": "Leeds United–Fulham",
+   "pari": "Nul ou Leeds United",
+   "note": 7.7,
+   "cote": 1.18,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.772,
+   "debut": "2026-12-19T15:00:00Z"
+  }
+ ],
+ "avance": [
   {
    "jour": "2026-12-20",
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
     "cote": 2.75,
-    "proba": 0.382,
+    "proba": 0.3815,
     "retour": 1.05,
     "matchs": [
      {
@@ -68,7 +291,7 @@
    "coup": {
     "nom": "Buts",
     "cote": 3.55,
-    "proba": 0.2957,
+    "proba": 0.2958,
     "retour": 1.05,
     "matchs": [
      {
@@ -104,14 +327,19 @@
    "jour": "2026-12-24",
    "nom_jour": "jeudi",
    "coup": null
+  },
+  {
+   "jour": "2026-12-25",
+   "nom_jour": "vendredi",
+   "coup": null
   }
  ],
- "conseil_avance": "le prochain bon coup est samedi : garde tes munitions pour lui",
- "reste_semaine": 62.15,
+ "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
+ "reste_semaine": 57.15,
  "favoris_bilan": {
-  "n": 164,
-  "gagnes": 124,
-  "roi": -0.078
+  "n": 165,
+  "gagnes": 125,
+  "roi": -0.077
  },
  "bilan": {
   "plan": {
@@ -200,7 +428,36 @@
      "gain": -5.0
     }
    ]
+  },
+  {
+   "jour": "2026-12-19",
+   "lignes": [
+    {
+     "cle": "mixte:2026-12-19",
+     "nom": "Mixte",
+     "role": "bataille",
+     "mise": 5.0,
+     "cote": 3.62,
+     "debut": "2026-12-19T05:00:00Z"
+    },
+    {
+     "cle": "mixte_gros:2026-12-19:2",
+     "nom": "Mixte gros gain n°2",
+     "role": "renfort",
+     "mise": 2.5,
+     "cote": 7.96,
+     "debut": "2026-12-19T06:00:00Z"
+    },
+    {
+     "cle": "equilibre:2026-12-19",
+     "nom": "Équilibré",
+     "role": "renfort",
+     "mise": 2.5,
+     "cote": 4.59,
+     "debut": "2026-12-19T04:00:00Z"
+    }
+   ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est samedi : garde tes munitions pour lui."
+ "phrase": "⚔️ Bataille du jour : Mixte (cote 3,62 : Mito HollyHock, Real Sociedad B, Bristol City), 5 €, avant 6 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }

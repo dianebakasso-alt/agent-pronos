@@ -44,7 +44,7 @@
    "raison": "la simulation le voit 8 points sous la cote (favori surcoté)"
   },
   {
-   "pari": "Kasimpasa SK - Fenerbahce : Victoire à l'extérieur",
+   "pari": "Rio Ave FC - Benfica : Victoire à l'extérieur",
    "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
   },
   {
@@ -124,6 +124,10 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "CA Osasuna - Villarreal : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Burgos CF - Girona FC : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -133,6 +137,10 @@
   },
   {
    "pari": "Asteras Tripolis - PAOK Thessaloniki : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Fortuna Sittard - Sparta Rotterdam : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -149,6 +157,10 @@
   },
   {
    "pari": "FC Vaduz - FC Lugano : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Celta Vigo - Atlético Madrid : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -180,16 +192,515 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Deportivo La Coruña - Real Madrid : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Al-Riyadh - Al-Hilal : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Rio Ave FC - Benfica : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "Celta Fortuna - CD Eldense : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Famalicão - FC Porto : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
  "n_paris": 1809,
- "jour": "2026-12-18",
- "maj": "2026-12-18T20:54:29.970067+00:00",
- "tickets_du_jour": []
+ "jour": "2026-12-19",
+ "maj": "2026-12-19T01:23:58.076449+00:00",
+ "tickets_du_jour": [
+  {
+   "style": "mixte_gros",
+   "nom": "Mixte gros gain",
+   "num": 1,
+   "cote": 6.36,
+   "chance": 0.165,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
+   "jambes": [
+    {
+     "id": "8b39ae8fd52ae532abb73b1a5e6e51cc",
+     "match": "Vancouver Whitecaps FC - New England Revolution",
+     "debut": "2026-12-19T02:00:00Z",
+     "pari": "Victoire Vancouver Whitecaps FC",
+     "proba": 0.63,
+     "proba_marche": 0.622,
+     "pourquoi_perdre": {
+      "rouge": 0.099,
+      "penalty": 0.092,
+      "jour_sans": 0.324
+     }
+    },
+    {
+     "id": "db105e76eb13ff904ca46ec5c40a3edf",
+     "match": "Middlesbrough - Portsmouth",
+     "debut": "2026-12-19T15:00:00Z",
+     "pari": "Victoire Middlesbrough",
+     "proba": 0.621,
+     "proba_marche": 0.66,
+     "pourquoi_perdre": {
+      "rouge": 0.02,
+      "penalty": 0.111,
+      "jour_sans": 0.282
+     }
+    },
+    {
+     "id": "f3b6e395fb327ab70a2c83978303586a",
+     "match": "Real Sociedad B - Córdoba",
+     "debut": "2026-12-19T17:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.65,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "9789a7f8225a374b763c6b2b9c925168",
+     "match": "Bristol City - Cardiff City",
+     "debut": "2026-12-19T12:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.649,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "mixte_gros",
+   "nom": "Mixte gros gain n°2",
+   "num": 2,
+   "cote": 7.96,
+   "chance": 0.132,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "Autres matchs que les autres tickets Mixte gros gain : une chance de plus de toucher.",
+   "jambes": [
+    {
+     "id": "8ac5b003b54f97671b2b630b57721a36",
+     "match": "Basaksehir - Erzurum BB",
+     "debut": "2026-12-19T13:00:00Z",
+     "pari": "Victoire Basaksehir",
+     "proba": 0.604,
+     "proba_marche": 0.599,
+     "pourquoi_perdre": {
+      "rouge": 0.042,
+      "penalty": 0.108,
+      "jour_sans": 0.32
+     }
+    },
+    {
+     "id": "48d2b1af534ebfc20c250fda88abd2dd",
+     "match": "Kashima Antlers - Tokyo Verdy",
+     "debut": "2026-12-19T06:00:00Z",
+     "pari": "Victoire Kashima Antlers",
+     "proba": 0.542,
+     "proba_marche": 0.598,
+     "pourquoi_perdre": {
+      "rouge": 0.095,
+      "penalty": 0.121,
+      "jour_sans": 0.261
+     }
+    },
+    {
+     "id": "02a309d2f49e07bee2584817a13e563e",
+     "match": "FC Lausanne-Sport - FC St Gallen",
+     "debut": "2026-12-19T17:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.64,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "1f28fe807b802cbad109dce6cc6c4d7c",
+     "match": "Karlsruher SC - Dynamo Dresden",
+     "debut": "2026-12-19T12:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.63,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "equilibre",
+   "nom": "Équilibré",
+   "num": 1,
+   "cote": 4.59,
+   "chance": 0.217,
+   "retour": 0.996,
+   "conseille": false,
+   "raison": "Le meilleur rapport valeur / chance du jour.",
+   "jambes": [
+    {
+     "id": "c3c8b5c72e53fb3d2c14c80f663a40d7",
+     "match": "JEF United Chiba - Cerezo Osaka",
+     "debut": "2026-12-19T04:00:00Z",
+     "pari": "Victoire JEF United Chiba",
+     "proba": 0.452,
+     "proba_marche": 0.376,
+     "pourquoi_perdre": {
+      "rouge": 0.112,
+      "penalty": 0.1,
+      "jour_sans": 0.348
+     }
+    },
+    {
+     "id": "76c434b093cf6163bba4f0ae684cf239",
+     "match": "AE Kifisia FC - Atromitos Athens",
+     "debut": "2026-12-19T18:00:00Z",
+     "pari": "Victoire AE Kifisia FC",
+     "proba": 0.48,
+     "proba_marche": 0.429,
+     "pourquoi_perdre": {
+      "rouge": 0.231,
+      "penalty": 0.093,
+      "jour_sans": 0.328
+     }
+    }
+   ]
+  },
+  {
+   "style": "mixte",
+   "nom": "Mixte",
+   "num": 1,
+   "cote": 3.62,
+   "chance": 0.29,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "Un favori + des paris de buts sur d'autres matchs.",
+   "jambes": [
+    {
+     "id": "439982f89ee76381e6b9beec6f53e9a4",
+     "match": "Mito HollyHock - FC Tokyo",
+     "debut": "2026-12-19T05:00:00Z",
+     "pari": "Victoire FC Tokyo",
+     "proba": 0.689,
+     "proba_marche": 0.659,
+     "pourquoi_perdre": {
+      "rouge": 0.111,
+      "penalty": 0.077,
+      "jour_sans": 0.384
+     }
+    },
+    {
+     "id": "f3b6e395fb327ab70a2c83978303586a",
+     "match": "Real Sociedad B - Córdoba",
+     "debut": "2026-12-19T17:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.65,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "9789a7f8225a374b763c6b2b9c925168",
+     "match": "Bristol City - Cardiff City",
+     "debut": "2026-12-19T12:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.649,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "verifie",
+   "nom": "Vérifié par l'IA",
+   "num": 1,
+   "cote": 3.76,
+   "chance": 0.191,
+   "retour": 0.718,
+   "conseille": false,
+   "raison": "📉 Rapport trop faible : rend environ 0,72 € pour 1 € misé en moyenne. Seulement des matchs où l'IA a lu toute l'actu (blessés, compos, forme, enjeu) et dit « je le joue ».",
+   "jambes": [
+    {
+     "id": "409fc477840fe4437aac6b3bc58de234",
+     "match": "Torku Konyaspor - Eyüpspor",
+     "debut": "2026-12-19T10:30:00Z",
+     "pari": "Victoire Torku Konyaspor",
+     "proba": 0.685,
+     "proba_marche": 0.711,
+     "pourquoi_perdre": {
+      "rouge": 0.141,
+      "penalty": 0.093,
+      "jour_sans": 0.308
+     }
+    },
+    {
+     "id": "49b6a52e56428849ae93399bf72cae75",
+     "match": "Elversberg - Hamburger SV",
+     "debut": "2026-12-19T14:30:00Z",
+     "pari": "Victoire Elversberg",
+     "proba": 0.553,
+     "proba_marche": 0.547,
+     "pourquoi_perdre": {
+      "rouge": 0.038,
+      "penalty": 0.102,
+      "jour_sans": 0.312
+     }
+    },
+    {
+     "id": "66284619d2539becc21eabc92bcfdc67",
+     "match": "Leeds United - Fulham",
+     "debut": "2026-12-19T15:00:00Z",
+     "pari": "Victoire Leeds United",
+     "proba": 0.504,
+     "proba_marche": 0.526,
+     "pourquoi_perdre": {
+      "rouge": 0.022,
+      "penalty": 0.118,
+      "jour_sans": 0.281
+     }
+    }
+   ]
+  },
+  {
+   "style": "prudent",
+   "nom": "Prudent",
+   "num": 1,
+   "cote": 1.64,
+   "chance": 0.472,
+   "retour": 0.774,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-2 % sur 50 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
+   "jambes": [
+    {
+     "id": "439982f89ee76381e6b9beec6f53e9a4",
+     "match": "Mito HollyHock - FC Tokyo",
+     "debut": "2026-12-19T05:00:00Z",
+     "pari": "Victoire FC Tokyo",
+     "proba": 0.689,
+     "proba_marche": 0.659,
+     "pourquoi_perdre": {
+      "rouge": 0.111,
+      "penalty": 0.077,
+      "jour_sans": 0.384
+     }
+    },
+    {
+     "id": "409fc477840fe4437aac6b3bc58de234",
+     "match": "Torku Konyaspor - Eyüpspor",
+     "debut": "2026-12-19T10:30:00Z",
+     "pari": "Victoire Torku Konyaspor",
+     "proba": 0.685,
+     "proba_marche": 0.711,
+     "pourquoi_perdre": {
+      "rouge": 0.141,
+      "penalty": 0.093,
+      "jour_sans": 0.308
+     }
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain",
+   "num": 1,
+   "cote": 8.5,
+   "chance": 0.101,
+   "retour": 0.857,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-5 % sur 87 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
+   "jambes": [
+    {
+     "id": "c3c8b5c72e53fb3d2c14c80f663a40d7",
+     "match": "JEF United Chiba - Cerezo Osaka",
+     "debut": "2026-12-19T04:00:00Z",
+     "pari": "Victoire JEF United Chiba",
+     "proba": 0.452,
+     "proba_marche": 0.376,
+     "pourquoi_perdre": {
+      "rouge": 0.112,
+      "penalty": 0.1,
+      "jour_sans": 0.348
+     }
+    },
+    {
+     "id": "76c434b093cf6163bba4f0ae684cf239",
+     "match": "AE Kifisia FC - Atromitos Athens",
+     "debut": "2026-12-19T18:00:00Z",
+     "pari": "Victoire AE Kifisia FC",
+     "proba": 0.48,
+     "proba_marche": 0.429,
+     "pourquoi_perdre": {
+      "rouge": 0.231,
+      "penalty": 0.093,
+      "jour_sans": 0.328
+     }
+    },
+    {
+     "id": "b857ec611e5bcede079ed808e01ddc22",
+     "match": "Sassuolo - Parma",
+     "debut": "2026-12-19T14:00:00Z",
+     "pari": "Victoire Sassuolo",
+     "proba": 0.465,
+     "proba_marche": 0.507,
+     "pourquoi_perdre": {
+      "rouge": 0.185,
+      "penalty": 0.132,
+      "jour_sans": 0.269
+     }
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain n°2",
+   "num": 2,
+   "cote": 9.06,
+   "chance": 0.09,
+   "retour": 0.814,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-5 % sur 87 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
+   "jambes": [
+    {
+     "id": "4637f4f5a05e4894dfe3abf3f9fdfdff",
+     "match": "Cercle Brugge KSV - SV Zulte-Waregem",
+     "debut": "2026-12-19T17:15:00Z",
+     "pari": "Victoire Cercle Brugge KSV",
+     "proba": 0.43,
+     "proba_marche": 0.406,
+     "pourquoi_perdre": {
+      "rouge": 0.22,
+      "penalty": 0.116,
+      "jour_sans": 0.301
+     }
+    },
+    {
+     "id": "ca9ff199a781912f8c0a2cd66b2d606a",
+     "match": "Lommel SK - RAAL La Louvière",
+     "debut": "2026-12-19T19:45:00Z",
+     "pari": "Victoire Lommel SK",
+     "proba": 0.428,
+     "proba_marche": 0.399,
+     "pourquoi_perdre": {
+      "rouge": 0.041,
+      "penalty": 0.116,
+      "jour_sans": 0.303
+     }
+    },
+    {
+     "id": "609b2e14389497dc5d19d823b8afba64",
+     "match": "AS Roma - Juventus",
+     "debut": "2026-12-19T19:45:00Z",
+     "pari": "Victoire AS Roma",
+     "proba": 0.488,
+     "proba_marche": 0.492,
+     "pourquoi_perdre": {
+      "rouge": 0.11,
+      "penalty": 0.128,
+      "jour_sans": 0.288
+     }
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain n°3",
+   "num": 3,
+   "cote": 7.29,
+   "chance": 0.096,
+   "retour": 0.697,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-5 % sur 87 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
+   "jambes": [
+    {
+     "id": "24548ca7d521e06caecf84c7e3068d34",
+     "match": "Kyoto Purple Sanga - Fagiano Okayama",
+     "debut": "2026-12-19T04:00:00Z",
+     "pari": "Victoire Kyoto Purple Sanga",
+     "proba": 0.427,
+     "proba_marche": 0.394,
+     "pourquoi_perdre": {
+      "rouge": 0.094,
+      "penalty": 0.11,
+      "jour_sans": 0.298
+     }
+    },
+    {
+     "id": "355d1ad6db6267612a0c0d5e4c55351d",
+     "match": "Vissel Kobe - Yokohama F Marinos",
+     "debut": "2026-12-19T06:00:00Z",
+     "pari": "Victoire Vissel Kobe",
+     "proba": 0.456,
+     "proba_marche": 0.483,
+     "pourquoi_perdre": {
+      "rouge": 0.089,
+      "penalty": 0.126,
+      "jour_sans": 0.261
+     }
+    },
+    {
+     "id": "089edba61d74bf3780afc8a8ce44705e",
+     "match": "SK Beveren - KV Mechelen",
+     "debut": "2026-12-19T15:00:00Z",
+     "pari": "Victoire SK Beveren",
+     "proba": 0.492,
+     "proba_marche": 0.486,
+     "pourquoi_perdre": {
+      "rouge": 0.213,
+      "penalty": 0.118,
+      "jour_sans": 0.284
+     }
+    }
+   ]
+  },
+  {
+   "style": "systeme",
+   "nom": "Système 2 sur 3",
+   "num": 1,
+   "cote": 2.02,
+   "chance": 0.448,
+   "retour": 0.905,
+   "conseille": false,
+   "raison": "Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
+   "jambes": [
+    {
+     "id": "c3c8b5c72e53fb3d2c14c80f663a40d7",
+     "match": "JEF United Chiba - Cerezo Osaka",
+     "debut": "2026-12-19T04:00:00Z",
+     "pari": "Victoire JEF United Chiba",
+     "proba": 0.452,
+     "proba_marche": 0.376,
+     "pourquoi_perdre": {
+      "rouge": 0.112,
+      "penalty": 0.1,
+      "jour_sans": 0.348
+     }
+    },
+    {
+     "id": "76c434b093cf6163bba4f0ae684cf239",
+     "match": "AE Kifisia FC - Atromitos Athens",
+     "debut": "2026-12-19T18:00:00Z",
+     "pari": "Victoire AE Kifisia FC",
+     "proba": 0.48,
+     "proba_marche": 0.429,
+     "pourquoi_perdre": {
+      "rouge": 0.231,
+      "penalty": 0.093,
+      "jour_sans": 0.328
+     }
+    },
+    {
+     "id": "b857ec611e5bcede079ed808e01ddc22",
+     "match": "Sassuolo - Parma",
+     "debut": "2026-12-19T14:00:00Z",
+     "pari": "Victoire Sassuolo",
+     "proba": 0.465,
+     "proba_marche": 0.507,
+     "pourquoi_perdre": {
+      "rouge": 0.185,
+      "penalty": 0.132,
+      "jour_sans": 0.269
+     }
+    }
+   ]
+  }
+ ]
 }
