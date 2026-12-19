@@ -3,63 +3,63 @@
  "tickets": [
   {
    "ticket": "Mixte gros gain",
-   "cote": 6.36,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
-  },
-  {
-   "ticket": "Mixte gros gain n°2",
-   "cote": 7.96,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
-  },
-  {
-   "ticket": "Équilibré",
-   "cote": 4.59,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
-  },
-  {
-   "ticket": "Mixte",
-   "cote": 3.62,
+   "cote": 6.63,
    "avis": "joue",
    "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
-   "ticket": "Vérifié",
-   "cote": 3.76,
+   "ticket": "Mixte gros gain n°2",
+   "cote": 9.68,
    "avis": "joue",
-   "phrase": "👍 Je joue : l'IA confirme 3 matchs sur 3."
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+  },
+  {
+   "ticket": "Équilibré",
+   "cote": 3.72,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Système 2 sur 3 : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Mixte",
+   "cote": 3.2,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Vérifié",
+   "cote": 3.73,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Prudent : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Prudent",
-   "cote": 1.64,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+   "cote": 1.46,
+   "avis": "joue",
+   "phrase": "👍 Je joue : l'IA confirme 1 match sur 2."
   },
   {
    "ticket": "Gros gain",
-   "cote": 8.5,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+   "cote": 8.46,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   },
   {
    "ticket": "Gros gain n°2",
-   "cote": 9.06,
+   "cote": 7.39,
    "avis": "joue",
    "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   },
   {
    "ticket": "Gros gain n°3",
-   "cote": 7.29,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 8.16,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 2.02,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+   "cote": 2.0,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   }
  ],
  "bilan": {

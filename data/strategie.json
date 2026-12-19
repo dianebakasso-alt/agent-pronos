@@ -1,42 +1,42 @@
 {
  "jour": "2026-12-19",
  "budget": 10.0,
- "engage": 10.0,
- "reserve": 0.0,
+ "engage": 7.5,
+ "reserve": 2.5,
  "bataille": {
   "cle": "mixte:2026-12-19",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 3.62,
-  "proba": 0.2904,
+  "cote": 3.2,
+  "proba": 0.3282,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
   "terrain_n": 57,
   "terrain_roi": 0.064,
   "ids": [
-   "439982f89ee76381e6b9beec6f53e9a4",
-   "f3b6e395fb327ab70a2c83978303586a",
-   "9789a7f8225a374b763c6b2b9c925168"
+   "e94f5c71026ade0f402b327edd012325",
+   "9789a7f8225a374b763c6b2b9c925168",
+   "f3b6e395fb327ab70a2c83978303586a"
   ],
   "matchs": [
    {
-    "nom": "Mito HollyHock–FC Tokyo",
-    "pari": "Victoire FC Tokyo",
-    "debut": "2026-12-19T05:00:00Z"
-   },
-   {
-    "nom": "Real Sociedad B–Córdoba",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-19T17:30:00Z"
+    "nom": "Galatasaray–Alanyaspor",
+    "pari": "Victoire Galatasaray",
+    "debut": "2026-12-19T16:00:00Z"
    },
    {
     "nom": "Bristol City–Cardiff City",
     "pari": "Les 2 équipes marquent",
     "debut": "2026-12-19T12:30:00Z"
+   },
+   {
+    "nom": "Real Sociedad B–Córdoba",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-19T17:30:00Z"
    }
   ],
-  "debut": "2026-12-19T05:00:00Z",
+  "debut": "2026-12-19T12:30:00Z",
   "refus": null,
   "role": "bataille",
   "mise": 5.0
@@ -45,36 +45,36 @@
   "cle": "mixte:2026-12-19",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 3.62,
-  "proba": 0.2904,
+  "cote": 3.2,
+  "proba": 0.3282,
   "retour": 1.05,
-  "avis": "joue",
+  "avis": "petit",
   "eviter": [],
   "terrain_n": 57,
   "terrain_roi": 0.064,
   "ids": [
-   "439982f89ee76381e6b9beec6f53e9a4",
-   "f3b6e395fb327ab70a2c83978303586a",
-   "9789a7f8225a374b763c6b2b9c925168"
+   "e94f5c71026ade0f402b327edd012325",
+   "9789a7f8225a374b763c6b2b9c925168",
+   "f3b6e395fb327ab70a2c83978303586a"
   ],
   "matchs": [
    {
-    "nom": "Mito HollyHock–FC Tokyo",
-    "pari": "Victoire FC Tokyo",
-    "debut": "2026-12-19T05:00:00Z"
-   },
-   {
-    "nom": "Real Sociedad B–Córdoba",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-19T17:30:00Z"
+    "nom": "Galatasaray–Alanyaspor",
+    "pari": "Victoire Galatasaray",
+    "debut": "2026-12-19T16:00:00Z"
    },
    {
     "nom": "Bristol City–Cardiff City",
     "pari": "Les 2 équipes marquent",
     "debut": "2026-12-19T12:30:00Z"
+   },
+   {
+    "nom": "Real Sociedad B–Córdoba",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-19T17:30:00Z"
    }
   ],
-  "debut": "2026-12-19T05:00:00Z",
+  "debut": "2026-12-19T12:30:00Z",
   "refus": null
  },
  "plan": [
@@ -82,36 +82,36 @@
    "cle": "mixte:2026-12-19",
    "nom": "Mixte",
    "style": "mixte",
-   "cote": 3.62,
-   "proba": 0.2904,
+   "cote": 3.2,
+   "proba": 0.3282,
    "retour": 1.05,
-   "avis": "joue",
+   "avis": "petit",
    "eviter": [],
    "terrain_n": 57,
    "terrain_roi": 0.064,
    "ids": [
-    "439982f89ee76381e6b9beec6f53e9a4",
-    "f3b6e395fb327ab70a2c83978303586a",
-    "9789a7f8225a374b763c6b2b9c925168"
+    "e94f5c71026ade0f402b327edd012325",
+    "9789a7f8225a374b763c6b2b9c925168",
+    "f3b6e395fb327ab70a2c83978303586a"
    ],
    "matchs": [
     {
-     "nom": "Mito HollyHock–FC Tokyo",
-     "pari": "Victoire FC Tokyo",
-     "debut": "2026-12-19T05:00:00Z"
-    },
-    {
-     "nom": "Real Sociedad B–Córdoba",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-19T17:30:00Z"
+     "nom": "Galatasaray–Alanyaspor",
+     "pari": "Victoire Galatasaray",
+     "debut": "2026-12-19T16:00:00Z"
     },
     {
      "nom": "Bristol City–Cardiff City",
      "pari": "Les 2 équipes marquent",
      "debut": "2026-12-19T12:30:00Z"
+    },
+    {
+     "nom": "Real Sociedad B–Córdoba",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-19T17:30:00Z"
     }
    ],
-   "debut": "2026-12-19T05:00:00Z",
+   "debut": "2026-12-19T12:30:00Z",
    "refus": null,
    "role": "bataille",
    "mise": 5.0
@@ -120,29 +120,29 @@
    "cle": "mixte_gros:2026-12-19:2",
    "nom": "Mixte gros gain n°2",
    "style": "mixte_gros",
-   "cote": 7.96,
-   "proba": 0.1319,
+   "cote": 9.68,
+   "proba": 0.1084,
    "retour": 1.05,
    "avis": "joue",
    "eviter": [],
    "terrain_n": 52,
    "terrain_roi": 0.158,
    "ids": [
-    "8ac5b003b54f97671b2b630b57721a36",
-    "48d2b1af534ebfc20c250fda88abd2dd",
+    "02ace7616ffddd2ba9e6334067f28600",
+    "03d1f4b1fddf44d9feb5ef15bd00c6bb",
     "02a309d2f49e07bee2584817a13e563e",
     "1f28fe807b802cbad109dce6cc6c4d7c"
    ],
    "matchs": [
     {
-     "nom": "Basaksehir–Erzurum BB",
-     "pari": "Victoire Basaksehir",
-     "debut": "2026-12-19T13:00:00Z"
+     "nom": "Southampton–Blackburn Rovers",
+     "pari": "Victoire Southampton",
+     "debut": "2026-12-19T15:00:00Z"
     },
     {
-     "nom": "Kashima Antlers–Tokyo Verdy",
-     "pari": "Victoire Kashima Antlers",
-     "debut": "2026-12-19T06:00:00Z"
+     "nom": "Almería–Real Valladolid CF",
+     "pari": "Victoire Almería",
+     "debut": "2026-12-19T20:00:00Z"
     },
     {
      "nom": "FC Lausanne-Sport–FC St Gallen",
@@ -155,40 +155,8 @@
      "debut": "2026-12-19T12:00:00Z"
     }
    ],
-   "debut": "2026-12-19T06:00:00Z",
+   "debut": "2026-12-19T12:00:00Z",
    "refus": null,
-   "role": "renfort",
-   "mise": 2.5
-  },
-  {
-   "cle": "equilibre:2026-12-19",
-   "nom": "Équilibré",
-   "style": "equilibre",
-   "cote": 4.59,
-   "proba": 0.2169,
-   "retour": 0.996,
-   "avis": "joue",
-   "eviter": [],
-   "terrain_n": 56,
-   "terrain_roi": 0.136,
-   "ids": [
-    "c3c8b5c72e53fb3d2c14c80f663a40d7",
-    "76c434b093cf6163bba4f0ae684cf239"
-   ],
-   "matchs": [
-    {
-     "nom": "JEF United Chiba–Cerezo Osaka",
-     "pari": "Victoire JEF United Chiba",
-     "debut": "2026-12-19T04:00:00Z"
-    },
-    {
-     "nom": "AE Kifisia FC–Atromitos Athens",
-     "pari": "Victoire AE Kifisia FC",
-     "debut": "2026-12-19T18:00:00Z"
-    }
-   ],
-   "debut": "2026-12-19T04:00:00Z",
-   "refus": "le prix ne paie pas assez le risque (1,00 € rendus pour 1 €)",
    "role": "renfort",
    "mise": 2.5
   }
@@ -197,34 +165,39 @@
  "semaine": -7.85,
  "ecartes": [
   {
+   "nom": "Équilibré",
+   "cote": 3.72,
+   "raison": "le prix ne paie pas assez le risque (0,88 € rendus pour 1 €)"
+  },
+  {
    "nom": "Vérifié",
-   "cote": 3.76,
+   "cote": 3.73,
    "raison": "terrain inconnu (trop peu de tickets de ce type réglés)"
   },
   {
    "nom": "Prudent",
-   "cote": 1.64,
+   "cote": 1.46,
    "raison": "ce type de ticket perd sur la durée (-2 %)"
   },
   {
    "nom": "Gros gain",
-   "cote": 8.5,
+   "cote": 8.46,
    "raison": "ce type de ticket perd sur la durée (-5 %)"
   },
   {
    "nom": "Gros gain n°2",
-   "cote": 9.06,
+   "cote": 7.39,
    "raison": "ce type de ticket perd sur la durée (-5 %)"
   },
   {
    "nom": "Gros gain n°3",
-   "cote": 7.29,
+   "cote": 8.16,
    "raison": "ce type de ticket perd sur la durée (-5 %)"
   },
   {
    "nom": "Système 2 sur 3",
-   "cote": 2.02,
-   "raison": "le prix ne paie pas assez le risque (0,91 € rendus pour 1 €)"
+   "cote": 2.0,
+   "raison": "le prix ne paie pas assez le risque (0,90 € rendus pour 1 €)"
   }
  ],
  "favoris": [
@@ -263,7 +236,7 @@
    "coup": {
     "nom": "Mixte",
     "cote": 2.75,
-    "proba": 0.3815,
+    "proba": 0.3823,
     "retour": 1.05,
     "matchs": [
      {
@@ -289,11 +262,16 @@
    "jour": "2026-12-21",
    "nom_jour": "lundi",
    "coup": {
-    "nom": "Buts",
-    "cote": 3.55,
-    "proba": 0.2958,
+    "nom": "Mixte",
+    "cote": 3.5,
+    "proba": 0.3001,
     "retour": 1.05,
     "matchs": [
+     {
+      "nom": "Trabzonspor–Kocaelispor",
+      "pari": "Victoire Trabzonspor",
+      "debut": "2026-12-21T17:00:00Z"
+     },
      {
       "nom": "Al-Riyadh–Al-Hilal",
       "pari": "Plus de 2,5 buts",
@@ -301,11 +279,6 @@
      },
      {
       "nom": "Al-Ittihad–Al-Shabab",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-21T17:00:00Z"
-     },
-     {
-      "nom": "Trabzonspor–Kocaelispor",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-21T17:00:00Z"
      }
@@ -459,5 +432,5 @@
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 3,62 : Mito HollyHock, Real Sociedad B, Bristol City), 5 €, avant 6 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Mixte (cote 3,20 : Galatasaray, Bristol City, Real Sociedad B), 5 €, avant 13 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }

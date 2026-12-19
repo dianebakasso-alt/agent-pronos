@@ -1,13 +1,12 @@
 {
  "ligues": {
-  "soccer_usa_mls": 0,
   "soccer_japan_j_league": 8,
   "soccer_turkey_super_league": 7,
   "soccer_germany_bundesliga2": 7,
   "soccer_epl": 17,
   "soccer_efl_champ": 23,
-  "soccer_spain_la_liga": 10,
   "soccer_spain_segunda_division": 11,
+  "soccer_spain_la_liga": 10,
   "soccer_italy_serie_a": 8,
   "soccer_italy_serie_b": 10,
   "soccer_germany_bundesliga": 8,
@@ -18,11 +17,8 @@
   "soccer_portugal_primeira_liga": 9,
   "soccer_saudi_arabia_pro_league": 2
  },
- "relies": 124,
+ "relies": 120,
  "manques": [
-  "soccer_usa_mls: Vancouver Whitecaps FC - New England Revolution",
-  "soccer_japan_j_league: JEF United Chiba - Cerezo Osaka",
-  "soccer_japan_j_league: Kyoto Purple Sanga - Fagiano Okayama",
   "soccer_switzerland_superleague: FC Lausanne-Sport - FC St Gallen",
   "soccer_switzerland_superleague: Grasshopper Zürich - FC Luzern",
   "soccer_switzerland_superleague: FC Vaduz - FC Lugano",

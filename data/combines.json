@@ -2291,8 +2291,8 @@
   "proba": 0.2341,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "031608049d93acb4e000b0a6b522003c",
@@ -2315,7 +2315,10 @@
     "exterieur": "Cremonese",
     "pari": "Victoire Hellas Verona",
     "court": "1",
-    "cote": 1.73
+    "cote": 1.73,
+    "res": "N",
+    "score": "2-2",
+    "ok": false
    }
   ]
  },
