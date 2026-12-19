@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2362,
+  "fin": "matchs de championnat. Osimhen et Leao sont absents, mais le 1 est très probable ; à 1.15, la marge de gain est quasi nulle, donc pas de vraie valeur.\"},\n{\"n\": 6, \"verdict\": \"prudence\", \"pari\": \"1\", \"raison\": \"Je n'ai pas pu vérifier l'actu (blessés, suspensions, compositions) de ce match, faute de recherches disponibles : ce verdict repose uniquement sur les stats. Rome est en forme (4 victoires sur 5 à domicile, 0,8 but encaissé par match) face à une Juventus qui gagne rarement à l'extérieur (1 victoire sur 5), mais sans info sur les absents, le 1 à 1.89 reste à jouer avec prudence.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 56241,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 7008,
+   "output_tokens_details": {
+    "thinking_tokens": 5505
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

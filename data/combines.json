@@ -2318,5 +2318,37 @@
     "cote": 1.73
    }
   ]
+ },
+ {
+  "jour": "2026-12-19",
+  "bookmaker": "Betclic (FR)",
+  "cote": 4.59,
+  "proba": 0.2168,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "c3c8b5c72e53fb3d2c14c80f663a40d7",
+    "sport_key": "soccer_japan_j_league",
+    "date": "2026-12-19T04:00:00Z",
+    "domicile": "JEF United Chiba",
+    "exterieur": "Cerezo Osaka",
+    "pari": "Victoire JEF United Chiba",
+    "court": "1",
+    "cote": 2.32
+   },
+   {
+    "id": "76c434b093cf6163bba4f0ae684cf239",
+    "sport_key": "soccer_greece_super_league",
+    "date": "2026-12-19T18:00:00Z",
+    "domicile": "AE Kifisia FC",
+    "exterieur": "Atromitos Athens",
+    "pari": "Victoire AE Kifisia FC",
+    "court": "1",
+    "cote": 1.98
+   }
+  ]
  }
 ]
