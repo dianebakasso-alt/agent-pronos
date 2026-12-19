@@ -1127,9 +1127,8 @@ def main():
         for x in j["maison"]:
             al = [ALERTES_ROUGES[t] for t in autopsie.traits_jambe({"court": "1", "cote": x["cote"], "proba": x["proba"]}, x["match"])
                   if t in ALERTES_ROUGES]
-            if al and x.get("prix_ok", True):
-                x["prix_ok"] = False
-                x["faute"] = (x.get("faute") or []) + al
+            if al:   # 🔍 à étudier, pas écarté (19/12) : le chasseur de fautes n'écarte que ce qui est prouvé
+                x["a_etudier"] = list(dict.fromkeys((x.get("a_etudier") or []) + al))
         j["duo"] = moteur.duo(j["analyses"])                  # 🤝 Pinnacle dit qui gagne + l'IA d'accord
         for x in j["duo"]:   # 🛑 + les alertes rouges (série noire, aucune victoire à domicile…) : le crible avait vu juste le 18/12
             al = [ALERTES_ROUGES[t] for t in autopsie.traits_jambe({"court": x["court"], "cote": x["cote"], "proba": x["proba"]}, x["match"])

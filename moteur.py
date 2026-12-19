@@ -967,38 +967,52 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                  "bookmaker": i.get("bookmaker"), "edge": i["proba"] * i["cote"] - 1,
                  "prix_ok": cote_mini is None or i["cote"] >= cote_mini - 1e-9, "atouts": atouts_maison(m),
                  "forme": forme_comparee(hist, m["domicile"], m["exterieur"], m.get("debut"), m.get("espn"))}
-            if fautes is not None:   # 🕵️ les fautes connues : écarté du « bon prix »
+            etude = []   # 🔍 à étudier (19/12) : signaux montrés avec leur passé, sans écarter le pari
+            if fautes is not None:   # 🕵️ seules les fautes PROUVÉES par le chasseur de fautes écartent le pari
                 import autopsie
                 tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m) \
                     + ([x["forme"]["trait"]] if x["forme"] else []) \
                     + _traits_caractere(m.get("espn"), m.get("debut"), m.get("caractere"))
                 f = [fautes[t]["nom"] for t in tr if (fautes.get(t) or {}).get("actif")]
-                if (m.get("verdict_ia") or {}).get("verdict") == "eviter":
-                    f.append("l'IA a lu l'actu et dit d'éviter ce match")
                 if f:
                     x["faute"] = f
                     x["prix_ok"] = False
+                for t in dict.fromkeys(tr):
+                    fa = fautes.get(t)
+                    if fa and not fa.get("actif"):
+                        etude.append(_passe_signal(fa))
                 try:   # 🔬 l'analyse avant de lâcher le pari : bookmakers d'accord, actu, caractère jugé par le bilan
                     import caractere
                     an = caractere.analyse_pari(m, "1", i["proba"], i["cote"])
                     x["analyse"] = an
                     if an["verdict"] != "jouer":
-                        x["faute"] = (x.get("faute") or []) + [c for c in an["contre"] if c not in (x.get("faute") or [])]
-                        x["prix_ok"] = False
+                        etude += [c for c in an["contre"] if c not in etude]
                 except Exception:
                     pass
-            if pin is not None:   # 📌 règle Pinnacle : la cote doit dépasser la cote juste de Pinnacle (corrigée)
+            if pin is not None:   # 📌 prix juste de Pinnacle (pour info)
                 pp = ((m.get("probas_bk") or {}).get("pinnacle") or {}).get("1")
                 if pp:
                     x["p_pinnacle"] = round(pp, 4)
                     x["cote_min_pin"] = round(1 / (pp * pin["facteur"]), 2)
-                    x["prix_pin_ok"] = x["cote"] >= x["cote_min_pin"] - 1e-9   # pour info : la cote n'est plus un critère
-                # 🤝 Pinnacle + IA (18/12) : le pari maison (rentable) se joue seulement s'ils ne sont pas contre
-                x["duo"] = accord_duo(m, "1", pas_contre=True)   # rentable + pas de désaccord Pinnacle / IA
+                    x["prix_pin_ok"] = x["cote"] >= x["cote_min_pin"] - 1e-9
+                # 🤝 Pinnacle + IA : un désaccord est à étudier (le carnet dira s'il faut l'écouter), pas une exclusion
+                x["duo"] = accord_duo(m, "1", pas_contre=True)
                 if x["duo"]["accord"] != "oui":
-                    x["prix_ok"] = False
+                    d = x["duo"]
+                    txt = f"désaccord Pinnacle + IA : {d.get('pourquoi') or 'désaccord'}"
+                    if d.get("ia") and fautes and fautes.get("doute_ia"):
+                        txt += " — " + _passe_signal(fautes["doute_ia"], court=True)
+                    etude.insert(0, txt)
+            if etude:
+                x["a_etudier"] = etude
             out.append(x)
     return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
+
+
+def _passe_signal(fa, court=False):
+    """« match piège : par le passé 22 passés sur 37 (+9 %) »"""
+    t = f'par le passé {fa["gagnes"]} passés sur {fa["n"]} ({fa["roi"] * 100:+.0f} %)'
+    return t if court else f'{fa["nom"]} : {t}'
 
 
 def atouts_maison(m):

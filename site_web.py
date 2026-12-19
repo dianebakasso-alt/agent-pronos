@@ -1009,6 +1009,9 @@ def _verdict_simple(x):
     an = x.get("analyse")
     if not an:
         return ""
+    if x.get("prix_ok") and x.get("a_etudier") and not x.get("faute"):   # 🔍 pari maison : à jouer, signaux à étudier
+        et = "".join(f"<br>🔍 {e(t)}" for t in x["a_etudier"][:4])
+        return f'<small class="vd vd-ok">✅ À jouer · à étudier :{et}</small>'
     raisons = list(dict.fromkeys((an.get("contre") or []) + list(x.get("faute") or [])))
     du = x.get("duo")
     if du and du.get("accord") != "oui":   # 🤝 duo Pinnacle + IA : la première raison
@@ -1130,9 +1133,9 @@ def section_pistes(j):
                 f'elle gagne <b>{r["gagnes"] / max(1, r["n"]) * 100:.0f} %</b> du temps, plus que ce qu\'annoncent les bookmakers. '
                 f'Mais ça ne paie que si la cote est assez haute : <b>à {cm} ou plus, {sg(ok)}</b> ({ok["n"]} paris) ; '
                 f'en dessous, {sg(bas)} ({bas["n"]} paris).</p>')
-        out += ('<p class="note">🤝 <b>Pinnacle + IA doivent être d\'accord</b> : le pari maison (la méthode rentable) ne se joue que si '
-                'Pinnacle met l\'équipe qui reçoit devant (sa plus grosse chance) <b>et</b> que l\'IA, si elle a lu l\'actu, ne dit pas le contraire. '
-                'L\'un des deux contre = on ne joue pas. Les alertes rouges restent. La cote n\'est pas un critère.</p>')
+        out += ('<p class="note">🔍 <b>Le pari maison n\'est plus écarté par les alertes</b> (19/12) : chaque signal (désaccord Pinnacle + IA, '
+                'match piège, série noire…) est affiché « à étudier » avec ce qu\'il a donné par le passé sur le carnet. '
+                'Seul un signal <b>prouvé perdant</b> par le chasseur de fautes écarte un pari. Exemple : « match piège » est passé 22 fois sur 37 (+9 %).</p>')
         sv, so, dj = rg["suivi"], rg["suivi_ok"], rg.get("dernier")
         if sv["n"]:
             out += (f'<p class="note">🧪 Suivi depuis le 12/12 : <b>{sv["gagnes"]} passés sur {sv["n"]}</b> ({sg(sv)})'

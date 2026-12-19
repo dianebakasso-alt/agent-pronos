@@ -604,11 +604,13 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
             p = par_cle[cle]   # 🤝 duo : l'avis de l'IA peut arriver plus tard dans la journée
             if p.get("statut") == "en attente":
                 p["prix_ok"], p["duo"] = x.get("prix_ok", x.get("jouer", True)), x["duo"]
+                p["faute"], p["a_etudier"] = list(x.get("faute") or []), list(x.get("a_etudier") or [])
                 p["cote"] = p["jambes"][0]["cote"] = round(x["cote"], 2)
                 for k in ("p_pinnacle", "cote_min_pin"):
                     if k in x:
                         p[k] = x[k]
                 p["faute"] = list(x.get("faute") or [])   # pourquoi il n'est pas à jouer (alertes)
+                p["a_etudier"] = list(x.get("a_etudier") or [])
                 p["maj_prix"] = maintenant.isoformat(timespec="minutes")
             continue
         if cle in cles and "cote_min_pin" in x and _dt(m["debut"]) > maintenant:
@@ -627,10 +629,11 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         if x.get("atouts"):   # 🏰 forteresse / 🎯 bête noire : suivis pour savoir s'ils comptent vraiment
             jb["atouts"] = sorted(x["atouts"])
         carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
-        cles.add(cle)   # pas de doublon (ex. le même pari conseillé pour deux bonus)
+        cles.add(cle)
+        par_cle[cle] = carnet[-1]   # pas de doublon (ex. le même pari conseillé pour deux bonus)
         if "prix_ok" in x:   # pari maison : la cote atteignait-elle la cote minimum ?
             carnet[-1]["prix_ok"] = x["prix_ok"]
-        for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type", "faute"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
+        for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type", "faute", "a_etudier"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
             if k in x:
                 carnet[-1][k] = x[k]
     if cat == "maison" and any("cote_min_pin" in x for x in paris):
