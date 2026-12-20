@@ -5268,5 +5268,107 @@
    "N": 3.75,
    "2": 3.95
   }
+ },
+ "3696f180e157affafd42bcf81e2e1f5f": {
+  "jour": "2026-12-20",
+  "domicile": "Venezia",
+  "exterieur": "Monza",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4028,
+   "N": 0.2782,
+   "2": 0.3191
+  },
+  "cotes": {
+   "1": 2.33,
+   "N": 3.43,
+   "2": 2.93
+  }
+ },
+ "895db0c9cbd7d637d1f638734de9a2de": {
+  "jour": "2026-12-20",
+  "domicile": "US Catanzaro 1929",
+  "exterieur": "Arezzo",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4455,
+   "N": 0.2642,
+   "2": 0.1984
+  },
+  "cotes": {
+   "1": 1.62,
+   "N": 3.32,
+   "2": 4.95
+  }
+ },
+ "4458ac886f839280934619191faf76be": {
+  "jour": "2026-12-20",
+  "domicile": "Olympiakos Piraeus",
+  "exterieur": "Panetolikos Agrinio",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.8675,
+   "N": 0.0963,
+   "2": 0.0362
+  },
+  "cotes": {
+   "1": 1.04,
+   "N": 7.75,
+   "2": 30.0
+  }
+ },
+ "b6df888a4e89e3e431437e7d5bc8c56b": {
+  "jour": "2026-12-20",
+  "domicile": "Alavés",
+  "exterieur": "Elche CF",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5284,
+   "N": 0.2536,
+   "2": 0.218
+  },
+  "cotes": {
+   "1": 1.72,
+   "N": 3.65,
+   "2": 4.45
+  }
+ },
+ "64ebd69afb820c20cacf734c23e4325e": {
+  "jour": "2026-12-20",
+  "domicile": "PSV Eindhoven",
+  "exterieur": "FC Zwolle",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.7796,
+   "N": 0.1215,
+   "2": 0.0988
+  },
+  "cotes": {
+   "1": 1.09,
+   "N": 8.25,
+   "2": 12.75
+  }
+ },
+ "552b63b2a82982737926242c050629ef": {
+  "jour": "2026-12-20",
+  "domicile": "Atalanta BC",
+  "exterieur": "Napoli",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.3888,
+   "N": 0.2417,
+   "2": 0.3695
+  },
+  "cotes": {
+   "1": 2.4,
+   "N": 3.78,
+   "2": 2.52
+  }
  }
 }

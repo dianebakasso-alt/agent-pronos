@@ -1,28 +1,27 @@
 {
  "ligues": {
-  "soccer_turkey_super_league": 7,
-  "soccer_germany_bundesliga2": 7,
-  "soccer_epl": 17,
-  "soccer_efl_champ": 23,
-  "soccer_spain_segunda_division": 11,
-  "soccer_spain_la_liga": 10,
-  "soccer_italy_serie_a": 8,
-  "soccer_italy_serie_b": 10,
-  "soccer_germany_bundesliga": 8,
+  "soccer_turkey_super_league": 4,
+  "soccer_netherlands_eredivisie": 5,
+  "soccer_italy_serie_a": 5,
+  "soccer_germany_bundesliga2": 3,
   "soccer_belgium_first_div": 13,
-  "soccer_greece_super_league": 8,
-  "soccer_netherlands_eredivisie": 8,
+  "soccer_spain_segunda_division": 6,
   "soccer_switzerland_superleague": 0,
-  "soccer_portugal_primeira_liga": 9,
-  "soccer_saudi_arabia_pro_league": 2
+  "soccer_spain_la_liga": 6,
+  "soccer_italy_serie_b": 12,
+  "soccer_epl": 15,
+  "soccer_germany_bundesliga": 3,
+  "soccer_greece_super_league": 5,
+  "soccer_portugal_primeira_liga": 8,
+  "soccer_saudi_arabia_pro_league": 2,
+  "soccer_norway_eliteserien": 0
  },
- "relies": 116,
+ "relies": 66,
  "manques": [
-  "soccer_switzerland_superleague: FC Lausanne-Sport - FC St Gallen",
-  "soccer_switzerland_superleague: Grasshopper Zürich - FC Luzern",
   "soccer_switzerland_superleague: FC Vaduz - FC Lugano",
   "soccer_switzerland_superleague: Servette - BSC Young Boys",
-  "soccer_switzerland_superleague: FC Thun - FC Sion"
+  "soccer_switzerland_superleague: FC Thun - FC Sion",
+  "soccer_norway_eliteserien: HamKam - Kongsvinger"
  ],
  "europe": 18,
  "fatigue": 10

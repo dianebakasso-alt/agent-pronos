@@ -1,281 +1,243 @@
 {
- "jour": "2026-12-19",
+ "jour": "2026-12-20",
  "budget": 10.0,
  "engage": 7.5,
  "reserve": 2.5,
  "bataille": {
-  "cle": "mixte:2026-12-19",
+  "cle": "mixte:2026-12-20",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 3.2,
-  "proba": 0.3282,
+  "cote": 3.39,
+  "proba": 0.3099,
   "retour": 1.05,
-  "avis": "petit",
+  "avis": "joue",
   "eviter": [],
   "terrain_n": 58,
   "terrain_roi": 0.046,
   "ids": [
-   "e94f5c71026ade0f402b327edd012325",
-   "9789a7f8225a374b763c6b2b9c925168",
-   "f3b6e395fb327ab70a2c83978303586a"
+   "132facbf6ef2a7f8791d6a0b23353b2e",
+   "593bcd45094c3d311ec8ab0ce33ccd34",
+   "f0911db757ebea907bf7ea4eef2884e8"
   ],
   "matchs": [
    {
-    "nom": "Galatasaray–Alanyaspor",
-    "pari": "Victoire Galatasaray",
-    "debut": "2026-12-19T16:00:00Z"
+    "nom": "Besiktas JK–Çaykur Rizespor",
+    "pari": "Victoire Besiktas JK",
+    "debut": "2026-12-20T16:00:00Z"
    },
    {
-    "nom": "Bristol City–Cardiff City",
+    "nom": "FC Thun–FC Sion",
     "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-19T12:30:00Z"
+    "debut": "2026-12-20T15:30:00Z"
    },
    {
-    "nom": "Real Sociedad B–Córdoba",
+    "nom": "1. FC Heidenheim–Eintracht Braunschweig",
     "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-19T17:30:00Z"
+    "debut": "2026-12-20T12:30:00Z"
    }
   ],
-  "debut": "2026-12-19T12:30:00Z",
+  "debut": "2026-12-20T12:30:00Z",
   "refus": null,
   "role": "bataille",
   "mise": 5.0
  },
  "candidat_bataille": {
-  "cle": "mixte:2026-12-19",
+  "cle": "mixte:2026-12-20",
   "nom": "Mixte",
   "style": "mixte",
-  "cote": 3.2,
-  "proba": 0.3282,
+  "cote": 3.39,
+  "proba": 0.3099,
   "retour": 1.05,
-  "avis": "petit",
+  "avis": "joue",
   "eviter": [],
   "terrain_n": 58,
   "terrain_roi": 0.046,
   "ids": [
-   "e94f5c71026ade0f402b327edd012325",
-   "9789a7f8225a374b763c6b2b9c925168",
-   "f3b6e395fb327ab70a2c83978303586a"
+   "132facbf6ef2a7f8791d6a0b23353b2e",
+   "593bcd45094c3d311ec8ab0ce33ccd34",
+   "f0911db757ebea907bf7ea4eef2884e8"
   ],
   "matchs": [
    {
-    "nom": "Galatasaray–Alanyaspor",
-    "pari": "Victoire Galatasaray",
-    "debut": "2026-12-19T16:00:00Z"
+    "nom": "Besiktas JK–Çaykur Rizespor",
+    "pari": "Victoire Besiktas JK",
+    "debut": "2026-12-20T16:00:00Z"
    },
    {
-    "nom": "Bristol City–Cardiff City",
+    "nom": "FC Thun–FC Sion",
     "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-19T12:30:00Z"
+    "debut": "2026-12-20T15:30:00Z"
    },
    {
-    "nom": "Real Sociedad B–Córdoba",
+    "nom": "1. FC Heidenheim–Eintracht Braunschweig",
     "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-19T17:30:00Z"
+    "debut": "2026-12-20T12:30:00Z"
    }
   ],
-  "debut": "2026-12-19T12:30:00Z",
+  "debut": "2026-12-20T12:30:00Z",
   "refus": null
  },
  "plan": [
   {
-   "cle": "mixte:2026-12-19",
+   "cle": "mixte:2026-12-20",
    "nom": "Mixte",
    "style": "mixte",
-   "cote": 3.2,
-   "proba": 0.3282,
+   "cote": 3.39,
+   "proba": 0.3099,
    "retour": 1.05,
-   "avis": "petit",
+   "avis": "joue",
    "eviter": [],
    "terrain_n": 58,
    "terrain_roi": 0.046,
    "ids": [
-    "e94f5c71026ade0f402b327edd012325",
-    "9789a7f8225a374b763c6b2b9c925168",
-    "f3b6e395fb327ab70a2c83978303586a"
+    "132facbf6ef2a7f8791d6a0b23353b2e",
+    "593bcd45094c3d311ec8ab0ce33ccd34",
+    "f0911db757ebea907bf7ea4eef2884e8"
    ],
    "matchs": [
     {
-     "nom": "Galatasaray–Alanyaspor",
-     "pari": "Victoire Galatasaray",
-     "debut": "2026-12-19T16:00:00Z"
+     "nom": "Besiktas JK–Çaykur Rizespor",
+     "pari": "Victoire Besiktas JK",
+     "debut": "2026-12-20T16:00:00Z"
     },
     {
-     "nom": "Bristol City–Cardiff City",
+     "nom": "FC Thun–FC Sion",
      "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-19T12:30:00Z"
+     "debut": "2026-12-20T15:30:00Z"
     },
     {
-     "nom": "Real Sociedad B–Córdoba",
+     "nom": "1. FC Heidenheim–Eintracht Braunschweig",
      "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-19T17:30:00Z"
+     "debut": "2026-12-20T12:30:00Z"
     }
    ],
-   "debut": "2026-12-19T12:30:00Z",
+   "debut": "2026-12-20T12:30:00Z",
    "refus": null,
    "role": "bataille",
    "mise": 5.0
   },
   {
-   "cle": "mixte_gros:2026-12-19:2",
+   "cle": "mixte_gros:2026-12-20:2",
    "nom": "Mixte gros gain n°2",
    "style": "mixte_gros",
-   "cote": 9.68,
-   "proba": 0.1084,
+   "cote": 8.02,
+   "proba": 0.1309,
    "retour": 1.05,
    "avis": "joue",
    "eviter": [],
-   "terrain_n": 52,
-   "terrain_roi": 0.158,
+   "terrain_n": 53,
+   "terrain_roi": 0.136,
    "ids": [
-    "02ace7616ffddd2ba9e6334067f28600",
-    "03d1f4b1fddf44d9feb5ef15bd00c6bb",
-    "02a309d2f49e07bee2584817a13e563e",
-    "1f28fe807b802cbad109dce6cc6c4d7c"
+    "4ecd47d7e9602493f6177baab8226f98",
+    "e88854a881046ceb9af7bb36f2aa019d",
+    "14ae68bd710391eadfb3b79640bfd3c5",
+    "ee7b5dfe96f21f199ef99fdf31d4ebf8"
    ],
    "matchs": [
     {
-     "nom": "Southampton–Blackburn Rovers",
-     "pari": "Victoire Southampton",
-     "debut": "2026-12-19T15:00:00Z"
+     "nom": "CD Castellón–Granada CF",
+     "pari": "Victoire CD Castellón",
+     "debut": "2026-12-20T20:00:00Z"
     },
     {
-     "nom": "Almería–Real Valladolid CF",
-     "pari": "Victoire Almería",
-     "debut": "2026-12-19T20:00:00Z"
+     "nom": "Servette–BSC Young Boys",
+     "pari": "Victoire BSC Young Boys",
+     "debut": "2026-12-20T15:30:00Z"
     },
     {
-     "nom": "FC Lausanne-Sport–FC St Gallen",
+     "nom": "Union Saint-Gilloise–Club Brugge",
      "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-19T17:00:00Z"
+     "debut": "2026-12-20T17:30:00Z"
     },
     {
-     "nom": "Karlsruher SC–Dynamo Dresden",
+     "nom": "Westerlo–Gent",
      "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-19T12:00:00Z"
+     "debut": "2026-12-20T18:15:00Z"
     }
    ],
-   "debut": "2026-12-19T12:00:00Z",
+   "debut": "2026-12-20T15:30:00Z",
    "refus": null,
    "role": "renfort",
    "mise": 2.5
   }
  ],
  "retraite": false,
- "semaine": -7.85,
+ "semaine": -15.35,
  "ecartes": [
   {
    "nom": "Équilibré",
-   "cote": 3.72,
+   "cote": 3.98,
    "raison": "le prix ne paie pas assez le risque (0,88 € rendus pour 1 €)"
   },
   {
-   "nom": "Vérifié",
-   "cote": 3.73,
-   "raison": "terrain inconnu (trop peu de tickets de ce type réglés)"
-  },
-  {
-   "nom": "Prudent",
-   "cote": 1.46,
-   "raison": "ce type de ticket perd sur la durée (-4 %)"
-  },
-  {
    "nom": "Gros gain",
-   "cote": 8.46,
-   "raison": "ce type de ticket perd sur la durée (-5 %)"
+   "cote": 9.99,
+   "raison": "ce type de ticket perd sur la durée (-7 %)"
   },
   {
    "nom": "Gros gain n°2",
-   "cote": 7.39,
-   "raison": "ce type de ticket perd sur la durée (-5 %)"
+   "cote": 7.1,
+   "raison": "ce type de ticket perd sur la durée (-7 %)"
   },
   {
    "nom": "Gros gain n°3",
-   "cote": 8.16,
-   "raison": "ce type de ticket perd sur la durée (-5 %)"
+   "cote": 7.32,
+   "raison": "ce type de ticket perd sur la durée (-7 %)"
   },
   {
    "nom": "Système 2 sur 3",
-   "cote": 2.0,
-   "raison": "le prix ne paie pas assez le risque (0,90 € rendus pour 1 €)"
+   "cote": 2.21,
+   "raison": "le prix ne paie pas assez le risque (0,95 € rendus pour 1 €)"
   }
  ],
  "favoris": [
   {
-   "nom": "Augsburg–SC Paderborn",
-   "pari": "Nul ou Augsburg",
-   "note": 8.0,
-   "cote": 1.15,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.797,
-   "debut": "2026-12-19T14:30:00Z"
-  },
-  {
-   "nom": "Arouca–Casa Pia",
-   "pari": "Nul ou Arouca",
+   "nom": "Alavés–Elche CF",
+   "pari": "Nul ou Alavés",
    "note": 7.8,
-   "cote": 1.16,
+   "cote": 1.17,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.783,
-   "debut": "2026-12-19T20:30:00Z"
+   "proba": 0.782,
+   "debut": "2026-12-20T17:30:00Z"
   },
   {
-   "nom": "Leeds United–Fulham",
-   "pari": "Nul ou Leeds United",
-   "note": 7.7,
-   "cote": 1.18,
+   "nom": "Torino–Cagliari",
+   "pari": "Nul ou Torino",
+   "note": 7.6,
+   "cote": 1.25,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.772,
-   "debut": "2026-12-19T15:00:00Z"
+   "proba": 0.757,
+   "debut": "2026-12-20T14:00:00Z"
+  },
+  {
+   "nom": "Nottingham Forest–Everton",
+   "pari": "Nul ou Nottingham Forest",
+   "note": 7.3,
+   "cote": 1.3,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.733,
+   "debut": "2026-12-20T14:00:00Z"
   }
  ],
  "avance": [
   {
-   "jour": "2026-12-20",
-   "nom_jour": "dimanche",
-   "coup": {
-    "nom": "Mixte",
-    "cote": 2.75,
-    "proba": 0.3823,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Panathinaikos–Iraklis FC",
-      "pari": "Victoire Panathinaikos",
-      "debut": "2026-12-20T15:30:00Z"
-     },
-     {
-      "nom": "FC Thun–FC Sion",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T15:30:00Z"
-     },
-     {
-      "nom": "Besiktas JK–Çaykur Rizespor",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-20T16:00:00Z"
-     }
-    ],
-    "debut": "2026-12-20T15:30:00Z"
-   }
-  },
-  {
    "jour": "2026-12-21",
    "nom_jour": "lundi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.5,
-    "proba": 0.3001,
+    "nom": "Buts",
+    "cote": 3.14,
+    "proba": 0.334,
     "retour": 1.05,
     "matchs": [
-     {
-      "nom": "Trabzonspor–Kocaelispor",
-      "pari": "Victoire Trabzonspor",
-      "debut": "2026-12-21T17:00:00Z"
-     },
      {
       "nom": "Al-Riyadh–Al-Hilal",
       "pari": "Plus de 2,5 buts",
       "debut": "2026-12-21T14:45:00Z"
+     },
+     {
+      "nom": "HamKam–Kongsvinger",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-21T17:00:00Z"
      },
      {
       "nom": "Al-Ittihad–Al-Shabab",
@@ -305,21 +267,26 @@
    "jour": "2026-12-25",
    "nom_jour": "vendredi",
    "coup": null
+  },
+  {
+   "jour": "2026-12-26",
+   "nom_jour": "samedi",
+   "coup": null
   }
  ],
  "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
- "reste_semaine": 57.15,
+ "reste_semaine": 47.15,
  "favoris_bilan": {
-  "n": 165,
-  "gagnes": 125,
-  "roi": -0.077
+  "n": 181,
+  "gagnes": 137,
+  "roi": -0.078
  },
  "bilan": {
   "plan": {
-   "n": 5,
+   "n": 6,
    "gagnes": 1,
-   "mises": 25.0,
-   "gains": -12.85
+   "mises": 27.5,
+   "gains": -15.35
   },
   "bataille": {
    "n": 5,
@@ -421,7 +388,9 @@
      "role": "renfort",
      "mise": 2.5,
      "cote": 7.96,
-     "debut": "2026-12-19T06:00:00Z"
+     "debut": "2026-12-19T06:00:00Z",
+     "statut": "perdu",
+     "gain": -2.5
     },
     {
      "cle": "equilibre:2026-12-19",
@@ -432,7 +401,28 @@
      "debut": "2026-12-19T04:00:00Z"
     }
    ]
+  },
+  {
+   "jour": "2026-12-20",
+   "lignes": [
+    {
+     "cle": "mixte:2026-12-20",
+     "nom": "Mixte",
+     "role": "bataille",
+     "mise": 5.0,
+     "cote": 3.39,
+     "debut": "2026-12-20T12:30:00Z"
+    },
+    {
+     "cle": "mixte_gros:2026-12-20:2",
+     "nom": "Mixte gros gain n°2",
+     "role": "renfort",
+     "mise": 2.5,
+     "cote": 8.02,
+     "debut": "2026-12-20T15:30:00Z"
+    }
+   ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 3,20 : Galatasaray, Bristol City, Real Sociedad B), 5 €, avant 13 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "⚔️ Bataille du jour : Mixte (cote 3,39 : Besiktas JK, FC Thun, 1. FC Heidenheim), 5 €, avant 13 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }

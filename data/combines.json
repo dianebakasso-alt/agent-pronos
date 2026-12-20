@@ -2340,7 +2340,10 @@
     "exterieur": "Cerezo Osaka",
     "pari": "Victoire JEF United Chiba",
     "court": "1",
-    "cote": 2.32
+    "cote": 2.32,
+    "res": "1",
+    "score": "1-0",
+    "ok": true
    },
    {
     "id": "76c434b093cf6163bba4f0ae684cf239",
@@ -2351,6 +2354,38 @@
     "pari": "Victoire AE Kifisia FC",
     "court": "1",
     "cote": 1.98
+   }
+  ]
+ },
+ {
+  "jour": "2026-12-20",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.98,
+  "proba": 0.222,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "e00b62b544ba4129ded230c9b0070d16",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2026-12-20T14:00:00Z",
+    "domicile": "Torino",
+    "exterieur": "Cagliari",
+    "pari": "Victoire Torino",
+    "court": "1",
+    "cote": 2.05
+   },
+   {
+    "id": "cfdbc40962627b9044756e16a0cc7bb0",
+    "sport_key": "soccer_turkey_super_league",
+    "date": "2026-12-20T13:00:00Z",
+    "domicile": "Samsunspor",
+    "exterieur": "Gazişehir Gaziantep",
+    "pari": "Victoire Samsunspor",
+    "court": "1",
+    "cote": 1.94
    }
   ]
  }

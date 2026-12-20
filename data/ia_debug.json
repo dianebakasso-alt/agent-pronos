@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2433,
+  "fin": "chouten, Perišić, Pléa, Ouaissa, Gasiorowski, Mijnans et Mauro Júnior selon les sources). À 1.09, la cote ne laisse aucune marge à un pari 1 : même un favori écrasant ne vaut pas ce risque.\"}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu vérifier l'actualité de ce match (blessés, suspensions, rotations) faute de recherches disponibles, donc je ne peux rien garantir. Les seules infos disponibles (Atalanta sur un match européen à 3 jours, Napoli peu fiable à l'extérieur) ne dégagent pas d'avantage net, et les cotes 2.40 / 3.78 / 2.52 traduisent un match équilibré.\"}]}",
+  "usage": {
+   "input_tokens": 55803,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 4105,
+   "output_tokens_details": {
+    "thinking_tokens": 2555
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

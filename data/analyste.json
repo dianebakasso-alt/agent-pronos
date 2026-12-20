@@ -1,77 +1,65 @@
 {
- "jour": "2026-12-19",
+ "jour": "2026-12-20",
  "tickets": [
   {
-   "ticket": "Mixte gros gain",
-   "cote": 6.63,
+   "ticket": "Équilibré",
+   "cote": 3.98,
    "avis": "joue",
-   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 8.12,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Mixte gros gain n°2",
-   "cote": 9.68,
+   "cote": 8.02,
    "avis": "joue",
    "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
-   "ticket": "Équilibré",
-   "cote": 3.72,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Système 2 sur 3 : s'ils ratent, les deux tombent."
-  },
-  {
    "ticket": "Mixte",
-   "cote": 3.2,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
-  },
-  {
-   "ticket": "Vérifié",
-   "cote": 3.73,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Prudent : s'ils ratent, les deux tombent."
-  },
-  {
-   "ticket": "Prudent",
-   "cote": 1.46,
+   "cote": 3.39,
    "avis": "joue",
-   "phrase": "👍 Je joue : l'IA confirme 1 match sur 2."
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
   },
   {
    "ticket": "Gros gain",
-   "cote": 8.46,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
-  },
-  {
-   "ticket": "Gros gain n°2",
-   "cote": 7.39,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
-  },
-  {
-   "ticket": "Gros gain n°3",
-   "cote": 8.16,
+   "cote": 9.99,
    "avis": "petit",
    "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   },
   {
+   "ticket": "Gros gain n°2",
+   "cote": 7.1,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 7.32,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte : s'ils ratent, les deux tombent."
+  },
+  {
    "ticket": "Système 2 sur 3",
-   "cote": 2.0,
-   "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "cote": 2.21,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Mixte gros gain : s'ils ratent, les deux tombent."
   }
  ],
  "bilan": {
   "joue": {
-   "n": 33,
+   "n": 36,
    "gagnes": 9,
-   "roi": -0.059
+   "roi": -0.138
   },
   "petit": {
-   "n": 25,
+   "n": 26,
    "gagnes": 8,
-   "roi": -0.326
+   "roi": -0.352
   },
   "passe": {
    "n": 52,
