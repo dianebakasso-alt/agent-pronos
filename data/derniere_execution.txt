@@ -1,12 +1,10 @@
 1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…
-    🎟️ Combinés : +18% de rendement sur 59 tickets.
+    🎟️ Combinés : +23% de rendement sur 60 tickets.
 2/4 Recherche des championnats avec des matchs…
-    quota cotes : 12 championnat(s) aujourd'hui (264 crédits restants ce mois-ci)
-    ordre des championnats : Serie A +15 %, Süper Lig +14 %, Saudi Pro League +12 %, Liga 2 +3 %, 2. Bundesliga +0 %, Pro League +0 %, Ligue des champions -2 %, A-League -5 %
-    crédits malins : Serie A (palier 0, 5 matchs sous 48 h), Süper Lig (palier 0, 4 matchs sous 48 h), Saudi Pro League (palier 0, 2 matchs sous 48 h), Liga 2 (palier 0, 6 matchs sous 48 h), 2. Bundesliga (palier 0, 3 matchs sous 48 h), Pro League (palier 0, 4 matchs sous 48 h), Super League GRE (palier 0, 4 matchs sous 48 h), Eliteserien (palier 0, 1 matchs sous 48 h), Super League (palier 0, 3 matchs sous 48 h), Bundesliga (palier 0, 3 matchs sous 48 h), Serie B (palier 0, 2 matchs sous 48 h), Premier League (palier 0, 5 matchs sous 48 h)
-    12 championnats retenus
+    quota cotes : 0 championnat(s) aujourd'hui (252 crédits restants ce mois-ci)
+    0 championnats retenus
 3/4 Récupération des cotes…
-    32 matchs repris du cache (cotes d'un passage précédent)
+    87 matchs repris du cache (cotes d'un passage précédent)
     70 matchs analysés, 0 value bets
     Forme et stats des équipes…
     direct : 66 matchs reliés aux scores en direct
@@ -14,23 +12,23 @@
     stats : 136 équipes trouvées, 0 manquées
     force : 68 matchs notés · pièges : 27 favoris en alerte
     paris de buts évités : [('btts', 0.65), ('plus25', 0.65), ('plus25', 0.7)]
-    calibrage buts : {'moins25': 0.816, 'plus25': 0.958, 'btts': 1.03, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'J1 League', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League', 'Serie B']
+    calibrage buts : {'moins25': 0.816, 'plus25': 0.958, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga', 'Bundesliga AUT', 'Eredivisie', 'J1 League', 'Liga', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
     🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.
     🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
-    🔧 Corrigé : Victoire à domicile en Serie B annoncé trop haut (33% réels pour 45%), probabilités baissées de 17 %.
-    🎲 Simulateur : poids de départ 25% (75 paris simulés réglés, il en faut 80 pour qu'il s'ajuste tout seul).
-    simulation : 70 matchs joués 10000 fois · poids du simulateur 25% · 2 interdictions, 3 corrections
-    cotes de clôture suivies : 72 paris
+    🎲 Simulateur : poids 0% (le plus juste sur 145 paris simulés déjà réglés).
+    simulation : 70 matchs joués 10000 fois · poids du simulateur 0% · 2 interdictions, 2 corrections
+    cotes de clôture suivies : 134 paris
     bookmakers les plus justes (mêmes matchs) : pmu_fr (-0.7, 542 matchs), onexbet (-0.7, 596 matchs), netbet_fr (-0.5, 507 matchs)
-    autopsies gratuites : 20
-    tickets par rendement : {'match': -0.022, 'prudent': -0.043, 'equilibre': 0.136, 'gros': -0.07, 'buts': 0.023, 'mixte': 0.046, 'mixte_gros': 0.136, 'systeme': 0.078, 'maison': 0.011, 'bonprix': -0.847, 'jour': -0.02, 'prudence': -0.078, 'prudence_combi': -0.25, 'prudence_gros': -0.684} · « à éviter » de l'IA affichés seulement (109 favoris écartés, 61 % gagnés pour 58 % prévus)
+    autopsies gratuites : 16
+    tickets par rendement : {'match': -0.022, 'prudent': -0.043, 'equilibre': 0.136, 'gros': -0.07, 'buts': 0.023, 'mixte': 0.046, 'mixte_gros': 0.136, 'systeme': 0.078, 'maison': 0.011, 'bonprix': -0.628, 'jour': -0.02, 'prudence': -0.078, 'prudence_combi': -0.25, 'prudence_gros': -0.684} · « à éviter » de l'IA affichés seulement (109 favoris écartés, 61 % gagnés pour 58 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
+  ! IA verdicts (paquet 1) : plafond IA du jour atteint (0.10 €)
     combinés refaits avec 6 avis de l'IA
     classement et forme ESPN : 21 matchs
-    API-Football : 23 matchs enrichis, 63 requêtes (restantes aujourd'hui : 37)
-  Archive des résultats : {'lus': 567, 'total': 20772, 'joues': 20378, 'erreurs': 0}
-  Caractère des équipes : {'lues': 9, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 9, 'total': 6496}
-  ⚔️ Bataille du jour : Mixte (cote 3,39 : Besiktas JK, FC Thun, 1. FC Heidenheim), 5 €, avant 13 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
+    API-Football : 20 matchs enrichis, 27 requêtes (restantes aujourd'hui : 19) · erreurs : ['entraîneur : quota API-Football du jour atteint', 'entraîneur : quota API-Football du jour atteint', 'quota API-Football du jour atteint']
+  Archive des résultats : {'lus': 543, 'total': 20772, 'joues': 20380, 'erreurs': 0}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6594}
+  🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est lundi : garde tes munitions pour lui.
 Site généré : site/index.html

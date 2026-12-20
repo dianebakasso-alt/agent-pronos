@@ -2329,8 +2329,8 @@
   "proba": 0.2169,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "gagné",
+  "gain": 35.9,
   "jambes": [
    {
     "id": "c3c8b5c72e53fb3d2c14c80f663a40d7",
@@ -2353,15 +2353,18 @@
     "exterieur": "Atromitos Athens",
     "pari": "Victoire AE Kifisia FC",
     "court": "1",
-    "cote": 1.98
+    "cote": 1.98,
+    "res": "1",
+    "score": "2-1",
+    "ok": true
    }
   ]
  },
  {
   "jour": "2026-12-20",
   "bookmaker": "Betclic (FR)",
-  "cote": 3.98,
-  "proba": 0.222,
+  "cote": 4.2,
+  "proba": 0.2083,
   "conseille": false,
   "mise": 10,
   "statut": "en attente",
@@ -2378,14 +2381,14 @@
     "cote": 2.05
    },
    {
-    "id": "cfdbc40962627b9044756e16a0cc7bb0",
-    "sport_key": "soccer_turkey_super_league",
-    "date": "2026-12-20T13:00:00Z",
-    "domicile": "Samsunspor",
-    "exterieur": "Gazişehir Gaziantep",
-    "pari": "Victoire Samsunspor",
-    "court": "1",
-    "cote": 1.94
+    "id": "b66543da02810bcf145615b084e14172",
+    "sport_key": "soccer_belgium_first_div",
+    "date": "2026-12-20T12:30:00Z",
+    "domicile": "Standard Liege",
+    "exterieur": "Anderlecht",
+    "pari": "Victoire Anderlecht",
+    "court": "2",
+    "cote": 2.05
    }
   ]
  }

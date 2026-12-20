@@ -1,203 +1,63 @@
 {
  "jour": "2026-12-20",
  "budget": 10.0,
- "engage": 7.5,
- "reserve": 2.5,
- "bataille": {
-  "cle": "mixte:2026-12-20",
-  "nom": "Mixte",
-  "style": "mixte",
-  "cote": 3.39,
-  "proba": 0.3099,
-  "retour": 1.05,
-  "avis": "joue",
-  "eviter": [],
-  "terrain_n": 58,
-  "terrain_roi": 0.046,
-  "ids": [
-   "132facbf6ef2a7f8791d6a0b23353b2e",
-   "593bcd45094c3d311ec8ab0ce33ccd34",
-   "f0911db757ebea907bf7ea4eef2884e8"
-  ],
-  "matchs": [
-   {
-    "nom": "Besiktas JK–Çaykur Rizespor",
-    "pari": "Victoire Besiktas JK",
-    "debut": "2026-12-20T16:00:00Z"
-   },
-   {
-    "nom": "FC Thun–FC Sion",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-20T15:30:00Z"
-   },
-   {
-    "nom": "1. FC Heidenheim–Eintracht Braunschweig",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-20T12:30:00Z"
-   }
-  ],
-  "debut": "2026-12-20T12:30:00Z",
-  "refus": null,
-  "role": "bataille",
-  "mise": 5.0
- },
- "candidat_bataille": {
-  "cle": "mixte:2026-12-20",
-  "nom": "Mixte",
-  "style": "mixte",
-  "cote": 3.39,
-  "proba": 0.3099,
-  "retour": 1.05,
-  "avis": "joue",
-  "eviter": [],
-  "terrain_n": 58,
-  "terrain_roi": 0.046,
-  "ids": [
-   "132facbf6ef2a7f8791d6a0b23353b2e",
-   "593bcd45094c3d311ec8ab0ce33ccd34",
-   "f0911db757ebea907bf7ea4eef2884e8"
-  ],
-  "matchs": [
-   {
-    "nom": "Besiktas JK–Çaykur Rizespor",
-    "pari": "Victoire Besiktas JK",
-    "debut": "2026-12-20T16:00:00Z"
-   },
-   {
-    "nom": "FC Thun–FC Sion",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-20T15:30:00Z"
-   },
-   {
-    "nom": "1. FC Heidenheim–Eintracht Braunschweig",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-20T12:30:00Z"
-   }
-  ],
-  "debut": "2026-12-20T12:30:00Z",
-  "refus": null
- },
- "plan": [
-  {
-   "cle": "mixte:2026-12-20",
-   "nom": "Mixte",
-   "style": "mixte",
-   "cote": 3.39,
-   "proba": 0.3099,
-   "retour": 1.05,
-   "avis": "joue",
-   "eviter": [],
-   "terrain_n": 58,
-   "terrain_roi": 0.046,
-   "ids": [
-    "132facbf6ef2a7f8791d6a0b23353b2e",
-    "593bcd45094c3d311ec8ab0ce33ccd34",
-    "f0911db757ebea907bf7ea4eef2884e8"
-   ],
-   "matchs": [
-    {
-     "nom": "Besiktas JK–Çaykur Rizespor",
-     "pari": "Victoire Besiktas JK",
-     "debut": "2026-12-20T16:00:00Z"
-    },
-    {
-     "nom": "FC Thun–FC Sion",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-20T15:30:00Z"
-    },
-    {
-     "nom": "1. FC Heidenheim–Eintracht Braunschweig",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-20T12:30:00Z"
-    }
-   ],
-   "debut": "2026-12-20T12:30:00Z",
-   "refus": null,
-   "role": "bataille",
-   "mise": 5.0
-  },
-  {
-   "cle": "mixte_gros:2026-12-20:2",
-   "nom": "Mixte gros gain n°2",
-   "style": "mixte_gros",
-   "cote": 8.02,
-   "proba": 0.1309,
-   "retour": 1.05,
-   "avis": "joue",
-   "eviter": [],
-   "terrain_n": 53,
-   "terrain_roi": 0.136,
-   "ids": [
-    "4ecd47d7e9602493f6177baab8226f98",
-    "e88854a881046ceb9af7bb36f2aa019d",
-    "14ae68bd710391eadfb3b79640bfd3c5",
-    "ee7b5dfe96f21f199ef99fdf31d4ebf8"
-   ],
-   "matchs": [
-    {
-     "nom": "CD Castellón–Granada CF",
-     "pari": "Victoire CD Castellón",
-     "debut": "2026-12-20T20:00:00Z"
-    },
-    {
-     "nom": "Servette–BSC Young Boys",
-     "pari": "Victoire BSC Young Boys",
-     "debut": "2026-12-20T15:30:00Z"
-    },
-    {
-     "nom": "Union Saint-Gilloise–Club Brugge",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-20T17:30:00Z"
-    },
-    {
-     "nom": "Westerlo–Gent",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-20T18:15:00Z"
-    }
-   ],
-   "debut": "2026-12-20T15:30:00Z",
-   "refus": null,
-   "role": "renfort",
-   "mise": 2.5
-  }
- ],
+ "engage": 0,
+ "reserve": 10.0,
+ "bataille": null,
+ "candidat_bataille": null,
+ "plan": [],
  "retraite": false,
  "semaine": -15.35,
  "ecartes": [
   {
    "nom": "Équilibré",
-   "cote": 3.98,
+   "cote": 4.2,
    "raison": "le prix ne paie pas assez le risque (0,88 € rendus pour 1 €)"
   },
   {
+   "nom": "Mixte gros gain",
+   "cote": 7.96,
+   "raison": "l'IA dit d'éviter Atalanta BC–Napoli"
+  },
+  {
+   "nom": "Mixte gros gain n°2",
+   "cote": 9.33,
+   "raison": "l'IA dit d'éviter Olympiakos Piraeus–Panetolikos Agrinio"
+  },
+  {
+   "nom": "Mixte",
+   "cote": 3.46,
+   "raison": "l'IA dit d'éviter Atalanta BC–Napoli"
+  },
+  {
    "nom": "Gros gain",
-   "cote": 9.99,
+   "cote": 8.67,
    "raison": "ce type de ticket perd sur la durée (-7 %)"
   },
   {
    "nom": "Gros gain n°2",
-   "cote": 7.1,
+   "cote": 8.92,
    "raison": "ce type de ticket perd sur la durée (-7 %)"
   },
   {
    "nom": "Gros gain n°3",
-   "cote": 7.32,
-   "raison": "ce type de ticket perd sur la durée (-7 %)"
+   "cote": 9.55,
+   "raison": "l'IA dit d'éviter Venezia–Monza"
   },
   {
    "nom": "Système 2 sur 3",
-   "cote": 2.21,
-   "raison": "le prix ne paie pas assez le risque (0,95 € rendus pour 1 €)"
+   "cote": 2.02,
+   "raison": "le prix ne paie pas assez le risque (0,88 € rendus pour 1 €)"
   }
  ],
  "favoris": [
   {
    "nom": "Alavés–Elche CF",
    "pari": "Nul ou Alavés",
-   "note": 7.8,
+   "note": 7.9,
    "cote": 1.17,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.782,
+   "proba": 0.792,
    "debut": "2026-12-20T17:30:00Z"
   },
   {
@@ -206,7 +66,7 @@
    "note": 7.6,
    "cote": 1.25,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.757,
+   "proba": 0.756,
    "debut": "2026-12-20T14:00:00Z"
   },
   {
@@ -215,7 +75,7 @@
    "note": 7.3,
    "cote": 1.3,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.733,
+   "proba": 0.725,
    "debut": "2026-12-20T14:00:00Z"
   }
  ],
@@ -225,8 +85,8 @@
    "nom_jour": "lundi",
    "coup": {
     "nom": "Buts",
-    "cote": 3.14,
-    "proba": 0.334,
+    "cote": 3.03,
+    "proba": 0.3468,
     "retour": 1.05,
     "matchs": [
      {
@@ -271,10 +131,28 @@
   {
    "jour": "2026-12-26",
    "nom_jour": "samedi",
-   "coup": null
+   "coup": {
+    "nom": "Buts",
+    "cote": 3.31,
+    "proba": 0.3173,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Avellino–Juve Stabia",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-26T16:15:00Z"
+     },
+     {
+      "nom": "RAAL La Louvière–SK Beveren",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-26T19:45:00Z"
+     }
+    ],
+    "debut": "2026-12-26T16:15:00Z"
+   }
   }
  ],
- "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
+ "conseil_avance": "le prochain bon coup est lundi : garde tes munitions pour lui",
  "reste_semaine": 47.15,
  "favoris_bilan": {
   "n": 181,
@@ -401,28 +279,7 @@
      "debut": "2026-12-19T04:00:00Z"
     }
    ]
-  },
-  {
-   "jour": "2026-12-20",
-   "lignes": [
-    {
-     "cle": "mixte:2026-12-20",
-     "nom": "Mixte",
-     "role": "bataille",
-     "mise": 5.0,
-     "cote": 3.39,
-     "debut": "2026-12-20T12:30:00Z"
-    },
-    {
-     "cle": "mixte_gros:2026-12-20:2",
-     "nom": "Mixte gros gain n°2",
-     "role": "renfort",
-     "mise": 2.5,
-     "cote": 8.02,
-     "debut": "2026-12-20T15:30:00Z"
-    }
-   ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Mixte (cote 3,39 : Besiktas JK, FC Thun, 1. FC Heidenheim), 5 €, avant 13 h 30. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est lundi : garde tes munitions pour lui."
 }
