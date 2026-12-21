@@ -2391,5 +2391,37 @@
     "cote": 2.05
    }
   ]
+ },
+ {
+  "jour": "2026-12-21",
+  "bookmaker": "Betclic (FR)",
+  "cote": 1.56,
+  "proba": 0.5456,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "a05e3e42e31ae8552773d5590ecb1064",
+    "sport_key": "soccer_turkey_super_league",
+    "date": "2026-12-21T17:00:00Z",
+    "domicile": "Trabzonspor",
+    "exterieur": "Kocaelispor",
+    "pari": "Victoire Trabzonspor",
+    "court": "1",
+    "cote": 1.46
+   },
+   {
+    "id": "9fbf405130be6425fe8c14643dcee1bd",
+    "sport_key": "soccer_saudi_arabia_pro_league",
+    "date": "2026-12-21T14:45:00Z",
+    "domicile": "Al-Riyadh",
+    "exterieur": "Al-Hilal",
+    "pari": "Victoire Al-Hilal",
+    "court": "2",
+    "cote": 1.07
+   }
+  ]
  }
 ]

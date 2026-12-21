@@ -5370,5 +5370,90 @@
    "N": 3.78,
    "2": 2.52
   }
+ },
+ "9fbf405130be6425fe8c14643dcee1bd": {
+  "jour": "2026-12-21",
+  "domicile": "Al-Riyadh",
+  "exterieur": "Al-Hilal",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.0493,
+   "N": 0.0925,
+   "2": 0.8582
+  },
+  "cotes": {
+   "1": 18.25,
+   "N": 8.75,
+   "2": 1.07
+  }
+ },
+ "e6308e90e7c8cbe47a1463f4f78e4021": {
+  "jour": "2026-12-21",
+  "domicile": "HamKam",
+  "exterieur": "Kongsvinger",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.5783,
+   "N": 0.2136,
+   "2": 0.2081
+  },
+  "cotes": {
+   "1": 1.46,
+   "N": 4.7,
+   "2": 4.1
+  }
+ },
+ "70331a1e2004af674f62c3517c3839c5": {
+  "jour": "2026-12-21",
+  "domicile": "Rio Ave FC",
+  "exterieur": "Benfica",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.0539,
+   "N": 0.1005,
+   "2": 0.8456
+  },
+  "cotes": {
+   "1": 16.25,
+   "N": 8.5,
+   "2": 1.09
+  }
+ },
+ "99bda48fd8bed04e7157ac15a1b50a9a": {
+  "jour": "2026-12-21",
+  "domicile": "Chelsea",
+  "exterieur": "Aston Villa",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4611,
+   "N": 0.2498,
+   "2": 0.2892
+  },
+  "cotes": {
+   "1": 1.98,
+   "N": 3.75,
+   "2": 3.25
+  }
+ },
+ "757d17128db67ba3b3eb351149229ff8": {
+  "jour": "2026-12-21",
+  "domicile": "Athletic Bilbao",
+  "exterieur": "Real Betis",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4975,
+   "N": 0.2482,
+   "2": 0.2543
+  },
+  "cotes": {
+   "1": 1.86,
+   "N": 3.75,
+   "2": 3.65
+  }
  }
 }
