@@ -1,40 +1,6 @@
 [
  {
   "date": "2026-11-08",
-  "match": "VfB Stuttgart - Werder Bremen",
-  "pari": "Les 2 équipes marquent",
-  "cote": null,
-  "proba": 0.6817,
-  "score": "1-0",
-  "pourquoi": "Score 1-0 (tirs 13-24, cadrés 5-5, possession 42-58 %). 10 tirs cadrés au total, mais peu de buts.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-08",
-  "match": "Watford - Middlesbrough",
-  "pari": "Victoire Middlesbrough",
-  "cote": 1.45,
-  "proba": 0.6204,
-  "score": "0-0",
-  "pourquoi": "Score 0-0 (tirs 8-18, cadrés 1-4, possession 26-74 %). Middlesbrough a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-08",
   "match": "Preston North End - Southampton",
   "pari": "Victoire Southampton",
   "cote": 1.56,
@@ -6655,6 +6621,39 @@
   "proba": 0.3666,
   "score": "1-1",
   "pourquoi": "Score 1-1 (tirs 10-16, cadrés 1-6, possession 57-43 %). Mallorca a été plus dangereux (6 tirs cadrés contre 1).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-21",
+  "match": "Macarthur FC - Central Coast Mariners",
+  "pari": "Victoire Macarthur FC",
+  "cote": 1.64,
+  "proba": 0.5339,
+  "score": "2-3",
+  "pourquoi": "Score 2-3 (tirs 27-14, cadrés 8-6, possession 58-42 %). Macarthur FC a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-21",
+  "match": "Andorra CF - Cádiz CF",
+  "pari": "Victoire Cádiz CF",
+  "cote": 5.0,
+  "proba": 0.2081,
+  "score": "1-0",
+  "pourquoi": "Score 1-0 (tirs 18-9, cadrés 4-1, possession 54-46 %). Andorra CF a été plus dangereux (4 tirs cadrés contre 1).",
   "previsible": "oui",
   "signal_rate": "",
   "tags": [

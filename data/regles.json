@@ -11,9 +11,22 @@
    "reel": 0.409,
    "annonce": 0.58,
    "z": 1.69
+  },
+  "type_champ:1|Liga Portugal": {
+   "n": 21,
+   "reel": 0.381,
+   "annonce": 0.559,
+   "z": 1.72
   }
  },
  "corrections": {
+  "champ:Liga Portugal": {
+   "n": 43,
+   "reel": 0.512,
+   "annonce": 0.585,
+   "z": 1.03,
+   "facteur": 0.898
+  },
   "type_champ:1|Europa League": {
    "n": 35,
    "reel": 0.486,
@@ -33,15 +46,41 @@
  "seuil_contre": 0.06,
  "lecons": [
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
+  "🔧 Corrigé : tous les paris en Liga Portugal annoncé trop haut (51% réels pour 59%), probabilités baissées de 10 %.",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 145 paris simulés déjà réglés)."
+  "⛔ Interdit dans les tickets : Victoire à domicile en Liga Portugal (passé 38% du temps pour 56% annoncé, sur 21 paris).",
+  "🎲 Simulateur : poids 0% (le plus juste sur 201 paris simulés déjà réglés)."
  ],
  "ecartes": [
   {
    "pari": "Rio Ave FC - Benfica : Victoire à l'extérieur",
    "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
+  },
+  {
+   "pari": "Braga - Académico de Viseu : Victoire à domicile",
+   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
+  },
+  {
+   "pari": "Sporting Lisbon - Estoril : Victoire à domicile",
+   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
+  },
+  {
+   "pari": "Charlton Athletic - Southampton : Victoire à l'extérieur",
+   "raison": "la simulation le voit 6 points sous la cote (favori surcoté)"
+  },
+  {
+   "pari": "Santa Clara - CF Estrela : Victoire à domicile",
+   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
+  },
+  {
+   "pari": "Rio Ave FC - Benfica : Victoire à domicile",
+   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
+  },
+  {
+   "pari": "Famalicão - FC Porto : Victoire à domicile",
+   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
   },
   {
    "pari": "Al-Riyadh - Al-Hilal : Double chance extérieur (nul ou victoire)",
@@ -57,6 +96,22 @@
   },
   {
    "pari": "Famalicão - FC Porto : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Sheffield United - Middlesbrough : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Blackburn Rovers - Birmingham City : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Charlton Athletic - Southampton : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Lincoln City - West Bromwich Albion : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -88,15 +143,53 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 1917,
+ "n_paris": 1981,
  "jour": "2026-12-21",
- "maj": "2026-12-21T05:55:48.944539+00:00",
+ "maj": "2026-12-21T12:21:50.756591+00:00",
  "tickets_du_jour": [
+  {
+   "style": "equilibre",
+   "nom": "Équilibré",
+   "num": 1,
+   "cote": 3.68,
+   "chance": 0.229,
+   "retour": 0.845,
+   "conseille": false,
+   "raison": "Le meilleur rapport valeur / chance du jour.",
+   "jambes": [
+    {
+     "id": "757d17128db67ba3b3eb351149229ff8",
+     "match": "Athletic Bilbao - Real Betis",
+     "debut": "2026-12-21T20:00:00Z",
+     "pari": "Victoire Athletic Bilbao",
+     "proba": 0.497,
+     "proba_marche": 0.497,
+     "pourquoi_perdre": {
+      "rouge": 0.136,
+      "penalty": 0.118,
+      "jour_sans": 0.294
+     }
+    },
+    {
+     "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+     "match": "Chelsea - Aston Villa",
+     "debut": "2026-12-21T20:00:00Z",
+     "pari": "Victoire Chelsea",
+     "proba": 0.461,
+     "proba_marche": 0.461,
+     "pourquoi_perdre": {
+      "rouge": 0.111,
+      "penalty": 0.121,
+      "jour_sans": 0.276
+     }
+    }
+   ]
+  },
   {
    "style": "mixte",
    "nom": "Mixte",
    "num": 1,
-   "cote": 3.12,
+   "cote": 3.13,
    "chance": 0.336,
    "retour": 1.05,
    "conseille": false,
@@ -140,7 +233,7 @@
    "nom": "Buts",
    "num": 1,
    "cote": 3.05,
-   "chance": 0.345,
+   "chance": 0.344,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 à 3 paris de buts sur des matchs différents.",
@@ -180,7 +273,7 @@
    "num": 1,
    "cote": 1.56,
    "chance": 0.546,
-   "retour": 0.852,
+   "retour": 0.853,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-4 % sur 51 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
    "jambes": [
@@ -192,7 +285,7 @@
      "proba": 0.858,
      "proba_marche": 0.858,
      "pourquoi_perdre": {
-      "rouge": 0.097,
+      "rouge": 0.098,
       "penalty": 0.075,
       "jour_sans": 0.422
      }
@@ -208,6 +301,108 @@
       "rouge": 0.034,
       "penalty": 0.11,
       "jour_sans": 0.282
+     }
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain",
+   "num": 1,
+   "cote": 7.48,
+   "chance": 0.102,
+   "retour": 0.765,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-10 % sur 92 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
+   "jambes": [
+    {
+     "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+     "match": "Chelsea - Aston Villa",
+     "debut": "2026-12-21T20:00:00Z",
+     "pari": "Victoire Chelsea",
+     "proba": 0.461,
+     "proba_marche": 0.461,
+     "pourquoi_perdre": {
+      "rouge": 0.111,
+      "penalty": 0.121,
+      "jour_sans": 0.276
+     }
+    },
+    {
+     "id": "beb2148fb9621e1601b8aa7ed0da2378",
+     "match": "Al-Ittihad - Al-Shabab",
+     "debut": "2026-12-21T17:00:00Z",
+     "pari": "Victoire Al-Ittihad",
+     "proba": 0.446,
+     "proba_marche": 0.446,
+     "pourquoi_perdre": {
+      "rouge": 0.093,
+      "penalty": 0.12,
+      "jour_sans": 0.277
+     }
+    },
+    {
+     "id": "757d17128db67ba3b3eb351149229ff8",
+     "match": "Athletic Bilbao - Real Betis",
+     "debut": "2026-12-21T20:00:00Z",
+     "pari": "Victoire Athletic Bilbao",
+     "proba": 0.497,
+     "proba_marche": 0.497,
+     "pourquoi_perdre": {
+      "rouge": 0.136,
+      "penalty": 0.118,
+      "jour_sans": 0.294
+     }
+    }
+   ]
+  },
+  {
+   "style": "systeme",
+   "nom": "Système 2 sur 3",
+   "num": 1,
+   "cote": 1.85,
+   "chance": 0.452,
+   "retour": 0.837,
+   "conseille": false,
+   "raison": "Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
+   "jambes": [
+    {
+     "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+     "match": "Chelsea - Aston Villa",
+     "debut": "2026-12-21T20:00:00Z",
+     "pari": "Victoire Chelsea",
+     "proba": 0.461,
+     "proba_marche": 0.461,
+     "pourquoi_perdre": {
+      "rouge": 0.111,
+      "penalty": 0.121,
+      "jour_sans": 0.276
+     }
+    },
+    {
+     "id": "beb2148fb9621e1601b8aa7ed0da2378",
+     "match": "Al-Ittihad - Al-Shabab",
+     "debut": "2026-12-21T17:00:00Z",
+     "pari": "Victoire Al-Ittihad",
+     "proba": 0.446,
+     "proba_marche": 0.446,
+     "pourquoi_perdre": {
+      "rouge": 0.093,
+      "penalty": 0.12,
+      "jour_sans": 0.277
+     }
+    },
+    {
+     "id": "757d17128db67ba3b3eb351149229ff8",
+     "match": "Athletic Bilbao - Real Betis",
+     "debut": "2026-12-21T20:00:00Z",
+     "pari": "Victoire Athletic Bilbao",
+     "proba": 0.497,
+     "proba_marche": 0.497,
+     "pourquoi_perdre": {
+      "rouge": 0.136,
+      "penalty": 0.118,
+      "jour_sans": 0.294
      }
     }
    ]
