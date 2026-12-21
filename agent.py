@@ -1179,6 +1179,24 @@ def main():
             print(f"  ! crible : {ex}")
             j["crible"], j["crible_jouer"] = [], []
         j["bonus"] = moteur.bonus_duo(j["analyses"])          # 🎁🤝 bonus de bienvenue : Pinnacle + l'IA d'accord
+        try:   # ⛔ championnats en pause (21/12) : là où l'appli perd dans le carnet, elle ne propose plus de pari à jouer
+            pause = expert.championnats_en_pause(carnet)
+            j["champ_pause"] = pause
+            if pause:
+                def _ch(x):
+                    return site_web.championnat(x["match"].get("sport_key", ""), x["match"].get("championnat", ""))[1]
+                for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []):
+                    c = _ch(x)
+                    if c in pause:
+                        b = pause[c]
+                        x["faute"] = list(x.get("faute") or []) + [
+                            f"championnat en pause : {b['gagnes']} gagnés sur {b['n']} ({b['roi'] * 100:+.0f} %) dans le carnet"]
+                        x["prix_ok"] = False
+                        if "jouer" in x:
+                            x["jouer"] = False
+                j["crible_jouer"] = crible.a_jouer(j.get("crible") or [])
+        except Exception as ex:
+            print(f"  ! championnats en pause : {ex}")
         try:   # 🛣️ route forte / ⚖️ face-à-face nul (21/12) : simple information suivie, ne change pas les paris à jouer
             for x in (j.get("duo") or []) + (j.get("crible") or []) + [b for b in (j.get("bonus") or {}).values() if b]:
                 ex = moteur.atouts_extra(x["match"], x["court"])

@@ -664,6 +664,27 @@ def maison_par_atout(carnet):
     return {k: {"n": n, "gagnes": ok, "roi": round(gain / (10 * n), 3)} for k, (n, ok, gain) in g.items()}
 
 
+def championnats_en_pause(carnet, n_min=5, roi_max=-0.10):
+    """⛔ Règle de l'utilisatrice (21/12/2026) : là où l'appli perd, elle arrête ; là où elle gagne, elle continue.
+    Résultats réels du carnet (pari maison + crible + duo, un seul compte par match et pari, joués ou écartés) :
+    un championnat avec au moins n_min paris réglés et une rentabilité sous roi_max est mis en pause.
+    Les paris écartés restent notés : si le championnat redevient bon, il revient tout seul."""
+    vus = {}
+    for p in carnet:
+        if p.get("cat") not in ("maison", "crible", "duo") or p.get("statut") not in ("gagné", "perdu") or len(p["jambes"]) != 1:
+            continue
+        j = p["jambes"][0]
+        vus.setdefault((j.get("domicile"), j.get("exterieur"), (j.get("date") or "")[:10], j.get("court")), p)
+    g = {}
+    for p in vus.values():
+        s = g.setdefault(p["jambes"][0].get("championnat") or "?", [0, 0, 0.0])
+        s[0] += 1
+        s[1] += p["statut"] == "gagné"
+        s[2] += (p["cote"] - 1) if p["statut"] == "gagné" else -1
+    return {k: {"n": n, "gagnes": ok, "roi": round(r / n, 3)} for k, (n, ok, r) in g.items()
+            if n >= n_min and r / n < roi_max and k != "?"}
+
+
 def atouts_extra_bilan(carnet):
     """🛣️ route forte et ⚖️ face-à-face nul : résultats réels (duo, crible, bonus ; un seul compte par match et pari)."""
     vus = {}

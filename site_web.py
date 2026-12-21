@@ -1131,6 +1131,12 @@ def section_duo(j):
 def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
     out = section_duo(j)
+    cp = j.get("champ_pause") or {}
+    if cp:   # ⛔ règle du 21/12 : là où l'appli perd, elle arrête
+        out += ('<p class="note">⛔ <b>Championnats en pause</b> (l\'appli y perd dans le carnet, elle n\'y propose plus de pari à jouer) : '
+                + " ; ".join(f'{e(k)} ({v["gagnes"]}/{v["n"]}, {"+" if v["roi"] >= 0 else "−"}{abs(v["roi"]) * 100:.0f} %)'
+                             for k, v in sorted(cp.items(), key=lambda t: t[1]["roi"]))
+                + ". Ils reviennent tout seuls s'ils redeviennent rentables.</p>")
     mai = j.get("maison") or []
     out += '<h2>🏠 Le pari maison <small>en simple, Pinnacle et l\'IA d\'accord, sans alerte rouge</small></h2>'
     rg = j.get("maison_reglage")
