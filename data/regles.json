@@ -20,13 +20,6 @@
   }
  },
  "corrections": {
-  "champ:Liga Portugal": {
-   "n": 43,
-   "reel": 0.512,
-   "annonce": 0.585,
-   "z": 1.03,
-   "facteur": 0.898
-  },
   "type_champ:1|Europa League": {
    "n": 35,
    "reel": 0.486,
@@ -46,12 +39,11 @@
  "seuil_contre": 0.06,
  "lecons": [
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
-  "🔧 Corrigé : tous les paris en Liga Portugal annoncé trop haut (51% réels pour 59%), probabilités baissées de 10 %.",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
   "⛔ Interdit dans les tickets : Victoire à domicile en Liga Portugal (passé 38% du temps pour 56% annoncé, sur 21 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 202 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 210 paris simulés déjà réglés)."
  ],
  "ecartes": [
   {
@@ -119,8 +111,8 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 1982,
+ "n_paris": 1990,
  "jour": "2026-12-21",
- "maj": "2026-12-21T21:56:57.115790+00:00",
+ "maj": "2026-12-21T22:14:51.458404+00:00",
  "tickets_du_jour": []
 }
