@@ -1,40 +1,6 @@
 [
  {
   "date": "2026-11-08",
-  "match": "Preston North End - Southampton",
-  "pari": "Victoire Southampton",
-  "cote": 1.56,
-  "proba": 0.5975,
-  "score": "1-0",
-  "pourquoi": "Score 1-0 (tirs 15-23, cadrés 2-8, possession 22-78 %). Southampton a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-08",
-  "match": "Blackburn Rovers - West Ham United",
-  "pari": "Victoire West Ham United",
-  "cote": 1.57,
-  "proba": 0.5951,
-  "score": "2-1",
-  "pourquoi": "Score 2-1 (tirs 5-20, cadrés 3-5, possession 35-65 %). West Ham United a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-08",
   "match": "Nottingham Forest - Manchester City",
   "pari": "Victoire Manchester City",
   "cote": 1.65,
@@ -6660,6 +6626,41 @@
    "favori_surcote"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-21",
+  "match": "Trabzonspor - Kocaelispor",
+  "pari": "Victoire Trabzonspor",
+  "cote": 1.46,
+  "proba": 0.6358,
+  "score": "0-1",
+  "pourquoi": "Score 0-1 (tirs 11-8, cadrés 4-4, possession 59-41 %). but décisif de Kocaelispor à la 90e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "malchance"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-21",
+  "match": "Al-Ittihad - Al-Shabab",
+  "pari": "Victoire Al-Ittihad",
+  "cote": 2.03,
+  "proba": 0.4462,
+  "score": "4-4",
+  "pourquoi": "Score 4-4 (tirs 17-17, cadrés 10-5, possession 46-54 %). Al-Shabab a marqué sur penalty; but décisif de Al-Shabab à la 90e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "malchance",
+   "penalty"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]

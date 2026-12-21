@@ -1,43 +1,6 @@
 {
  "jour": "2026-12-21",
- "tickets": [
-  {
-   "ticket": "Équilibré",
-   "cote": 3.68,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Chelsea–Aston Villa."
-  },
-  {
-   "ticket": "Mixte",
-   "cote": 3.13,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Riyadh–Al-Hilal ; l'IA dit d'éviter HamKam–Kongsvinger."
-  },
-  {
-   "ticket": "Buts",
-   "cote": 3.05,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Riyadh–Al-Hilal ; l'IA dit d'éviter HamKam–Kongsvinger."
-  },
-  {
-   "ticket": "Prudent",
-   "cote": 1.56,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Al-Riyadh–Al-Hilal."
-  },
-  {
-   "ticket": "Gros gain",
-   "cote": 7.48,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Chelsea–Aston Villa."
-  },
-  {
-   "ticket": "Système 2 sur 3",
-   "cote": 1.85,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Chelsea–Aston Villa."
-  }
- ],
+ "tickets": [],
  "bilan": {
   "joue": {
    "n": 39,
@@ -50,9 +13,9 @@
    "roi": -0.22
   },
   "passe": {
-   "n": 55,
+   "n": 58,
    "gagnes": 13,
-   "roi": -0.086
+   "roi": -0.133
   }
  }
 }
