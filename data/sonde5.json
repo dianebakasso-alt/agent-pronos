@@ -1,0 +1,1382 @@
+{
+ "ext_favori|au_moins_2_atouts": {
+  "n": 767,
+  "reussite": 0.704,
+  "roi": 0.031,
+  "roi_meilleure": 0.06
+ },
+ "ext_favori|au_moins_2_atouts|2122": {
+  "n": 57,
+  "reussite": 0.754,
+  "roi": 0.138,
+  "roi_meilleure": 0.175
+ },
+ "ext_favori|au_moins_2_atouts|2223": {
+  "n": 138,
+  "reussite": 0.609,
+  "roi": -0.114,
+  "roi_meilleure": -0.091
+ },
+ "ext_favori|au_moins_2_atouts|2324": {
+  "n": 193,
+  "reussite": 0.746,
+  "roi": 0.1,
+  "roi_meilleure": 0.132
+ },
+ "ext_favori|au_moins_2_atouts|2425": {
+  "n": 159,
+  "reussite": 0.711,
+  "roi": 0.046,
+  "roi_meilleure": 0.074
+ },
+ "ext_favori|au_moins_2_atouts|2526": {
+  "n": 147,
+  "reussite": 0.687,
+  "roi": -0.01,
+  "roi_meilleure": 0.019
+ },
+ "ext_favori|au_moins_2_atouts|2627": {
+  "n": 73,
+  "reussite": 0.753,
+  "roi": 0.086,
+  "roi_meilleure": 0.116
+ },
+ "ext_favori|aucun_atout": {
+  "n": 468,
+  "reussite": 0.624,
+  "roi": -0.04,
+  "roi_meilleure": -0.008
+ },
+ "ext_favori|aucun_atout|2122": {
+  "n": 51,
+  "reussite": 0.765,
+  "roi": 0.187,
+  "roi_meilleure": 0.226
+ },
+ "ext_favori|aucun_atout|2223": {
+  "n": 101,
+  "reussite": 0.634,
+  "roi": -0.034,
+  "roi_meilleure": -0.007
+ },
+ "ext_favori|aucun_atout|2324": {
+  "n": 106,
+  "reussite": 0.604,
+  "roi": -0.064,
+  "roi_meilleure": -0.038
+ },
+ "ext_favori|aucun_atout|2425": {
+  "n": 93,
+  "reussite": 0.591,
+  "roi": -0.076,
+  "roi_meilleure": -0.051
+ },
+ "ext_favori|aucun_atout|2526": {
+  "n": 70,
+  "reussite": 0.586,
+  "roi": -0.102,
+  "roi_meilleure": -0.047
+ },
+ "ext_favori|aucun_atout|2627": {
+  "n": 47,
+  "reussite": 0.617,
+  "roi": -0.077,
+  "roi_meilleure": -0.052
+ },
+ "ext_favori|bete_noire_ext": {
+  "n": 562,
+  "reussite": 0.701,
+  "roi": 0.022,
+  "roi_meilleure": 0.05
+ },
+ "ext_favori|bete_noire_ext|2223": {
+  "n": 96,
+  "reussite": 0.677,
+  "roi": -0.014,
+  "roi_meilleure": 0.013
+ },
+ "ext_favori|bete_noire_ext|2324": {
+  "n": 141,
+  "reussite": 0.73,
+  "roi": 0.072,
+  "roi_meilleure": 0.101
+ },
+ "ext_favori|bete_noire_ext|2425": {
+  "n": 138,
+  "reussite": 0.725,
+  "roi": 0.067,
+  "roi_meilleure": 0.096
+ },
+ "ext_favori|bete_noire_ext|2526": {
+  "n": 135,
+  "reussite": 0.659,
+  "roi": -0.044,
+  "roi_meilleure": -0.017
+ },
+ "ext_favori|bete_noire_ext|2627": {
+  "n": 52,
+  "reussite": 0.712,
+  "roi": 0.003,
+  "roi_meilleure": 0.033
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)": {
+  "n": 79,
+  "reussite": 0.734,
+  "roi": 0.071,
+  "roi_meilleure": 0.099
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)|2122": {
+  "n": 7,
+  "reussite": 0.571,
+  "roi": -0.186,
+  "roi_meilleure": -0.166
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)|2223": {
+  "n": 10,
+  "reussite": 0.5,
+  "roi": -0.287,
+  "roi_meilleure": -0.273
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)|2324": {
+  "n": 13,
+  "reussite": 0.615,
+  "roi": -0.095,
+  "roi_meilleure": -0.072
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)|2425": {
+  "n": 21,
+  "reussite": 0.81,
+  "roi": 0.184,
+  "roi_meilleure": 0.216
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)|2526": {
+  "n": 15,
+  "reussite": 0.733,
+  "roi": 0.049,
+  "roi_meilleure": 0.083
+ },
+ "ext_favori|double_ext(route_forte+hote_faible)|2627": {
+  "n": 13,
+  "reussite": 1.0,
+  "roi": 0.491,
+  "roi_meilleure": 0.527
+ },
+ "ext_favori|hote_faible": {
+  "n": 290,
+  "reussite": 0.672,
+  "roi": 0.012,
+  "roi_meilleure": 0.041
+ },
+ "ext_favori|hote_faible|2122": {
+  "n": 28,
+  "reussite": 0.75,
+  "roi": 0.144,
+  "roi_meilleure": 0.18
+ },
+ "ext_favori|hote_faible|2223": {
+  "n": 53,
+  "reussite": 0.585,
+  "roi": -0.121,
+  "roi_meilleure": -0.098
+ },
+ "ext_favori|hote_faible|2324": {
+  "n": 55,
+  "reussite": 0.691,
+  "roi": 0.046,
+  "roi_meilleure": 0.079
+ },
+ "ext_favori|hote_faible|2425": {
+  "n": 71,
+  "reussite": 0.634,
+  "roi": -0.026,
+  "roi_meilleure": 0.001
+ },
+ "ext_favori|hote_faible|2526": {
+  "n": 61,
+  "reussite": 0.656,
+  "roi": -0.032,
+  "roi_meilleure": -0.004
+ },
+ "ext_favori|hote_faible|2627": {
+  "n": 22,
+  "reussite": 0.909,
+  "roi": 0.323,
+  "roi_meilleure": 0.356
+ },
+ "ext_favori|hote_passoire": {
+  "n": 366,
+  "reussite": 0.691,
+  "roi": 0.027,
+  "roi_meilleure": 0.056
+ },
+ "ext_favori|hote_passoire|2122": {
+  "n": 35,
+  "reussite": 0.829,
+  "roi": 0.261,
+  "roi_meilleure": 0.3
+ },
+ "ext_favori|hote_passoire|2223": {
+  "n": 62,
+  "reussite": 0.532,
+  "roi": -0.215,
+  "roi_meilleure": -0.194
+ },
+ "ext_favori|hote_passoire|2324": {
+  "n": 86,
+  "reussite": 0.733,
+  "roi": 0.104,
+  "roi_meilleure": 0.136
+ },
+ "ext_favori|hote_passoire|2425": {
+  "n": 84,
+  "reussite": 0.655,
+  "roi": -0.021,
+  "roi_meilleure": 0.006
+ },
+ "ext_favori|hote_passoire|2526": {
+  "n": 53,
+  "reussite": 0.736,
+  "roi": 0.081,
+  "roi_meilleure": 0.113
+ },
+ "ext_favori|hote_passoire|2627": {
+  "n": 46,
+  "reussite": 0.739,
+  "roi": 0.057,
+  "roi_meilleure": 0.085
+ },
+ "ext_favori|mur_ext": {
+  "n": 417,
+  "reussite": 0.683,
+  "roi": 0.005,
+  "roi_meilleure": 0.035
+ },
+ "ext_favori|mur_ext+hote_faible": {
+  "n": 51,
+  "reussite": 0.706,
+  "roi": 0.041,
+  "roi_meilleure": 0.069
+ },
+ "ext_favori|mur_ext+hote_faible|2122": {
+  "n": 2,
+  "reussite": 0.5,
+  "roi": -0.285,
+  "roi_meilleure": -0.265
+ },
+ "ext_favori|mur_ext+hote_faible|2223": {
+  "n": 11,
+  "reussite": 0.636,
+  "roi": -0.055,
+  "roi_meilleure": -0.03
+ },
+ "ext_favori|mur_ext+hote_faible|2324": {
+  "n": 10,
+  "reussite": 0.6,
+  "roi": -0.111,
+  "roi_meilleure": -0.087
+ },
+ "ext_favori|mur_ext+hote_faible|2425": {
+  "n": 10,
+  "reussite": 0.8,
+  "roi": 0.221,
+  "roi_meilleure": 0.255
+ },
+ "ext_favori|mur_ext+hote_faible|2526": {
+  "n": 14,
+  "reussite": 0.714,
+  "roi": 0.013,
+  "roi_meilleure": 0.041
+ },
+ "ext_favori|mur_ext+hote_faible|2627": {
+  "n": 4,
+  "reussite": 1.0,
+  "roi": 0.497,
+  "roi_meilleure": 0.535
+ },
+ "ext_favori|mur_ext|2122": {
+  "n": 43,
+  "reussite": 0.721,
+  "roi": 0.085,
+  "roi_meilleure": 0.12
+ },
+ "ext_favori|mur_ext|2223": {
+  "n": 94,
+  "reussite": 0.638,
+  "roi": -0.053,
+  "roi_meilleure": -0.027
+ },
+ "ext_favori|mur_ext|2324": {
+  "n": 103,
+  "reussite": 0.709,
+  "roi": 0.05,
+  "roi_meilleure": 0.08
+ },
+ "ext_favori|mur_ext|2425": {
+  "n": 64,
+  "reussite": 0.672,
+  "roi": -0.015,
+  "roi_meilleure": 0.012
+ },
+ "ext_favori|mur_ext|2526": {
+  "n": 85,
+  "reussite": 0.706,
+  "roi": 0.019,
+  "roi_meilleure": 0.049
+ },
+ "ext_favori|mur_ext|2627": {
+  "n": 28,
+  "reussite": 0.643,
+  "roi": -0.075,
+  "roi_meilleure": -0.05
+ },
+ "ext_favori|route_forte": {
+  "n": 600,
+  "reussite": 0.715,
+  "roi": 0.053,
+  "roi_meilleure": 0.083
+ },
+ "ext_favori|route_forte|2122": {
+  "n": 58,
+  "reussite": 0.707,
+  "roi": 0.072,
+  "roi_meilleure": 0.105
+ },
+ "ext_favori|route_forte|2223": {
+  "n": 103,
+  "reussite": 0.621,
+  "roi": -0.099,
+  "roi_meilleure": -0.075
+ },
+ "ext_favori|route_forte|2324": {
+  "n": 136,
+  "reussite": 0.75,
+  "roi": 0.103,
+  "roi_meilleure": 0.134
+ },
+ "ext_favori|route_forte|2425": {
+  "n": 133,
+  "reussite": 0.714,
+  "roi": 0.061,
+  "roi_meilleure": 0.09
+ },
+ "ext_favori|route_forte|2526": {
+  "n": 114,
+  "reussite": 0.737,
+  "roi": 0.076,
+  "roi_meilleure": 0.109
+ },
+ "ext_favori|route_forte|2627": {
+  "n": 56,
+  "reussite": 0.768,
+  "roi": 0.128,
+  "roi_meilleure": 0.157
+ },
+ "ext_favori|serie_ext": {
+  "n": 312,
+  "reussite": 0.721,
+  "roi": 0.051,
+  "roi_meilleure": 0.08
+ },
+ "ext_favori|serie_ext|2122": {
+  "n": 18,
+  "reussite": 0.667,
+  "roi": -0.008,
+  "roi_meilleure": 0.02
+ },
+ "ext_favori|serie_ext|2223": {
+  "n": 64,
+  "reussite": 0.703,
+  "roi": 0.035,
+  "roi_meilleure": 0.063
+ },
+ "ext_favori|serie_ext|2324": {
+  "n": 80,
+  "reussite": 0.762,
+  "roi": 0.11,
+  "roi_meilleure": 0.141
+ },
+ "ext_favori|serie_ext|2425": {
+  "n": 51,
+  "reussite": 0.667,
+  "roi": -0.027,
+  "roi_meilleure": -0.002
+ },
+ "ext_favori|serie_ext|2526": {
+  "n": 62,
+  "reussite": 0.71,
+  "roi": 0.029,
+  "roi_meilleure": 0.055
+ },
+ "ext_favori|serie_ext|2627": {
+  "n": 37,
+  "reussite": 0.784,
+  "roi": 0.13,
+  "roi_meilleure": 0.164
+ },
+ "ext_favori|tous": {
+  "n": 1861,
+  "reussite": 0.672,
+  "roi": 0.008,
+  "roi_meilleure": 0.038
+ },
+ "ext_favori|tous|2122": {
+  "n": 157,
+  "reussite": 0.752,
+  "roi": 0.154,
+  "roi_meilleure": 0.191
+ },
+ "ext_favori|tous|2223": {
+  "n": 359,
+  "reussite": 0.643,
+  "roi": -0.034,
+  "roi_meilleure": -0.007
+ },
+ "ext_favori|tous|2324": {
+  "n": 425,
+  "reussite": 0.687,
+  "roi": 0.031,
+  "roi_meilleure": 0.06
+ },
+ "ext_favori|tous|2425": {
+  "n": 391,
+  "reussite": 0.647,
+  "roi": -0.019,
+  "roi_meilleure": 0.008
+ },
+ "ext_favori|tous|2526": {
+  "n": 350,
+  "reussite": 0.666,
+  "roi": -0.015,
+  "roi_meilleure": 0.019
+ },
+ "ext_favori|tous|2627": {
+  "n": 179,
+  "reussite": 0.693,
+  "roi": 0.017,
+  "roi_meilleure": 0.046
+ },
+ "ext_serre|au_moins_2_atouts": {
+  "n": 526,
+  "reussite": 0.527,
+  "roi": 0.004,
+  "roi_meilleure": 0.035
+ },
+ "ext_serre|au_moins_2_atouts|2122": {
+  "n": 51,
+  "reussite": 0.412,
+  "roi": -0.22,
+  "roi_meilleure": -0.191
+ },
+ "ext_serre|au_moins_2_atouts|2223": {
+  "n": 105,
+  "reussite": 0.514,
+  "roi": -0.007,
+  "roi_meilleure": 0.022
+ },
+ "ext_serre|au_moins_2_atouts|2324": {
+  "n": 112,
+  "reussite": 0.527,
+  "roi": 0.02,
+  "roi_meilleure": 0.05
+ },
+ "ext_serre|au_moins_2_atouts|2425": {
+  "n": 109,
+  "reussite": 0.55,
+  "roi": 0.038,
+  "roi_meilleure": 0.068
+ },
+ "ext_serre|au_moins_2_atouts|2526": {
+  "n": 107,
+  "reussite": 0.542,
+  "roi": 0.027,
+  "roi_meilleure": 0.056
+ },
+ "ext_serre|au_moins_2_atouts|2627": {
+  "n": 42,
+  "reussite": 0.595,
+  "roi": 0.119,
+  "roi_meilleure": 0.156
+ },
+ "ext_serre|aucun_atout": {
+  "n": 1049,
+  "reussite": 0.509,
+  "roi": -0.027,
+  "roi_meilleure": 0.004
+ },
+ "ext_serre|aucun_atout|2122": {
+  "n": 126,
+  "reussite": 0.563,
+  "roi": 0.088,
+  "roi_meilleure": 0.127
+ },
+ "ext_serre|aucun_atout|2223": {
+  "n": 195,
+  "reussite": 0.513,
+  "roi": -0.02,
+  "roi_meilleure": 0.011
+ },
+ "ext_serre|aucun_atout|2324": {
+  "n": 196,
+  "reussite": 0.515,
+  "roi": -0.008,
+  "roi_meilleure": 0.023
+ },
+ "ext_serre|aucun_atout|2425": {
+  "n": 226,
+  "reussite": 0.544,
+  "roi": 0.036,
+  "roi_meilleure": 0.068
+ },
+ "ext_serre|aucun_atout|2526": {
+  "n": 207,
+  "reussite": 0.464,
+  "roi": -0.127,
+  "roi_meilleure": -0.099
+ },
+ "ext_serre|aucun_atout|2627": {
+  "n": 99,
+  "reussite": 0.434,
+  "roi": -0.165,
+  "roi_meilleure": -0.137
+ },
+ "ext_serre|bete_noire_ext": {
+  "n": 296,
+  "reussite": 0.486,
+  "roi": -0.073,
+  "roi_meilleure": -0.044
+ },
+ "ext_serre|bete_noire_ext|2122": {
+  "n": 1,
+  "reussite": 1.0,
+  "roi": 1.01,
+  "roi_meilleure": 1.05
+ },
+ "ext_serre|bete_noire_ext|2223": {
+  "n": 63,
+  "reussite": 0.524,
+  "roi": -0.006,
+  "roi_meilleure": 0.023
+ },
+ "ext_serre|bete_noire_ext|2324": {
+  "n": 74,
+  "reussite": 0.473,
+  "roi": -0.086,
+  "roi_meilleure": -0.06
+ },
+ "ext_serre|bete_noire_ext|2425": {
+  "n": 68,
+  "reussite": 0.529,
+  "roi": 0.018,
+  "roi_meilleure": 0.049
+ },
+ "ext_serre|bete_noire_ext|2526": {
+  "n": 67,
+  "reussite": 0.448,
+  "roi": -0.167,
+  "roi_meilleure": -0.139
+ },
+ "ext_serre|bete_noire_ext|2627": {
+  "n": 23,
+  "reussite": 0.391,
+  "roi": -0.255,
+  "roi_meilleure": -0.225
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)": {
+  "n": 42,
+  "reussite": 0.405,
+  "roi": -0.23,
+  "roi_meilleure": -0.205
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)|2122": {
+  "n": 6,
+  "reussite": 0.0,
+  "roi": -1.0,
+  "roi_meilleure": -1.0
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)|2223": {
+  "n": 8,
+  "reussite": 0.25,
+  "roi": -0.559,
+  "roi_meilleure": -0.546
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)|2324": {
+  "n": 6,
+  "reussite": 0.667,
+  "roi": 0.327,
+  "roi_meilleure": 0.357
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)|2425": {
+  "n": 9,
+  "reussite": 0.444,
+  "roi": -0.156,
+  "roi_meilleure": -0.122
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)|2526": {
+  "n": 9,
+  "reussite": 0.556,
+  "roi": 0.068,
+  "roi_meilleure": 0.107
+ },
+ "ext_serre|double_ext(route_forte+hote_faible)|2627": {
+  "n": 4,
+  "reussite": 0.5,
+  "roi": -0.095,
+  "roi_meilleure": -0.06
+ },
+ "ext_serre|hote_faible": {
+  "n": 319,
+  "reussite": 0.514,
+  "roi": -0.022,
+  "roi_meilleure": 0.008
+ },
+ "ext_serre|hote_faible|2122": {
+  "n": 40,
+  "reussite": 0.4,
+  "roi": -0.239,
+  "roi_meilleure": -0.213
+ },
+ "ext_serre|hote_faible|2223": {
+  "n": 51,
+  "reussite": 0.451,
+  "roi": -0.145,
+  "roi_meilleure": -0.117
+ },
+ "ext_serre|hote_faible|2324": {
+  "n": 66,
+  "reussite": 0.5,
+  "roi": -0.039,
+  "roi_meilleure": -0.012
+ },
+ "ext_serre|hote_faible|2425": {
+  "n": 61,
+  "reussite": 0.607,
+  "roi": 0.155,
+  "roi_meilleure": 0.191
+ },
+ "ext_serre|hote_faible|2526": {
+  "n": 69,
+  "reussite": 0.58,
+  "roi": 0.097,
+  "roi_meilleure": 0.129
+ },
+ "ext_serre|hote_faible|2627": {
+  "n": 32,
+  "reussite": 0.469,
+  "roi": -0.114,
+  "roi_meilleure": -0.083
+ },
+ "ext_serre|hote_passoire": {
+  "n": 429,
+  "reussite": 0.536,
+  "roi": 0.023,
+  "roi_meilleure": 0.054
+ },
+ "ext_serre|hote_passoire|2122": {
+  "n": 39,
+  "reussite": 0.436,
+  "roi": -0.179,
+  "roi_meilleure": -0.15
+ },
+ "ext_serre|hote_passoire|2223": {
+  "n": 84,
+  "reussite": 0.452,
+  "roi": -0.141,
+  "roi_meilleure": -0.113
+ },
+ "ext_serre|hote_passoire|2324": {
+  "n": 82,
+  "reussite": 0.573,
+  "roi": 0.107,
+  "roi_meilleure": 0.139
+ },
+ "ext_serre|hote_passoire|2425": {
+  "n": 81,
+  "reussite": 0.568,
+  "roi": 0.09,
+  "roi_meilleure": 0.121
+ },
+ "ext_serre|hote_passoire|2526": {
+  "n": 92,
+  "reussite": 0.554,
+  "roi": 0.052,
+  "roi_meilleure": 0.083
+ },
+ "ext_serre|hote_passoire|2627": {
+  "n": 51,
+  "reussite": 0.608,
+  "roi": 0.156,
+  "roi_meilleure": 0.194
+ },
+ "ext_serre|mur_ext": {
+  "n": 339,
+  "reussite": 0.469,
+  "roi": -0.103,
+  "roi_meilleure": -0.074
+ },
+ "ext_serre|mur_ext+hote_faible": {
+  "n": 40,
+  "reussite": 0.375,
+  "roi": -0.288,
+  "roi_meilleure": -0.268
+ },
+ "ext_serre|mur_ext+hote_faible|2122": {
+  "n": 6,
+  "reussite": 0.333,
+  "roi": -0.383,
+  "roi_meilleure": -0.363
+ },
+ "ext_serre|mur_ext+hote_faible|2223": {
+  "n": 12,
+  "reussite": 0.167,
+  "roi": -0.696,
+  "roi_meilleure": -0.686
+ },
+ "ext_serre|mur_ext+hote_faible|2324": {
+  "n": 6,
+  "reussite": 0.667,
+  "roi": 0.332,
+  "roi_meilleure": 0.372
+ },
+ "ext_serre|mur_ext+hote_faible|2425": {
+  "n": 6,
+  "reussite": 0.667,
+  "roi": 0.237,
+  "roi_meilleure": 0.27
+ },
+ "ext_serre|mur_ext+hote_faible|2526": {
+  "n": 8,
+  "reussite": 0.375,
+  "roi": -0.286,
+  "roi_meilleure": -0.269
+ },
+ "ext_serre|mur_ext+hote_faible|2627": {
+  "n": 2,
+  "reussite": 0.0,
+  "roi": -1.0,
+  "roi_meilleure": -1.0
+ },
+ "ext_serre|mur_ext|2122": {
+  "n": 45,
+  "reussite": 0.444,
+  "roi": -0.147,
+  "roi_meilleure": -0.113
+ },
+ "ext_serre|mur_ext|2223": {
+  "n": 83,
+  "reussite": 0.482,
+  "roi": -0.075,
+  "roi_meilleure": -0.046
+ },
+ "ext_serre|mur_ext|2324": {
+  "n": 64,
+  "reussite": 0.547,
+  "roi": 0.051,
+  "roi_meilleure": 0.083
+ },
+ "ext_serre|mur_ext|2425": {
+  "n": 71,
+  "reussite": 0.479,
+  "roi": -0.087,
+  "roi_meilleure": -0.058
+ },
+ "ext_serre|mur_ext|2526": {
+  "n": 53,
+  "reussite": 0.34,
+  "roi": -0.35,
+  "roi_meilleure": -0.332
+ },
+ "ext_serre|mur_ext|2627": {
+  "n": 23,
+  "reussite": 0.522,
+  "roi": -0.032,
+  "roi_meilleure": 0.003
+ },
+ "ext_serre|route_forte": {
+  "n": 426,
+  "reussite": 0.514,
+  "roi": -0.021,
+  "roi_meilleure": 0.01
+ },
+ "ext_serre|route_forte|2122": {
+  "n": 49,
+  "reussite": 0.408,
+  "roi": -0.221,
+  "roi_meilleure": -0.192
+ },
+ "ext_serre|route_forte|2223": {
+  "n": 84,
+  "reussite": 0.524,
+  "roi": 0.003,
+  "roi_meilleure": 0.034
+ },
+ "ext_serre|route_forte|2324": {
+  "n": 82,
+  "reussite": 0.622,
+  "roi": 0.203,
+  "roi_meilleure": 0.239
+ },
+ "ext_serre|route_forte|2425": {
+  "n": 101,
+  "reussite": 0.525,
+  "roi": -0.009,
+  "roi_meilleure": 0.021
+ },
+ "ext_serre|route_forte|2526": {
+  "n": 79,
+  "reussite": 0.456,
+  "roi": -0.134,
+  "roi_meilleure": -0.105
+ },
+ "ext_serre|route_forte|2627": {
+  "n": 31,
+  "reussite": 0.484,
+  "roi": -0.11,
+  "roi_meilleure": -0.082
+ },
+ "ext_serre|serie_ext": {
+  "n": 169,
+  "reussite": 0.533,
+  "roi": 0.006,
+  "roi_meilleure": 0.037
+ },
+ "ext_serre|serie_ext|2122": {
+  "n": 16,
+  "reussite": 0.5,
+  "roi": -0.061,
+  "roi_meilleure": -0.027
+ },
+ "ext_serre|serie_ext|2223": {
+  "n": 42,
+  "reussite": 0.476,
+  "roi": -0.078,
+  "roi_meilleure": -0.052
+ },
+ "ext_serre|serie_ext|2324": {
+  "n": 35,
+  "reussite": 0.457,
+  "roi": -0.128,
+  "roi_meilleure": -0.103
+ },
+ "ext_serre|serie_ext|2425": {
+  "n": 32,
+  "reussite": 0.625,
+  "roi": 0.163,
+  "roi_meilleure": 0.194
+ },
+ "ext_serre|serie_ext|2526": {
+  "n": 30,
+  "reussite": 0.6,
+  "roi": 0.108,
+  "roi_meilleure": 0.145
+ },
+ "ext_serre|serie_ext|2627": {
+  "n": 14,
+  "reussite": 0.571,
+  "roi": 0.098,
+  "roi_meilleure": 0.131
+ },
+ "ext_serre|tous": {
+  "n": 2342,
+  "reussite": 0.503,
+  "roi": -0.04,
+  "roi_meilleure": -0.01
+ },
+ "ext_serre|tous|2122": {
+  "n": 250,
+  "reussite": 0.508,
+  "roi": -0.023,
+  "roi_meilleure": 0.012
+ },
+ "ext_serre|tous|2223": {
+  "n": 457,
+  "reussite": 0.501,
+  "roi": -0.043,
+  "roi_meilleure": -0.013
+ },
+ "ext_serre|tous|2324": {
+  "n": 462,
+  "reussite": 0.526,
+  "roi": 0.011,
+  "roi_meilleure": 0.041
+ },
+ "ext_serre|tous|2425": {
+  "n": 493,
+  "reussite": 0.529,
+  "roi": 0.01,
+  "roi_meilleure": 0.04
+ },
+ "ext_serre|tous|2526": {
+  "n": 460,
+  "reussite": 0.467,
+  "roi": -0.119,
+  "roi_meilleure": -0.091
+ },
+ "ext_serre|tous|2627": {
+  "n": 220,
+  "reussite": 0.468,
+  "roi": -0.11,
+  "roi_meilleure": -0.08
+ },
+ "nul|au_moins_2_atouts": {
+  "n": 4737,
+  "reussite": 0.306,
+  "roi": -0.023,
+  "roi_meilleure": 0.023
+ },
+ "nul|au_moins_2_atouts|2122": {
+  "n": 417,
+  "reussite": 0.307,
+  "roi": -0.034,
+  "roi_meilleure": 0.021
+ },
+ "nul|au_moins_2_atouts|2223": {
+  "n": 1010,
+  "reussite": 0.311,
+  "roi": -0.021,
+  "roi_meilleure": 0.027
+ },
+ "nul|au_moins_2_atouts|2324": {
+  "n": 937,
+  "reussite": 0.309,
+  "roi": -0.01,
+  "roi_meilleure": 0.036
+ },
+ "nul|au_moins_2_atouts|2425": {
+  "n": 1096,
+  "reussite": 0.297,
+  "roi": -0.047,
+  "roi_meilleure": -0.002
+ },
+ "nul|au_moins_2_atouts|2526": {
+  "n": 1018,
+  "reussite": 0.309,
+  "roi": -0.004,
+  "roi_meilleure": 0.039
+ },
+ "nul|au_moins_2_atouts|2627": {
+  "n": 259,
+  "reussite": 0.293,
+  "roi": -0.031,
+  "roi_meilleure": 0.009
+ },
+ "nul|au_moins_3_atouts": {
+  "n": 1247,
+  "reussite": 0.311,
+  "roi": -0.043,
+  "roi_meilleure": 0.001
+ },
+ "nul|au_moins_3_atouts|2122": {
+  "n": 96,
+  "reussite": 0.312,
+  "roi": -0.046,
+  "roi_meilleure": 0.006
+ },
+ "nul|au_moins_3_atouts|2223": {
+  "n": 298,
+  "reussite": 0.289,
+  "roi": -0.125,
+  "roi_meilleure": -0.083
+ },
+ "nul|au_moins_3_atouts|2324": {
+  "n": 249,
+  "reussite": 0.309,
+  "roi": -0.051,
+  "roi_meilleure": -0.008
+ },
+ "nul|au_moins_3_atouts|2425": {
+  "n": 303,
+  "reussite": 0.337,
+  "roi": 0.039,
+  "roi_meilleure": 0.088
+ },
+ "nul|au_moins_3_atouts|2526": {
+  "n": 256,
+  "reussite": 0.301,
+  "roi": -0.067,
+  "roi_meilleure": -0.03
+ },
+ "nul|au_moins_3_atouts|2627": {
+  "n": 45,
+  "reussite": 0.356,
+  "roi": 0.134,
+  "roi_meilleure": 0.183
+ },
+ "nul|equilibre": {
+  "n": 5777,
+  "reussite": 0.303,
+  "roi": -0.009,
+  "roi_meilleure": 0.037
+ },
+ "nul|equilibre|2122": {
+  "n": 544,
+  "reussite": 0.327,
+  "roi": 0.056,
+  "roi_meilleure": 0.117
+ },
+ "nul|equilibre|2223": {
+  "n": 1235,
+  "reussite": 0.3,
+  "roi": -0.025,
+  "roi_meilleure": 0.024
+ },
+ "nul|equilibre|2324": {
+  "n": 1154,
+  "reussite": 0.327,
+  "roi": 0.08,
+  "roi_meilleure": 0.13
+ },
+ "nul|equilibre|2425": {
+  "n": 1130,
+  "reussite": 0.288,
+  "roi": -0.055,
+  "roi_meilleure": -0.012
+ },
+ "nul|equilibre|2526": {
+  "n": 1224,
+  "reussite": 0.292,
+  "roi": -0.052,
+  "roi_meilleure": -0.013
+ },
+ "nul|equilibre|2627": {
+  "n": 490,
+  "reussite": 0.29,
+  "roi": -0.032,
+  "roi_meilleure": 0.005
+ },
+ "nul|face_nuls": {
+  "n": 3717,
+  "reussite": 0.291,
+  "roi": -0.014,
+  "roi_meilleure": 0.029
+ },
+ "nul|face_nuls+equilibre": {
+  "n": 955,
+  "reussite": 0.308,
+  "roi": 0.015,
+  "roi_meilleure": 0.06
+ },
+ "nul|face_nuls+equilibre|2122": {
+  "n": 1,
+  "reussite": 1.0,
+  "roi": 2.05,
+  "roi_meilleure": 2.15
+ },
+ "nul|face_nuls+equilibre|2223": {
+  "n": 96,
+  "reussite": 0.312,
+  "roi": -0.001,
+  "roi_meilleure": 0.046
+ },
+ "nul|face_nuls+equilibre|2324": {
+  "n": 214,
+  "reussite": 0.308,
+  "roi": 0.019,
+  "roi_meilleure": 0.067
+ },
+ "nul|face_nuls+equilibre|2425": {
+  "n": 269,
+  "reussite": 0.305,
+  "roi": 0.006,
+  "roi_meilleure": 0.051
+ },
+ "nul|face_nuls+equilibre|2526": {
+  "n": 281,
+  "reussite": 0.299,
+  "roi": -0.016,
+  "roi_meilleure": 0.026
+ },
+ "nul|face_nuls+equilibre|2627": {
+  "n": 94,
+  "reussite": 0.33,
+  "roi": 0.117,
+  "roi_meilleure": 0.165
+ },
+ "nul|face_nuls|2122": {
+  "n": 6,
+  "reussite": 0.333,
+  "roi": 0.147,
+  "roi_meilleure": 0.192
+ },
+ "nul|face_nuls|2223": {
+  "n": 335,
+  "reussite": 0.287,
+  "roi": -0.052,
+  "roi_meilleure": -0.006
+ },
+ "nul|face_nuls|2324": {
+  "n": 859,
+  "reussite": 0.302,
+  "roi": 0.031,
+  "roi_meilleure": 0.078
+ },
+ "nul|face_nuls|2425": {
+  "n": 1028,
+  "reussite": 0.274,
+  "roi": -0.072,
+  "roi_meilleure": -0.031
+ },
+ "nul|face_nuls|2526": {
+  "n": 1102,
+  "reussite": 0.304,
+  "roi": 0.028,
+  "roi_meilleure": 0.072
+ },
+ "nul|face_nuls|2627": {
+  "n": 387,
+  "reussite": 0.274,
+  "roi": -0.051,
+  "roi_meilleure": -0.015
+ },
+ "nul|nul_cher_32": {
+  "n": 3114,
+  "reussite": 0.328,
+  "roi": -0.008,
+  "roi_meilleure": 0.04
+ },
+ "nul|nul_cher_32|2122": {
+  "n": 357,
+  "reussite": 0.353,
+  "roi": 0.072,
+  "roi_meilleure": 0.134
+ },
+ "nul|nul_cher_32|2223": {
+  "n": 810,
+  "reussite": 0.322,
+  "roi": -0.026,
+  "roi_meilleure": 0.023
+ },
+ "nul|nul_cher_32|2324": {
+  "n": 616,
+  "reussite": 0.325,
+  "roi": -0.016,
+  "roi_meilleure": 0.03
+ },
+ "nul|nul_cher_32|2425": {
+  "n": 726,
+  "reussite": 0.318,
+  "roi": -0.037,
+  "roi_meilleure": 0.011
+ },
+ "nul|nul_cher_32|2526": {
+  "n": 525,
+  "reussite": 0.341,
+  "roi": 0.025,
+  "roi_meilleure": 0.068
+ },
+ "nul|nul_cher_32|2627": {
+  "n": 80,
+  "reussite": 0.3,
+  "roi": -0.098,
+  "roi_meilleure": -0.06
+ },
+ "nul|nuls_les_deux": {
+  "n": 3504,
+  "reussite": 0.275,
+  "roi": -0.078,
+  "roi_meilleure": -0.036
+ },
+ "nul|nuls_les_deux+peu_de_buts": {
+  "n": 780,
+  "reussite": 0.276,
+  "roi": -0.1,
+  "roi_meilleure": -0.056
+ },
+ "nul|nuls_les_deux+peu_de_buts|2122": {
+  "n": 103,
+  "reussite": 0.252,
+  "roi": -0.155,
+  "roi_meilleure": -0.109
+ },
+ "nul|nuls_les_deux+peu_de_buts|2223": {
+  "n": 224,
+  "reussite": 0.29,
+  "roi": -0.057,
+  "roi_meilleure": -0.011
+ },
+ "nul|nuls_les_deux+peu_de_buts|2324": {
+  "n": 137,
+  "reussite": 0.27,
+  "roi": -0.128,
+  "roi_meilleure": -0.083
+ },
+ "nul|nuls_les_deux+peu_de_buts|2425": {
+  "n": 148,
+  "reussite": 0.311,
+  "roi": 0.003,
+  "roi_meilleure": 0.051
+ },
+ "nul|nuls_les_deux+peu_de_buts|2526": {
+  "n": 132,
+  "reussite": 0.22,
+  "roi": -0.271,
+  "roi_meilleure": -0.238
+ },
+ "nul|nuls_les_deux+peu_de_buts|2627": {
+  "n": 36,
+  "reussite": 0.333,
+  "roi": 0.102,
+  "roi_meilleure": 0.156
+ },
+ "nul|nuls_les_deux|2122": {
+  "n": 374,
+  "reussite": 0.257,
+  "roi": -0.14,
+  "roi_meilleure": -0.092
+ },
+ "nul|nuls_les_deux|2223": {
+  "n": 745,
+  "reussite": 0.278,
+  "roi": -0.076,
+  "roi_meilleure": -0.032
+ },
+ "nul|nuls_les_deux|2324": {
+  "n": 732,
+  "reussite": 0.286,
+  "roi": -0.045,
+  "roi_meilleure": 0.001
+ },
+ "nul|nuls_les_deux|2425": {
+  "n": 679,
+  "reussite": 0.271,
+  "roi": -0.097,
+  "roi_meilleure": -0.056
+ },
+ "nul|nuls_les_deux|2526": {
+  "n": 758,
+  "reussite": 0.276,
+  "roi": -0.073,
+  "roi_meilleure": -0.035
+ },
+ "nul|nuls_les_deux|2627": {
+  "n": 216,
+  "reussite": 0.278,
+  "roi": -0.053,
+  "roi_meilleure": -0.015
+ },
+ "nul|peu_de_buts": {
+  "n": 2844,
+  "reussite": 0.283,
+  "roi": -0.075,
+  "roi_meilleure": -0.031
+ },
+ "nul|peu_de_buts+equilibre": {
+  "n": 694,
+  "reussite": 0.304,
+  "roi": -0.051,
+  "roi_meilleure": -0.006
+ },
+ "nul|peu_de_buts+equilibre|2122": {
+  "n": 88,
+  "reussite": 0.307,
+  "roi": -0.037,
+  "roi_meilleure": 0.018
+ },
+ "nul|peu_de_buts+equilibre|2223": {
+  "n": 207,
+  "reussite": 0.338,
+  "roi": 0.049,
+  "roi_meilleure": 0.1
+ },
+ "nul|peu_de_buts+equilibre|2324": {
+  "n": 113,
+  "reussite": 0.31,
+  "roi": -0.031,
+  "roi_meilleure": 0.013
+ },
+ "nul|peu_de_buts+equilibre|2425": {
+  "n": 146,
+  "reussite": 0.315,
+  "roi": -0.016,
+  "roi_meilleure": 0.032
+ },
+ "nul|peu_de_buts+equilibre|2526": {
+  "n": 109,
+  "reussite": 0.22,
+  "roi": -0.313,
+  "roi_meilleure": -0.285
+ },
+ "nul|peu_de_buts+equilibre|2627": {
+  "n": 31,
+  "reussite": 0.29,
+  "roi": -0.081,
+  "roi_meilleure": -0.042
+ },
+ "nul|peu_de_buts|2122": {
+  "n": 364,
+  "reussite": 0.266,
+  "roi": -0.119,
+  "roi_meilleure": -0.069
+ },
+ "nul|peu_de_buts|2223": {
+  "n": 795,
+  "reussite": 0.292,
+  "roi": -0.055,
+  "roi_meilleure": -0.009
+ },
+ "nul|peu_de_buts|2324": {
+  "n": 512,
+  "reussite": 0.289,
+  "roi": -0.048,
+  "roi_meilleure": -0.005
+ },
+ "nul|peu_de_buts|2425": {
+  "n": 588,
+  "reussite": 0.299,
+  "roi": -0.031,
+  "roi_meilleure": 0.014
+ },
+ "nul|peu_de_buts|2526": {
+  "n": 466,
+  "reussite": 0.26,
+  "roi": -0.152,
+  "roi_meilleure": -0.114
+ },
+ "nul|peu_de_buts|2627": {
+  "n": 119,
+  "reussite": 0.269,
+  "roi": -0.115,
+  "roi_meilleure": -0.077
+ },
+ "nul|tous": {
+  "n": 22192,
+  "reussite": 0.284,
+  "roi": -0.039,
+  "roi_meilleure": 0.006
+ },
+ "nul|tous|2122": {
+  "n": 2210,
+  "reussite": 0.286,
+  "roi": -0.035,
+  "roi_meilleure": 0.019
+ },
+ "nul|tous|2223": {
+  "n": 4750,
+  "reussite": 0.276,
+  "roi": -0.069,
+  "roi_meilleure": -0.023
+ },
+ "nul|tous|2324": {
+  "n": 4490,
+  "reussite": 0.293,
+  "roi": 0.0,
+  "roi_meilleure": 0.046
+ },
+ "nul|tous|2425": {
+  "n": 4414,
+  "reussite": 0.282,
+  "roi": -0.047,
+  "roi_meilleure": -0.003
+ },
+ "nul|tous|2526": {
+  "n": 4569,
+  "reussite": 0.286,
+  "roi": -0.037,
+  "roi_meilleure": 0.005
+ },
+ "nul|tous|2627": {
+  "n": 1759,
+  "reussite": 0.278,
+  "roi": -0.044,
+  "roi_meilleure": -0.007
+ }
+}
