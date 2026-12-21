@@ -1090,6 +1090,27 @@ def atouts_maison(m):
     return out
 
 
+def atouts_extra(m, court):
+    """Atouts testés sur 6 saisons (sonde 5, 21/12/2026), suivis en simple information :
+    🛣️ route forte : l'équipe qui se déplace est favorite (55-75 %) et invaincue sur ses derniers matchs à l'extérieur
+       (600 matchs : 71,5 % gagnés, +5,3 %, mieux 4 saisons sur 6) ;
+    ⚖️ face-à-face nul : match nul à 24-34 %, match équilibré et souvent nul dans les face-à-face récents
+       (955 matchs : 31 % de nuls, +1,5 %, mieux 6 saisons sur 6)."""
+    st = m.get("stats") or {}
+    pr = {i.get("court"): i.get("proba") for i in m.get("issues") or []}
+    out = {}
+    if court == "2" and 0.55 <= (pr.get("2") or 0) <= 0.75:
+        fe = (st.get("exterieur") or {}).get("forme_lieu") or []
+        if len(fe) >= 4 and "D" not in fe:
+            out["route_forte"] = f"{m['exterieur']} invaincu à l'extérieur sur ses {len(fe)} derniers matchs ({''.join(fe)})"
+    if court == "N":
+        p1, pn, p2 = pr.get("1"), pr.get("N"), pr.get("2")
+        fa = st.get("face") or {}
+        if p1 and pn and p2 and 0.24 <= pn <= 0.34 and abs(p1 - p2) <= 0.08 and fa.get("n", 0) >= 3 and fa.get("nuls", 0) >= 2:
+            out["face_nul"] = f"match équilibré et {fa['nuls']} nuls sur les {fa['n']} derniers face-à-face"
+    return out
+
+
 def bons_prix(analyses, edge_min=0.03, edge_max=0.12, cote_max=6.0, nb_min=5):
     """💰 Les cotes d'un bookmaker français nettement au-dessus de la cote juste (consensus des bookmakers,
     Pinnacle en tête). Au-delà de +12 %, c'est presque toujours une cote pas à jour ou une erreur : écarté."""

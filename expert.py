@@ -417,6 +417,7 @@ def tableau(carnet):
         "clv": clv_stats(carnet),
         "roi_style": roi_par_style(carnet),
         "maison_atouts": maison_par_atout(carnet),
+        "atouts_extra": atouts_extra_bilan(carnet),
         "comparatif": comparatif(carnet),
         "derniers": [p for p in reversed(regles)][:12],
     }
@@ -606,6 +607,8 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
                 p["prix_ok"], p["duo"] = x.get("prix_ok", x.get("jouer", True)), x["duo"]
                 p["faute"], p["a_etudier"] = list(x.get("faute") or []), list(x.get("a_etudier") or [])
                 p["cote"] = p["jambes"][0]["cote"] = round(x["cote"], 2)
+                if x.get("atouts"):   # 🛣️ / ⚖️ : ajoutés le 21/12, aussi sur les paris déjà notés
+                    p["jambes"][0]["atouts"] = sorted(set(p["jambes"][0].get("atouts") or []) | set(x["atouts"]))
                 for k in ("p_pinnacle", "cote_min_pin"):
                     if k in x:
                         p[k] = x[k]
@@ -659,6 +662,25 @@ def maison_par_atout(carnet):
             s[1] += p["statut"] == "gagné"
             s[2] += p["gain"]
     return {k: {"n": n, "gagnes": ok, "roi": round(gain / (10 * n), 3)} for k, (n, ok, gain) in g.items()}
+
+
+def atouts_extra_bilan(carnet):
+    """🛣️ route forte et ⚖️ face-à-face nul : résultats réels (duo, crible, bonus ; un seul compte par match et pari)."""
+    vus = {}
+    for p in carnet:
+        if p["cat"] not in ("duo", "crible", "bonus") or p["statut"] not in ("gagné", "perdu") or len(p["jambes"]) != 1:
+            continue
+        j = p["jambes"][0]
+        for k in j.get("atouts") or []:
+            if k in ("route_forte", "face_nul"):
+                vus.setdefault((k, j.get("domicile"), j.get("exterieur"), j.get("date", "")[:10], j.get("court")), p)
+    g = {}
+    for (k, *_), p in vus.items():
+        s = g.setdefault(k, [0, 0, 0.0])
+        s[0] += 1
+        s[1] += p["statut"] == "gagné"
+        s[2] += (p["cote"] - 1) if p["statut"] == "gagné" else -1
+    return {k: {"n": n, "gagnes": ok, "roi": round(r / n, 3)} for k, (n, ok, r) in g.items()}
 
 
 def comparatif(carnet, semaines=6):

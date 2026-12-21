@@ -875,6 +875,14 @@ NOMS_BK = {"pinnacle": "Pinnacle", "betfair_ex_eu": "Betfair Exchange", "betclic
 
 
 MAISON_ATOUTS = {}
+ATOUTS_EXTRA = {}
+
+
+def _bilan_atout(k, nom):
+    a = ATOUTS_EXTRA.get(k)
+    t = (f'{a["gagnes"]} gagnés sur {a["n"]} ({"+" if a["roi"] >= 0 else "−"}{abs(a["roi"]) * 100:.0f} %)' if a
+         else "pas encore de résultat")
+    return f'<p class="note">{nom} : {t}. Simple information suivie, ne change pas les paris à jouer.</p>'
 PAR_CAT = {}   # résultats du carnet par catégorie (pour afficher le suivi des pistes)
 
 
@@ -1054,7 +1062,7 @@ def _en_clair(m):
 def _ligne_simple(x, extra=""):
     """Une ligne de pari simple : l'essentiel visible (chances, verdict, Pinnacle, en clair), le reste dans « Voir le détail »."""
     m = x["match"]
-    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️"}.get(k, "🎯") } {e(v)}</small>'
+    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
     detail = (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) \
         + bloc_caractere(m, sans_conclusion=True) + _infos_classement(x)
@@ -1113,6 +1121,7 @@ def section_duo(j):
            '⭐ confiance forte : Pinnacle à 60 % ou plus et l\'IA dit « jouer ». Petite mise fixe, en simple.</p>')
     out += (f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in ok[:10])}</ul>' if ok
             else '<p class="vide">Pas encore d\'équipe où Pinnacle et l\'IA sont d\'accord ce jour-là.</p>')
+    out += _bilan_atout("route_forte", "🛣️ Route forte (l'équipe qui se déplace est invaincue à l'extérieur)")
     if reste:
         out += (f'<details class="maison-bas"><summary>{len(reste)} autre(s) favori(s) de Pinnacle sans accord de l\'IA</summary>'
                 f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in reste[:10])}</ul></details>')
@@ -1216,7 +1225,7 @@ def _ligne_crible(x):
         lab += " · ⚠️ coup risqué, gagne rarement"
     elif x["risque"]:
         lab += f" · 🟠 risque moyen : gagne environ 1 fois sur {round(1 / x['proba'])}"
-    return _ligne_simple(dict(x, atouts=None), lab)
+    return _ligne_simple(dict(x, atouts={k: v for k, v in (x.get("atouts") or {}).items() if k == "route_forte"} or None), lab)
 
 
 def section_crible(j):
@@ -1281,7 +1290,8 @@ def _pistes_suite(j):
         if fb:
             out += _ligne_simple(fb, f' selon Pinnacle · <strong>freebet</strong> : tu gardes en moyenne <strong class="vert">{fb["valeur"] * 100:.0f} %</strong> de sa valeur'
                                  + _duo_txt(fb))
-        out += '</ul><p class="note">Un freebet ne rend pas la mise : on le joue sur une cote de 3 à 7, pas sur un favori. Ouvre un compte à la fois, et ne remets jamais plus que le dépôt minimum.</p>'
+        out += '</ul>' + _bilan_atout("face_nul", "⚖️ Face-à-face nul (match équilibré, souvent nul entre ces deux équipes)")
+        out += '<p class="note">Un freebet ne rend pas la mise : on le joue sur une cote de 3 à 7, pas sur un favori. Ouvre un compte à la fois, et ne remets jamais plus que le dépôt minimum.</p>'
     return out
 
 
@@ -1584,12 +1594,13 @@ def statut_ia(ia):
 
 
 def generer(chemin, analyses, values, historique, b, infos, combos=None):
-    global DUEL_IA, ROI_STYLE, IA_FIABLE, PAR_CAT, MAISON_ATOUTS
+    global DUEL_IA, ROI_STYLE, IA_FIABLE, PAR_CAT, MAISON_ATOUTS, ATOUTS_EXTRA
     PAR_ID.clear()
     PAR_ID.update({m["id"]: m for m in analyses if m.get("id")})
     for jr in (infos.get("jours") or []):
         PAR_ID.update({m["id"]: m for m in (jr.get("analyses") or []) if m.get("id") and m["id"] not in PAR_ID})
     MAISON_ATOUTS = (infos.get("expert") or {}).get("maison_atouts") or {}
+    ATOUTS_EXTRA = (infos.get("expert") or {}).get("atouts_extra") or {}
     PAR_CAT = (infos.get("expert") or {}).get("par_cat") or {}
     DUEL_IA = infos.get("duel_ia") or {}
     ROI_STYLE = (infos.get("expert") or {}).get("roi_style") or {}

@@ -1146,6 +1146,13 @@ def main():
             print(f"  ! crible : {ex}")
             j["crible"], j["crible_jouer"] = [], []
         j["bonus"] = moteur.bonus_duo(j["analyses"])          # 🎁🤝 bonus de bienvenue : Pinnacle + l'IA d'accord
+        try:   # 🛣️ route forte / ⚖️ face-à-face nul (21/12) : simple information suivie, ne change pas les paris à jouer
+            for x in (j.get("duo") or []) + (j.get("crible") or []) + [b for b in (j.get("bonus") or {}).values() if b]:
+                ex = moteur.atouts_extra(x["match"], x["court"])
+                if ex:
+                    x["atouts"] = {**(x.get("atouts") or {}), **ex}
+        except Exception as ex:
+            print(f"  ! atouts : {ex}")
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
         j["prudence_combi"] = prudence.combine(j["prudence"])   # 2 doubles chances chez un seul bookmaker
         j["prudence_gros"] = prudence.gros_combine(j["prudence"])   # grosse cote : 3 à 6 doubles chances
