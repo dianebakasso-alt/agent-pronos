@@ -1054,7 +1054,7 @@ def _en_clair(m):
 def _ligne_simple(x, extra=""):
     """Une ligne de pari simple : l'essentiel visible (chances, verdict, Pinnacle, en clair), le reste dans « Voir le détail »."""
     m = x["match"]
-    atouts = "".join(f'<small class="atout">{"🏰" if k == "forteresse" else "🎯"} {e(v)}</small>'
+    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
     detail = (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) \
         + bloc_caractere(m, sans_conclusion=True) + _infos_classement(x)
@@ -1159,7 +1159,8 @@ def section_pistes(j):
         if ma.get("avec_atout") or ma.get("sans_atout"):
             fa_ = lambda k: (f'{ma[k]["gagnes"]} passés sur {ma[k]["n"]} ({sg(ma[k])})' if ma.get(k) else "pas encore de résultat")
             out += (f'<p class="note">🏰🎯 Avec un atout (forteresse à domicile ou bête noire) : {fa_("avec_atout")} · '
-                    f'sans atout : {fa_("sans_atout")}.</p>')
+                    f'sans atout : {fa_("sans_atout")}.'
+                    f' 🏰✈️ Double atout (forteresse + adversaire qui ne gagne pas à l\'extérieur) : {fa_("voyageur")}.</p>')
         bons = [x for x in mai if x.get("prix_ok", True)]
         bas_l = [x for x in mai if not x.get("prix_ok", True)]
         out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · <strong class=vert>✅ bon prix</strong>" + _mini_pin(x)) for x in bons[:8])}</ul>'

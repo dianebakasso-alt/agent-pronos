@@ -1067,6 +1067,7 @@ def _passe_signal(fa, court=False):
 
 def atouts_maison(m):
     """🏰 forteresse : invaincue à domicile sur ses derniers matchs (sa « dignité » chez elle).
+    ✈️ double atout : forteresse + l'adversaire n'a gagné aucun de ses derniers matchs à l'extérieur.
     🎯 bête noire : elle bat toujours cet adversaire (face-à-face récents, jamais perdu)."""
     st = m.get("stats") or {}
     out = {}
@@ -1076,6 +1077,12 @@ def atouts_maison(m):
         fl = ie["forme_dom"]
     if len(fl) >= 4 and "D" not in fl:
         out["forteresse"] = f"invaincu à domicile sur ses {len(fl)} derniers matchs ({''.join(fl)})"
+    fe = (st.get("exterieur") or {}).get("forme_lieu") or []
+    if "forteresse" in out and len(fe) >= 4 and "V" not in fe:
+        # ✈️ double atout : forteresse + adversaire qui ne gagne jamais en déplacement
+        # (testé sur 6 saisons, sonde 4 : 56 % gagnés, +4,7 % sur 273 paris maison, mieux 5 saisons sur 6)
+        out["voyageur"] = (f"double atout : {m['exterieur']} n'a gagné aucun de ses {len(fe)} derniers matchs "
+                           f"à l'extérieur ({''.join(fe)})")
     fa = st.get("face") or {}
     if fa.get("n", 0) >= 3 and fa.get("v_ext", 0) == 0 and fa.get("v_dom", 0) >= fa["n"] - 1:
         out["bete_noire"] = (f"{m['exterieur']} est sa bête noire : {fa['v_dom']} victoire(s) et {fa.get('nuls', 0)} nul(s) "

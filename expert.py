@@ -626,7 +626,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         if cle in cles or _dt(m["debut"]) <= maintenant:
             continue
         jb = _jambe(m, court=x["court"], pari=x["issue"], cote=x["cote"], proba=x["proba"])
-        if x.get("atouts"):   # 🏰 forteresse / 🎯 bête noire : suivis pour savoir s'ils comptent vraiment
+        if x.get("atouts"):   # 🏰 forteresse / 🏰✈️ double atout / 🎯 bête noire : suivis pour savoir s'ils comptent vraiment
             jb["atouts"] = sorted(x["atouts"])
         carnet.append(_prono(cle, jour, cat, [jb], x["cote"], x["proba"]))
         cles.add(cle)
@@ -647,7 +647,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
 
 
 def maison_par_atout(carnet):
-    """Pari maison : résultats avec et sans forteresse / bête noire."""
+    """Pari maison : résultats avec et sans forteresse / double atout / bête noire."""
     g = {}
     for p in carnet:
         if p["cat"] != "maison" or p["statut"] not in ("gagné", "perdu"):
