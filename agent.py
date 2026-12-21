@@ -389,7 +389,37 @@ def _alertes_txt(m):
     for c, nom in (("1", m["domicile"]), ("2", m["exterieur"])):
         if pg.get(c):
             t += f" Alertes pour {nom} : " + " ; ".join(pg[c]) + "."
-    return t.strip()
+    return (t + " " + _atouts_txt(m)).strip()
+
+
+def _atouts_txt(m):
+    """🏰✈️ / 🛣️ / ⚖️ atouts et pièges testés sur 6 saisons (sondes 4 et 5, 21/12/2026), donnés à l'IA pour qu'elle
+    les combine avec l'actu (gratuit, calculé avant). Ce sont des tendances, pas des certitudes."""
+    try:
+        pr = {i.get("court"): i.get("proba") or 0 for i in m.get("issues") or []}
+        st = m.get("stats") or {}
+        t = []
+        am = moteur.atouts_maison(m)
+        if "voyageur" in am and 0.45 <= pr.get("1", 0) <= 0.55:
+            t.append(f"atout testé pour la victoire de {m['domicile']} : forteresse à domicile + {am['voyageur'].split(' : ', 1)[-1]} "
+                     f"(sur 6 saisons : 56 % gagnés au lieu de 51 %, +4,7 %)")
+        if "bete_noire" in am:
+            t.append(f"atout faible pour {m['domicile']} : {am['bete_noire']} (un peu mieux que la moyenne)")
+        for c in ("2", "N"):
+            for k, v in moteur.atouts_extra(m, c).items():
+                t.append(f"atout testé pour la victoire de {m['exterieur']} : {v} (sur 6 saisons : 71,5 % gagnés au lieu de 67 %, +5,3 %)"
+                         if k == "route_forte" else
+                         f"atout testé pour le match nul : {v} (sur 6 saisons : 31 % de nuls au lieu de 28 %, +1,5 %)")
+        fd = (st.get("domicile") or {}).get("forme") or []
+        fe = (st.get("exterieur") or {}).get("forme") or []
+        if len(fd) >= 4 and fd[-4:] == ["V"] * 4 and 0.45 <= pr.get("1", 0) <= 0.55:
+            t.append(f"piège testé : {m['domicile']} reste sur 4 victoires de suite, sa cote est souvent trop basse "
+                     f"(sur 6 saisons : 49 % gagnés, −10 %)")
+        if fd.count("N") >= 2 and fe.count("N") >= 2 and 0.24 <= pr.get("N", 0) <= 0.34:
+            t.append("piège testé pour le match nul : les deux équipes font souvent nul, la cote du nul est trop basse (−8 %)")
+        return ("Atouts et pièges (tendances sur 6 saisons, à combiner avec l'actu) : " + " ; ".join(t) + ".") if t else ""
+    except Exception:
+        return ""
 
 
 def _verdicts_paquet(matchs, cfg, cle_ia):
@@ -973,6 +1003,9 @@ def main():
                 _mai = [m["id"] for p, c, m in moteur.duo_candidats(jouables_auj) if c == "1" and p <= 0.56]
                 _bo = [m["id"] for k in ("rembourse", "freebet") for _, m, _ in moteur.bonus_options(jouables_auj, n=2).get(k, [])]
                 ordre = [x for t in __import__("itertools").zip_longest(_duo, _mai, _bo) for x in t if x]
+                # 🏰✈️ 🛣️ ⚖️ les matchs avec un atout testé passent devant : l'IA les vérifie en premier (21/12)
+                _at = [a["id"] for a in jouables_auj if _atouts_txt(a) and "atout testé" in _atouts_txt(a)]
+                ordre = _at + [x for x in ordre if x not in _at]
                 ordre += [j["match"]["id"] for c in sorted(jours[0].get("combos") or [],
                                                           key=lambda c: -moteur.ORDRE_ROI.get(c.get("style"), 0))
                          if c.get("style") != "verifie" for j in c["jambes"]]
