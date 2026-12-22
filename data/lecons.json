@@ -1,22 +1,6 @@
 [
  {
   "date": "2026-11-08",
-  "match": "Nottingham Forest - Manchester City",
-  "pari": "Victoire Manchester City",
-  "cote": 1.65,
-  "proba": 0.5553,
-  "score": "3-1",
-  "pourquoi": "Score 3-1 (tirs 11-12, cadrés 5-4, possession 22-78 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-08",
   "match": "Alverca - Casa Pia",
   "pari": "Victoire Alverca",
   "cote": 1.69,
@@ -6661,6 +6645,23 @@
    "penalty"
   ],
   "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-22",
+  "match": "Chelsea - Aston Villa",
+  "pari": "Victoire Chelsea",
+  "cote": 1.98,
+  "proba": 0.4524,
+  "score": "0-2",
+  "pourquoi": "Score 0-2 (tirs 19-8, cadrés 5-3, possession 68-32 %). Chelsea a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
   "source": "espn"
  }
 ]
