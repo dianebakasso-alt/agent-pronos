@@ -2405,8 +2405,8 @@
   "proba": 0.2294,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "757d17128db67ba3b3eb351149229ff8",
@@ -2416,7 +2416,10 @@
     "exterieur": "Real Betis",
     "pari": "Victoire Athletic Bilbao",
     "court": "1",
-    "cote": 1.86
+    "cote": 1.86,
+    "res": "1",
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -2426,7 +2429,10 @@
     "exterieur": "Aston Villa",
     "pari": "Victoire Chelsea",
     "court": "1",
-    "cote": 1.98
+    "cote": 1.98,
+    "res": "2",
+    "score": "0-2",
+    "ok": false
    }
   ]
  }

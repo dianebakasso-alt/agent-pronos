@@ -31,8 +31,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Buts",
-    "cote": 3.84,
-    "proba": 0.2736,
+    "cote": 4.1,
+    "proba": 0.2563,
     "retour": 1.05,
     "matchs": [
      {
@@ -41,41 +41,23 @@
       "debut": "2026-12-26T15:00:00Z"
      },
      {
-      "nom": "Newcastle United–Manchester City",
+      "nom": "Bolton Wanderers–Burnley",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-26T20:00:00Z"
+      "debut": "2026-12-26T12:30:00Z"
      },
      {
-      "nom": "Ipswich Town–Brentford",
+      "nom": "West Ham United–Norwich City",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-26T15:00:00Z"
      }
     ],
-    "debut": "2026-12-26T15:00:00Z"
+    "debut": "2026-12-26T12:30:00Z"
    }
   },
   {
    "jour": "2026-12-27",
    "nom_jour": "dimanche",
-   "coup": {
-    "nom": "Buts",
-    "cote": 2.69,
-    "proba": 0.3902,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Coventry City–Chelsea",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-27T14:00:00Z"
-     },
-     {
-      "nom": "Manchester United–Nottingham Forest",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-27T16:30:00Z"
-     }
-    ],
-    "debut": "2026-12-27T14:00:00Z"
-   }
+   "coup": null
   },
   {
    "jour": "2026-12-28",
