@@ -1,19 +1,19 @@
 {
- "maj": "2026-12-22T12:08:00.042155+00:00",
+ "maj": "2026-12-23T05:55:54.207122+00:00",
  "bookmakers": {
   "sport888": {
-   "n": 585,
-   "brier": 0.5734,
-   "relatif": -0.00014,
-   "favori_ok": 0.535,
-   "poids_mesure": 1.015
+   "n": 587,
+   "brier": 0.5719,
+   "relatif": -0.00012,
+   "favori_ok": 0.537,
+   "poids_mesure": 1.012
   },
   "betfair_ex_eu": {
-   "n": 658,
-   "brier": 0.5724,
-   "relatif": 0.00041,
-   "favori_ok": 0.533,
-   "poids_mesure": 0.959
+   "n": 660,
+   "brier": 0.5709,
+   "relatif": 0.00037,
+   "favori_ok": 0.535,
+   "poids_mesure": 0.964
   },
   "onexbet": {
    "n": 645,
@@ -23,53 +23,53 @@
    "poids_mesure": 1.08
   },
   "pmu_fr": {
-   "n": 596,
-   "brier": 0.5826,
-   "relatif": -0.00037,
-   "favori_ok": 0.53,
-   "poids_mesure": 1.038
+   "n": 598,
+   "brier": 0.581,
+   "relatif": -0.00034,
+   "favori_ok": 0.532,
+   "poids_mesure": 1.035
   },
   "winamax_fr": {
-   "n": 604,
-   "brier": 0.5806,
-   "relatif": 0.0017,
-   "favori_ok": 0.535,
-   "poids_mesure": 0.844
+   "n": 606,
+   "brier": 0.5791,
+   "relatif": 0.00171,
+   "favori_ok": 0.536,
+   "poids_mesure": 0.842
   },
   "marathonbet": {
-   "n": 604,
-   "brier": 0.5845,
-   "relatif": -0.0004,
-   "favori_ok": 0.525,
-   "poids_mesure": 1.041
+   "n": 606,
+   "brier": 0.583,
+   "relatif": -0.00039,
+   "favori_ok": 0.526,
+   "poids_mesure": 1.04
   },
   "betclic_fr": {
-   "n": 636,
-   "brier": 0.5723,
-   "relatif": -0.00045,
-   "favori_ok": 0.542,
-   "poids_mesure": 1.046
+   "n": 638,
+   "brier": 0.5709,
+   "relatif": -0.00044,
+   "favori_ok": 0.544,
+   "poids_mesure": 1.045
   },
   "pinnacle": {
-   "n": 658,
-   "brier": 0.5748,
-   "relatif": -0.00052,
-   "favori_ok": 0.533,
-   "poids_mesure": 1.054
+   "n": 660,
+   "brier": 0.5734,
+   "relatif": -0.00056,
+   "favori_ok": 0.535,
+   "poids_mesure": 1.058
   },
   "unibet_fr": {
-   "n": 646,
-   "brier": 0.5778,
-   "relatif": 0.0011,
-   "favori_ok": 0.533,
-   "poids_mesure": 0.896
+   "n": 648,
+   "brier": 0.5763,
+   "relatif": 0.00109,
+   "favori_ok": 0.534,
+   "poids_mesure": 0.897
   },
   "netbet_fr": {
-   "n": 558,
-   "brier": 0.5779,
-   "relatif": -0.00059,
-   "favori_ok": 0.527,
-   "poids_mesure": 1.061
+   "n": 560,
+   "brier": 0.5762,
+   "relatif": -0.00058,
+   "favori_ok": 0.529,
+   "poids_mesure": 1.06
   }
  }
 }
