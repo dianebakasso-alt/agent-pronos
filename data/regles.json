@@ -11,12 +11,6 @@
    "reel": 0.409,
    "annonce": 0.58,
    "z": 1.69
-  },
-  "type_champ:1|Liga Portugal": {
-   "n": 21,
-   "reel": 0.381,
-   "annonce": 0.559,
-   "z": 1.72
   }
  },
  "corrections": {
@@ -26,6 +20,13 @@
    "annonce": 0.589,
    "z": 1.3,
    "facteur": 0.863
+  },
+  "type_champ:1|Liga Portugal": {
+   "n": 23,
+   "reel": 0.435,
+   "annonce": 0.575,
+   "z": 1.42,
+   "facteur": 0.83
   },
   "champ:J1 League": {
    "n": 23,
@@ -40,24 +41,12 @@
  "lecons": [
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
+  "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (43% réels pour 57%), probabilités baissées de 17 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "⛔ Interdit dans les tickets : Victoire à domicile en Liga Portugal (passé 38% du temps pour 56% annoncé, sur 21 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 214 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 216 paris simulés déjà réglés)."
  ],
  "ecartes": [
-  {
-   "pari": "Santa Clara - CF Estrela : Victoire à domicile",
-   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
-  },
-  {
-   "pari": "FC Porto - Nacional : Victoire à domicile",
-   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
-  },
-  {
-   "pari": "Gil Vicente - Arouca : Victoire à domicile",
-   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
-  },
   {
    "pari": "Sheffield United - Middlesbrough : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
@@ -91,7 +80,19 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Standard Liege - Union Saint-Gilloise : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Newcastle United - Manchester City : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Virtus Entella - Benevento : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Südtirol - Carrarese : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -99,20 +100,28 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Crystal Palace - Arsenal : Double chance extérieur (nul ou victoire)",
+   "pari": "Cesena FC - Pisa : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "CS Maritimo - Braga : Victoire à domicile",
-   "raison": "règle apprise : passe 38% pour 56% annoncé (21 paris)"
+   "pari": "KV Mechelen - SV Zulte-Waregem : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Sampdoria - Hellas Verona : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Crystal Palace - Arsenal : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "CS Maritimo - Braga : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 1995,
+ "n_paris": 1997,
  "jour": "2026-12-23",
- "maj": "2026-12-23T05:55:54.207122+00:00",
+ "maj": "2026-12-23T11:51:10.700523+00:00",
  "tickets_du_jour": []
 }

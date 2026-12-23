@@ -26,8 +26,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Buts",
-    "cote": 4.1,
-    "proba": 0.2563,
+    "cote": 3.68,
+    "proba": 0.2854,
     "retour": 1.05,
     "matchs": [
      {
@@ -36,14 +36,14 @@
       "debut": "2026-12-26T15:00:00Z"
      },
      {
-      "nom": "Bolton Wanderers–Burnley",
+      "nom": "Club Brugge–Charleroi",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-26T12:30:00Z"
      },
      {
-      "nom": "West Ham United–Norwich City",
+      "nom": "Leuven–Westerlo",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-26T15:00:00Z"
+      "debut": "2026-12-26T17:15:00Z"
      }
     ],
     "debut": "2026-12-26T12:30:00Z"
@@ -52,7 +52,25 @@
   {
    "jour": "2026-12-27",
    "nom_jour": "dimanche",
-   "coup": null
+   "coup": {
+    "nom": "Buts",
+    "cote": 2.58,
+    "proba": 0.4066,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Anderlecht–Sint Truiden",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-27T12:30:00Z"
+     },
+     {
+      "nom": "Genk–Lommel SK",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-27T15:00:00Z"
+     }
+    ],
+    "debut": "2026-12-27T12:30:00Z"
+   }
   },
   {
    "jour": "2026-12-28",

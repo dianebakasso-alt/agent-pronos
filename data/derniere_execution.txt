@@ -1,36 +1,36 @@
 1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…
     🎟️ Combinés : +26% de rendement sur 62 tickets.
 2/4 Recherche des championnats avec des matchs…
-    quota cotes : 12 championnat(s) aujourd'hui (241 crédits restants ce mois-ci)
-    ordre des championnats : Serie A +9 %, Ligue 2 +7 %, Liga 2 +5 %, Liga -1 %, Ligue des champions -2 %, Serie B -4 %, Bundesliga -4 %, Super League GRE -5 %
-    crédits malins : Super League GRE (palier 0, 1 matchs sous 48 h)
-    1 championnats retenus
+    quota cotes : 11 championnat(s) aujourd'hui (240 crédits restants ce mois-ci)
+    ordre des championnats : Serie A +9 %, Ligue 2 +7 %, Süper Lig +5 %, Liga 2 +5 %, Liga -1 %, Ligue des champions -2 %, Serie B -4 %, Bundesliga -4 %
+    crédits malins : Serie B (palier 2, 0 matchs sous 48 h), Pro League (palier 2, 0 matchs sous 48 h)
+    2 championnats retenus
 3/4 Récupération des cotes…
-    32 matchs repris du cache (cotes d'un passage précédent)
-    29 matchs analysés, 0 value bets
+    27 matchs repris du cache (cotes d'un passage précédent)
+    46 matchs analysés, 0 value bets
     Forme et stats des équipes…
-    direct : 29 matchs reliés aux scores en direct
+    direct : 46 matchs reliés aux scores en direct
     fatigue : 0 matchs avec une équipe qui joue en Europe à 3 jours
-    stats : 58 équipes trouvées, 0 manquées
-    force : 29 matchs notés · pièges : 13 favoris en alerte
+    stats : 92 équipes trouvées, 0 manquées
+    force : 46 matchs notés · pièges : 22 favoris en alerte
     paris de buts évités : [('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.961, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga AUT', 'Eredivisie', 'J1 League', 'Liga Argentina', 'Liga Portugal', 'Premier League']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
     🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.
+    🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (43% réels pour 57%), probabilités baissées de 17 %.
     🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
-    ⛔ Interdit dans les tickets : Victoire à domicile en Liga Portugal (passé 38% du temps pour 56% annoncé, sur 21 paris).
-    🎲 Simulateur : poids 0% (le plus juste sur 214 paris simulés déjà réglés).
-    simulation : 29 matchs joués 10000 fois · poids du simulateur 0% · 3 interdictions, 2 corrections
-    cotes de clôture suivies : 35 paris
+    🎲 Simulateur : poids 0% (le plus juste sur 216 paris simulés déjà réglés).
+    simulation : 46 matchs joués 10000 fois · poids du simulateur 0% · 2 interdictions, 3 corrections
+    cotes de clôture suivies : 36 paris
     bookmakers les plus justes (mêmes matchs) : onexbet (-0.8, 645 matchs), netbet_fr (-0.6, 560 matchs), pinnacle (-0.6, 660 matchs)
     autopsies gratuites : 0
     tickets par rendement : {'match': -0.021, 'prudent': -0.061, 'equilibre': 0.169, 'gros': -0.11, 'buts': 0.023, 'mixte': 0.069, 'mixte_gros': 0.262, 'systeme': -0.008, 'maison': 0.027, 'bonprix': -0.197, 'jour': -0.02, 'prudence': -0.065, 'prudence_combi': -0.226, 'prudence_gros': -0.552} · « à éviter » de l'IA affichés seulement (116 favoris écartés, 61 % gagnés pour 59 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
   ! IA verdicts (paquet 1) : plafond IA du mois atteint (3.00 €)
-    classement et forme ESPN : 11 matchs
+    classement et forme ESPN : 14 matchs
     API-Football : 0 matchs enrichis, 1 requêtes (restantes aujourd'hui : 99) · erreurs : ["{'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", "API-Football : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"]
-  Archive des résultats : {'lus': 546, 'total': 20860, 'joues': 20499, 'erreurs': 0}
-  Caractère des équipes : {'lues': 1, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 1, 'total': 6664}
+  Archive des résultats : {'lus': 496, 'total': 20860, 'joues': 20499, 'erreurs': 0}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6671}
   🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est samedi : garde tes munitions pour lui.
 Site généré : site/index.html
