@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-23",
+ "jour": "2026-12-24",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -11,11 +11,6 @@
  "ecartes": [],
  "favoris": [],
  "avance": [
-  {
-   "jour": "2026-12-24",
-   "nom_jour": "jeudi",
-   "coup": null
-  },
   {
    "jour": "2026-12-25",
    "nom_jour": "vendredi",
@@ -80,6 +75,11 @@
   {
    "jour": "2026-12-29",
    "nom_jour": "mardi",
+   "coup": null
+  },
+  {
+   "jour": "2026-12-30",
+   "nom_jour": "mercredi",
    "coup": null
   }
  ],

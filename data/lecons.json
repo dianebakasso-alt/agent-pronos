@@ -1,22 +1,6 @@
 [
  {
   "date": "2026-11-08",
-  "match": "Alverca - Casa Pia",
-  "pari": "Victoire Alverca",
-  "cote": 1.69,
-  "proba": 0.5359,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 15-11, cadrés 5-4, possession 56-44 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-08",
   "match": "Royal Antwerp - Lommel SK",
   "pari": "Victoire Royal Antwerp",
   "cote": 1.76,
@@ -6662,6 +6646,23 @@
    "malchance"
   ],
   "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-24",
+  "match": "Olympiakos Piraeus - AEK Athens",
+  "pari": "Victoire Olympiakos Piraeus",
+  "cote": 1.71,
+  "proba": 0.511,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 12-14, cadrés 4-4, possession 46-54 %). but décisif de AEK Athens à la 90e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "malchance"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]
