@@ -1170,6 +1170,11 @@ def main():
                 x["faute"] = al
                 if x["prix_ok"]:
                     x["prix_ok"] = False
+            # 🕵️⭐ chasseur de fautes (25/12) : faute prouvée = écarté · bon signal prouvé = en tête
+            moteur.juger_signaux(x, j["maison_fautes"], [t for t in moteur.traits_pari(
+                x["match"], x["court"], x["cote"], x["proba"], moteur.atouts_extra(x["match"], x["court"]))
+                if t not in ALERTES_ROUGES], x["court"])
+        j["duo"].sort(key=lambda x: (not x["prix_ok"], -len(x.get("bons") or [])))
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
         # 🔎 crible Betclic branché sur la mémoire du carnet + les mêmes alertes que le pari maison
         try:
@@ -1178,7 +1183,7 @@ def main():
         except Exception as ex:
             print(f"  ! crible : {ex}")
             j["crible"], j["crible_jouer"] = [], []
-        j["bonus"] = moteur.bonus_duo(j["analyses"])          # 🎁🤝 bonus de bienvenue : Pinnacle + l'IA d'accord
+        j["bonus"] = moteur.bonus_duo(j["analyses"], j.get("maison_fautes"))          # 🎁🤝 bonus de bienvenue : Pinnacle + l'IA d'accord
         try:   # ⛔ championnats en pause (21/12) : là où l'appli perd dans le carnet, elle ne propose plus de pari à jouer
             pause = expert.championnats_en_pause(carnet)
             j["champ_pause"] = pause

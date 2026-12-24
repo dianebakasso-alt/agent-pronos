@@ -836,6 +836,18 @@ FAUTE_N_MIN, FAUTE_SE = 40, 2.5
 # écartée si TOUT l'historique (tous les paris simples depuis le début) la confirme aussi (preuve ≥ 2, ≥ 100 paris).
 # Les deux preuves ensemble, chacune visible sur les deux moitiés de la période : une coïncidence est très peu probable.
 FAUTE_SE_MAISON, FAUTE_N_LARGE, FAUTE_SE_LARGE = 2.0, 100, 2.0
+# ⭐ 25/12 : le chasseur travaille dans les deux sens. Un signal qui fait GAGNER (même preuve, à l'envers) est un
+# « bon signal prouvé » : ses paris passent en tête. Les atouts (forteresse, double atout, route forte…) sont aussi
+# vérifiés sur le carnet : prouvés gagnants ils sont mis en avant, prouvés perdants ils sont écartés comme une faute.
+SIGNAUX_ATOUTS = {
+    "forteresse": "🏰 forteresse à domicile",
+    "voyageur": "🏰✈️ double atout",
+    "bete_noire": "🎯 bête noire",
+    "route_forte": "🛣️ route forte",
+    "face_nul": "⚖️ face-à-face nul",
+}
+# un signal vu seulement sur tout l'historique (pas sur le pari maison rejoué) : preuve plus exigeante
+FAUTE_SE_SEUL = 2.5
 
 
 def historique_scores(carnet):
@@ -932,21 +944,23 @@ def fautes_historique(carnet):
         var = sum((a - moy) ** 2 for a in v) / (n - 1) if n > 1 else 1.0
         return n, moy, var
     moitie = len(ps) // 2
+    a_le = lambda p, t: t in (p["jambes"][0].get("traits") or []) or t in (p["jambes"][0].get("atouts") or [])
     out = {}
-    for t in FAUTES_SURVEILLEES:
-        a = [p for p in ps if t in (p["jambes"][0].get("traits") or [])]
-        s = [p for p in ps if t not in (p["jambes"][0].get("traits") or [])]
+    for t in list(FAUTES_SURVEILLEES) + list(SIGNAUX_ATOUTS):
+        a = [p for p in ps if a_le(p, t)]
+        s = [p for p in ps if not a_le(p, t)]
         (na, ma, va), (ns, ms, vs) = seg(a), seg(s)
         if na < 2 or ns < 2:
             continue
         se = (va / na + vs / ns) ** 0.5
-        deux = all(seg([p for p in h if t in (p["jambes"][0].get("traits") or [])])[1]
-                   < seg([p for p in h if t not in (p["jambes"][0].get("traits") or [])])[1]
-                   for h in (ps[:moitie], ps[moitie:]))
+        moities = [(seg([p for p in h if a_le(p, t)]), seg([p for p in h if not a_le(p, t)])) for h in (ps[:moitie], ps[moitie:])]
+        deux = all(x[0][0] and x[0][1] < x[1][1] for x in moities)
+        deux_bon = all(x[0][0] and x[0][1] > x[1][1] for x in moities)
         preuve = (ms - ma) / se if se else 0.0
-        out[t] = {"n": na, "roi": round(ma, 3), "roi_sans": round(ms, 3), "preuve": round(preuve, 1),
-                  "deux_moities": deux,
-                  "actif": na >= FAUTE_N_LARGE and ma < 0 and preuve >= FAUTE_SE_LARGE and deux}
+        out[t] = {"n": na, "gagnes": sum(p["statut"] == "gagné" for p in a), "roi": round(ma, 3), "roi_sans": round(ms, 3),
+                  "preuve": round(preuve, 1), "deux_moities": deux, "deux_moities_bon": deux_bon,
+                  "actif": na >= FAUTE_N_LARGE and ma < 0 and preuve >= FAUTE_SE_LARGE and deux,
+                  "bon": na >= FAUTE_N_LARGE and ma > 0 and -preuve >= FAUTE_SE_LARGE and deux_bon}
     return out
 
 
@@ -966,7 +980,8 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     for p in rej:   # 📈 la forme récente se recalcule sur le carnet : elle compte aussi pour les anciens paris
         j = p["jambes"][0]
         fc = forme_comparee(hist, j["domicile"], j["exterieur"], j["date"], j.get("espn"))
-        traits[id(p)] = list(j.get("traits") or []) + ([fc["trait"]] if fc else []) + _traits_caractere(j.get("espn"), j["date"])
+        traits[id(p)] = list(j.get("traits") or []) + ([fc["trait"]] if fc else []) + _traits_caractere(j.get("espn"), j["date"]) \
+            + list(j.get("atouts") or [])
 
     def seg(ps):
         x = [p["gain"] / p["mise"] for p in ps if p.get("mise")]
@@ -977,27 +992,72 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
     moitie = len(rej) // 2
     large = fautes_historique(carnet)
     out = {}
-    for t, nom in FAUTES_SURVEILLEES.items():
+    for t, nom in {**FAUTES_SURVEILLEES, **SIGNAUX_ATOUTS}.items():
         a = [p for p in rej if t in traits[id(p)]]
         s = [p for p in rej if t not in traits[id(p)]]
         sa, ss = seg(a), seg(s)
+        lg = large.get(t)
         if not sa["n"] or not ss["n"]:
+            if lg and lg["n"] >= FAUTE_N_LARGE:   # ⭐ vu seulement sur tout l'historique (ex. route forte, nul) : preuve plus forte
+                actif = lg["actif"] and lg["preuve"] >= FAUTE_SE_SEUL
+                bon = lg["bon"] and -lg["preuve"] >= FAUTE_SE_SEUL
+                out[t] = {"nom": nom, "n": lg["n"], "gagnes": lg["gagnes"], "roi": lg["roi"], "roi_sans": lg["roi_sans"],
+                          "preuve": lg["preuve"], "deux_moities": lg["deux_moities"], "actif": actif, "bon": bon,
+                          "historique": lg, "seul_historique": True}
             continue
         se = (sa["var"] / sa["n"] + ss["var"] / ss["n"]) ** 0.5
         ecart = ss["roi"] - sa["roi"]
-        deux = all(seg([p for p in h if t in traits[id(p)]])["roi"]
-                   < seg([p for p in h if t not in traits[id(p)]])["roi"]
-                   for h in (rej[:moitie], rej[moitie:]))
+        moities = [(seg([p for p in h if t in traits[id(p)]]), seg([p for p in h if t not in traits[id(p)]]))
+                   for h in (rej[:moitie], rej[moitie:])]
+        deux = all(x[0]["n"] and x[0]["roi"] < x[1]["roi"] for x in moities)
+        deux_bon = all(x[0]["n"] and x[0]["roi"] > x[1]["roi"] for x in moities)
         actif = sa["n"] >= FAUTE_N_MIN and sa["roi"] < 0 and ecart >= FAUTE_SE * se and deux
-        lg = large.get(t)
         confirme = bool(lg and lg["actif"])
         if not actif and confirme and sa["n"] >= FAUTE_N_MIN and sa["roi"] < 0 and deux and se \
                 and ecart >= FAUTE_SE_MAISON * se:
             actif = True
+        # ⭐ le miroir : un signal qui fait gagner, avec exactement la même exigence de preuve
+        bon = sa["n"] >= FAUTE_N_MIN and sa["roi"] > 0 and -ecart >= FAUTE_SE * se and deux_bon
+        if not bon and lg and lg.get("bon") and sa["n"] >= FAUTE_N_MIN and sa["roi"] > 0 and deux_bon and se \
+                and -ecart >= FAUTE_SE_MAISON * se:
+            bon = True
         out[t] = {"nom": nom, "n": sa["n"], "gagnes": sa["gagnes"], "roi": round(sa["roi"], 3),
                   "roi_sans": round(ss["roi"], 3), "preuve": round(ecart / se, 1) if se else 0.0,
-                  "deux_moities": deux, "actif": actif, "historique": lg}
+                  "deux_moities": deux, "actif": actif, "bon": bon and not actif, "historique": lg}
     return out
+
+
+def juger_signaux(x, fautes, traits, court):
+    """🕵️⭐ Le chasseur de fautes appliqué à un pari, quelle que soit sa catégorie (maison, crible, duo, bonus) :
+    - un signal prouvé PERDANT l'écarte (x["faute"], plus à jouer) ;
+    - un signal prouvé GAGNANT le met en avant (x["bons"]).
+    Les preuves du pari maison portent sur la victoire à domicile : pour un autre pari (extérieur, nul),
+    il faut aussi que tout l'historique (tous types de paris) confirme le signal."""
+    if not fautes:
+        return x
+    ok = lambda f, k: f.get(k) and (court == "1" or f.get("seul_historique") or (f.get("historique") or {}).get(
+        "actif" if k == "actif" else "bon"))
+    tr = list(dict.fromkeys(traits))
+    f = [fautes[t]["nom"] for t in tr if fautes.get(t) and ok(fautes[t], "actif")]
+    b = [fautes[t]["nom"] for t in tr if fautes.get(t) and ok(fautes[t], "bon")]
+    if f:
+        x["faute"] = list(dict.fromkeys(list(x.get("faute") or []) + f))
+        x["prix_ok"] = False
+        if "jouer" in x:
+            x["jouer"] = False
+    if b:
+        x["bons"] = b
+    return x
+
+
+def traits_pari(m, court, cote, proba, atouts=None, hist=None):
+    """Les signaux d'avant-match d'un pari (ceux que le chasseur de fautes vérifie sur le carnet)."""
+    import autopsie
+    tr = autopsie.traits_jambe({"court": court, "cote": cote, "proba": proba}, m)
+    if court == "1":   # forme comparée et caractère : mesurés du point de vue de l'équipe qui reçoit
+        fc = forme_comparee(hist, m["domicile"], m["exterieur"], m.get("debut"), m.get("espn")) if hist is not None else None
+        tr += ([fc["trait"]] if fc else []) + _traits_caractere(m.get("espn"), m.get("debut"), m.get("caractere"))
+    return tr + list(atouts or [])
 
 
 def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, hist=None, pin=None):
@@ -1023,13 +1083,11 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
                 tr = autopsie.traits_jambe({"court": "1", "cote": i["cote"], "proba": i["proba"]}, m) \
                     + ([x["forme"]["trait"]] if x["forme"] else []) \
                     + _traits_caractere(m.get("espn"), m.get("debut"), m.get("caractere"))
-                f = [fautes[t]["nom"] for t in tr if (fautes.get(t) or {}).get("actif")]
-                if f:
-                    x["faute"] = f
-                    x["prix_ok"] = False
+                tr += list(x["atouts"] or [])
+                juger_signaux(x, fautes, tr, "1")   # 🕵️ faute prouvée = écarté · ⭐ bon signal prouvé = en tête
                 for t in dict.fromkeys(tr):
                     fa = fautes.get(t)
-                    if fa and not fa.get("actif"):
+                    if fa and not fa.get("actif") and not fa.get("bon") and t in FAUTES_SURVEILLEES:
                         etude.append(_passe_signal(fa))
                 try:   # 🔬 l'analyse avant de lâcher le pari : bookmakers d'accord, actu, caractère jugé par le bilan
                     import caractere
@@ -1056,7 +1114,8 @@ def pari_maison(analyses, p_min=0.45, p_max=0.55, cote_mini=None, fautes=None, h
             if etude:
                 x["a_etudier"] = etude
             out.append(x)
-    return sorted(out, key=lambda x: (not x["prix_ok"], -len(x["atouts"]), -x["edge"], x["match"]["debut"]))
+    return sorted(out, key=lambda x: (not x["prix_ok"], -len(x.get("bons") or []), -len(x["atouts"]), -x["edge"],
+                                      x["match"]["debut"]))
 
 
 def _passe_signal(fa, court=False):
@@ -1174,7 +1233,7 @@ def bonus_options(analyses, n=2):
     return out
 
 
-def bonus_duo(analyses):
+def bonus_duo(analyses, fautes=None):
     """🎁🤝 Bonus de bienvenue avec le duo Pinnacle + IA (18/12) : chances de Pinnacle, et l'IA doit être d'accord
     sur la même issue (« jouer » ou « prudence »). Le pari d'accord le plus rentable passe en premier ;
     sans accord, on montre le meilleur pari selon Pinnacle en disant que l'IA n'a pas confirmé."""
@@ -1183,10 +1242,20 @@ def bonus_duo(analyses):
         if not opts:
             res[k] = None
             continue
-        avec = [(v, m, i, accord_duo(m, i["court"], exiger_pin=False)) for v, m, i in opts]
-        ok = [t for t in avec if t[3]["accord"] == "oui"]
-        v, m, i, d = (ok or avec)[0]
+        avec = []
+        for v, m, i in opts:
+            x = {"prix_ok": True}
+            if fautes:   # 🕵️⭐ 25/12 : une faute prouvée écarte l'option, un bon signal prouvé la fait passer devant
+                juger_signaux(x, fautes, traits_pari(m, i["court"], i["cote"], i["proba"],
+                                                     atouts_extra(m, i["court"])), i["court"])
+            avec.append((v, m, i, accord_duo(m, i["court"], exiger_pin=False), x))
+        ok = sorted((t for t in avec if t[3]["accord"] == "oui" and t[4]["prix_ok"]), key=lambda t: -len(t[4].get("bons") or []))
+        propres = [t for t in avec if t[4]["prix_ok"]]
+        v, m, i, d, x = (ok or propres or avec)[0]
         res[k] = {"match": m, "issue": i["issue"], "court": i["court"], "cote": i["cote"], "bookmaker": i.get("bookmaker"),
                   "proba": d["p_pinnacle"] or i["proba"], "valeur": v, "duo": d, "bonus_type": k,
-                  "prix_ok": d["accord"] == "oui"}
+                  "prix_ok": d["accord"] == "oui" and x["prix_ok"]}
+        for c in ("faute", "bons"):
+            if x.get(c):
+                res[k][c] = x[c]
     return res

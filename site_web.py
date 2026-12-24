@@ -1064,6 +1064,8 @@ def _ligne_simple(x, extra=""):
     m = x["match"]
     atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
+    if x.get("bons"):   # ⭐ bon signal prouvé gagnant par le chasseur (25/12) : le pari passe en tête
+        atouts = f'<small class="atout">⭐ bon signal prouvé : {e(" ; ".join(x["bons"]))}</small>' + atouts
     detail = (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) \
         + bloc_caractere(m, sans_conclusion=True) + _infos_classement(x)
     return (f'<li>{ecusson(m["domicile"], 26)}{ecusson(m["exterieur"], 26)}'
@@ -1162,10 +1164,14 @@ def section_pistes(j):
         fa = j.get("maison_fautes") or {}
         if fa:
             act = [f for f in fa.values() if f["actif"]]
+            bns = [f for f in fa.values() if f.get("bon")]
             obs = sorted((f for f in fa.values() if not f["actif"] and f["roi"] < 0 and f["n"] >= 15), key=lambda f: f["roi"])
-            out += ('<p class="note">🕵️ <b>Chasseur de fautes</b> : chaque matin, il vérifie sur le carnet quels signaux font perdre le pari maison. '
+            out += ('<p class="note">🕵️ <b>Chasseur de fautes</b> : chaque matin, il vérifie sur le carnet quels signaux font perdre '
+                    'et lesquels font gagner, pour tous les paris (maison, crible, duo, bonus). '
                     + ('Écartés automatiquement : ' + " ; ".join(f'{e(f["nom"])} ({sg(f)} sur {f["n"]})' for f in act) + '. '
                        if act else "Aucun signal assez prouvé pour être écarté pour l'instant. ")
+                    + ('⭐ Bons signaux prouvés (paris mis en tête) : ' + " ; ".join(f'{e(f["nom"])} ({sg(f)} sur {f["n"]})' for f in bns) + '. '
+                       if bns else "⭐ Aucun bon signal assez prouvé pour l'instant. ")
                     + ('En observation : ' + " ; ".join(f'{e(f["nom"])} ({sg(f)} sur {f["n"]} paris, '
                                                         f'les autres {"+" if f["roi_sans"] >= 0 else "−"}{abs(f["roi_sans"]) * 100:.0f} %)' for f in obs[:3])
                        + " : pas encore assez sûr pour l'écarter." if obs else "")

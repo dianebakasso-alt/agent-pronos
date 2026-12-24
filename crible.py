@@ -74,7 +74,7 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
     """Tous les paris Betclic du jour, jugés par la mémoire. Renvoie une liste triée (les meilleurs d'abord)."""
     import autopsie
     import regles
-    fautes_actives = {k for k, f in (fautes or {}).items() if f.get("actif")}
+    import moteur
     maison_ids = {(x["match"]["id"], x.get("court", "1")): x for x in (maison or [])}
     out = []
     for m in analyses:
@@ -88,8 +88,11 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
             p, st, sc = estimer(mem, m, i)
             traits = autopsie.traits_jambe({"court": i["court"], "cote": c, "proba": i["proba"]}, m)
             al = [alertes_rouges[t] for t in traits if t in alertes_rouges]
-            if i["court"] == "1":
-                al += [f"faute connue ({t})" for t in traits if t in fautes_actives and t not in alertes_rouges]
+            # 🕵️⭐ chasseur de fautes (25/12, toutes issues) : faute prouvée = écarté · bon signal prouvé = en tête
+            sig = moteur.juger_signaux({}, fautes, [t for t in moteur.traits_pari(m, i["court"], c, i["proba"],
+                                                                                    moteur.atouts_extra(m, i["court"]))
+                                                    if t not in alertes_rouges], i["court"])
+            al += [f"faute connue ({f})" for f in sig.get("faute") or []]
             r = regles.interdit(m, i["court"])
             if r:
                 al.append(r)
@@ -109,7 +112,6 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
             retour = p * c
             # 🤝 duo Pinnacle + IA (18/12) : à jouer seulement si Pinnacle donne cette issue gagnante (≥ 50 %)
             # et que l'IA est d'accord ; la cote n'est plus un critère (le retour reste affiché pour info)
-            import moteur
             duo = moteur.accord_duo(m, i["court"], pas_contre=True)
             # ce qui est rentable (mémoire du carnet) ET Pinnacle + IA pas contre
             jouer = retour >= RETOUR_MIN and not al and p >= SEUIL_SUR and duo["accord"] == "oui"
@@ -125,18 +127,19 @@ def calculer(analyses, mem, alertes_rouges, fautes=None, maison=None):
                         "proba": p, "proba_bk": i.get("proba_marche") or i["proba"], "retour": retour,
                         "alertes": al, "risque": p < SEUIL_SUR,
                         "jouer": jouer, "maison": mx is not None, "analyse": an, "duo": duo,
+                        "bons": sig.get("bons") or [],
                         "mem_type": st and st["n"] >= 20 and {"n": st["n"], "reel": st["reel"], "roi": st["roi"],
                                             "lib": f'{NOM_TYPE[i["court"]]} annoncée {_lib_tranche(_tranche(i.get("proba_marche") or i["proba"]))}'},
                         "mem_champ": sc and sc["n"] >= 15 and p >= SEUIL_SUR and {"n": sc["n"], "reel": sc["reel"], "roi": sc["roi"],
                                              "lib": m.get("champ_nom") or m.get("championnat")}})
-    out.sort(key=lambda x: (not x["jouer"], x["risque"], -x["retour"]))
+    out.sort(key=lambda x: (not x["jouer"], x["risque"], -len(x["bons"]), -x["retour"]))
     return out
 
 
 def a_jouer(crible):
     """Un seul pari par match : le meilleur pari « à jouer » (le plus sûr d'abord)."""
     vus, res = set(), []
-    for x in sorted((x for x in crible if x["jouer"]), key=lambda x: -x["proba"]):
+    for x in sorted((x for x in crible if x["jouer"]), key=lambda x: (-len(x.get("bons") or []), -x["proba"])):
         if x["match"]["id"] not in vus:
             vus.add(x["match"]["id"])
             res.append(x)
