@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-24",
+ "jour": "2026-12-25",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -12,17 +12,12 @@
  "favoris": [],
  "avance": [
   {
-   "jour": "2026-12-25",
-   "nom_jour": "vendredi",
-   "coup": null
-  },
-  {
    "jour": "2026-12-26",
    "nom_jour": "samedi",
    "coup": {
     "nom": "Buts",
-    "cote": 3.68,
-    "proba": 0.2854,
+    "cote": 3.79,
+    "proba": 0.277,
     "retour": 1.05,
     "matchs": [
      {
@@ -49,8 +44,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Buts",
-    "cote": 2.58,
-    "proba": 0.4071,
+    "cote": 4.18,
+    "proba": 0.251,
     "retour": 1.05,
     "matchs": [
      {
@@ -62,6 +57,11 @@
       "nom": "Genk–Lommel SK",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-27T15:00:00Z"
+     },
+     {
+      "nom": "Südtirol–Carrarese",
+      "pari": "Les 2 ne marquent pas",
+      "debut": "2026-12-27T14:00:00Z"
      }
     ],
     "debut": "2026-12-27T12:30:00Z"
@@ -75,12 +75,58 @@
   {
    "jour": "2026-12-29",
    "nom_jour": "mardi",
-   "coup": null
+   "coup": {
+    "nom": "Mixte",
+    "cote": 3.47,
+    "proba": 0.3023,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Middlesbrough–Bolton Wanderers",
+      "pari": "Victoire Middlesbrough",
+      "debut": "2026-12-29T19:45:00Z"
+     },
+     {
+      "nom": "Birmingham City–Cardiff City",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-29T20:00:00Z"
+     },
+     {
+      "nom": "Southampton–West Ham United",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-29T20:15:00Z"
+     }
+    ],
+    "debut": "2026-12-29T19:45:00Z"
+   }
   },
   {
    "jour": "2026-12-30",
    "nom_jour": "mercredi",
    "coup": null
+  },
+  {
+   "jour": "2026-12-31",
+   "nom_jour": "jeudi",
+   "coup": {
+    "nom": "Buts",
+    "cote": 2.66,
+    "proba": 0.3942,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Al-Kholood–Al-Hazem",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-31T15:10:00Z"
+     },
+     {
+      "nom": "Al-Ittihad–Al-Taawoun",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-31T17:00:00Z"
+     }
+    ],
+    "debut": "2026-12-31T15:10:00Z"
+   }
   }
  ],
  "conseil_avance": "le prochain bon coup est samedi : garde tes munitions pour lui",

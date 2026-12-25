@@ -1,11 +1,5 @@
 [
  {
-  "jour": "2026-12-24",
-  "matchs": 0,
-  "value_bets": 0,
-  "combines": []
- },
- {
   "jour": "2026-12-25",
   "matchs": 0,
   "value_bets": 0,
@@ -19,50 +13,50 @@
    [
     "mixte_gros",
     null,
-    9.45,
-    0.111
+    9.1,
+    0.115
    ],
    [
     "mixte_gros",
     null,
-    8.53,
-    0.123
+    8.48,
+    0.124
    ],
    [
     "gros",
     false,
-    6.57,
-    0.105
+    6.78,
+    0.108
    ],
    [
     "gros",
     false,
-    7.94,
-    0.082
+    8.68,
+    0.081
    ],
    [
     "gros",
     false,
-    6.14,
+    6.43,
     0.105
    ],
    [
     "equilibre",
     false,
-    3.49,
-    0.226
+    3.44,
+    0.239
    ],
    [
     "prudent",
     false,
-    1.92,
-    0.416
+    1.91,
+    0.431
    ],
    [
     "buts",
     null,
-    3.68,
-    0.285
+    3.79,
+    0.277
    ]
   ]
  },
@@ -74,38 +68,38 @@
    [
     "mixte_gros",
     null,
-    10.38,
-    0.101
+    10.6,
+    0.099
    ],
    [
     "gros",
     false,
-    7.44,
-    0.085
+    7.41,
+    0.084
    ],
    [
     "gros",
     false,
-    6.35,
+    6.48,
     0.099
    ],
    [
     "equilibre",
     false,
-    3.24,
-    0.238
+    3.25,
+    0.236
    ],
    [
     "prudent",
     false,
-    1.74,
-    0.434
+    1.79,
+    0.427
    ],
    [
     "buts",
     null,
-    2.58,
-    0.407
+    4.18,
+    0.251
    ]
   ]
  },
@@ -117,14 +111,70 @@
  },
  {
   "jour": "2026-12-29",
-  "matchs": 3,
+  "matchs": 15,
   "value_bets": 0,
-  "combines": []
+  "combines": [
+   [
+    "mixte_gros",
+    null,
+    10.62,
+    0.099
+   ],
+   [
+    "gros",
+    false,
+    7.17,
+    0.094
+   ],
+   [
+    "gros",
+    false,
+    5.79,
+    0.117
+   ],
+   [
+    "equilibre",
+    false,
+    3.41,
+    0.226
+   ],
+   [
+    "prudent",
+    false,
+    1.64,
+    0.473
+   ],
+   [
+    "mixte",
+    null,
+    3.47,
+    0.302
+   ]
+  ]
  },
  {
   "jour": "2026-12-30",
   "matchs": 7,
   "value_bets": 0,
   "combines": []
+ },
+ {
+  "jour": "2026-12-31",
+  "matchs": 3,
+  "value_bets": 0,
+  "combines": [
+   [
+    "equilibre",
+    false,
+    3.2,
+    0.237
+   ],
+   [
+    "buts",
+    null,
+    2.66,
+    0.394
+   ]
+  ]
  }
 ]
