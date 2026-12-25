@@ -594,6 +594,20 @@ def specialites(carnet, n_min=15):
     return out, detail
 
 
+def retirer_crible(carnet, jour, jouer, tous, maintenant):
+    """🔎 25/12 : un pari du crible déjà inscrit qui n'est plus « à jouer » au dernier passage (faute prouvée,
+    désaccord Pinnacle + IA, championnat en pause…) est retiré jusqu'au coup d'envoi, avec la raison."""
+    cle = lambda x: f"crible:{x['match']['id']}:{x['court']}"
+    vus = {cle(x) for x in jouer}
+    raisons = {cle(x): list(x.get("alertes") or []) for x in tous}
+    for p in carnet:
+        if (p.get("cat") == "crible" and p.get("jour") == jour and p.get("statut") == "en attente"
+                and p["cle"] not in vus and p.get("prix_ok", True) and _dt(p["jambes"][0]["date"]) > maintenant):
+            p["prix_ok"] = False
+            p["faute"] = raisons.get(p["cle"]) or ["n'est plus à jouer au dernier passage"]
+            p["maj_prix"] = maintenant.isoformat(timespec="minutes")
+
+
 def noter_simples(carnet, cat, jour, paris, maintenant):
     """Pari maison / bons prix : chaque pari simple noté une fois (gardé même s'il disparaît ensuite)."""
     cles = {p["cle"] for p in carnet}

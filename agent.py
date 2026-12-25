@@ -1229,6 +1229,7 @@ def main():
             expert.noter_simples(carnet, "bonus", j["cle"], [b for b in (j.get("bonus") or {}).values() if b], maintenant)
             expert.noter_simples(carnet, "bonprix", j["cle"], j.get("bonprix") or [], maintenant)
             expert.noter_simples(carnet, "crible", j["cle"], j.get("crible_jouer") or [], maintenant)
+            expert.retirer_crible(carnet, j["cle"], j.get("crible_jouer") or [], j.get("crible") or [], maintenant)
         try:   # 1re lecture des cotes ESPN pour les pronos qu'on vient de noter
             expert.suivre_cotes(carnet, maintenant)
         except Exception as e:
