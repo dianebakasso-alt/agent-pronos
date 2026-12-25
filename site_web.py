@@ -1012,6 +1012,39 @@ def _analyse_pari(x):
     return f'<small class="car">{tete}{" — " + det if det else ""}</small>'
 
 
+def _chasseur_controles(ch, sg):
+    """🕵️ 25/12 : ce que le chasseur a vérifié ce matin — bientôt prouvé, contrôle de ses propres choix, pertes d'hier."""
+    if not ch:
+        return ""
+    out = ""
+    si = ch.get("signaux") or {}
+    bf, bb = si.get("bientot_faute") or [], si.get("bientot_bon") or []
+    if bf or bb:
+        out += ('<p class="note">🔭 <b>Bientôt prouvé</b> : '
+                + " ; ".join([f'⚠️ {e(f["nom"])} ({f["gagnes"]} sur {f["n"]}, {sg(f)})' for f in bf[:3]]
+                             + [f'⭐ {e(f["nom"])} ({f["gagnes"]} sur {f["n"]}, {sg(f)})' for f in bb[:3]])
+                + ". Pas encore assez sûr pour changer les paris : le chasseur les suit chaque matin.</p>")
+    ct = ch.get("controle") or {}
+    if ct.get("raisons"):
+        jo, ec = ct["joues"], ct["ecartes"]
+        lev = [r for r, v in ct["raisons"].items() if v.get("levee")]
+        tort = [(r, v) for r, v in ct["raisons"].items() if v.get("a_tort") and v.get("regle_utilisatrice")]
+        surv = sorted(((r, v) for r, v in ct["raisons"].items() if v.get("a_surveiller")), key=lambda t: -t[1]["n"])
+        out += (f'<p class="note">✅ <b>Le chasseur vérifie ses propres choix</b> : paris joués {jo["gagnes"]} sur {jo["n"]} ({sg(jo)}), '
+                f'paris écartés {ec["gagnes"]} sur {ec["n"]} ({sg(ec)}) — '
+                + ("il a eu raison d'écarter. " if ec["roi"] <= jo["roi"] else "les écartés ont fait mieux : il surveille. ")
+                + ("Alertes levées (elles écartaient surtout des gagnants) : " + e(", ".join(lev)) + ". " if lev else "")
+                + ("À toi de décider (ta règle écarte surtout des gagnants, preuve solide) : "
+                   + e(", ".join(f'{r} ({v["gagnes"]} sur {v["n"]})' for r, v in tort)) + ". " if tort else "")
+                + ("À surveiller : " + e(" ; ".join(f'{r} : {v["gagnes"]} sur {v["n"]} ({v["roi"] * 100:+.0f} %)' for r, v in surv[:3]))
+                   + "." if surv else "") + "</p>")
+    au = ch.get("autopsie_hier") or {}
+    if au.get("pertes"):
+        out += ('<p class="note">🔬 <b>Autopsie des pertes d\'hier</b> : '
+                + " ; ".join(f'{e(p["match"])} {e(p.get("score") or "")} — {e(p["lecon"])}' for p in au["pertes"][:5]) + ".</p>")
+    return out
+
+
 def _verdict_simple(x):
     """✅ / 👀 / ⛔ en une ligne : le verdict final (analyse + cote minimum + fautes + alertes), avec la raison principale."""
     an = x.get("analyse")
@@ -1176,6 +1209,7 @@ def section_pistes(j):
                                                         f'les autres {"+" if f["roi_sans"] >= 0 else "−"}{abs(f["roi_sans"]) * 100:.0f} %)' for f in obs[:3])
                        + " : pas encore assez sûr pour l'écarter." if obs else "")
                     + ' Le match qu\'une IA dit d\'éviter est toujours écarté.</p>')
+        out += _chasseur_controles(j.get("chasseur") or {}, sg)
         ma = MAISON_ATOUTS
         if ma.get("avec_atout") or ma.get("sans_atout"):
             fa_ = lambda k: (f'{ma[k]["gagnes"]} passés sur {ma[k]["n"]} ({sg(ma[k])})' if ma.get(k) else "pas encore de résultat")

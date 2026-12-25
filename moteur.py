@@ -848,6 +848,10 @@ SIGNAUX_ATOUTS = {
 }
 # un signal vu seulement sur tout l'historique (pas sur le pari maison rejoué) : preuve plus exigeante
 FAUTE_SE_SEUL = 2.5
+# 🔗 25/12 : deux signaux ensemble. Beaucoup de paires sont testées à la fois : preuve encore plus exigeante.
+FAUTE_SE_PAIRE = 3.0
+# 🔭 25/12 : « bientôt prouvé » = déjà 1,5 fois le hasard, dans le même sens sur les deux moitiés (pour le voir venir)
+FAUTE_SE_BIENTOT, FAUTE_N_BIENTOT = 1.5, 20
 
 
 def historique_scores(carnet):
@@ -1002,7 +1006,8 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
                 actif = lg["actif"] and lg["preuve"] >= FAUTE_SE_SEUL
                 bon = lg["bon"] and -lg["preuve"] >= FAUTE_SE_SEUL
                 out[t] = {"nom": nom, "n": lg["n"], "gagnes": lg["gagnes"], "roi": lg["roi"], "roi_sans": lg["roi_sans"],
-                          "preuve": lg["preuve"], "deux_moities": lg["deux_moities"], "actif": actif, "bon": bon,
+                          "preuve": lg["preuve"], "deux_moities": lg["deux_moities"],
+                          "deux_moities_bon": lg.get("deux_moities_bon", False), "actif": actif, "bon": bon,
                           "historique": lg, "seul_historique": True}
             continue
         se = (sa["var"] / sa["n"] + ss["var"] / ss["n"]) ** 0.5
@@ -1023,7 +1028,42 @@ def maison_fautes(carnet, p_min=0.45, p_max=0.55):
             bon = True
         out[t] = {"nom": nom, "n": sa["n"], "gagnes": sa["gagnes"], "roi": round(sa["roi"], 3),
                   "roi_sans": round(ss["roi"], 3), "preuve": round(ecart / se, 1) if se else 0.0,
-                  "deux_moities": deux, "actif": actif, "bon": bon and not actif, "historique": lg}
+                  "deux_moities": deux, "deux_moities_bon": deux_bon, "actif": actif, "bon": bon and not actif,
+                  "historique": lg}
+    # 🔗 signaux combinés : deux signaux ensemble peuvent faire perdre (ou gagner) alors que chacun seul ne le prouve pas
+    simples = [t for t, v in out.items() if not v.get("seul_historique") and v["n"] >= FAUTE_N_MIN]
+    for i, t1 in enumerate(simples):
+        for t2 in simples[i + 1:]:
+            avec = lambda p: t1 in traits[id(p)] and t2 in traits[id(p)]
+            a = [p for p in rej if avec(p)]
+            if len(a) < FAUTE_N_MIN:
+                continue
+            sa, ss = seg(a), seg([p for p in rej if not avec(p)])
+            if not ss["n"]:
+                continue
+            se = (sa["var"] / sa["n"] + ss["var"] / ss["n"]) ** 0.5
+            ecart = ss["roi"] - sa["roi"]
+            moities = [(seg([p for p in h if avec(p)]), seg([p for p in h if not avec(p)])) for h in (rej[:moitie], rej[moitie:])]
+            deux = all(x[0]["n"] and x[0]["roi"] < x[1]["roi"] for x in moities)
+            deux_bon = all(x[0]["n"] and x[0]["roi"] > x[1]["roi"] for x in moities)
+            actif = sa["roi"] < 0 and ecart >= FAUTE_SE_PAIRE * se and deux
+            bon = sa["roi"] > 0 and -ecart >= FAUTE_SE_PAIRE * se and deux_bon and not actif
+            out[f"{t1}+{t2}"] = {"nom": f'{out[t1]["nom"]} + {out[t2]["nom"]}', "n": sa["n"], "gagnes": sa["gagnes"],
+                                 "roi": round(sa["roi"], 3), "roi_sans": round(ss["roi"], 3),
+                                 "preuve": round(ecart / se, 1) if se else 0.0, "deux_moities": deux,
+                                 "deux_moities_bon": deux_bon, "actif": actif, "bon": bon, "historique": None,
+                                 "paire": True}
+    # 🔭 bientôt prouvé : pas encore assez sûr, mais ça se dessine (dans le résumé du matin, pour le voir venir)
+    for v in out.values():
+        v["bientot"] = None
+        if not v["actif"] and not v["bon"] and v["n"] >= FAUTE_N_BIENTOT:
+            seuil = FAUTE_SE_PAIRE if v.get("paire") else FAUTE_SE
+            if v["roi"] < 0 and v["preuve"] >= FAUTE_SE_BIENTOT and v["deux_moities"]:
+                v["bientot"] = "faute"
+            elif v["roi"] > 0 and -v["preuve"] >= FAUTE_SE_BIENTOT and v.get("deux_moities_bon"):
+                v["bientot"] = "bon"
+            if v["bientot"]:
+                v["seuil"] = seuil
     return out
 
 
@@ -1038,6 +1078,7 @@ def juger_signaux(x, fautes, traits, court):
     ok = lambda f, k: f.get(k) and (court == "1" or f.get("seul_historique") or (f.get("historique") or {}).get(
         "actif" if k == "actif" else "bon"))
     tr = list(dict.fromkeys(traits))
+    tr += [k for k in fautes if "+" in k and all(t in tr for t in k.split("+"))]   # 🔗 signaux combinés présents
     f = [fautes[t]["nom"] for t in tr if fautes.get(t) and ok(fautes[t], "actif")]
     b = [fautes[t]["nom"] for t in tr if fautes.get(t) and ok(fautes[t], "bon")]
     if f:

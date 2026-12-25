@@ -26,6 +26,7 @@ import prudence
 import regles
 import simulation
 import crible
+import chasseur
 import archive
 import caractere
 import stats
@@ -1144,6 +1145,16 @@ def main():
                 a["caractere"] = caractere.pour_match(moteur.archive_index(), caractere.trouver(moteur.archive_index(), a), a.get("debut"))
             except Exception:
                 a["caractere"] = None
+    # ✅ 25/12 : le chasseur contrôle ses propres choix (les paris écartés auraient-ils gagné ?) ; une alerte de l'appli
+    # qui écarte surtout des gagnants, preuve solide, est levée toute seule (jamais une règle de l'utilisatrice)
+    try:
+        CONTROLE = chasseur.controle_ecartes(carnet)
+    except Exception as ex:
+        print(f"  ! contrôle du chasseur : {ex}")
+        CONTROLE = {}
+    ALERTES = chasseur.alertes_actives(ALERTES_ROUGES, CONTROLE)
+    if len(ALERTES) < len(ALERTES_ROUGES):
+        print(f"  ✅ alertes levées (elles écartaient surtout des gagnants) : {sorted(set(ALERTES_ROUGES) - set(ALERTES))}")
     for j in jours:
         jj = [a for a in j["analyses"] if not a.get("deja_commence")]
         j["foule"] = sorted(((a, f) for a in jj if (f := selection.contre_la_foule(a))), key=lambda x: -x[1]["edge"])[:3]
@@ -1164,8 +1175,8 @@ def main():
                 x["a_etudier"] = list(dict.fromkeys((x.get("a_etudier") or []) + al))
         j["duo"] = moteur.duo(j["analyses"])                  # 🤝 Pinnacle dit qui gagne + l'IA d'accord
         for x in j["duo"]:   # 🛑 + les alertes rouges (série noire, aucune victoire à domicile…) : le crible avait vu juste le 18/12
-            al = [ALERTES_ROUGES[t] for t in autopsie.traits_jambe({"court": x["court"], "cote": x["cote"], "proba": x["proba"]}, x["match"])
-                  if t in ALERTES_ROUGES]
+            al = [ALERTES[t] for t in autopsie.traits_jambe({"court": x["court"], "cote": x["cote"], "proba": x["proba"]}, x["match"])
+                  if t in ALERTES]
             if al:
                 x["faute"] = al
                 if x["prix_ok"]:
@@ -1178,7 +1189,7 @@ def main():
         j["bonprix"] = moteur.bons_prix(j["analyses"])        # 💰 cotes au-dessus de la cote juste
         # 🔎 crible Betclic branché sur la mémoire du carnet + les mêmes alertes que le pari maison
         try:
-            j["crible"] = crible.calculer(j["analyses"], MEMOIRE_CRIBLE, ALERTES_ROUGES, j.get("maison_fautes"), j.get("maison"))
+            j["crible"] = crible.calculer(j["analyses"], MEMOIRE_CRIBLE, ALERTES, j.get("maison_fautes"), j.get("maison"))
             j["crible_jouer"] = crible.a_jouer(j["crible"])
         except Exception as ex:
             print(f"  ! crible : {ex}")
@@ -1212,6 +1223,13 @@ def main():
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
         j["prudence_combi"] = prudence.combine(j["prudence"])   # 2 doubles chances chez un seul bookmaker
         j["prudence_gros"] = prudence.gros_combine(j["prudence"])   # grosse cote : 3 à 6 doubles chances
+    try:   # 🕵️ tout ce que le chasseur a trouvé ce matin (site + résumé du matin)
+        jours[0]["chasseur"] = chasseur.ecrire(DATA / "chasseur.json" if not demo else Path(os.devnull), carnet, maintenant,
+                                               jours[0].get("maison_fautes"), CONTROLE)
+        for j in jours[1:]:
+            j["chasseur"] = jours[0]["chasseur"]
+    except Exception as ex:
+        print(f"  ! chasseur.json : {ex}")
     if not demo:
         (DATA / "selection.json").write_text(json.dumps(sel, ensure_ascii=False, indent=1), encoding="utf-8")
 
