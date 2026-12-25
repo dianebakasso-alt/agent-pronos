@@ -63,6 +63,7 @@ def charger_budget(cfg, maintenant):
     except Exception:
         pass
     mx = float(cfg.get("budget_ia_mois_euros", 4))
+    mx = float((cfg.get("budget_ia_mois_exception") or {}).get(mois, mx))   # plafond relevé pour un mois précis (demandé)
     BUDGET.update(mois=mois, depense=b.get("depense", 0.0) if b.get("mois") == mois else 0.0, run=0.0,
                   max=mx, prix=cfg.get("prix_ia", {}), appels=0, bloque=0, jour=jour,
                   depense_jour=b.get("depense_jour", 0.0) if b.get("jour") == jour else 0.0,
