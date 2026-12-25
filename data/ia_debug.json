@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2498,
+  "fin": " infos trouvées sont en partie anciennes (articles de février 2026) ; pour le 26 décembre, seules Favilli et Missori (out), Izzo (de retour) et Di Bitonto (out) sont confirmés.\"},\n{\"n\": 6, \"verdict\": \"prudence\", \"pari\": \"2\", \"raison\": \"Je n'ai pas pu vérifier l'actualité blessés et suspendus de ce match, donc ce verdict repose uniquement sur les stats. Union Saint-Gilloise est en grande forme (5 victoires à l'extérieur, 0,6 but encaissé par match), mais la cote de 1,45 (environ 69 %) ne laisse qu'une marge faible, à peine supérieure aux 71,5 % historiques relevés sur ce type de série.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 53222,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 6047,
+   "output_tokens_details": {
+    "thinking_tokens": 4490
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

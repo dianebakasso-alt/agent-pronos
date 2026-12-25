@@ -15,28 +15,33 @@
    "jour": "2026-12-26",
    "nom_jour": "samedi",
    "coup": {
-    "nom": "Buts",
-    "cote": 3.79,
-    "proba": 0.277,
+    "nom": "Mixte gros gain n°2",
+    "cote": 8.48,
+    "proba": 0.1238,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Cardiff City–Millwall",
+      "nom": "Wolverhampton Wanderers–Swansea City",
+      "pari": "Victoire Wolverhampton Wanderers",
+      "debut": "2026-12-26T15:00:00Z"
+     },
+     {
+      "nom": "West Ham United–Norwich City",
+      "pari": "Victoire West Ham United",
+      "debut": "2026-12-26T15:00:00Z"
+     },
+     {
+      "nom": "KV Kortrijk–Cercle Brugge KSV",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-26T15:00:00Z"
      },
      {
-      "nom": "Club Brugge–Charleroi",
+      "nom": "Charlton Athletic–Southampton",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-26T12:30:00Z"
-     },
-     {
-      "nom": "Leuven–Westerlo",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-26T17:15:00Z"
+      "debut": "2026-12-26T15:00:00Z"
      }
     ],
-    "debut": "2026-12-26T12:30:00Z"
+    "debut": "2026-12-26T15:00:00Z"
    }
   },
   {

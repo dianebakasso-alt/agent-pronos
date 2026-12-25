@@ -5455,5 +5455,107 @@
    "N": 3.75,
    "2": 3.65
   }
+ },
+ "e5f81612089ea2b792405e98633bc293": {
+  "jour": "2026-12-25",
+  "domicile": "Club Brugge",
+  "exterieur": "Charleroi",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.6943,
+   "N": 0.1734,
+   "2": 0.1323
+  },
+  "cotes": {
+   "1": 1.32,
+   "N": 4.95,
+   "2": 6.25
+  }
+ },
+ "61bf45ee8c5c3d4adbe8352cdab1a3fc": {
+  "jour": "2026-12-25",
+  "domicile": "West Ham United",
+  "exterieur": "Norwich City",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.547,
+   "N": 0.2348,
+   "2": 0.2183
+  },
+  "cotes": {
+   "1": 1.65,
+   "N": 3.78,
+   "2": 4.05
+  }
+ },
+ "3b30b37910c1a84cb509453cb81d898d": {
+  "jour": "2026-12-25",
+  "domicile": "Stoke City",
+  "exterieur": "Wrexham AFC",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4234,
+   "N": 0.308,
+   "2": 0.2686
+  },
+  "cotes": {
+   "1": 2.1,
+   "N": 2.95,
+   "2": 3.28
+  }
+ },
+ "7064340b123ba9c9621fc6e531258efa": {
+  "jour": "2026-12-25",
+  "domicile": "Everton",
+  "exterieur": "Sunderland",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5098,
+   "N": 0.2744,
+   "2": 0.2158
+  },
+  "cotes": {
+   "1": 1.76,
+   "N": 3.38,
+   "2": 4.2
+  }
+ },
+ "31bb32c2a600456b95235768d44f8abf": {
+  "jour": "2026-12-25",
+  "domicile": "Avellino",
+  "exterieur": "Juve Stabia",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.504,
+   "N": 0.2588,
+   "2": 0.2372
+  },
+  "cotes": {
+   "1": 1.66,
+   "N": 3.38,
+   "2": 3.8
+  }
+ },
+ "569dbddc1d73b986d8446260d3da387e": {
+  "jour": "2026-12-25",
+  "domicile": "Standard Liege",
+  "exterieur": "Union Saint-Gilloise",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.1636,
+   "N": 0.2155,
+   "2": 0.6209
+  },
+  "cotes": {
+   "1": 5.25,
+   "N": 4.15,
+   "2": 1.45
+  }
  }
 }
