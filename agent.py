@@ -915,6 +915,14 @@ def main():
     sel = {"matchs": {}} if demo else selection.charger(DATA / "selection.json")
     focus = selection.mettre_a_jour(sel, [a for a in analyses if not a.get("deja_commence")], maintenant)
     jouables_auj = [a for a in jours[0]["analyses"] if not a.get("deja_commence")]
+    jour_ia = auj
+    if not jouables_auj:   # 25/12 : aucun match aujourd'hui → l'IA lit le prochain jour qui a des matchs (gardé pour ce jour-là)
+        for j in jours[1:]:
+            jj = [a for a in j["analyses"] if not a.get("deja_commence")]
+            if jj:
+                jouables_auj, jour_ia = jj, j["cle"]
+                print(f"    IA : pas de match aujourd'hui, elle lit les matchs du {j['cle']}")
+                break
     avis_jour, verdicts = {}, {}
 
     # l'IA vérifie l'actu des paris simples, puis des matchs des combinés (équilibré d'abord)
@@ -1022,7 +1030,7 @@ def main():
                 ordre += [a["id"] for a in sorted(jouables_auj, key=lambda a: -max(i["proba"] for i in a["issues"]))]
                 try:   # matchs déjà vérifiés aujourd'hui : on ne repaie pas pour eux
                     _fv = json.loads((DATA / "verdicts_jour.json").read_text(encoding="utf-8"))
-                    deja_v = set(_fv.get("v", {})) if _fv.get("jour") == auj else set()
+                    deja_v = set(_fv.get("v", {})) if _fv.get("jour") == jour_ia else set()
                 except Exception:
                     deja_v = set()
                 prio = set()
@@ -1040,10 +1048,10 @@ def main():
             try:
                 fv = DATA / "verdicts_jour.json"
                 anciens = json.loads(fv.read_text(encoding="utf-8")) if fv.exists() else {}
-                garde = anciens.get("v", {}) if anciens.get("jour") == auj else {}
+                garde = anciens.get("v", {}) if anciens.get("jour") == jour_ia else {}
                 garde.update(verdicts)
                 verdicts = garde
-                fv.write_text(json.dumps({"jour": auj, "v": verdicts}, ensure_ascii=False, indent=1), encoding="utf-8")
+                fv.write_text(json.dumps({"jour": jour_ia, "v": verdicts}, ensure_ascii=False, indent=1), encoding="utf-8")
                 # historique : pour mesurer qui voit le plus juste, l'IA ou les bookmakers
                 fh = DATA / "verdicts_hist.json"
                 hist = json.loads(fh.read_text(encoding="utf-8")) if fh.exists() else {}
