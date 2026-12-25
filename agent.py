@@ -145,9 +145,11 @@ def quota_du_jour(api, cfg, maintenant):
     jour = maintenant.astimezone(site_web.PARIS).strftime("%Y-%m-%d")
     reste = api.credits_restants if api.credits_restants is not None else 9999
     b = memoire.charger(COTES_BUDGET, {})
+    nb_jours = calendar.monthrange(maintenant.year, maintenant.month)[1] - maintenant.day + 1
     if b.get("jour") != jour:
-        nb_jours = calendar.monthrange(maintenant.year, maintenant.month)[1] - maintenant.day + 1
         b = {"jour": jour, "alloue": min(cfg["credits_max_par_jour"], reste // max(1, nb_jours)), "utilise": 0}
+    else:   # 25/12 : un plafond relevé dans la config compte dès le passage suivant (sans dépasser la part du jour)
+        b["alloue"] = max(b["alloue"], min(cfg["credits_max_par_jour"], (reste + b.get("utilise", 0)) // max(1, nb_jours)))
     cap = max(0, min(b["alloue"] - b["utilise"], reste))
     b["prevu"] = cap
     COTES_BUDGET.write_text(json.dumps(b, ensure_ascii=False), encoding="utf-8")
@@ -207,8 +209,10 @@ def choisir_championnats(api, cfg, maintenant):
         info = par_ligue.get(cle) or {}
         age = ((maintenant - datetime.fromisoformat(info["maj"])).total_seconds() / 3600) if info.get("maj") else 1e9
         if info.get("betclic") == 0 and info.get("n", 0) >= 3:
-            continue   # aucun match proposé chez ton bookmaker la dernière fois : inutile de payer
-        if n48 and age > 20:
+            if age < 24 * 7:
+                continue   # aucun match chez ton bookmaker la dernière fois : on ne repaie pas avant une semaine
+            palier = 3     # 25/12 : on revérifie chaque semaine (Betclic ajoute parfois le championnat), en dernier
+        elif n48 and age > 20:
             palier = 0   # matchs bientôt, cotes vieilles d'hier : à rafraîchir
         elif age > 1e8:
             palier = 1   # jamais lu : nouveaux matchs à découvrir
