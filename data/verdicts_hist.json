@@ -5642,5 +5642,90 @@
    "N": 4.05,
    "2": 5.1
   }
+ },
+ "a85c893b7b5227423127b9fdfaa08c8c": {
+  "jour": "2026-12-26",
+  "domicile": "Bolton Wanderers",
+  "exterieur": "Burnley",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4073,
+   "N": 0.2574,
+   "2": 0.3353
+  },
+  "cotes": {
+   "1": 2.22,
+   "N": 3.55,
+   "2": 2.72
+  }
+ },
+ "328eadc860cab9e8fb910ea92bc52281": {
+  "jour": "2026-12-26",
+  "domicile": "Blackburn Rovers",
+  "exterieur": "Birmingham City",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.2807,
+   "N": 0.2703,
+   "2": 0.449
+  },
+  "cotes": {
+   "1": 3.27,
+   "N": 3.38,
+   "2": 2.0
+  }
+ },
+ "314e3c225a7fd237280c9630b2cec9f2": {
+  "jour": "2026-12-26",
+  "domicile": "Cardiff City",
+  "exterieur": "Millwall",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4649,
+   "N": 0.24,
+   "2": 0.2951
+  },
+  "cotes": {
+   "1": 1.95,
+   "N": 3.8,
+   "2": 3.1
+  }
+ },
+ "8e5dc78d8cc905482fadfab96edc31c3": {
+  "jour": "2026-12-26",
+  "domicile": "Charlton Athletic",
+  "exterieur": "Southampton",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.2513,
+   "N": 0.2491,
+   "2": 0.4997
+  },
+  "cotes": {
+   "1": 3.63,
+   "N": 3.65,
+   "2": 1.81
+  }
+ },
+ "7293a091d976ef1067669bffde13cd7a": {
+  "jour": "2026-12-26",
+  "domicile": "Leuven",
+  "exterieur": "Westerlo",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4712,
+   "N": 0.2482,
+   "2": 0.2807
+  },
+  "cotes": {
+   "1": 1.93,
+   "N": 3.68,
+   "2": 3.23
+  }
  }
 }

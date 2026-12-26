@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-25",
+ "jour": "2026-12-26",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -8,49 +8,85 @@
  "plan": [],
  "retraite": false,
  "semaine": 0,
- "ecartes": [],
- "favoris": [],
- "avance": [
+ "ecartes": [
   {
-   "jour": "2026-12-26",
-   "nom_jour": "samedi",
-   "coup": {
-    "nom": "Mixte gros gain n°2",
-    "cote": 8.48,
-    "proba": 0.1238,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Wolverhampton Wanderers–Swansea City",
-      "pari": "Victoire Wolverhampton Wanderers",
-      "debut": "2026-12-26T15:00:00Z"
-     },
-     {
-      "nom": "West Ham United–Norwich City",
-      "pari": "Victoire West Ham United",
-      "debut": "2026-12-26T15:00:00Z"
-     },
-     {
-      "nom": "KV Kortrijk–Cercle Brugge KSV",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-26T15:00:00Z"
-     },
-     {
-      "nom": "Charlton Athletic–Southampton",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-26T15:00:00Z"
-     }
-    ],
-    "debut": "2026-12-26T15:00:00Z"
-   }
+   "nom": "Mixte gros gain",
+   "cote": 8.93,
+   "raison": "l'IA dit d'éviter Club Brugge–Charleroi"
   },
+  {
+   "nom": "Mixte gros gain n°2",
+   "cote": 8.62,
+   "raison": "l'IA dit d'éviter Charlton Athletic–Southampton"
+  },
+  {
+   "nom": "Équilibré",
+   "cote": 3.59,
+   "raison": "l'IA dit d'éviter Portsmouth–Watford"
+  },
+  {
+   "nom": "Mixte",
+   "cote": 3.48,
+   "raison": "l'IA dit d'éviter Club Brugge–Charleroi"
+  },
+  {
+   "nom": "Gros gain",
+   "cote": 7.0,
+   "raison": "l'IA dit d'éviter Portsmouth–Watford"
+  },
+  {
+   "nom": "Gros gain n°2",
+   "cote": 8.06,
+   "raison": "l'IA dit d'éviter Blackburn Rovers–Birmingham City"
+  },
+  {
+   "nom": "Gros gain n°3",
+   "cote": 8.24,
+   "raison": "l'IA dit d'éviter Charlton Athletic–Southampton"
+  },
+  {
+   "nom": "Système 2 sur 3",
+   "cote": 1.79,
+   "raison": "l'IA dit d'éviter Portsmouth–Watford"
+  }
+ ],
+ "favoris": [
+  {
+   "nom": "West Ham United–Norwich City",
+   "pari": "Nul ou West Ham United",
+   "note": 7.8,
+   "cote": 1.16,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.783,
+   "debut": "2026-12-26T15:00:00Z"
+  },
+  {
+   "nom": "Everton–Sunderland",
+   "pari": "Nul ou Everton",
+   "note": 7.3,
+   "cote": 1.21,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.782,
+   "debut": "2026-12-26T15:00:00Z"
+  },
+  {
+   "nom": "Stoke City–Wrexham AFC",
+   "pari": "Nul ou Stoke City",
+   "note": 7.3,
+   "cote": 1.25,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.731,
+   "debut": "2026-12-26T15:00:00Z"
+  }
+ ],
+ "avance": [
   {
    "jour": "2026-12-27",
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Buts",
-    "cote": 4.18,
-    "proba": 0.251,
+    "cote": 4.13,
+    "proba": 0.2545,
     "retour": 1.05,
     "matchs": [
      {
@@ -82,8 +118,8 @@
    "nom_jour": "mardi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.47,
-    "proba": 0.3023,
+    "cote": 3.52,
+    "proba": 0.2986,
     "retour": 1.05,
     "matchs": [
      {
@@ -132,9 +168,37 @@
     ],
     "debut": "2026-12-31T15:10:00Z"
    }
+  },
+  {
+   "jour": "2027-01-01",
+   "nom_jour": "vendredi",
+   "coup": {
+    "nom": "Mixte",
+    "cote": 3.46,
+    "proba": 0.3031,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Middlesbrough–Preston North End",
+      "pari": "Victoire Middlesbrough",
+      "debut": "2027-01-01T15:00:00Z"
+     },
+     {
+      "nom": "Southampton–Cardiff City",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-01T15:00:00Z"
+     },
+     {
+      "nom": "Bristol City–West Ham United",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-01T15:00:00Z"
+     }
+    ],
+    "debut": "2027-01-01T15:00:00Z"
+   }
   }
  ],
- "conseil_avance": "le prochain bon coup est samedi : garde tes munitions pour lui",
+ "conseil_avance": "le prochain bon coup est dimanche : garde tes munitions pour lui",
  "reste_semaine": 70.0,
  "favoris_bilan": {
   "n": 189,
@@ -263,5 +327,5 @@
    ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est samedi : garde tes munitions pour lui."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est dimanche : garde tes munitions pour lui."
 }

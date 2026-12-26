@@ -56,14 +56,6 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Ipswich Town - Brentford : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Fulham - Brighton and Hove Albion : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Blackburn Rovers - Birmingham City : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -73,6 +65,14 @@
   },
   {
    "pari": "Lincoln City - West Bromwich Albion : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Ipswich Town - Brentford : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Fulham - Brighton and Hove Albion : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -92,15 +92,15 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Coventry City - Chelsea : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Virtus Entella - Benevento : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "Südtirol - Carrarese : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Coventry City - Chelsea : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -140,11 +140,11 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Everton - Manchester City : Double chance extérieur (nul ou victoire)",
+   "pari": "Southampton - West Ham United : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Southampton - West Ham United : Double chance extérieur (nul ou victoire)",
+   "pari": "Everton - Manchester City : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -160,20 +160,439 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Estoril - Alverca : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Aston Villa - Liverpool : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "Ipswich Town - Chelsea : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Estoril - Alverca : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Millwall - Wolverhampton Wanderers : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Bristol City - West Ham United : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Watford - Queens Park Rangers : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
  "n_paris": 1998,
- "jour": "2026-12-25",
- "maj": "2026-12-25T11:48:38.999009+00:00",
- "tickets_du_jour": []
+ "jour": "2026-12-26",
+ "maj": "2026-12-26T05:55:58.810897+00:00",
+ "tickets_du_jour": [
+  {
+   "style": "mixte_gros",
+   "nom": "Mixte gros gain",
+   "num": 1,
+   "cote": 8.93,
+   "chance": 0.118,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
+   "jambes": [
+    {
+     "id": "e5f81612089ea2b792405e98633bc293",
+     "match": "Club Brugge - Charleroi",
+     "debut": "2026-12-26T12:30:00Z",
+     "pari": "Victoire Club Brugge",
+     "proba": 0.704,
+     "proba_marche": 0.704,
+     "pourquoi_perdre": {
+      "rouge": 0.042,
+      "penalty": 0.112,
+      "jour_sans": 0.331
+     }
+    },
+    {
+     "id": "569dbddc1d73b986d8446260d3da387e",
+     "match": "Standard Liege - Union Saint-Gilloise",
+     "debut": "2026-12-26T19:45:00Z",
+     "pari": "Victoire Union Saint-Gilloise",
+     "proba": 0.615,
+     "proba_marche": 0.615,
+     "pourquoi_perdre": {
+      "rouge": 0.216,
+      "penalty": 0.111,
+      "jour_sans": 0.299
+     }
+    },
+    {
+     "id": "314e3c225a7fd237280c9630b2cec9f2",
+     "match": "Cardiff City - Millwall",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.674,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "7293a091d976ef1067669bffde13cd7a",
+     "match": "Leuven - Westerlo",
+     "debut": "2026-12-26T17:15:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.636,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "a85c893b7b5227423127b9fdfaa08c8c",
+     "match": "Bolton Wanderers - Burnley",
+     "debut": "2026-12-26T12:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.633,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "mixte_gros",
+   "nom": "Mixte gros gain n°2",
+   "num": 2,
+   "cote": 8.62,
+   "chance": 0.122,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "Autres matchs que les autres tickets Mixte gros gain : une chance de plus de toucher.",
+   "jambes": [
+    {
+     "id": "9f478edaec4fc063be0265735992857e",
+     "match": "Wolverhampton Wanderers - Swansea City",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Wolverhampton Wanderers",
+     "proba": 0.609,
+     "proba_marche": 0.609,
+     "pourquoi_perdre": {
+      "rouge": 0.021,
+      "penalty": 0.099,
+      "jour_sans": 0.306
+     }
+    },
+    {
+     "id": "61bf45ee8c5c3d4adbe8352cdab1a3fc",
+     "match": "West Ham United - Norwich City",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire West Ham United",
+     "proba": 0.547,
+     "proba_marche": 0.547,
+     "pourquoi_perdre": {
+      "rouge": 0.102,
+      "penalty": 0.131,
+      "jour_sans": 0.272
+     }
+    },
+    {
+     "id": "8e5dc78d8cc905482fadfab96edc31c3",
+     "match": "Charlton Athletic - Southampton",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.607,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "3b30b37910c1a84cb509453cb81d898d",
+     "match": "Stoke City - Wrexham AFC",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Les 2 ne marquent pas",
+     "proba": 0.602,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "equilibre",
+   "nom": "Équilibré",
+   "num": 1,
+   "cote": 3.59,
+   "chance": 0.232,
+   "retour": 0.832,
+   "conseille": false,
+   "raison": "Le meilleur rapport valeur / chance du jour.",
+   "jambes": [
+    {
+     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
+     "match": "Portsmouth - Watford",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Portsmouth",
+     "proba": 0.492,
+     "proba_marche": 0.492,
+     "pourquoi_perdre": {
+      "rouge": 0.107,
+      "penalty": 0.123,
+      "jour_sans": 0.27
+     }
+    },
+    {
+     "id": "7293a091d976ef1067669bffde13cd7a",
+     "match": "Leuven - Westerlo",
+     "debut": "2026-12-26T17:15:00Z",
+     "pari": "Victoire Leuven",
+     "proba": 0.471,
+     "proba_marche": 0.471,
+     "pourquoi_perdre": {
+      "rouge": 0.132,
+      "penalty": 0.103,
+      "jour_sans": 0.33
+     }
+    }
+   ]
+  },
+  {
+   "style": "mixte",
+   "nom": "Mixte",
+   "num": 1,
+   "cote": 3.48,
+   "chance": 0.302,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "Un favori + des paris de buts sur d'autres matchs.",
+   "jambes": [
+    {
+     "id": "e5f81612089ea2b792405e98633bc293",
+     "match": "Club Brugge - Charleroi",
+     "debut": "2026-12-26T12:30:00Z",
+     "pari": "Victoire Club Brugge",
+     "proba": 0.704,
+     "proba_marche": 0.704,
+     "pourquoi_perdre": {
+      "rouge": 0.042,
+      "penalty": 0.112,
+      "jour_sans": 0.331
+     }
+    },
+    {
+     "id": "314e3c225a7fd237280c9630b2cec9f2",
+     "match": "Cardiff City - Millwall",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.674,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "7293a091d976ef1067669bffde13cd7a",
+     "match": "Leuven - Westerlo",
+     "debut": "2026-12-26T17:15:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.636,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain",
+   "num": 1,
+   "cote": 7.0,
+   "chance": 0.108,
+   "retour": 0.754,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-11 % sur 93 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
+   "jambes": [
+    {
+     "id": "314e3c225a7fd237280c9630b2cec9f2",
+     "match": "Cardiff City - Millwall",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Cardiff City",
+     "proba": 0.465,
+     "proba_marche": 0.465,
+     "pourquoi_perdre": {
+      "rouge": 0.025,
+      "penalty": 0.107,
+      "jour_sans": 0.313
+     }
+    },
+    {
+     "id": "7293a091d976ef1067669bffde13cd7a",
+     "match": "Leuven - Westerlo",
+     "debut": "2026-12-26T17:15:00Z",
+     "pari": "Victoire Leuven",
+     "proba": 0.471,
+     "proba_marche": 0.471,
+     "pourquoi_perdre": {
+      "rouge": 0.132,
+      "penalty": 0.103,
+      "jour_sans": 0.33
+     }
+    },
+    {
+     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
+     "match": "Portsmouth - Watford",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Portsmouth",
+     "proba": 0.492,
+     "proba_marche": 0.492,
+     "pourquoi_perdre": {
+      "rouge": 0.107,
+      "penalty": 0.123,
+      "jour_sans": 0.27
+     }
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain n°2",
+   "num": 2,
+   "cote": 8.06,
+   "chance": 0.091,
+   "retour": 0.729,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-11 % sur 93 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
+   "jambes": [
+    {
+     "id": "3b30b37910c1a84cb509453cb81d898d",
+     "match": "Stoke City - Wrexham AFC",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Stoke City",
+     "proba": 0.422,
+     "proba_marche": 0.422,
+     "pourquoi_perdre": {
+      "rouge": 0.113,
+      "penalty": 0.118,
+      "jour_sans": 0.274
+     }
+    },
+    {
+     "id": "328eadc860cab9e8fb910ea92bc52281",
+     "match": "Blackburn Rovers - Birmingham City",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Birmingham City",
+     "proba": 0.449,
+     "proba_marche": 0.449,
+     "pourquoi_perdre": {
+      "rouge": 0.113,
+      "penalty": 0.13,
+      "jour_sans": 0.264
+     }
+    },
+    {
+     "id": "b5e0cc7b85ce8076bc34ed6def01a063",
+     "match": "Lincoln City - West Bromwich Albion",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire West Bromwich Albion",
+     "proba": 0.478,
+     "proba_marche": 0.478,
+     "pourquoi_perdre": {
+      "rouge": 0.022,
+      "penalty": 0.11,
+      "jour_sans": 0.293
+     }
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain n°3",
+   "num": 3,
+   "cote": 8.24,
+   "chance": 0.09,
+   "retour": 0.74,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-11 % sur 93 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
+   "jambes": [
+    {
+     "id": "4ef09d78018f0bcc1c0d7365760e00a8",
+     "match": "Sheffield United - Middlesbrough",
+     "debut": "2026-12-26T12:30:00Z",
+     "pari": "Victoire Middlesbrough",
+     "proba": 0.442,
+     "proba_marche": 0.442,
+     "pourquoi_perdre": {
+      "rouge": 0.021,
+      "penalty": 0.129,
+      "jour_sans": 0.259
+     }
+    },
+    {
+     "id": "a85c893b7b5227423127b9fdfaa08c8c",
+     "match": "Bolton Wanderers - Burnley",
+     "debut": "2026-12-26T12:30:00Z",
+     "pari": "Victoire Bolton Wanderers",
+     "proba": 0.407,
+     "proba_marche": 0.407,
+     "pourquoi_perdre": {
+      "rouge": 0.123,
+      "penalty": 0.1,
+      "jour_sans": 0.311
+     }
+    },
+    {
+     "id": "8e5dc78d8cc905482fadfab96edc31c3",
+     "match": "Charlton Athletic - Southampton",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Southampton",
+     "proba": 0.5,
+     "proba_marche": 0.5,
+     "pourquoi_perdre": {
+      "rouge": 0.098,
+      "penalty": 0.136,
+      "jour_sans": 0.263
+     }
+    }
+   ]
+  },
+  {
+   "style": "systeme",
+   "nom": "Système 2 sur 3",
+   "num": 1,
+   "cote": 1.79,
+   "chance": 0.464,
+   "retour": 0.829,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-1 % sur 25 tickets). Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
+   "jambes": [
+    {
+     "id": "314e3c225a7fd237280c9630b2cec9f2",
+     "match": "Cardiff City - Millwall",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Cardiff City",
+     "proba": 0.465,
+     "proba_marche": 0.465,
+     "pourquoi_perdre": {
+      "rouge": 0.025,
+      "penalty": 0.107,
+      "jour_sans": 0.313
+     }
+    },
+    {
+     "id": "7293a091d976ef1067669bffde13cd7a",
+     "match": "Leuven - Westerlo",
+     "debut": "2026-12-26T17:15:00Z",
+     "pari": "Victoire Leuven",
+     "proba": 0.471,
+     "proba_marche": 0.471,
+     "pourquoi_perdre": {
+      "rouge": 0.132,
+      "penalty": 0.103,
+      "jour_sans": 0.33
+     }
+    },
+    {
+     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
+     "match": "Portsmouth - Watford",
+     "debut": "2026-12-26T15:00:00Z",
+     "pari": "Victoire Portsmouth",
+     "proba": 0.492,
+     "proba_marche": 0.492,
+     "pourquoi_perdre": {
+      "rouge": 0.107,
+      "penalty": 0.123,
+      "jour_sans": 0.27
+     }
+    }
+   ]
+  }
+ ]
 }

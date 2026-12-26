@@ -2435,5 +2435,37 @@
     "ok": false
    }
   ]
+ },
+ {
+  "jour": "2026-12-26",
+  "bookmaker": "Betclic (FR)",
+  "cote": 3.59,
+  "proba": 0.2317,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "d922f07d0e54f5fa9b184e49187b4d6d",
+    "sport_key": "soccer_efl_champ",
+    "date": "2026-12-26T15:00:00Z",
+    "domicile": "Portsmouth",
+    "exterieur": "Watford",
+    "pari": "Victoire Portsmouth",
+    "court": "1",
+    "cote": 1.86
+   },
+   {
+    "id": "7293a091d976ef1067669bffde13cd7a",
+    "sport_key": "soccer_belgium_first_div",
+    "date": "2026-12-26T17:15:00Z",
+    "domicile": "Leuven",
+    "exterieur": "Westerlo",
+    "pari": "Victoire Leuven",
+    "court": "1",
+    "cote": 1.93
+   }
+  ]
  }
 ]

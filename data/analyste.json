@@ -1,6 +1,55 @@
 {
- "jour": "2026-12-25",
- "tickets": [],
+ "jour": "2026-12-26",
+ "tickets": [
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 8.93,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Club Brugge–Charleroi."
+  },
+  {
+   "ticket": "Mixte gros gain n°2",
+   "cote": 8.62,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Charlton Athletic–Southampton."
+  },
+  {
+   "ticket": "Équilibré",
+   "cote": 3.59,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Portsmouth–Watford."
+  },
+  {
+   "ticket": "Mixte",
+   "cote": 3.48,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Club Brugge–Charleroi."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 7.0,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Portsmouth–Watford."
+  },
+  {
+   "ticket": "Gros gain n°2",
+   "cote": 8.06,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Blackburn Rovers–Birmingham City."
+  },
+  {
+   "ticket": "Gros gain n°3",
+   "cote": 8.24,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Charlton Athletic–Southampton."
+  },
+  {
+   "ticket": "Système 2 sur 3",
+   "cote": 1.79,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Portsmouth–Watford."
+  }
+ ],
  "bilan": {
   "joue": {
    "n": 39,

@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2095,
+  "fin": " défaites loin de chez lui selon un article récent) et Leuven a de la solidité défensive à domicile. En revanche, Leuven n'a battu Westerlo dans aucun des 4 derniers duels, et les articles trouvés sur les absences (Schrijvers, Mirisola) sont datés de façon incertaine, donc à vérifier avant de jouer.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai trouvé aucune actualité fiable sur Hull City - Liverpool (la recherche n'a pas abouti) et aucun face-à-face récent. Sans information sur blessés, forme ou enjeu, Liverpool à 1.51 est un favori trop court pour un pari sûr.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 52516,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 5892,
+   "output_tokens_details": {
+    "thinking_tokens": 4559
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]
