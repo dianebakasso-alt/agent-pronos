@@ -149797,7 +149797,10 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4263,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "1-0",
+    "ok": true,
+    "clv": -0.0321
    }
   ],
   "cote": 1.97,
@@ -149805,8 +149808,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 9.7,
   "prix_ok": true,
   "p_pinnacle": 0.4568,
   "cote_min_pin": 2.1,
@@ -149859,7 +149862,20 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4905,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "0-2",
+    "ok": false,
+    "clv": -0.0243,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 18-11, cadrés 2-5, possession 63-37 %). Sunderland a été plus dangereux (5 tirs cadrés contre 2).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.83,
@@ -149867,8 +149883,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "p_pinnacle": 0.501,
   "cote_min_pin": 1.9,
@@ -149922,7 +149938,20 @@
     "p_espn_matin_quand": "2026-12-20T05:55:58.020806+00:00",
     "traits": [],
     "p_espn_tard": 0.159,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "1-1",
+    "ok": false,
+    "clv": -0.0219,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 11-21, cadrés 3-7, possession 32-68 %). Liverpool a été plus dangereux (7 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 4.95,
@@ -149930,8 +149959,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:6fdd4538821eefca9fd66cd4626e5a69",
@@ -157607,7 +157636,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5166,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "6-0",
+    "ok": true,
+    "clv": 0.0098
    }
   ],
   "cote": 1.65,
@@ -157615,8 +157647,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 6.5,
   "prix_ok": false,
   "p_pinnacle": 0.5261,
   "cote_min_pin": 1.81,
@@ -158077,8 +158109,8 @@
      "fragile_domicile",
      "force_pour"
     ],
-    "p_espn_tard": 0.4793,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5062,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.86,
@@ -158142,8 +158174,8 @@
      "favori_net",
      "force_pour"
     ],
-    "p_espn_tard": 0.6818,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "p_espn_tard": 0.6896,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00",
     "atouts": [
      "route_forte"
     ]
@@ -158169,7 +158201,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -158201,7 +158233,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5772,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.6,
@@ -158222,7 +158254,7 @@
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -158252,8 +158284,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.2805,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.2857,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 3.1,
@@ -158304,7 +158336,7 @@
      "piege"
     ],
     "p_espn_tard": 0.202,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 4.35,
@@ -158356,8 +158388,8 @@
      "favori_net",
      "force_pour"
     ],
-    "p_espn_tard": 0.6818,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "p_espn_tard": 0.6896,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00",
     "atouts": [
      "route_forte"
     ]
@@ -160353,7 +160385,21 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5552,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0107,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 22-13, cadrés 5-1, possession 68-32 %). West Ham United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.66,
@@ -160361,8 +160407,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": true,
   "p_pinnacle": 0.5529,
   "cote_min_pin": 1.73,
@@ -160410,7 +160456,20 @@
     "p_espn_matin_quand": "2026-12-21T12:21:50.756591+00:00",
     "traits": [],
     "p_espn_tard": 0.4769,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "0-1",
+    "ok": false,
+    "clv": 0.0196,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 16-11, cadrés 6-6, possession 63-37 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.95,
@@ -160418,8 +160477,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "p_pinnacle": 0.475,
   "cote_min_pin": 2.01,
@@ -160472,7 +160531,21 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4907,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "4-4",
+    "ok": false,
+    "clv": 0.0114,
+    "autopsie": {
+     "pourquoi": "Score 4-4 (tirs 12-15, cadrés 6-7, possession 52-48 %). but décisif de Watford à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.86,
@@ -160480,8 +160553,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "p_pinnacle": 0.499,
   "cote_min_pin": 1.91,
@@ -160650,7 +160723,7 @@
     "p_espn_matin": 0.4529,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
     "p_espn_tard": 0.4565,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.94,
@@ -160712,7 +160785,7 @@
     "p_espn_matin": 0.8436,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
     "p_espn_tard": 0.8572,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.06,
@@ -160736,7 +160809,7 @@
    "championnat en pause : 4 gagnés sur 6 (-17 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -160764,7 +160837,7 @@
     "p_espn_matin": 0.2856,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
     "p_espn_tard": 0.2836,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 3.27,
@@ -161341,7 +161414,21 @@
      "piege"
     ],
     "p_espn_tard": 0.4744,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0009,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). Leuven a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.93,
@@ -161349,8 +161436,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "p_pinnacle": 0.473,
   "cote_min_pin": 2.02,
@@ -161402,8 +161489,8 @@
     "traits": [
      "fragile_domicile"
     ],
-    "p_espn_tard": 0.4648,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.4736,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.81,
@@ -161415,7 +161502,7 @@
   "gain": 0.0,
   "prix_ok": true,
   "p_pinnacle": 0.4749,
-  "cote_min_pin": 2.01,
+  "cote_min_pin": 2.03,
   "duo": {
    "p_pinnacle": 0.4749,
    "ia": null,
@@ -161425,12 +161512,12 @@
    "accord": "oui"
   },
   "a_etudier": [
-   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 6 (+52 %)",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "aucune victoire récente à domicile"
   ],
   "faute": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161464,8 +161551,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.5103,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5136,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.77,
@@ -161477,7 +161564,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "p_pinnacle": 0.512,
-  "cote_min_pin": 1.86,
+  "cote_min_pin": 1.88,
   "duo": {
    "p_pinnacle": 0.512,
    "ia": null,
@@ -161488,16 +161575,16 @@
   },
   "faute": [
    "favori confirmé par la note de force",
-   "championnat en pause : 2 gagnés sur 5 (-38 %) dans le carnet"
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
   ],
   "a_etudier": [
-   "alerte « match piège » : par le passé 27 passés sur 45 (+9 %)",
-   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 65 (-2 %)",
-   "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 48 (-0 %)",
+   "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
+   "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 49 (-3 %)",
    "alerte « match piège »",
    "faute connue (favori confirmé par la note de force)"
   ],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161530,8 +161617,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5272,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5245,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.61,
@@ -161543,7 +161630,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "p_pinnacle": 0.5294,
-  "cote_min_pin": 1.8,
+  "cote_min_pin": 1.82,
   "duo": {
    "p_pinnacle": 0.5294,
    "ia": null,
@@ -161556,11 +161643,11 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [
-   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 65 (-2 %)",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "faute connue (favori confirmé par la note de force)"
   ],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161591,8 +161678,8 @@
      "favori_net",
      "force_contre"
     ],
-    "p_espn_tard": 0.6874,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.6865,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.33,
@@ -161612,10 +161699,10 @@
    "raison": null
   },
   "faute": [
-   "championnat en pause : 2 gagnés sur 5 (-38 %) dans le carnet"
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161645,8 +161732,8 @@
      "petite_cote",
      "force_pour"
     ],
-    "p_espn_tard": 0.6146,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.6203,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.39,
@@ -161669,7 +161756,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161699,8 +161786,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.5805,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5809,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.57,
@@ -161721,10 +161808,10 @@
   },
   "faute": [
    "favori confirmé par la note de force",
-   "championnat en pause : 2 gagnés sur 5 (-38 %) dans le carnet"
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161753,8 +161840,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5272,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5245,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.61,
@@ -161777,7 +161864,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161807,8 +161894,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.5103,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5136,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.77,
@@ -161829,10 +161916,10 @@
   },
   "faute": [
    "favori confirmé par la note de force",
-   "championnat en pause : 2 gagnés sur 5 (-38 %) dans le carnet"
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161861,8 +161948,8 @@
     "traits": [
      "fragile_domicile"
     ],
-    "p_espn_tard": 0.4648,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.4736,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.81,
@@ -161883,7 +161970,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161914,8 +162001,8 @@
      "serie_noire",
      "force_pour"
     ],
-    "p_espn_tard": 0.4652,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.4557,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.98,
@@ -161927,7 +162014,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "p_pinnacle": 0.4617,
-  "cote_min_pin": 2.07,
+  "cote_min_pin": 2.08,
   "duo": {
    "p_pinnacle": 0.4617,
    "ia": null,
@@ -161940,16 +162027,16 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [
-   "alerte « match piège » : par le passé 27 passés sur 45 (+9 %)",
-   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 6 (-15 %)",
-   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 121 (+13 %)",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
+   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "alerte « match piège »",
    "série noire (3 défaites sur 5)",
    "faute connue (favori confirmé par la note de force)",
-   "championnat perdant dans la mémoire (-15 % sur 50 paris)"
+   "championnat perdant dans la mémoire (-16 % sur 60 paris)"
   ],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -161976,8 +162063,8 @@
     "p_espn_matin": 0.2145,
     "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
     "traits": [],
-    "p_espn_tard": 0.2163,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.2151,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 4.3,
@@ -162030,8 +162117,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.5678,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5644,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.57,
@@ -162054,7 +162141,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162085,8 +162172,8 @@
      "piege",
      "force_contre"
     ],
-    "p_espn_tard": 0.5436,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5218,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.69,
@@ -162107,7 +162194,7 @@
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162134,8 +162221,8 @@
     "p_espn_matin": 0.2708,
     "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
     "traits": [],
-    "p_espn_tard": 0.2708,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.2723,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 3.38,
@@ -162186,8 +162273,8 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.2014,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.2029,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 4.65,
@@ -162209,7 +162296,7 @@
   "bonus_type": "freebet",
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162242,8 +162329,8 @@
      "exterieur",
      "force_pour"
     ],
-    "p_espn_tard": 0.6025,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.6431,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.53,
@@ -162266,7 +162353,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162296,7 +162383,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5809,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.56,
@@ -162317,7 +162404,7 @@
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162349,7 +162436,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5688,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.6,
@@ -162370,7 +162457,7 @@
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162400,7 +162487,7 @@
      "exterieur"
     ],
     "p_espn_tard": 0.5153,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.78,
@@ -162421,7 +162508,7 @@
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162452,7 +162539,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2867,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 3.2,
@@ -162474,7 +162561,7 @@
   "bonus_type": "rembourse",
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00",
+  "maj_prix": "2026-12-26T22:21+00:00",
   "bons": []
  },
  {
@@ -162505,7 +162592,7 @@
      "piege"
     ],
     "p_espn_tard": 0.1888,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 5.1,
@@ -162553,7 +162640,11 @@
     "sim_d1": -0.0311,
     "traits": [
      "fragile_domicile"
-    ]
+    ],
+    "p_espn_matin": 0.4152,
+    "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
+    "p_espn_tard": 0.4152,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.73,
@@ -162563,7 +162654,7 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0,
-  "prix_ok": true,
+  "prix_ok": false,
   "duo": {
    "p_pinnacle": null,
    "ia": null,
@@ -162575,15 +162666,17 @@
   },
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 6 (+52 %)",
-   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 121 (+13 %)",
-   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 65 (-2 %)",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "aucune victoire récente à domicile"
   ],
-  "faute": [],
+  "faute": [
+   "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
+  ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:e071b095b2c65b9f2657cef50f475b7b:1",
@@ -162611,7 +162704,11 @@
     ],
     "traits": [
      "force_pour"
-    ]
+    ],
+    "p_espn_matin": 0.5307,
+    "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
+    "p_espn_tard": 0.5307,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.76,
@@ -162632,14 +162729,16 @@
    "pourquoi": "pas de cote Pinnacle"
   },
   "faute": [
-   "favori confirmé par la note de force"
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:4ab02caf3f250a3f93f2bef187c94082:1",
@@ -162666,7 +162765,11 @@
      "piege",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "p_espn_matin": 0.456,
+    "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
+    "p_espn_tard": 0.456,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.94,
@@ -162727,7 +162830,11 @@
      "serie_noire",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "p_espn_matin": 0.5098,
+    "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
+    "p_espn_tard": 0.5098,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.65,
@@ -162748,22 +162855,23 @@
    "pourquoi": "pas de cote Pinnacle"
   },
   "faute": [
-   "favori confirmé par la note de force"
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "alerte « match piège » : par le passé 27 passés sur 45 (+9 %)",
-   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 6 (-15 %)",
-   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 6 (+52 %)",
-   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 121 (+13 %)",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
+   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
+   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "alerte « match piège »",
    "série noire (3 défaites sur 5)",
    "aucune victoire récente à domicile",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "crible:99af2e7079e930122d2be1d425da4bb7:1",
@@ -162788,7 +162896,11 @@
     "sim_d1": -0.0311,
     "traits": [
      "fragile_domicile"
-    ]
+    ],
+    "p_espn_matin": 0.4152,
+    "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
+    "p_espn_tard": 0.4152,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.73,
@@ -162808,10 +162920,12 @@
    "pourquoi": "pas de cote Pinnacle"
   },
   "bons": [],
-  "prix_ok": true,
-  "faute": [],
+  "prix_ok": false,
+  "faute": [
+   "aucune victoire récente à domicile"
+  ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:f7f562bed8d43042b53c0fab117a9f23:1",
@@ -162840,7 +162954,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4921,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.79,
@@ -162852,7 +162966,7 @@
   "gain": 0.0,
   "prix_ok": true,
   "p_pinnacle": 0.4932,
-  "cote_min_pin": 1.93,
+  "cote_min_pin": 1.95,
   "duo": {
    "p_pinnacle": 0.4932,
    "ia": null,
@@ -162862,13 +162976,13 @@
    "accord": "oui"
   },
   "a_etudier": [
-   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 6 (-15 %)",
-   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 121 (+13 %)",
+   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
    "série noire (3 défaites sur 5)"
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:dc5c1f7c4ce632bb40e429bbfd4518cc:1",
@@ -162895,7 +163009,7 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.4916,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.79,
@@ -162907,7 +163021,7 @@
   "gain": 0.0,
   "prix_ok": true,
   "p_pinnacle": 0.4937,
-  "cote_min_pin": 1.93,
+  "cote_min_pin": 1.95,
   "duo": {
    "p_pinnacle": 0.4937,
    "ia": null,
@@ -162917,11 +163031,11 @@
    "accord": "oui"
   },
   "a_etudier": [
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)"
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)"
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "duo:fa8c1cc558cd781c039dcc755a0e91ae:1",
@@ -162948,7 +163062,7 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.5828,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.52,
@@ -162970,7 +163084,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "crible:f7f562bed8d43042b53c0fab117a9f23:1",
@@ -162999,7 +163113,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4921,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.79,
@@ -163021,7 +163135,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "crible:dc5c1f7c4ce632bb40e429bbfd4518cc:1",
@@ -163048,7 +163162,7 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.4916,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.79,
@@ -163070,7 +163184,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "bonus:66cb0f1b125af7ca4659af3183762b24:N",
@@ -163096,8 +163210,8 @@
     "p_espn_matin": 0.1939,
     "p_espn_matin_quand": "2026-12-25T05:55:54.586696+00:00",
     "traits": [],
-    "p_espn_tard": 0.1909,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.191,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 4.95,
@@ -163120,7 +163234,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "bonus:9c2249676e25040a6e28e430b8067ed3:1",
@@ -163149,7 +163263,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2107,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 4.4,
@@ -163172,7 +163286,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "duo:85f79b3f855635cf843b25a46139b0d8:2",
@@ -163202,7 +163316,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5694,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.55,
@@ -163226,7 +163340,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:f5387f42bf1e682bd490c4fd05c42f4b:1",
@@ -163257,8 +163371,8 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.5636,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5693,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.59,
@@ -163285,12 +163399,12 @@
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "alerte « match piège » : par le passé 27 passés sur 45 (+9 %)",
+   "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
    "alerte « match piège »",
    "championnat perdant dans la mémoire (-21 % sur 37 paris)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "duo:f5387f42bf1e682bd490c4fd05c42f4b:1",
@@ -163318,8 +163432,8 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.5636,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.5693,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 1.61,
@@ -163369,8 +163483,8 @@
     "p_espn_matin": 0.2543,
     "p_espn_matin_quand": "2026-12-26T05:55:58.810897+00:00",
     "traits": [],
-    "p_espn_tard": 0.2543,
-    "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00"
+    "p_espn_tard": 0.2586,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 3.7,
@@ -163393,7 +163507,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:1bc2adecf74f1d68e8e32c5d96fdba5b:1",
@@ -163442,16 +163556,17 @@
    "pourquoi": "pas de cote Pinnacle"
   },
   "faute": [
-   "favori confirmé par la note de force"
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "seulement 4 bookmakers : prix pas fiable",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:f965485de2969e890fa437e73a1855f3:1",
@@ -163500,15 +163615,17 @@
    "pourquoi": "pas de cote Pinnacle"
   },
   "faute": [
-   "favori confirmé par la note de force"
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 121 (+13 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:0fa2c3a662fc40fbde07bccb020dac70:1",
@@ -163560,14 +163677,15 @@
    "pourquoi": "pas de cote Pinnacle"
   },
   "faute": [
-   "favori confirmé par la note de force"
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "alerte « match piège » : par le passé 27 passés sur 45 (+9 %)",
-   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 6 (-15 %)",
-   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 6 (+52 %)",
-   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 147 (+8 %)",
+   "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
+   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
+   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "seulement 4 bookmakers : prix pas fiable",
    "alerte « match piège »",
    "série noire (3 défaites sur 5)",
@@ -163575,7 +163693,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T11:17+00:00"
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "match:a85c893b7b5227423127b9fdfaa08c8c",
@@ -163667,7 +163785,10 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true,
+    "clv": 0.0077
    }
   ],
   "cote": 2.22,
@@ -163675,8 +163796,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 12.2
  },
  {
   "cle": "match:4ef09d78018f0bcc1c0d7365760e00a8",
@@ -163768,7 +163889,20 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "clv": 0.0097,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 7-10, cadrés 3-0, possession 32-68 %). Sheffield United a été plus dangereux (3 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.05,
@@ -163776,8 +163910,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:e5f81612089ea2b792405e98633bc293",
@@ -163870,7 +164004,21 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.016,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 12-20, cadrés 5-5, possession 54-46 %). but décisif de Charleroi à la 86e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.3,
@@ -163878,8 +164026,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -163971,7 +164119,10 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true,
+    "clv": 0.0015
    }
   ],
   "cote": 2.12,
@@ -163979,8 +164130,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 11.2
  },
  {
   "cle": "match:328eadc860cab9e8fb910ea92bc52281",
@@ -164072,7 +164223,10 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 2.0,
@@ -164080,8 +164234,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 10.0
  },
  {
   "cle": "match:1ce889191716c2463b6fc13c224fcdab",
@@ -164174,7 +164328,21 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 13-21, cadrés 3-7, possession 51-49 %). Bristol City a été plus dangereux (7 tirs cadrés contre 3); but décisif de Bristol City à la 90e.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.58,
@@ -164182,8 +164350,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:314e3c225a7fd237280c9630b2cec9f2",
@@ -164275,7 +164443,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "clv": 0.0103,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 16-11, cadrés 6-6, possession 63-37 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.95,
@@ -164283,8 +164464,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:8e5dc78d8cc905482fadfab96edc31c3",
@@ -164377,7 +164558,21 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "clv": -0.0106,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 14-21, cadrés 7-7, possession 34-66 %). Southampton a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.81,
@@ -164385,8 +164580,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:79dcbbbd67ed17ef1ca23339107867dc",
@@ -164478,7 +164673,20 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": -0.0154,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 24-14, cadrés 3-6, possession 47-53 %). Derby County a été plus dangereux (6 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.4,
@@ -164486,8 +164694,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:b5e0cc7b85ce8076bc34ed6def01a063",
@@ -164580,7 +164788,20 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": -0.0111,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-13, cadrés 1-3, possession 26-74 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.9,
@@ -164588,8 +164809,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:61bf45ee8c5c3d4adbe8352cdab1a3fc",
@@ -164681,7 +164902,21 @@
     "traits": [
      "doute_ia",
      "force_contre"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0058,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 22-13, cadrés 5-1, possession 68-32 %). West Ham United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.66,
@@ -164689,8 +164924,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:d922f07d0e54f5fa9b184e49187b4d6d",
@@ -164784,7 +165019,21 @@
      "serie_noire",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "score": "4-4",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 4-4 (tirs 12-15, cadrés 6-7, possession 52-48 %). but décisif de Watford à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.86,
@@ -164792,8 +165041,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:3b30b37910c1a84cb509453cb81d898d",
@@ -164885,7 +165134,21 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "clv": 0.0025,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 21-10, cadrés 6-4, possession 69-31 %). Stoke City a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.12,
@@ -164893,8 +165156,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:9f478edaec4fc063be0265735992857e",
@@ -164985,7 +165248,21 @@
     "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 13-12, cadrés 4-4, possession 45-55 %). but décisif de Swansea City à la 90e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.48,
@@ -164993,8 +165270,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:dd34bd63af924d4ede1e47384bd8183d",
@@ -165086,7 +165363,20 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "clv": -0.007,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 5-14, cadrés 1-5, possession 39-61 %). Cercle Brugge KSV a été plus dangereux (5 tirs cadrés contre 1).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.45,
@@ -165094,8 +165384,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
@@ -165186,7 +165476,10 @@
     "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "force_contre"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 2.2,
@@ -165194,8 +165487,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 12.0
  },
  {
   "cle": "match:a9308d139486c3c9767c76add61aada4",
@@ -165287,7 +165580,20 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": -0.012,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-13, cadrés 1-1, possession 41-59 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.58,
@@ -165295,8 +165601,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:e2a2fa09d2bd02cdc67c863c701b4d39",
@@ -165389,7 +165695,10 @@
      "exterieur",
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.77,
@@ -165397,8 +165706,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 7.7
  },
  {
   "cle": "match:7064340b123ba9c9621fc6e531258efa",
@@ -165492,7 +165801,20 @@
      "piege",
      "serie_noire",
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "clv": -0.0005,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 18-11, cadrés 2-5, possession 63-37 %). Sunderland a été plus dangereux (5 tirs cadrés contre 2).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.83,
@@ -165500,8 +165822,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:31bb32c2a600456b95235768d44f8abf",
@@ -165592,7 +165914,10 @@
     "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "6-0",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.65,
@@ -165600,8 +165925,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 6.5
  },
  {
   "cle": "match:7293a091d976ef1067669bffde13cd7a",
@@ -165694,7 +166019,21 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0019,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). Leuven a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.93,
@@ -165702,8 +166041,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:680ffa7384c1137e4ff2049506e55af2",
@@ -165795,7 +166134,21 @@
     "traits": [
      "exterieur",
      "force_contre"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0221,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 11-21, cadrés 3-7, possession 32-68 %). Liverpool a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.51,
@@ -165803,8 +166156,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:4366dcf13c80682ab065f489f284e0a0",
@@ -165897,7 +166250,10 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": true,
+    "clv": 0.008
    }
   ],
   "cote": 2.3,
@@ -165905,8 +166261,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 13.0
  },
  {
   "cle": "match:569dbddc1d73b986d8446260d3da387e",
@@ -165999,7 +166355,10 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true,
+    "clv": 0.0
    }
   ],
   "cote": 1.47,
@@ -166007,8 +166366,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 4.7
  },
  {
   "cle": "match:ea74062cacb8d0c5b9267b578f2c63db",
@@ -166100,7 +166459,10 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "1-2",
+    "ok": true,
+    "clv": -0.0209
    }
   ],
   "cote": 1.86,
@@ -166108,8 +166470,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 8.6
  },
  {
   "cle": "mixte_gros:2026-12-26",
@@ -166140,7 +166502,21 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.016,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 12-20, cadrés 5-5, possession 54-46 %). but décisif de Charleroi à la 86e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "569dbddc1d73b986d8446260d3da387e",
@@ -166166,7 +166542,10 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true,
+    "clv": 0.0
    },
    {
     "id": "314e3c225a7fd237280c9630b2cec9f2",
@@ -166186,7 +166565,20 @@
     "sim_d1": 0.03,
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 16-11, cadrés 6-6, possession 63-37 %). 12 tirs cadrés au total, mais peu de buts.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+     "source": "espn"
+    }
    },
    {
     "id": "7293a091d976ef1067669bffde13cd7a",
@@ -166206,7 +166598,19 @@
     "sim_d1": 0.0219,
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). match fermé : seulement 4 tirs cadrés au total.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace"
+     ],
+     "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
+     "source": "espn"
+    }
    },
    {
     "id": "a85c893b7b5227423127b9fdfaa08c8c",
@@ -166226,7 +166630,9 @@
     "sim_d1": 0.0789,
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    }
   ],
   "cote": 8.93,
@@ -166234,8 +166640,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166265,7 +166671,21 @@
     "p_espn_tard_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 13-12, cadrés 4-4, possession 45-55 %). but décisif de Swansea City à la 90e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "61bf45ee8c5c3d4adbe8352cdab1a3fc",
@@ -166290,7 +166710,21 @@
     "traits": [
      "doute_ia",
      "force_contre"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0058,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 22-13, cadrés 5-1, possession 68-32 %). West Ham United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "8e5dc78d8cc905482fadfab96edc31c3",
@@ -166310,7 +166744,9 @@
     "sim_d1": 0.081,
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true
    },
    {
     "id": "3b30b37910c1a84cb509453cb81d898d",
@@ -166330,7 +166766,19 @@
     "sim_d1": -0.0265,
     "traits": [
      "buts_moins"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 21-10, cadrés 6-4, possession 69-31 %). plus de buts que prévu (10 tirs cadrés au total).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "defense_fragile"
+     ],
+     "lecon": "Le « peu de buts » est risqué : un seul but rapide ouvre le match. À jouer seulement entre deux défenses vraiment solides.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 8.62,
@@ -166338,8 +166786,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166372,7 +166820,21 @@
      "serie_noire",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "score": "4-4",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 4-4 (tirs 12-15, cadrés 6-7, possession 52-48 %). but décisif de Watford à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "7293a091d976ef1067669bffde13cd7a",
@@ -166398,7 +166860,21 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0019,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). Leuven a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 3.59,
@@ -166406,8 +166882,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166439,7 +166915,21 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "clv": 0.016,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 12-20, cadrés 5-5, possession 54-46 %). but décisif de Charleroi à la 86e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "314e3c225a7fd237280c9630b2cec9f2",
@@ -166459,7 +166949,20 @@
     "sim_d1": 0.03,
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 16-11, cadrés 6-6, possession 63-37 %). 12 tirs cadrés au total, mais peu de buts.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
+     "source": "espn"
+    }
    },
    {
     "id": "7293a091d976ef1067669bffde13cd7a",
@@ -166479,7 +166982,19 @@
     "sim_d1": 0.0219,
     "traits": [
      "buts_plus"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). match fermé : seulement 4 tirs cadrés au total.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace"
+     ],
+     "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 3.48,
@@ -166487,8 +167002,8 @@
   "estime": true,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166519,7 +167034,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "clv": 0.0103,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 16-11, cadrés 6-6, possession 63-37 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "7293a091d976ef1067669bffde13cd7a",
@@ -166545,7 +167073,21 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0019,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). Leuven a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
@@ -166572,7 +167114,21 @@
      "serie_noire",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "score": "4-4",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 4-4 (tirs 12-15, cadrés 6-7, possession 52-48 %). but décisif de Watford à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 7.0,
@@ -166580,8 +167136,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166612,7 +167168,21 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false,
+    "clv": 0.0025,
+    "autopsie": {
+     "pourquoi": "Score 1-2 (tirs 21-10, cadrés 6-4, possession 69-31 %). Stoke City a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "328eadc860cab9e8fb910ea92bc52281",
@@ -166637,7 +167207,10 @@
     "traits": [
      "exterieur",
      "piege"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true,
+    "clv": 0.0
    },
    {
     "id": "b5e0cc7b85ce8076bc34ed6def01a063",
@@ -166663,7 +167236,20 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": -0.0111,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-13, cadrés 1-3, possession 26-74 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 8.06,
@@ -166671,8 +167257,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166703,7 +167289,20 @@
     "traits": [
      "exterieur",
      "force_pour"
-    ]
+    ],
+    "score": "1-0",
+    "ok": false,
+    "clv": 0.0097,
+    "autopsie": {
+     "pourquoi": "Score 1-0 (tirs 7-10, cadrés 3-0, possession 32-68 %). Sheffield United a été plus dangereux (3 tirs cadrés contre 0).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    },
    {
     "id": "a85c893b7b5227423127b9fdfaa08c8c",
@@ -166728,7 +167327,10 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": true,
+    "clv": 0.0077
    },
    {
     "id": "8e5dc78d8cc905482fadfab96edc31c3",
@@ -166754,7 +167356,21 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "clv": -0.0106,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 14-21, cadrés 7-7, possession 34-66 %). Southampton a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 8.24,
@@ -166762,8 +167378,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166794,7 +167410,20 @@
     "traits": [
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false,
+    "clv": 0.0103,
+    "autopsie": {
+     "pourquoi": "Score 0-1 (tirs 16-11, cadrés 6-6, possession 63-37 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    },
    {
     "id": "7293a091d976ef1067669bffde13cd7a",
@@ -166820,7 +167449,21 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "clv": 0.0019,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 17-11, cadrés 2-2, possession 48-52 %). Leuven a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    },
    {
     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
@@ -166847,7 +167490,21 @@
      "serie_noire",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "score": "4-4",
+    "ok": false,
+    "clv": 0.0,
+    "autopsie": {
+     "pourquoi": "Score 4-4 (tirs 12-15, cadrés 6-7, possession 52-48 %). but décisif de Watford à la 89e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.79,
@@ -166855,8 +167512,8 @@
   "estime": false,
   "conseille": false,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "analyste": "passe"
  },
  {
@@ -166885,7 +167542,20 @@
     "traits": [
      "exterieur",
      "force_contre"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 11-21, cadrés 3-7, possession 32-68 %). Liverpool a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.51,
@@ -166893,8 +167563,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": true,
   "duo": {
    "accord": "oui",
@@ -166930,7 +167600,20 @@
     "p_espn_matin_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 13-12, cadrés 4-4, possession 45-55 %). but décisif de Swansea City à la 90e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.48,
@@ -166938,8 +167621,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": true,
   "duo": {
    "accord": "oui",
@@ -166976,7 +167659,19 @@
     "traits": [
      "exterieur",
      "doute_ia"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-13, cadrés 1-1, possession 41-59 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.58,
@@ -166984,8 +167679,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": true,
   "duo": {
    "accord": "oui",
@@ -167022,7 +167717,20 @@
     "traits": [
      "doute_ia",
      "force_contre"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 22-13, cadrés 5-1, possession 68-32 %). West Ham United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.66,
@@ -167030,8 +167738,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": true,
   "duo": {
    "accord": "oui",
@@ -167069,7 +167777,9 @@
      "exterieur",
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "0-4",
+    "ok": true
    }
   ],
   "cote": 1.77,
@@ -167077,8 +167787,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 7.7,
   "prix_ok": true,
   "duo": {
    "accord": "oui",
@@ -167116,7 +167826,20 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "2-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-2 (tirs 12-20, cadrés 5-5, possession 54-46 %). but décisif de Charleroi à la 86e.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.3,
@@ -167124,8 +167847,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -167170,7 +167893,9 @@
      "exterieur",
      "doute_ia",
      "force_pour"
-    ]
+    ],
+    "score": "0-3",
+    "ok": true
    }
   ],
   "cote": 1.47,
@@ -167178,8 +167903,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 4.7,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -167221,7 +167946,20 @@
      "doute_ia",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 13-21, cadrés 3-7, possession 51-49 %). Bristol City a été plus dangereux (7 tirs cadrés contre 3); but décisif de Bristol City à la 90e.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "malchance"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.58,
@@ -167229,8 +167967,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -167269,7 +168007,9 @@
     "p_espn_matin_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "6-0",
+    "ok": true
    }
   ],
   "cote": 1.65,
@@ -167277,8 +168017,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 6.5,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -167319,7 +168059,20 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "score": "2-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 2-1 (tirs 14-21, cadrés 7-7, possession 34-66 %). Southampton a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.81,
@@ -167327,8 +168080,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -167370,7 +168123,19 @@
      "piege",
      "serie_noire",
      "force_pour"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-2 (tirs 18-11, cadrés 2-5, possession 63-37 %). Sunderland a été plus dangereux (5 tirs cadrés contre 2).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.83,
@@ -167378,8 +168143,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -167419,7 +168184,9 @@
     "p_espn_matin_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [
      "doute_ia"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false
    }
   ],
   "cote": 3.53,
@@ -167427,8 +168194,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "duo": {
    "p_pinnacle": 0.2836,
@@ -167467,7 +168234,19 @@
     "traits": [
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "0-0",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 0-0 (tirs 11-13, cadrés 1-1, possession 41-59 %).",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 4.95,
@@ -167475,8 +168254,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "duo": {
    "p_pinnacle": 0.1999,
@@ -167515,7 +168294,20 @@
     "traits": [
      "doute_ia",
      "force_contre"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 22-13, cadrés 5-1, possession 68-32 %). West Ham United a dominé sans marquer assez.",
+     "previsible": "non",
+     "signal_rate": "",
+     "tags": [
+      "attaque_inefficace",
+      "malchance"
+     ],
+     "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.66,
@@ -167523,8 +168315,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": true,
   "duo": {
    "p_pinnacle": 0.5529,
@@ -167559,7 +168351,9 @@
     "sim_d1": 0.0815,
     "p_espn_matin": 0.312,
     "p_espn_matin_quand": "2026-12-26T11:17:22.665203+00:00",
-    "traits": []
+    "traits": [],
+    "p_espn_tard": 0.3125,
+    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
    }
   ],
   "cote": 3.02,
@@ -167578,7 +168372,11 @@
    "confiance": null,
    "accord": "attente"
   },
-  "bonus_type": "rembourse"
+  "bonus_type": "rembourse",
+  "faute": [],
+  "a_etudier": [],
+  "bons": [],
+  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "prudence:61bf45ee8c5c3d4adbe8352cdab1a3fc",
@@ -167603,7 +168401,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    }
   ],
   "cote": 1.16,
@@ -167611,8 +168411,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.6,
   "note": 7.8
  },
  {
@@ -167638,7 +168438,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false
    }
   ],
   "cote": 1.21,
@@ -167646,8 +168448,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.3
  },
  {
@@ -167673,7 +168475,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-2",
+    "ok": false
    }
   ],
   "cote": 1.25,
@@ -167681,8 +168485,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.3
  },
  {
@@ -167708,7 +168512,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    }
   ],
   "cote": 1.32,
@@ -167716,8 +168522,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 3.2,
   "note": 7.2
  },
  {
@@ -167742,7 +168548,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "4-4",
+    "ok": true
    }
   ],
   "cote": 1.19,
@@ -167750,8 +168558,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 1.9,
   "note": 7.1
  },
  {
@@ -167776,7 +168584,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true
    }
   ],
   "cote": 1.35,
@@ -167784,8 +168594,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 3.5,
   "note": 7.0
  },
  {
@@ -167811,7 +168621,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-1",
+    "ok": false
    }
   ],
   "cote": 1.29,
@@ -167819,8 +168631,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "note": 7.0
  },
  {
@@ -167846,7 +168658,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "1-1",
+    "ok": true
    },
    {
     "id": "7064340b123ba9c9621fc6e531258efa",
@@ -167866,7 +168680,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false
    }
   ],
   "cote": 1.4,
@@ -167874,8 +168690,8 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "prudence_gros:2026-12-26",
@@ -167900,7 +168716,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "0-2",
+    "ok": false
    },
    {
     "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -167920,7 +168738,9 @@
      "petite_cote",
      "favori_net",
      "doute_ia"
-    ]
+    ],
+    "score": "2-0",
+    "ok": true
    },
    {
     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
@@ -167939,7 +168759,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "4-4",
+    "ok": true
    },
    {
     "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
@@ -167958,7 +168780,9 @@
     "traits": [
      "petite_cote",
      "favori_net"
-    ]
+    ],
+    "score": "1-0",
+    "ok": true
    }
   ],
   "cote": 2.57,
@@ -167966,7 +168790,7 @@
   "estime": false,
   "conseille": true,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  }
 ]
