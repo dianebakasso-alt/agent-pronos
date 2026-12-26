@@ -1038,6 +1038,11 @@ def _chasseur_controles(ch, sg):
                    + e(", ".join(f'{r} ({v["gagnes"]} sur {v["n"]})' for r, v in tort)) + ". " if tort else "")
                 + ("À surveiller : " + e(" ; ".join(f'{r} : {v["gagnes"]} sur {v["n"]} ({v["roi"] * 100:+.0f} %)' for r, v in surv[:3]))
                    + "." if surv else "") + "</p>")
+    mi = ct.get("malgre_ia") or {}
+    if mi.get("n"):   # ✋ 26/12 : Duo joué même quand l'IA dit « éviter »
+        out += (f'<p class="note">✋ <b>Ta règle du 26/12</b> (Duo joué même quand l\'IA dit d\'éviter) : '
+                f'{mi["gagnes"]} gagnés sur {mi["n"]} ({sg(mi)}) — '
+                + ("active." if mi.get("active") else "elle fait perdre : l'ancienne règle est revenue toute seule.") + "</p>")
     au = ch.get("autopsie_hier") or {}
     if au.get("pertes"):
         out += ('<p class="note">🔬 <b>Autopsie des pertes d\'hier</b> : '
@@ -1066,6 +1071,8 @@ def _verdict_simple(x):
     if du and du.get("accord") == "oui":
         if du.get("confiance") == "pinnacle_seul":
             return '<small class="vd vd-ok">✅ À jouer : 📌 Pinnacle d\'accord (l\'IA n\'a pas encore lu ce match)</small>'
+        if du.get("confiance") == "malgre_ia":
+            return '<small class="vd vd-ok">✅ À jouer : 📌 Pinnacle seul (l\'IA dit d\'éviter, joué quand même : ta règle du 26/12)</small>'
         return ('<small class="vd vd-ok">✅ À jouer : 🤝 Pinnacle et l\'IA sont d\'accord'
                 + (" ⭐ confiance forte" if du.get("confiance") == "forte" else "") + '</small>')
     return '<small class="vd vd-ok">✅ À jouer : tout est au vert</small>'
@@ -1118,7 +1125,9 @@ def _mini_pin(x):
 
 def _ligne_duo(x):
     d = x["duo"]
-    if d["accord"] == "oui":
+    if d["accord"] == "oui" and d.get("confiance") == "malgre_ia":
+        t = " · <strong class=vert>📌 Pinnacle seul</strong> (l'IA dit d'éviter, joué quand même : ta règle du 26/12)"
+    elif d["accord"] == "oui":
         t = (" · <strong class=vert>🤝 d'accord" + (" ⭐ confiance forte" if d["confiance"] == "forte" else " · confiance moyenne")
              + "</strong>")
     elif d["accord"] == "attente":

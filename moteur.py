@@ -748,12 +748,15 @@ def duo_candidats(analyses, p_min=0.50):
     return sorted(out, key=lambda t: -t[0])
 
 
-def duo(analyses, p_min=0.50, fort=0.60):
+def duo(analyses, p_min=0.50, fort=0.60, malgre_ia=False):
     """🤝 Le duo Pinnacle + IA (18/12/2026) : Pinnacle dit qui gagne, l'IA lit l'actu et dit si elle est d'accord.
     À jouer seulement quand les deux sont d'accord sur la même équipe :
     - Pinnacle lui donne au moins 50 % de chances (⭐ confiance forte à partir de 60 % si l'IA dit « jouer ») ;
     - l'IA dit « jouer » ou « prudence » sur cette même équipe. « Éviter », une autre équipe ou pas d'avis = pas à jouer.
-    La cote n'entre pas dans la décision (elle est notée pour le suivi)."""
+    La cote n'entre pas dans la décision (elle est notée pour le suivi).
+    ✋ Règle de l'utilisatrice (26/12/2026) : malgre_ia=True → quand l'IA dit « éviter », le pari est joué quand même
+    (confiance « malgre_ia ») : ces paris avaient gagné 8 fois sur 8. Si l'IA choisit une autre équipe, on ne joue toujours
+    pas. Le chasseur (chasseur.malgre_ia) remet l'ancienne règle tout seul si ce cas se met à faire perdre."""
     out = []
     for p, c, m in duo_candidats(analyses, p_min):
         i = next((x for x in m["issues"] if x["court"] == c), None)
@@ -765,6 +768,8 @@ def duo(analyses, p_min=0.50, fort=0.60):
         elif v.get("verdict") in ("jouer", "prudence") and v.get("pari") == c:
             accord = "oui"
             conf = "forte" if (p >= fort and v["verdict"] == "jouer") else "moyenne"
+        elif malgre_ia and v.get("verdict") == "eviter":
+            accord, conf = "oui", "malgre_ia"   # ✋ 26/12 : Pinnacle seul décide quand l'IA dit « éviter »
         else:
             accord, conf = "non", None
         out.append({"match": m, "court": c, "issue": i["issue"], "cote": i["cote"], "proba": p,

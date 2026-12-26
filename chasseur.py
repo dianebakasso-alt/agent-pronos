@@ -96,9 +96,35 @@ def controle_ecartes(carnet):
                       "levee": a_tort and not regle,            # levée toute seule (alerte de l'appli seulement)
                       "a_surveiller": not a_tort and sa["n"] >= 5 and sa["roi"] > max(sj["roi"], 0)}
     se_ = _seg(ecartes)
-    return {"joues": {k: round(v, 3) if k == "roi" else v for k, v in sj.items() if k != "var"},
+    return {"malgre_ia": malgre_ia(carnet),
+            "joues": {k: round(v, 3) if k == "roi" else v for k, v in sj.items() if k != "var"},
             "ecartes": {k: round(v, 3) if k == "roi" else v for k, v in se_.items() if k != "var"},
             "raisons": raisons}
+
+
+MALGRE_N = 10   # ✋ 26/12 : à partir de 10 paris réglés, un bilan négatif remet l'ancienne règle
+
+
+def malgre_ia(carnet):
+    """✋ Règle du 26/12 : dans le Duo, un pari où l'IA dit « éviter » est joué quand même (Pinnacle seul décide).
+    Bilan réel de TOUS les paris du Duo où l'IA disait « éviter » (avant et après le changement), un seul compte par
+    (match, issue). La règle reste active tant que ce bilan n'est pas négatif sur au moins MALGRE_N paris."""
+    vus, v = set(), []
+    for p in carnet:
+        d = p.get("duo") or {}
+        if p.get("cat") != "duo" or d.get("ia") != "eviter" or p.get("statut") not in ("gagné", "perdu") \
+                or len(p.get("jambes") or []) != 1 or not p.get("cote"):
+            continue
+        j = p["jambes"][0]
+        k = (j.get("id") or (j.get("domicile"), (j.get("date") or "")[:10]), j.get("court"))
+        if k in vus:
+            continue
+        vus.add(k)
+        v.append(_gain(p))
+    n = len(v)
+    roi = sum(v) / n if n else 0.0
+    return {"n": n, "gagnes": sum(g > 0 for g in v), "roi": round(roi, 3),
+            "active": not (n >= MALGRE_N and roi < 0)}
 
 
 def alertes_actives(alertes_rouges, controle):
