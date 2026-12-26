@@ -5727,5 +5727,90 @@
    "N": 3.68,
    "2": 3.23
   }
+ },
+ "4ef09d78018f0bcc1c0d7365760e00a8": {
+  "jour": "2026-12-26",
+  "domicile": "Sheffield United",
+  "exterieur": "Middlesbrough",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.2879,
+   "N": 0.2705,
+   "2": 0.4416
+  },
+  "cotes": {
+   "1": 3.18,
+   "N": 3.35,
+   "2": 2.05
+  }
+ },
+ "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
+  "jour": "2026-12-26",
+  "domicile": "Aston Villa",
+  "exterieur": "Leeds United",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4455,
+   "N": 0.2724,
+   "2": 0.2821
+  },
+  "cotes": {
+   "1": 2.12,
+   "N": 3.5,
+   "2": 3.32
+  }
+ },
+ "b5e0cc7b85ce8076bc34ed6def01a063": {
+  "jour": "2026-12-26",
+  "domicile": "Lincoln City",
+  "exterieur": "West Bromwich Albion",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2382,
+   "N": 0.284,
+   "2": 0.4778
+  },
+  "cotes": {
+   "1": 3.78,
+   "N": 3.23,
+   "2": 1.9
+  }
+ },
+ "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
+  "jour": "2026-12-26",
+  "domicile": "Tottenham Hotspur",
+  "exterieur": "Bournemouth",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.428,
+   "N": 0.2706,
+   "2": 0.3014
+  },
+  "cotes": {
+   "1": 2.2,
+   "N": 3.5,
+   "2": 3.1
+  }
+ },
+ "680ffa7384c1137e4ff2049506e55af2": {
+  "jour": "2026-12-26",
+  "domicile": "Hull City",
+  "exterieur": "Liverpool",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.1708,
+   "N": 0.2007,
+   "2": 0.6284
+  },
+  "cotes": {
+   "1": 5.25,
+   "N": 4.8,
+   "2": 1.51
+  }
  }
 }

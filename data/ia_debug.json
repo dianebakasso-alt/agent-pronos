@@ -2,19 +2,19 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 2095,
-  "fin": " défaites loin de chez lui selon un article récent) et Leuven a de la solidité défensive à domicile. En revanche, Leuven n'a battu Westerlo dans aucun des 4 derniers duels, et les articles trouvés sur les absences (Schrijvers, Mirisola) sont datés de façon incertaine, donc à vérifier avant de jouer.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai trouvé aucune actualité fiable sur Hull City - Liverpool (la recherche n'a pas abouti) et aucun face-à-face récent. Sans information sur blessés, forme ou enjeu, Liverpool à 1.51 est un favori trop court pour un pari sûr.\"}\n]}\n```",
+  "longueur": 2419,
+  "fin": "Reds n'ont pas gardé leur cage inviolée lors de leurs quatre derniers déplacements. Hull marque dans six matchs de suite et reste invaincu à domicile, malgré l'absence de Coyle et McBurnie.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu récupérer l'actualité récente (blessures, suspensions, rotation) de ce match, donc je ne peux pas l'évaluer complètement. Sur les seules statistiques, Manchester City est à 1.86 alors qu'il gagne rarement à l'extérieur (1 victoire sur 5). Newcastle n'est pas non plus assez convaincant à domicile (DDNVD), donc je m'abstiens.\"}\n]}\n```",
   "usage": {
-   "input_tokens": 52516,
+   "input_tokens": 52061,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 5892,
+   "output_tokens": 4786,
    "output_tokens_details": {
-    "thinking_tokens": 4559
+    "thinking_tokens": 3306
    },
    "service_tier": "standard",
    "inference_geo": "global",

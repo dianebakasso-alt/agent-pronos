@@ -1,5 +1,5 @@
 {
- "quand": "2026-12-26T05:55+00:00",
+ "quand": "2026-12-26T11:17+00:00",
  "signaux": {
   "ecartes": [
    {
@@ -55,6 +55,12 @@
   ]
  },
  "controle": {
+  "malgre_ia": {
+   "n": 9,
+   "gagnes": 8,
+   "roi": 0.077,
+   "active": true
+  },
   "joues": {
    "n": 46,
    "gagnes": 26,
