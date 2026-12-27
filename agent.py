@@ -35,7 +35,7 @@ import site_web
 
 ICI = Path(__file__).parent
 DATA = ICI / "data"
-CHANCES_MIN = 0.60   # 27/12 : « marcher avec le papier », seulement les équipes données à 60 % ou plus
+CHANCES_MIN = 0.60   # 27/12 : paris prioritaires (📄) : équipe donnée à 60 % ou plus
 HISTORIQUE = DATA / "historique.json"
 API = "https://api.the-odds-api.com/v4"
 
@@ -1235,16 +1235,14 @@ def main():
                 x["prix_ok"] = False
                 if "jouer" in x:
                     x["jouer"] = False
-            # 📄 Règle de l'utilisatrice (27/12/2026) : « marcher avec le papier » : on ne joue que les équipes
-            # données à 60 % ou plus (8 sur 10 gagnés dans les bons championnats du carnet). Le bonus garde ses cotes.
-            for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []):
-                pr = x.get("proba") or 0
-                if pr < CHANCES_MIN:
-                    x["faute"] = list(x.get("faute") or []) + [
-                        f"chances sous 60 % : {int(pr * 100)} % selon les bookmakers (règle du 27/12 : on marche avec le papier)"]
-                    x["prix_ok"] = False
-                    if "jouer" in x:
-                        x["jouer"] = False
+            # 📄 Règle de l'utilisatrice (27/12/2026) : les paris sur une équipe donnée à 60 % ou plus
+            # (8 sur 10 gagnés dans les bons championnats du carnet) sont PRIORITAIRES : en tête, rien n'est retiré.
+            for nom in ("maison", "duo", "crible"):
+                lst = j.get(nom) or []
+                for x in lst:
+                    x["papier"] = (x.get("proba") or 0) >= CHANCES_MIN
+                lst.sort(key=lambda x: (not x.get("prix_ok", x.get("jouer", False)), not x.get("papier"),
+                                        -len(x.get("bons") or [])))
             j["crible_jouer"] = crible.a_jouer(j.get("crible") or [])
         except Exception as ex:
             print(f"  ! championnats en pause : {ex}")

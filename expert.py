@@ -621,6 +621,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
                 p["prix_ok"], p["duo"] = x.get("prix_ok", x.get("jouer", True)), x["duo"]
                 p["faute"], p["a_etudier"] = list(x.get("faute") or []), list(x.get("a_etudier") or [])
                 p["bons"] = list(x.get("bons") or [])   # ⭐ bons signaux prouvés (25/12)
+                p["papier"] = bool(x.get("papier"))      # 📄 prioritaire : équipe donnée à 60 % ou plus (27/12)
                 p["cote"] = p["jambes"][0]["cote"] = round(x["cote"], 2)
                 if x.get("atouts"):   # 🛣️ / ⚖️ : ajoutés le 21/12, aussi sur les paris déjà notés
                     p["jambes"][0]["atouts"] = sorted(set(p["jambes"][0].get("atouts") or []) | set(x["atouts"]))
@@ -651,7 +652,7 @@ def noter_simples(carnet, cat, jour, paris, maintenant):
         par_cle[cle] = carnet[-1]   # pas de doublon (ex. le même pari conseillé pour deux bonus)
         if "prix_ok" in x or "jouer" in x:   # à jouer ou non (le crible dit « jouer ») : toujours noté, pour un suivi propre
             carnet[-1]["prix_ok"] = x.get("prix_ok", x.get("jouer"))
-        for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type", "faute", "a_etudier", "bons"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
+        for k in ("p_pinnacle", "cote_min_pin", "duo", "bonus_type", "faute", "a_etudier", "bons", "papier"):   # 📌 règle Pinnacle / 🤝 duo / 🎁 bonus
             if k in x:
                 carnet[-1][k] = x[k]
     if cat == "maison" and any("cote_min_pin" in x for x in paris):

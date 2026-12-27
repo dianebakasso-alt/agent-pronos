@@ -1104,6 +1104,8 @@ def _ligne_simple(x, extra=""):
     m = x["match"]
     atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
+    if x.get("papier"):   # 📄 prioritaire (27/12) : équipe donnée à 60 % ou plus, 8 sur 10 gagnés dans le carnet
+        atouts = '<small class="atout">📄 prioritaire : donnée à 60 % ou plus (8 sur 10 gagnés dans le carnet)</small>' + atouts
     if x.get("bons"):   # ⭐ bon signal prouvé gagnant par le chasseur (25/12) : le pari passe en tête
         atouts = f'<small class="atout">⭐ bon signal prouvé : {e(" ; ".join(x["bons"]))}</small>' + atouts
     detail = (_analyse_pari(x) or pin_jambe(m, x.get("court"), x.get("cote"))) + _forme_maison(x) \
@@ -1181,7 +1183,7 @@ def section_pistes(j):
             'et rentables dans le carnet), du meilleur au moins bon : '
             + (" ; ".join(f'{i}. {e(k)} ({v["gagnes"]}/{v["n"]}, {sg(v)})' for i, (k, v) in enumerate(cj.items(), 1))
                or "aucun pour l'instant")
-            + '. Même là, un pari n\'est à jouer que si le pronostic est bon (Pinnacle + IA, sans faute) et si l\'équipe est donnée à <b>60 % ou plus</b> (« on marche avec le papier » : 8 sur 10 gagnés dans le carnet).</p>')
+            + '. Même là, un pari n\'est à jouer que si le pronostic est bon (Pinnacle + IA, sans faute) Les paris sur une équipe donnée à <b>60 % ou plus</b> passent en tête avec 📄 (8 sur 10 gagnés dans le carnet).</p>')
     cp = j.get("champ_pause") or {}
     perd = {k: v for k, v in cp.items() if v.get("raison") == "fait perdre"}
     if perd:   # ⛔ règles du 21/12 et du 27/12 : là où l'appli perd, elle arrête et s'améliore avant d'y revenir
