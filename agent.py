@@ -366,7 +366,10 @@ puis donne TON verdict : est-ce qu'il y a un bon pari 1-N-2 à jouer, oui ou non
 
 Réponds UNIQUEMENT avec ce JSON, en français :
 {{"verdicts": [{{"n": numéro du match (un nombre), "verdict": "jouer" | "prudence" | "eviter",
-  "pari": "1" | "N" | "2" | "aucun", "raison": "1 à 2 phrases concrètes, avec les faits trouvés"}}]}}
+  "pari": "1" | "N" | "2" | "aucun", "raison": "1 à 2 phrases concrètes, avec les faits trouvés",
+  "absents_1": nombre de TITULAIRES HABITUELS de l'équipe qui reçoit absents (blessés, suspendus) — 0 si aucun ou inconnu,
+  "absents_2": même chose pour l'équipe qui se déplace}}]}}
+Pour absents_1 / absents_2 : compte seulement les vrais titulaires confirmés absents pour CE match, pas les remplaçants ni les incertains.
 "jouer" = tu le jouerais vraiment, l'actu et la forme vont dans le sens du pari.
 "prudence" = jouable mais avec un vrai doute. "eviter" = pas bon : piège, actu défavorable ou match trop ouvert (pari "aucun").
 Sois sévère : les favoris à petite cote perdent souvent, ne dis « jouer » que si tu y crois vraiment."""
@@ -461,6 +464,11 @@ def _verdicts_paquet(matchs, cfg, cle_ia):
         if v.get("verdict") in ("jouer", "prudence", "eviter"):
             out[m["id"]] = {"verdict": v["verdict"], "pari": v.get("pari") if v.get("pari") in ("1", "N", "2") else None,
                             "raison": str(v.get("raison", ""))[:300]}
+            for c in ("1", "2"):   # 🩹 27/12 : faits concrets (titulaires absents), seuls à pouvoir bloquer un pari
+                try:
+                    out[m["id"]][f"absents_{c}"] = max(0, min(11, int(v.get(f"absents_{c}") or 0)))
+                except (TypeError, ValueError):
+                    pass
     return out
 
 

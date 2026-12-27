@@ -1163,8 +1163,9 @@ def section_duo(j):
     reste = [x for x in du if x["duo"]["accord"] != "oui"]
     out = ('<h2>🤝 Le duo Pinnacle + IA <small>Pinnacle dit qui gagne, l\'IA confirme</small></h2>'
            '<p class="note">Pinnacle (le bookmaker le plus fiable) donne l\'équipe gagnante à au moins 50 % ; '
-           'l\'IA lit l\'actu (blessés, compos, forme) et doit être d\'accord sur la même équipe. '
-           '⭐ confiance forte : Pinnacle à 60 % ou plus et l\'IA dit « jouer ». Petite mise fixe, en simple.</p>')
+           'l\'IA lit l\'actu (blessés, compos, forme) et l\'explique. Depuis le 27/12, elle ne bloque un pari que sur un fait concret : '
+           'au moins 3 titulaires de l\'équipe jouée absents (ses « prudence » et « éviter » ne départageaient pas mieux que les cotes). '
+           '⭐ confiance forte : Pinnacle à 60 % ou plus. Petite mise fixe, en simple.</p>')
     out += (f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in ok[:10])}</ul>' if ok
             else '<p class="vide">Pas encore d\'équipe où Pinnacle et l\'IA sont d\'accord ce jour-là.</p>')
     out += _bilan_atout("route_forte", "🛣️ Route forte (l'équipe qui se déplace est invaincue à l'extérieur)")

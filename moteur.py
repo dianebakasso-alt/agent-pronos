@@ -748,6 +748,20 @@ def duo_candidats(analyses, p_min=0.50):
     return sorted(out, key=lambda t: -t[0])
 
 
+ABSENTS_VETO = 3   # 27/12 : l'IA ne bloque un pari que si l'équipe jouée a au moins 3 titulaires absents
+
+
+def veto_ia(v, court):
+    """🩹 Règle de l'utilisatrice (27/12/2026) : l'IA explique le match mais ne bloque plus un pari sur une impression
+    (« prudence », « éviter » : sur 336 matchs, ses avis ne départageaient pas mieux que les cotes, « jouer » faisait
+    même moins bien qu'« éviter »). Elle ne bloque que sur un FAIT CONCRET : au moins 3 titulaires de l'équipe jouée absents.
+    Renvoie la raison du blocage, ou None."""
+    if court not in ("1", "2") or not v:
+        return None
+    n = v.get(f"absents_{court}") or 0
+    return f"{n} titulaires absents selon l'IA" if n >= ABSENTS_VETO else None
+
+
 def duo(analyses, p_min=0.50, fort=0.60, malgre_ia=False):
     """🤝 Le duo Pinnacle + IA (18/12/2026) : Pinnacle dit qui gagne, l'IA lit l'actu et dit si elle est d'accord.
     À jouer seulement quand les deux sont d'accord sur la même équipe :
@@ -763,19 +777,18 @@ def duo(analyses, p_min=0.50, fort=0.60, malgre_ia=False):
         if not i:
             continue
         v = m.get("verdict_ia") or {}
-        if not v:
-            accord, conf = "attente", None
-        elif v.get("verdict") in ("jouer", "prudence") and v.get("pari") == c:
-            accord = "oui"
-            conf = "forte" if (p >= fort and v["verdict"] == "jouer") else "moyenne"
-        elif malgre_ia and v.get("verdict") == "eviter":
-            accord, conf = "oui", "malgre_ia"   # ✋ 26/12 : Pinnacle seul décide quand l'IA dit « éviter »
-        else:
+        # 🩹 27/12 : Pinnacle décide ; l'IA explique et ne bloque que sur un fait concret (titulaires absents)
+        veto = veto_ia(v, c)
+        if veto:
             accord, conf = "non", None
+        else:
+            accord = "oui"
+            conf = ("forte" if p >= fort else "moyenne") if v else "pinnacle_seul"
         out.append({"match": m, "court": c, "issue": i["issue"], "cote": i["cote"], "proba": p,
                     "bookmaker": i.get("bookmaker"), "prix_ok": accord == "oui",
                     "duo": {"accord": accord, "confiance": conf, "p_pinnacle": round(p, 4),
-                            "ia": v.get("verdict"), "ia_pari": v.get("pari"), "raison": v.get("raison")}})
+                            "ia": v.get("verdict"), "ia_pari": v.get("pari"), "raison": v.get("raison"),
+                            **({"pourquoi": veto} if veto else {})}})
     rang = {"oui": 0, "attente": 1, "non": 2}
     return sorted(out, key=lambda x: (rang[x["duo"]["accord"]], x["duo"]["confiance"] != "forte", -x["proba"]))
 
@@ -796,9 +809,8 @@ def accord_duo(m, court, p_min=0.50, fort=0.60, exiger_pin=True, pas_contre=Fals
             d["accord"], d["pourquoi"] = "non", "pas de cote Pinnacle"
         elif pin < max(pins.values()) - 1e-9:
             d["accord"], d["pourquoi"] = "non", "Pinnacle voit une autre issue devant"
-        elif v and not (v.get("verdict") in ("jouer", "prudence") and v.get("pari") == court):
-            d["accord"] = "non"
-            d["pourquoi"] = "l'IA dit d'éviter" if v.get("verdict") == "eviter" else "l'IA voit une autre issue"
+        elif veto_ia(v, court):   # 🩹 27/12 : seul un fait concret de l'IA bloque
+            d["accord"], d["pourquoi"] = "non", veto_ia(v, court)
         else:
             d["accord"] = "oui"
             d["confiance"] = "forte" if v else "pinnacle_seul"
@@ -806,14 +818,11 @@ def accord_duo(m, court, p_min=0.50, fort=0.60, exiger_pin=True, pas_contre=Fals
     if exiger_pin and (not pin or pin < p_min):
         d["accord"] = "non"
         d["pourquoi"] = "Pinnacle ne la donne pas gagnante" if pin else "pas de cote Pinnacle"
-    elif not v:
-        d["accord"] = "attente"
-    elif v.get("verdict") in ("jouer", "prudence") and v.get("pari") == court:
-        d["accord"] = "oui"
-        d["confiance"] = "forte" if (pin and pin >= fort and v["verdict"] == "jouer") else "moyenne"
+    elif veto_ia(v, court):   # 🩹 27/12 : seul un fait concret de l'IA bloque
+        d["accord"], d["pourquoi"] = "non", veto_ia(v, court)
     else:
-        d["accord"] = "non"
-        d["pourquoi"] = "l'IA dit d'éviter" if v.get("verdict") == "eviter" else "l'IA voit une autre issue"
+        d["accord"] = "oui"
+        d["confiance"] = ("forte" if (pin and pin >= fort) else "moyenne") if v else "pinnacle_seul"
     return d
 
 
