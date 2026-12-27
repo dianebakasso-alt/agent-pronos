@@ -24,6 +24,7 @@ CATEGORIES = {
     "systeme": ("🎯", "Système 2 sur 3"),
     "maison": ("🏠", "Pari maison (test)"),
     "bonprix": ("💰", "Bon prix"),
+    "voyage": ("🧳", "Outsider en voyage (test)"),
     "verifie": ("🔎", "Vérifié par l'IA"),
     "jour": ("📌", "Ticket du jour"),
     "semaine": ("🔭", "Ticket de la semaine"),
@@ -147,7 +148,7 @@ def noter(carnet, jour, analyses, values, combos, maintenant, semaine=None, anal
     # un ticket d'expert qui a disparu avant de commencer (plus proposé) n'est plus suivi
     cles_jour = {n["cle"] for n in nouveaux}
     for p in [p for p in carnet if p["jour"] == jour and p["cle"] not in cles_jour and p["statut"] == "en attente"
-              and p["cat"] not in ("semaine", "maison", "bonprix")]:
+              and p["cat"] not in ("semaine", "maison", "bonprix", "voyage")]:
         if all(_dt(j["date"]) > maintenant for j in p["jambes"]):
             carnet.remove(p)
     return carnet
@@ -723,11 +724,11 @@ def atouts_extra_bilan(carnet):
     """🛣️ route forte et ⚖️ face-à-face nul : résultats réels (duo, crible, bonus ; un seul compte par match et pari)."""
     vus = {}
     for p in carnet:
-        if p["cat"] not in ("maison", "duo", "crible", "bonus") or p["statut"] not in ("gagné", "perdu") or len(p["jambes"]) != 1:
+        if p["cat"] not in ("maison", "duo", "crible", "bonus", "voyage") or p["statut"] not in ("gagné", "perdu") or len(p["jambes"]) != 1:
             continue
         j = p["jambes"][0]
         for k in j.get("atouts") or []:
-            if k in ("route_forte", "face_nul", "solide"):
+            if k in ("route_forte", "face_nul", "solide", "outsider_ext"):
                 vus.setdefault((k, j.get("domicile"), j.get("exterieur"), j.get("date", "")[:10], j.get("court")), p)
     g = {}
     for (k, *_), p in vus.items():

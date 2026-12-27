@@ -1202,7 +1202,9 @@ def atouts_extra(m, court):
     ⚖️ face-à-face nul : match nul à 24-34 %, match équilibré et souvent nul dans les face-à-face récents
        (955 matchs : 31 % de nuls, +1,5 %, mieux 6 saisons sur 6) ;
     🛡️ équipe solide (27/12) : l'équipe jouée n'a perdu aucun de ses derniers matchs (au moins 4). Suivi pour voir
-       s'il fait gagner (sur le carnet au 27/12 : 168 gagnés sur 285, −5,5 %, les bookmakers le voient déjà)."""
+       s'il fait gagner (sur le carnet au 27/12 : 168 gagnés sur 285, −5,5 %, les bookmakers le voient déjà) ;
+    🧳 outsider en voyage (27/12) : l'équipe qui se déplace est donnée à 35-50 %, cote 2 ou plus
+       (carnet au 27/12 : 123 gagnés sur 266, +3,8 %, positif avant et après le 20/11 ; +14 % dans les bons championnats)."""
     st = m.get("stats") or {}
     pr = {i.get("court"): i.get("proba") for i in m.get("issues") or []}
     out = {}
@@ -1215,6 +1217,10 @@ def atouts_extra(m, court):
         fo = (st.get(moi) or {}).get("forme") or []
         if len(fo) >= 4 and "D" not in fo:
             out["solide"] = f"{m[moi]} invaincu sur ses {len(fo)} derniers matchs ({''.join(fo)})"
+    if court == "2":   # 🧳 outsider en voyage (27/12) : seul atout positif avant ET après le 20/11 sur le carnet
+        i2 = next((i for i in m.get("issues") or [] if i.get("court") == "2"), None)
+        if i2 and 0.35 <= (i2.get("proba") or 0) < 0.50 and (i2.get("cote") or 0) >= 2.0:
+            out["outsider_ext"] = f"{m['exterieur']} se déplace en outsider ({i2['proba'] * 100:.0f} % de chances, cote {i2['cote']:.2f})"
     if court == "N":
         p1, pn, p2 = pr.get("1"), pr.get("N"), pr.get("2")
         fa = st.get("face") or {}

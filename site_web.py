@@ -1102,7 +1102,7 @@ def _en_clair(m):
 def _ligne_simple(x, extra=""):
     """Une ligne de pari simple : l'essentiel visible (chances, verdict, Pinnacle, en clair), le reste dans « Voir le détail »."""
     m = x["match"]
-    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️", "solide": "🛡️"}.get(k, "🎯") } {e(v)}</small>'
+    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️", "solide": "🛡️", "outsider_ext": "🧳"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
     if x.get("papier"):   # 📄 prioritaire (27/12) : équipe donnée à 60 % ou plus, 8 sur 10 gagnés dans le carnet
         atouts = '<small class="atout">📄 prioritaire : donnée à 60 % ou plus (8 sur 10 gagnés dans le carnet)</small>' + atouts
@@ -1331,9 +1331,29 @@ def section_crible(j):
                 f'<ul class="jambes simples">{"".join(_ligne_crible(x) for x in autres)}</ul></details>')
     return out
 
+def section_voyage(j):
+    """🧳 Outsider en voyage (27/12) : piste en test, suivie au carnet."""
+    vo = j.get("voyage")
+    if vo is None:
+        return ""
+    out = ('<h2>🧳 Outsider en voyage <small>piste en test, pas encore à jouer</small></h2>'
+           '<p class="note">L\'équipe qui se déplace est donnée à 35-50 % avec une cote de 2 ou plus. Sur le carnet (27/12) : '
+           '123 gagnés sur 266, +3,8 %, positif avant et après le 20/11, et +14 % dans les championnats que l\'appli sait jouer. '
+           'Chaque match est noté au carnet pour voir si ça tient en vrai.</p>')
+    out += _bilan_atout("outsider_ext", "🧳 Bilan réel depuis le 27/12")
+    bons = [x for x in vo if x.get("jouable")]
+    out += (f'<ul class="jambes simples">{"".join(_ligne_simple(x, " · 🏆 bon championnat") for x in bons[:10])}</ul>' if bons
+            else '<p class="vide">Aucun outsider en voyage dans un bon championnat ce jour-là.</p>')
+    autres = [x for x in vo if not x.get("jouable")]
+    if autres:
+        out += (f'<details class="maison-bas"><summary>{len(autres)} autre(s) dans des championnats en pause</summary>'
+                f'<ul class="jambes simples">{"".join(_ligne_simple(x) for x in autres[:10])}</ul></details>')
+    return out
+
+
 def _pistes_suite(j):
     """💰 bons prix et 🎁 bonus (inchangés)."""
-    out = ""
+    out = section_voyage(j)
     bp = j.get("bonprix") or []
     out += '<h2>💰 Les bons prix <small>un bookmaker paie plus que la cote juste</small></h2>'
     out += ('<p class="note">Ici on ne devine pas le gagnant : on joue quand un bookmaker français paie nettement plus que '

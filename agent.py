@@ -1255,6 +1255,23 @@ def main():
                     x["atouts"] = {**(x.get("atouts") or {}), **ex}
         except Exception as ex:
             print(f"  ! atouts : {ex}")
+        try:   # 🧳 outsider en voyage (27/12) : piste en test, notée au carnet pour un bilan réel (pas « à jouer »)
+            jou = expert.championnats_jouables(carnet)
+            j["voyage"] = []
+            for m in j["analyses"]:
+                if m.get("deja_commence") or moteur._sans_donnees(m):
+                    continue
+                ex = moteur.atouts_extra(m, "2")
+                if "outsider_ext" not in ex:
+                    continue
+                i2 = next(i for i in m["issues"] if i["court"] == "2")
+                ch = site_web.championnat(m.get("sport_key", ""), m.get("championnat", ""))[1]
+                j["voyage"].append({"match": m, "court": "2", "issue": i2["issue"], "cote": i2["cote"], "proba": i2["proba"],
+                                    "bookmaker": i2.get("bookmaker"), "atouts": ex, "jouable": ch in jou})
+            j["voyage"].sort(key=lambda x: (not x["jouable"], -x["proba"]))
+        except Exception as ex:
+            print(f"  ! outsider en voyage : {ex}")
+            j["voyage"] = []
         j["prudence"] = prudence.du_jour(j["analyses"], cfg)   # IA prudence : nul ou équipe, noté sur 10
         j["prudence_combi"] = prudence.combine(j["prudence"])   # 2 doubles chances chez un seul bookmaker
         j["prudence_gros"] = prudence.gros_combine(j["prudence"])   # grosse cote : 3 à 6 doubles chances
@@ -1282,6 +1299,7 @@ def main():
             expert.noter_simples(carnet, "bonus", j["cle"], [b for b in (j.get("bonus") or {}).values() if b], maintenant)
             expert.noter_simples(carnet, "bonprix", j["cle"], j.get("bonprix") or [], maintenant)
             expert.noter_simples(carnet, "crible", j["cle"], j.get("crible_jouer") or [], maintenant)
+            expert.noter_simples(carnet, "voyage", j["cle"], j.get("voyage") or [], maintenant)
             expert.retirer_crible(carnet, j["cle"], j.get("crible_jouer") or [], j.get("crible") or [], maintenant)
         try:   # 1re lecture des cotes ESPN pour les pronos qu'on vient de noter
             expert.suivre_cotes(carnet, maintenant)
