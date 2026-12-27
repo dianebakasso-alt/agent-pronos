@@ -1179,9 +1179,31 @@ def section_duo(j):
     return out
 
 
+def section_cagnotte(j):
+    """💰 Cagnotte d'essai (27/12) : on joue sans argent réel jusqu'à ce que l'appli rapporte vraiment."""
+    c = j.get("cagnotte")
+    if not c:
+        return ""
+    c17 = j.get("cagnotte_17") or {}
+    sg = lambda v: f'{"+" if v >= 0 else "−"}{abs(v):.2f} €'.replace(".", ",")
+    out = ('<h2>💰 Ta cagnotte d\'essai <small>sans argent réel, avec les vrais résultats</small></h2>'
+           f'<p class="note">Départ le {c["depuis"][8:10]}/{c["depuis"][5:7]} avec {c["capital"]:.0f} €, 2 € sur chaque pari « à jouer ». '
+           f'<b>Solde : {c["solde"]:.2f} €</b> ({sg(c["gain"])}) · {c["gagnes"]} gagnés sur {c["n"]} · '
+           f'{c["roi"] * 100:+.1f} %.<br><b>{e(c["avis"])}</b></p>')
+    if c17.get("n"):
+        out += (f'<p class="note">Pour comparer : si la cagnotte avait démarré le 17/12, elle serait à {c17["solde"]:.2f} € '
+                f'({c17["gagnes"]}/{c17["n"]}, {c17["roi"] * 100:+.1f} %).</p>')
+    if c.get("derniers"):
+        out += ('<ul class="jambes simples">' + "".join(
+            f'<li><div class="j-txt"><b>{"✅" if x["statut"] == "gagné" else "❌"} {e(x["pari"])}</b>'
+            f'<small>{e(x["match"])} · {x["jour"][8:10]}/{x["jour"][5:7]} · cote {x["cote"]:.2f} · {sg(x["gain"])}</small></div></li>'
+            for x in c["derniers"]) + '</ul>')
+    return out
+
+
 def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
-    out = section_duo(j)
+    out = section_cagnotte(j) + section_duo(j)
     cj = j.get("champ_jouables") or {}
     sg = lambda v: f'{"+" if v["roi"] >= 0 else "−"}{abs(v["roi"]) * 100:.0f} %'
     out += ('<p class="note">🏆 <b>Les championnats que l\'appli sait jouer</b> (règle du 27/12 : au moins 15 paris réglés '

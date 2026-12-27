@@ -1256,6 +1256,13 @@ def main():
             j["crible_jouer"] = crible.a_jouer(j.get("crible") or [])
         except Exception as ex:
             print(f"  ! championnats en pause : {ex}")
+        try:   # 💰 cagnotte d'essai (27/12) : vrais résultats, sans argent réel, feu vert quand ça rapporte
+            j["cagnotte"] = expert.cagnotte(carnet)
+            j["cagnotte_17"] = expert.cagnotte(carnet, depuis="2026-12-17")   # si elle avait démarré le 17/12
+            (DATA / "cagnotte.json").write_text(json.dumps({"cagnotte": j["cagnotte"], "depuis_17_12": j["cagnotte_17"]},
+                                                           ensure_ascii=False, indent=1), encoding="utf-8")
+        except Exception as ex:
+            print(f"  ! cagnotte : {ex}")
         try:   # 🛣️ route forte / ⚖️ face-à-face nul (21/12) : simple information suivie, ne change pas les paris à jouer
             for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []) + [b for b in (j.get("bonus") or {}).values() if b]:
                 ex = moteur.atouts_extra(x["match"], x["court"])

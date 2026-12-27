@@ -765,3 +765,43 @@ def comparatif(carnet, semaines=6):
         s = [p for p in regles if f(p) and p["jour"] >= (debut_sem - td(weeks=semaines - 1)).isoformat()]
         total[g] = {"n": len(s), "roi": round(sum(p["gain"] for p in s) / sum(p["mise"] for p in s), 3) if s else None}
     return {"semaines": lignes, "total": total}
+
+CAGNOTTE = {"depart": "2026-12-27", "capital": 100.0, "mise": 2.0, "n_min": 30, "roi_min": 0.05}
+
+
+def cagnotte(carnet, depuis=None, cfg=CAGNOTTE):
+    """💰 Règle de l'utilisatrice (27/12/2026) : une cagnotte d'essai, sans argent réel, avec les VRAIS résultats.
+    Chaque pari que l'appli dit « à jouer » (maison, crible, duo : prix_ok true, catégorie pas en pause ce jour-là)
+    est misé 2 € sur une cagnotte de départ de 100 €. Quand la cagnotte a au moins 30 paris réglés et rapporte
+    au moins +5 %, l'appli donne le feu vert pour miser en vrai ; si elle repasse sous ce niveau, le feu redevient rouge."""
+    depuis = depuis or cfg["depart"]
+    regles = sorted((p for p in carnet if p.get("statut") in ("gagné", "perdu") and len(p.get("jambes") or []) == 1),
+                    key=lambda p: p["jambes"][0].get("date") or "")
+    vus, hist_cat, lignes = set(), {}, []
+    for p in regles:
+        c, j = p.get("cat"), p["jambes"][0]
+        jour = (j.get("date") or "")[:10]
+        s = hist_cat.get(c) or [0, 0.0]
+        cat_ok = s[0] == 0 or s[1] > 0   # 22/12 : une catégorie au bilan négatif est en pause
+        k = (j.get("domicile"), j.get("exterieur"), jour, j.get("court"))
+        if (c in ("maison", "crible", "duo") and p.get("prix_ok") and cat_ok and jour >= depuis and k not in vus):
+            vus.add(k)
+            g = (p["cote"] - 1) * cfg["mise"] if p["statut"] == "gagné" else -cfg["mise"]
+            lignes.append({"jour": jour, "match": f'{j.get("domicile")} – {j.get("exterieur")}', "pari": j.get("pari"),
+                           "cote": p["cote"], "statut": p["statut"], "gain": round(g, 2)})
+        s[0] += 1
+        s[1] += (p["cote"] - 1) if p["statut"] == "gagné" else -1
+        hist_cat[c] = s
+    n = len(lignes)
+    gain = round(sum(x["gain"] for x in lignes), 2)
+    roi = gain / (n * cfg["mise"]) if n else 0.0
+    vert = n >= cfg["n_min"] and roi >= cfg["roi_min"]
+    if vert:
+        avis = f"✅ Feu vert : {n} paris, {roi * 100:+.1f} %. Tu peux commencer à miser en vrai, petites mises."
+    elif n < cfg["n_min"]:
+        avis = f"⏳ Encore {cfg['n_min'] - n} paris réglés avant de juger (il en faut {cfg['n_min']})."
+    else:
+        avis = f"🔴 Pas encore : {roi * 100:+.1f} % sur {n} paris (il faut +{cfg['roi_min'] * 100:.0f} % ou plus)."
+    return {"depuis": depuis, "capital": cfg["capital"], "solde": round(cfg["capital"] + gain, 2), "gain": gain,
+            "n": n, "gagnes": sum(x["statut"] == "gagné" for x in lignes), "roi": round(roi, 3), "feu_vert": vert,
+            "avis": avis, "derniers": lignes[-10:][::-1]}
