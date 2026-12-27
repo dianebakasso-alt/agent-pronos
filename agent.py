@@ -1209,22 +1209,32 @@ def main():
             print(f"  ! crible : {ex}")
             j["crible"], j["crible_jouer"] = [], []
         j["bonus"] = moteur.bonus_duo(j["analyses"], j.get("maison_fautes"))          # 🎁🤝 bonus de bienvenue : Pinnacle + l'IA d'accord
-        try:   # ⛔ championnats en pause (21/12) : là où l'appli perd dans le carnet, elle ne propose plus de pari à jouer
+        try:   # ⛔ championnats en pause (21/12, durci le 27/12) : l'appli ne joue que les championnats qu'elle sait jouer
             pause = expert.championnats_en_pause(carnet)
+            jouables = expert.championnats_jouables(carnet)
             j["champ_pause"] = pause
-            if pause:
-                def _ch(x):
-                    return site_web.championnat(x["match"].get("sport_key", ""), x["match"].get("championnat", ""))[1]
-                for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []):
-                    c = _ch(x)
-                    if c in pause:
-                        b = pause[c]
-                        x["faute"] = list(x.get("faute") or []) + [
-                            f"championnat en pause : {b['gagnes']} gagnés sur {b['n']} ({b['roi'] * 100:+.0f} %) dans le carnet"]
-                        x["prix_ok"] = False
-                        if "jouer" in x:
-                            x["jouer"] = False
-                j["crible_jouer"] = crible.a_jouer(j.get("crible") or [])
+            j["champ_jouables"] = jouables
+            (DATA / "championnats.json").write_text(json.dumps(
+                {"jour": datetime.now(site_web.PARIS).strftime("%Y-%m-%d"), "regle": f"jouable = au moins {expert.CHAMP_N_MIN} paris réglés et rentabilité positive",
+                 "jouables": jouables, "pause": dict(sorted(pause.items(), key=lambda t: -t[1]["roi"]))},
+                ensure_ascii=False, indent=1), encoding="utf-8")
+
+            def _ch(x):
+                return site_web.championnat(x["match"].get("sport_key", ""), x["match"].get("championnat", ""))[1]
+            bonus_l = [b for b in (j.get("bonus") or {}).values() if b]
+            for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []) + bonus_l:
+                c = _ch(x)
+                if c in jouables:
+                    continue
+                b = pause.get(c)
+                txt = (f"championnat en pause : {b['gagnes']} gagnés sur {b['n']} ({b['roi'] * 100:+.0f} %) dans le carnet"
+                       if b and b["n"] >= expert.CHAMP_N_MIN else
+                       f"championnat en pause : pas encore assez de paris ({b['n'] if b else 0} sur {expert.CHAMP_N_MIN})")
+                x["faute"] = list(x.get("faute") or []) + [txt]
+                x["prix_ok"] = False
+                if "jouer" in x:
+                    x["jouer"] = False
+            j["crible_jouer"] = crible.a_jouer(j.get("crible") or [])
         except Exception as ex:
             print(f"  ! championnats en pause : {ex}")
         try:   # 🛣️ route forte / ⚖️ face-à-face nul (21/12) : simple information suivie, ne change pas les paris à jouer

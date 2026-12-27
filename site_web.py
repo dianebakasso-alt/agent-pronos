@@ -1175,12 +1175,21 @@ def section_duo(j):
 def section_pistes(j):
     """🏠 Pari maison, 💰 bons prix, 🎁 bonus : les pistes à tester (décembre 2026)."""
     out = section_duo(j)
+    cj = j.get("champ_jouables") or {}
+    sg = lambda v: f'{"+" if v["roi"] >= 0 else "−"}{abs(v["roi"]) * 100:.0f} %'
+    out += ('<p class="note">🏆 <b>Les championnats que l\'appli sait jouer</b> (règle du 27/12 : au moins 15 paris réglés '
+            'et rentables dans le carnet), du meilleur au moins bon : '
+            + (" ; ".join(f'{i}. {e(k)} ({v["gagnes"]}/{v["n"]}, {sg(v)})' for i, (k, v) in enumerate(cj.items(), 1))
+               or "aucun pour l'instant")
+            + '. Même là, un pari n\'est à jouer que si le pronostic est bon (Pinnacle + IA, sans faute).</p>')
     cp = j.get("champ_pause") or {}
-    if cp:   # ⛔ règle du 21/12 : là où l'appli perd, elle arrête
-        out += ('<p class="note">⛔ <b>Championnats en pause</b> (l\'appli y perd dans le carnet, elle n\'y propose plus de pari à jouer) : '
-                + " ; ".join(f'{e(k)} ({v["gagnes"]}/{v["n"]}, {"+" if v["roi"] >= 0 else "−"}{abs(v["roi"]) * 100:.0f} %)'
-                             for k, v in sorted(cp.items(), key=lambda t: t[1]["roi"]))
-                + ". Ils reviennent tout seuls s'ils redeviennent rentables.</p>")
+    perd = {k: v for k, v in cp.items() if v.get("raison") == "fait perdre"}
+    if perd:   # ⛔ règles du 21/12 et du 27/12 : là où l'appli perd, elle arrête et s'améliore avant d'y revenir
+        out += ('<p class="note">⛔ <b>Championnats en pause</b> (l\'appli y perd dans le carnet, aucun pari à jouer) : '
+                + " ; ".join(f'{e(k)} ({v["gagnes"]}/{v["n"]}, {sg(v)})'
+                             for k, v in sorted(perd.items(), key=lambda t: t[1]["roi"]))
+                + ". Les matchs restent suivis : ils reviennent tout seuls quand leur bilan repasse positif. "
+                  "Les championnats avec moins de 15 paris réglés sont aussi en pause.</p>")
     mai = j.get("maison") or []
     out += '<h2>🏠 Le pari maison <small>en simple, Pinnacle et l\'IA d\'accord, sans alerte rouge</small></h2>'
     rg = j.get("maison_reglage")
