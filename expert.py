@@ -723,11 +723,11 @@ def atouts_extra_bilan(carnet):
     """🛣️ route forte et ⚖️ face-à-face nul : résultats réels (duo, crible, bonus ; un seul compte par match et pari)."""
     vus = {}
     for p in carnet:
-        if p["cat"] not in ("duo", "crible", "bonus") or p["statut"] not in ("gagné", "perdu") or len(p["jambes"]) != 1:
+        if p["cat"] not in ("maison", "duo", "crible", "bonus") or p["statut"] not in ("gagné", "perdu") or len(p["jambes"]) != 1:
             continue
         j = p["jambes"][0]
         for k in j.get("atouts") or []:
-            if k in ("route_forte", "face_nul"):
+            if k in ("route_forte", "face_nul", "solide"):
                 vus.setdefault((k, j.get("domicile"), j.get("exterieur"), j.get("date", "")[:10], j.get("court")), p)
     g = {}
     for (k, *_), p in vus.items():

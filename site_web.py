@@ -1102,7 +1102,7 @@ def _en_clair(m):
 def _ligne_simple(x, extra=""):
     """Une ligne de pari simple : l'essentiel visible (chances, verdict, Pinnacle, en clair), le reste dans « Voir le détail »."""
     m = x["match"]
-    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️"}.get(k, "🎯") } {e(v)}</small>'
+    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️", "solide": "🛡️"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
     if x.get("papier"):   # 📄 prioritaire (27/12) : équipe donnée à 60 % ou plus, 8 sur 10 gagnés dans le carnet
         atouts = '<small class="atout">📄 prioritaire : donnée à 60 % ou plus (8 sur 10 gagnés dans le carnet)</small>' + atouts
@@ -1168,6 +1168,7 @@ def section_duo(j):
     out += (f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in ok[:10])}</ul>' if ok
             else '<p class="vide">Pas encore d\'équipe où Pinnacle et l\'IA sont d\'accord ce jour-là.</p>')
     out += _bilan_atout("route_forte", "🛣️ Route forte (l'équipe qui se déplace est invaincue à l'extérieur)")
+    out += _bilan_atout("solide", "🛡️ Équipe solide (l'équipe jouée n'a perdu aucun de ses derniers matchs)")
     if reste:
         out += (f'<details class="maison-bas"><summary>{len(reste)} autre(s) favori(s) de Pinnacle sans accord de l\'IA</summary>'
                 f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in reste[:10])}</ul></details>')
@@ -1291,7 +1292,7 @@ def _ligne_crible(x):
         lab += " · ⚠️ coup risqué, gagne rarement"
     elif x["risque"]:
         lab += f" · 🟠 risque moyen : gagne environ 1 fois sur {round(1 / x['proba'])}"
-    return _ligne_simple(dict(x, atouts={k: v for k, v in (x.get("atouts") or {}).items() if k == "route_forte"} or None), lab)
+    return _ligne_simple(dict(x, atouts={k: v for k, v in (x.get("atouts") or {}).items() if k in ("route_forte", "solide")} or None), lab)
 
 
 def section_crible(j):

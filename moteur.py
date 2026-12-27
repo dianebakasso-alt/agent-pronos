@@ -1200,7 +1200,9 @@ def atouts_extra(m, court):
     🛣️ route forte : l'équipe qui se déplace est favorite (55-75 %) et invaincue sur ses derniers matchs à l'extérieur
        (600 matchs : 71,5 % gagnés, +5,3 %, mieux 4 saisons sur 6) ;
     ⚖️ face-à-face nul : match nul à 24-34 %, match équilibré et souvent nul dans les face-à-face récents
-       (955 matchs : 31 % de nuls, +1,5 %, mieux 6 saisons sur 6)."""
+       (955 matchs : 31 % de nuls, +1,5 %, mieux 6 saisons sur 6) ;
+    🛡️ équipe solide (27/12) : l'équipe jouée n'a perdu aucun de ses derniers matchs (au moins 4). Suivi pour voir
+       s'il fait gagner (sur le carnet au 27/12 : 168 gagnés sur 285, −5,5 %, les bookmakers le voient déjà)."""
     st = m.get("stats") or {}
     pr = {i.get("court"): i.get("proba") for i in m.get("issues") or []}
     out = {}
@@ -1208,6 +1210,11 @@ def atouts_extra(m, court):
         fe = (st.get("exterieur") or {}).get("forme_lieu") or []
         if len(fe) >= 4 and "D" not in fe:
             out["route_forte"] = f"{m['exterieur']} invaincu à l'extérieur sur ses {len(fe)} derniers matchs ({''.join(fe)})"
+    if court in ("1", "2"):   # 🛡️ équipe solide (27/12, demandé par l'utilisatrice) : invaincue sur ses derniers matchs
+        moi = "domicile" if court == "1" else "exterieur"
+        fo = (st.get(moi) or {}).get("forme") or []
+        if len(fo) >= 4 and "D" not in fo:
+            out["solide"] = f"{m[moi]} invaincu sur ses {len(fo)} derniers matchs ({''.join(fo)})"
     if court == "N":
         p1, pn, p2 = pr.get("1"), pr.get("N"), pr.get("2")
         fa = st.get("face") or {}

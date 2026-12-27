@@ -414,6 +414,8 @@ def _atouts_txt(m):
             t.append(f"atout faible pour {m['domicile']} : {am['bete_noire']} (un peu mieux que la moyenne)")
         for c in ("2", "N"):
             for k, v in moteur.atouts_extra(m, c).items():
+                if k not in ("route_forte", "face_nul"):
+                    continue
                 t.append(f"atout testé pour la victoire de {m['exterieur']} : {v} (sur 6 saisons : 71,5 % gagnés au lieu de 67 %, +5,3 %)"
                          if k == "route_forte" else
                          f"atout testé pour le match nul : {v} (sur 6 saisons : 31 % de nuls au lieu de 28 %, +1,5 %)")
@@ -1247,7 +1249,7 @@ def main():
         except Exception as ex:
             print(f"  ! championnats en pause : {ex}")
         try:   # 🛣️ route forte / ⚖️ face-à-face nul (21/12) : simple information suivie, ne change pas les paris à jouer
-            for x in (j.get("duo") or []) + (j.get("crible") or []) + [b for b in (j.get("bonus") or {}).values() if b]:
+            for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []) + [b for b in (j.get("bonus") or {}).values() if b]:
                 ex = moteur.atouts_extra(x["match"], x["court"])
                 if ex:
                     x["atouts"] = {**(x.get("atouts") or {}), **ex}
