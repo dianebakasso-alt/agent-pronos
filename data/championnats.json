@@ -1,0 +1,208 @@
+{
+ "jour": "2026-12-27",
+ "regle": "jouable = au moins 15 paris réglés et rentabilité positive",
+ "jouables": {
+  "2. Bundesliga": {
+   "n": 25,
+   "gagnes": 15,
+   "roi": 0.133
+  },
+  "Saudi Pro League": {
+   "n": 76,
+   "gagnes": 55,
+   "roi": 0.108
+  },
+  "eng.3": {
+   "n": 38,
+   "gagnes": 22,
+   "roi": 0.099
+  },
+  "Süper Lig": {
+   "n": 79,
+   "gagnes": 51,
+   "roi": 0.075
+  },
+  "Ligue 2": {
+   "n": 71,
+   "gagnes": 40,
+   "roi": 0.074
+  },
+  "Brasileirão": {
+   "n": 32,
+   "gagnes": 20,
+   "roi": 0.074
+  },
+  "Serie A": {
+   "n": 117,
+   "gagnes": 72,
+   "roi": 0.047
+  },
+  "MLS": {
+   "n": 21,
+   "gagnes": 12,
+   "roi": 0.04
+  },
+  "Ligue des nations": {
+   "n": 37,
+   "gagnes": 25,
+   "roi": 0.03
+  },
+  "Liga 2": {
+   "n": 106,
+   "gagnes": 63,
+   "roi": 0.014
+  }
+ },
+ "pause": {
+  "Copa del Rey": {
+   "n": 10,
+   "gagnes": 8,
+   "roi": 0.202,
+   "raison": "pas encore assez de paris"
+  },
+  "Eliteserien": {
+   "n": 12,
+   "gagnes": 8,
+   "roi": 0.198,
+   "raison": "pas encore assez de paris"
+  },
+  "Premiership": {
+   "n": 14,
+   "gagnes": 8,
+   "roi": 0.059,
+   "raison": "pas encore assez de paris"
+  },
+  "Ligue des champions": {
+   "n": 99,
+   "gagnes": 63,
+   "roi": -0.005,
+   "raison": "fait perdre"
+  },
+  "Liga": {
+   "n": 54,
+   "gagnes": 33,
+   "roi": -0.01,
+   "raison": "fait perdre"
+  },
+  "Serie B": {
+   "n": 36,
+   "gagnes": 17,
+   "roi": -0.017,
+   "raison": "fait perdre"
+  },
+  "eng.4": {
+   "n": 35,
+   "gagnes": 16,
+   "roi": -0.024,
+   "raison": "fait perdre"
+  },
+  "Europa League": {
+   "n": 54,
+   "gagnes": 31,
+   "roi": -0.057,
+   "raison": "fait perdre"
+  },
+  "Conference League": {
+   "n": 127,
+   "gagnes": 80,
+   "roi": -0.058,
+   "raison": "fait perdre"
+  },
+  "Bundesliga": {
+   "n": 95,
+   "gagnes": 55,
+   "roi": -0.061,
+   "raison": "fait perdre"
+  },
+  "Ligue 1": {
+   "n": 77,
+   "gagnes": 42,
+   "roi": -0.07,
+   "raison": "fait perdre"
+  },
+  "Super League GRE": {
+   "n": 18,
+   "gagnes": 12,
+   "roi": -0.087,
+   "raison": "fait perdre"
+  },
+  "Pro League": {
+   "n": 68,
+   "gagnes": 37,
+   "roi": -0.088,
+   "raison": "fait perdre"
+  },
+  "Eredivisie": {
+   "n": 40,
+   "gagnes": 21,
+   "roi": -0.09,
+   "raison": "fait perdre"
+  },
+  "Championship": {
+   "n": 200,
+   "gagnes": 103,
+   "roi": -0.092,
+   "raison": "fait perdre"
+  },
+  "Superliga": {
+   "n": 13,
+   "gagnes": 6,
+   "roi": -0.096,
+   "raison": "pas encore assez de paris"
+  },
+  "Premier League": {
+   "n": 64,
+   "gagnes": 33,
+   "roi": -0.114,
+   "raison": "fait perdre"
+  },
+  "A-League": {
+   "n": 23,
+   "gagnes": 11,
+   "roi": -0.121,
+   "raison": "fait perdre"
+  },
+  "Allsvenskan": {
+   "n": 17,
+   "gagnes": 7,
+   "roi": -0.223,
+   "raison": "fait perdre"
+  },
+  "Liga Portugal": {
+   "n": 41,
+   "gagnes": 22,
+   "roi": -0.227,
+   "raison": "fait perdre"
+  },
+  "Liga Argentina": {
+   "n": 19,
+   "gagnes": 8,
+   "roi": -0.242,
+   "raison": "fait perdre"
+  },
+  "UEFA Champions League Women": {
+   "n": 8,
+   "gagnes": 4,
+   "roi": -0.31,
+   "raison": "pas encore assez de paris"
+  },
+  "Bundesliga AUT": {
+   "n": 17,
+   "gagnes": 7,
+   "roi": -0.321,
+   "raison": "fait perdre"
+  },
+  "Coppa Italia": {
+   "n": 2,
+   "gagnes": 1,
+   "roi": -0.42,
+   "raison": "pas encore assez de paris"
+  },
+  "J1 League": {
+   "n": 23,
+   "gagnes": 7,
+   "roi": -0.457,
+   "raison": "fait perdre"
+  }
+ }
+}

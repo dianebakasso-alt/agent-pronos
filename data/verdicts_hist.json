@@ -5914,5 +5914,107 @@
    "N": 4.9,
    "2": 1.37
   }
+ },
+ "5b77e0ab68cd14c04418de52484a4195": {
+  "jour": "2026-12-27",
+  "domicile": "Arezzo",
+  "exterieur": "Vicenza",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4424,
+   "N": 0.301,
+   "2": 0.2565
+  },
+  "cotes": {
+   "1": 1.97,
+   "N": 2.93,
+   "2": 3.7
+  }
+ },
+ "da0fa9622f3aa2d6a16348bef7819c92": {
+  "jour": "2026-12-27",
+  "domicile": "Cremonese",
+  "exterieur": "Ascoli",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.474,
+   "N": 0.2631,
+   "2": 0.2629
+  },
+  "cotes": {
+   "1": 1.89,
+   "N": 3.42,
+   "2": 3.35
+  }
+ },
+ "ed51126bb981ccdc5f5eb1ce0a811f95": {
+  "jour": "2026-12-27",
+  "domicile": "Südtirol",
+  "exterieur": "Carrarese",
+  "verdict": "prudence",
+  "pari": "N",
+  "marche": {
+   "1": 0.3188,
+   "N": 0.326,
+   "2": 0.3552
+  },
+  "cotes": {
+   "1": 2.82,
+   "N": 2.68,
+   "2": 2.55
+  }
+ },
+ "ef2a18ca2b80e773c4191b515527af5e": {
+  "jour": "2026-12-27",
+  "domicile": "Mantova",
+  "exterieur": "Padova",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.6202,
+   "N": 0.2169,
+   "2": 0.1629
+  },
+  "cotes": {
+   "1": 1.37,
+   "N": 4.45,
+   "2": 5.25
+  }
+ },
+ "054964c59ca26de663dc123ca3d6f0c5": {
+  "jour": "2026-12-27",
+  "domicile": "Santa Clara",
+  "exterieur": "CF Estrela",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4135,
+   "N": 0.2744,
+   "2": 0.2274
+  },
+  "cotes": {
+   "1": 1.86,
+   "N": 3.4,
+   "2": 4.05
+  }
+ },
+ "8e03f0fcdadeb3b84faedaf069b4bad5": {
+  "jour": "2026-12-27",
+  "domicile": "Gent",
+  "exterieur": "Royal Antwerp",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.5857,
+   "N": 0.2287,
+   "2": 0.1856
+  },
+  "cotes": {
+   "1": 1.57,
+   "N": 3.98,
+   "2": 4.75
+  }
  }
 }
