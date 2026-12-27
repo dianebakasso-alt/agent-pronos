@@ -728,7 +728,7 @@ def atouts_extra_bilan(carnet):
             continue
         j = p["jambes"][0]
         for k in j.get("atouts") or []:
-            if k in ("route_forte", "face_nul", "solide", "outsider_ext"):
+            if k in ("route_forte", "face_nul", "solide", "outsider_ext", "defense_fer", "attaque_route", "passoire"):
                 vus.setdefault((k, j.get("domicile"), j.get("exterieur"), j.get("date", "")[:10], j.get("court")), p)
     g = {}
     for (k, *_), p in vus.items():

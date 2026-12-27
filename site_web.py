@@ -1102,7 +1102,7 @@ def _en_clair(m):
 def _ligne_simple(x, extra=""):
     """Une ligne de pari simple : l'essentiel visible (chances, verdict, Pinnacle, en clair), le reste dans « Voir le détail »."""
     m = x["match"]
-    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️", "solide": "🛡️", "outsider_ext": "🧳"}.get(k, "🎯") } {e(v)}</small>'
+    atouts = "".join(f'<small class="atout">{ {"forteresse": "🏰", "voyageur": "🏰✈️", "route_forte": "🛣️", "face_nul": "⚖️", "solide": "🛡️", "outsider_ext": "🧳", "defense_fer": "🧱", "attaque_route": "⚡", "passoire": "🕳️"}.get(k, "🎯") } {e(v)}</small>'
                      for k, v in (x.get("atouts") or {}).items())
     if x.get("papier"):   # 📄 prioritaire (27/12) : équipe donnée à 60 % ou plus, 8 sur 10 gagnés dans le carnet
         atouts = '<small class="atout">📄 prioritaire : donnée à 60 % ou plus (8 sur 10 gagnés dans le carnet)</small>' + atouts
@@ -1169,6 +1169,9 @@ def section_duo(j):
             else '<p class="vide">Pas encore d\'équipe où Pinnacle et l\'IA sont d\'accord ce jour-là.</p>')
     out += _bilan_atout("route_forte", "🛣️ Route forte (l'équipe qui se déplace est invaincue à l'extérieur)")
     out += _bilan_atout("solide", "🛡️ Équipe solide (l'équipe jouée n'a perdu aucun de ses derniers matchs)")
+    out += _bilan_atout("defense_fer", "🧱 Défense de fer (favori à domicile qui encaisse 0,8 but ou moins ; 6 saisons : +1,9 %)")
+    out += _bilan_atout("attaque_route", "⚡ Attaque en déplacement (favori 50-60 % à l'extérieur qui marque 2 buts ou plus ; 6 saisons : +2,0 %)")
+    out += _bilan_atout("passoire", "🕳️ Hôte passoire (favori 60 %+ à l'extérieur, l'hôte encaisse 1,7 but ou plus ; 6 saisons : +1,1 %)")
     if reste:
         out += (f'<details class="maison-bas"><summary>{len(reste)} autre(s) favori(s) de Pinnacle sans accord de l\'IA</summary>'
                 f'<ul class="jambes simples">{"".join(_ligne_duo(x) for x in reste[:10])}</ul></details>')
@@ -1292,7 +1295,7 @@ def _ligne_crible(x):
         lab += " · ⚠️ coup risqué, gagne rarement"
     elif x["risque"]:
         lab += f" · 🟠 risque moyen : gagne environ 1 fois sur {round(1 / x['proba'])}"
-    return _ligne_simple(dict(x, atouts={k: v for k, v in (x.get("atouts") or {}).items() if k in ("route_forte", "solide")} or None), lab)
+    return _ligne_simple(dict(x, atouts={k: v for k, v in (x.get("atouts") or {}).items() if k in ("route_forte", "solide", "defense_fer", "attaque_route", "passoire")} or None), lab)
 
 
 def section_crible(j):

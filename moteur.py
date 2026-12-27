@@ -1217,6 +1217,14 @@ def atouts_extra(m, court):
         fo = (st.get(moi) or {}).get("forme") or []
         if len(fo) >= 4 and "D" not in fo:
             out["solide"] = f"{m[moi]} invaincu sur ses {len(fo)} derniers matchs ({''.join(fo)})"
+    # 🔬 Sonde 7 (27/12, 6 saisons, 17 championnats) : seuls atouts « buts » positifs au moins 4 saisons sur 6
+    sd, se = st.get("domicile") or {}, st.get("exterieur") or {}
+    if court == "1" and 0.50 <= (pr.get("1") or 0) <= 0.80 and sd.get("buts_contre") is not None and sd["buts_contre"] <= 0.8:
+        out["defense_fer"] = f"{m['domicile']} encaisse très peu ({sd['buts_contre']:.1f} but par match)"
+    if court == "2" and 0.50 <= (pr.get("2") or 0) < 0.60 and se.get("buts_pour") is not None and se["buts_pour"] >= 2.0:
+        out["attaque_route"] = f"{m['exterieur']} marque beaucoup ({se['buts_pour']:.1f} buts par match)"
+    if court == "2" and 0.60 <= (pr.get("2") or 0) <= 0.80 and sd.get("buts_contre") is not None and sd["buts_contre"] >= 1.7:
+        out["passoire"] = f"{m['domicile']} encaisse beaucoup ({sd['buts_contre']:.1f} buts par match)"
     if court == "2":   # 🧳 outsider en voyage (27/12) : seul atout positif avant ET après le 20/11 sur le carnet
         i2 = next((i for i in m.get("issues") or [] if i.get("court") == "2"), None)
         if i2 and 0.35 <= (i2.get("proba") or 0) < 0.50 and (i2.get("cote") or 0) >= 2.0:
