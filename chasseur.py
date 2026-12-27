@@ -20,7 +20,7 @@ CATS = ("maison", "crible", "duo", "bonus")
 LEVER_N, LEVER_SE = 40, 2.5   # même exigence que pour prouver une faute
 # raisons qui viennent des règles de l'utilisatrice : jamais levées automatiquement
 REGLES_UTILISATRICE = ("désaccord pinnacle + ia", "l'ia dit d'éviter", "l'ia voit une autre issue", "championnat en pause",
-                       "pinnacle")
+                       "pinnacle", "chances sous 60")
 
 
 def cle_raison(txt):

@@ -1181,7 +1181,7 @@ def section_pistes(j):
             'et rentables dans le carnet), du meilleur au moins bon : '
             + (" ; ".join(f'{i}. {e(k)} ({v["gagnes"]}/{v["n"]}, {sg(v)})' for i, (k, v) in enumerate(cj.items(), 1))
                or "aucun pour l'instant")
-            + '. Même là, un pari n\'est à jouer que si le pronostic est bon (Pinnacle + IA, sans faute).</p>')
+            + '. Même là, un pari n\'est à jouer que si le pronostic est bon (Pinnacle + IA, sans faute) et si l\'équipe est donnée à <b>60 % ou plus</b> (« on marche avec le papier » : 8 sur 10 gagnés dans le carnet).</p>')
     cp = j.get("champ_pause") or {}
     perd = {k: v for k, v in cp.items() if v.get("raison") == "fait perdre"}
     if perd:   # ⛔ règles du 21/12 et du 27/12 : là où l'appli perd, elle arrête et s'améliore avant d'y revenir
