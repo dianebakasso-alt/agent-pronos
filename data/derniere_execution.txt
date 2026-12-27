@@ -3,18 +3,16 @@
 2/4 Recherche des championnats avec des matchs…
     quota cotes : 21 championnat(s) aujourd'hui (213 crédits restants ce mois-ci)
     ordre des championnats : 2. Bundesliga +13 %, Saudi Pro League +10 %, Serie A +9 %, Ligue 2 +7 %, Süper Lig +5 %, Liga 2 +5 %, Liga -1 %, Ligue des champions -2 %
-  ! soccer_switzerland_superleague: HTTP Error 429: Too Many Requests
-  ! soccer_france_ligue_one: HTTP Error 429: Too Many Requests
     crédits malins : 
     0 championnats retenus
 3/4 Récupération des cotes…
-    121 matchs repris du cache (cotes d'un passage précédent)
-    86 matchs analysés, 0 value bets
+    111 matchs repris du cache (cotes d'un passage précédent)
+    77 matchs analysés, 0 value bets
     Forme et stats des équipes…
-    direct : 86 matchs reliés aux scores en direct
+    direct : 77 matchs reliés aux scores en direct
     fatigue : 0 matchs avec une équipe qui joue en Europe à 3 jours
-    stats : 166 équipes trouvées, 0 manquées
-    force : 83 matchs notés · pièges : 36 favoris en alerte
+    stats : 148 équipes trouvées, 0 manquées
+    force : 74 matchs notés · pièges : 32 favoris en alerte
     paris de buts évités : [('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.961, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga AUT', 'Championship', 'Eredivisie', 'J1 League', 'Liga Argentina', 'Liga Portugal', 'Pro League', 'Super League GRE']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
@@ -23,17 +21,17 @@
     🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
     🎲 Simulateur : poids 0% (le plus juste sur 250 paris simulés déjà réglés).
-    simulation : 86 matchs joués 10000 fois · poids du simulateur 0% · 2 interdictions, 3 corrections
-    cotes de clôture suivies : 108 paris
-    bookmakers les plus justes (mêmes matchs) : onexbet (-0.8, 671 matchs), netbet_fr (-0.6, 586 matchs), marathonbet (-0.4, 631 matchs)
-    autopsies gratuites : 0
-    tickets par rendement : {'match': -0.026, 'prudent': -0.061, 'equilibre': 0.149, 'gros': -0.138, 'buts': 0.023, 'mixte': 0.051, 'mixte_gros': 0.217, 'systeme': -0.046, 'maison': -0.036, 'bonprix': -0.232, 'jour': -0.02, 'prudence': -0.073, 'prudence_combi': -0.251, 'prudence_gros': -0.577} · « à éviter » de l'IA affichés seulement (124 favoris écartés, 60 % gagnés pour 58 % prévus)
+    simulation : 77 matchs joués 10000 fois · poids du simulateur 0% · 2 interdictions, 3 corrections
+    cotes de clôture suivies : 82 paris
+    bookmakers les plus justes (mêmes matchs) : onexbet (-0.8, 672 matchs), netbet_fr (-0.6, 587 matchs), marathonbet (-0.4, 632 matchs)
+    autopsies gratuites : 1
+    tickets par rendement : {'match': -0.027, 'prudent': -0.061, 'equilibre': 0.149, 'gros': -0.147, 'buts': 0.023, 'mixte': 0.051, 'mixte_gros': 0.217, 'systeme': -0.046, 'maison': -0.036, 'bonprix': -0.232, 'jour': -0.02, 'prudence': -0.073, 'prudence_combi': -0.251, 'prudence_gros': -0.577} · « à éviter » de l'IA affichés seulement (124 favoris écartés, 60 % gagnés pour 58 % prévus)
 4/4 Vérification des infos et avis d'experts par l'IA…
   ! IA verdicts (paquet 1) : plafond IA du jour atteint (0.16 €)
     combinés refaits avec 12 avis de l'IA
-    classement et forme ESPN : 25 matchs
-    API-Football : 0 matchs enrichis, 2 requêtes (restantes aujourd'hui : 99) · erreurs : ["{'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", "API-Football : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", "{'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"]
-  Archive des résultats : {'lus': 369, 'total': 21014, 'joues': 20583, 'erreurs': 0}
+    classement et forme ESPN : 21 matchs
+    API-Football : 0 matchs enrichis, 0 requêtes (restantes aujourd'hui : None) · erreurs : ['quota API-Football du jour atteint']
+  Archive des résultats : {'lus': 369, 'total': 21014, 'joues': 20586, 'erreurs': 0}
   Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6728}
-  ⚔️ Bataille du jour : Buts (cote 2,74 : Südtirol, Manchester United), 5 €, avant 15 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
+  🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mardi : garde tes munitions pour lui.
 Site généré : site/index.html

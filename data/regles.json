@@ -48,18 +48,6 @@
  ],
  "ecartes": [
   {
-   "pari": "Virtus Entella - Benevento : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Südtirol - Carrarese : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Coventry City - Chelsea : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Cesena FC - Pisa : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -182,64 +170,8 @@
  ],
  "n_paris": 2038,
  "jour": "2026-12-27",
- "maj": "2026-12-27T11:27:38.827297+00:00",
+ "maj": "2026-12-27T14:34:37.234080+00:00",
  "tickets_du_jour": [
-  {
-   "style": "mixte_gros",
-   "nom": "Mixte gros gain",
-   "num": 1,
-   "cote": 6.48,
-   "chance": 0.162,
-   "retour": 1.05,
-   "conseille": false,
-   "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
-   "jambes": [
-    {
-     "id": "66cb0f1b125af7ca4659af3183762b24",
-     "match": "Crystal Palace - Arsenal",
-     "debut": "2026-12-27T19:00:00Z",
-     "pari": "Victoire Arsenal",
-     "proba": 0.681,
-     "proba_marche": 0.681,
-     "pourquoi_perdre": {
-      "rouge": 0.023,
-      "penalty": 0.112,
-      "jour_sans": 0.312
-     }
-    },
-    {
-     "id": "ef2a18ca2b80e773c4191b515527af5e",
-     "match": "Mantova - Padova",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Victoire Mantova",
-     "proba": 0.62,
-     "proba_marche": 0.62,
-     "pourquoi_perdre": {
-      "rouge": 0.045,
-      "penalty": 0.079,
-      "jour_sans": 0.327
-     }
-    },
-    {
-     "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
-     "match": "Südtirol - Carrarese",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Les 2 ne marquent pas",
-     "proba": 0.627,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    },
-    {
-     "id": "5b74cd66d034e40568553b0e702b69f1",
-     "match": "Manchester United - Nottingham Forest",
-     "debut": "2026-12-27T16:30:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.612,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    }
-   ]
-  },
   {
    "style": "equilibre",
    "nom": "Équilibré",
@@ -279,23 +211,27 @@
    ]
   },
   {
-   "style": "buts",
-   "nom": "Buts",
+   "style": "mixte",
+   "nom": "Mixte",
    "num": 1,
-   "cote": 2.74,
-   "chance": 0.384,
+   "cote": 4.36,
+   "chance": 0.241,
    "retour": 1.05,
    "conseille": false,
-   "raison": "2 à 3 paris de buts sur des matchs différents.",
+   "raison": "Un favori + des paris de buts sur d'autres matchs.",
    "jambes": [
     {
-     "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
-     "match": "Südtirol - Carrarese",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Les 2 ne marquent pas",
-     "proba": 0.627,
-     "proba_marche": null,
-     "pourquoi_perdre": null
+     "id": "66cb0f1b125af7ca4659af3183762b24",
+     "match": "Crystal Palace - Arsenal",
+     "debut": "2026-12-27T19:00:00Z",
+     "pari": "Victoire Arsenal",
+     "proba": 0.681,
+     "proba_marche": 0.681,
+     "pourquoi_perdre": {
+      "rouge": 0.023,
+      "penalty": 0.112,
+      "jour_sans": 0.312
+     }
     },
     {
      "id": "5b74cd66d034e40568553b0e702b69f1",
@@ -305,159 +241,45 @@
      "proba": 0.612,
      "proba_marche": null,
      "pourquoi_perdre": null
+    },
+    {
+     "id": "d82b64ce7620886067e5225b534eaf21",
+     "match": "Sampdoria - Hellas Verona",
+     "debut": "2026-12-27T18:30:00Z",
+     "pari": "Les 2 ne marquent pas",
+     "proba": 0.578,
+     "proba_marche": null,
+     "pourquoi_perdre": null
     }
    ]
   },
   {
-   "style": "gros",
-   "nom": "Gros gain",
+   "style": "buts",
+   "nom": "Buts",
    "num": 1,
-   "cote": 7.56,
-   "chance": 0.097,
-   "retour": 0.734,
+   "cote": 2.91,
+   "chance": 0.36,
+   "retour": 1.05,
    "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-14 % sur 96 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
+   "raison": "2 à 3 paris de buts sur des matchs différents.",
    "jambes": [
     {
      "id": "5b74cd66d034e40568553b0e702b69f1",
      "match": "Manchester United - Nottingham Forest",
      "debut": "2026-12-27T16:30:00Z",
-     "pari": "Victoire Manchester United",
-     "proba": 0.463,
-     "proba_marche": 0.463,
-     "pourquoi_perdre": {
-      "rouge": 0.189,
-      "penalty": 0.134,
-      "jour_sans": 0.272
-     }
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.612,
+     "proba_marche": null,
+     "pourquoi_perdre": null
     },
     {
-     "id": "da0fa9622f3aa2d6a16348bef7819c92",
-     "match": "Cremonese - Ascoli",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Victoire Cremonese",
-     "proba": 0.474,
-     "proba_marche": 0.474,
-     "pourquoi_perdre": {
-      "rouge": 0.132,
-      "penalty": 0.112,
-      "jour_sans": 0.296
-     }
-    },
-    {
-     "id": "5b77e0ab68cd14c04418de52484a4195",
-     "match": "Arezzo - Vicenza",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Victoire Arezzo",
-     "proba": 0.442,
-     "proba_marche": 0.442,
-     "pourquoi_perdre": {
-      "rouge": 0.043,
-      "penalty": 0.107,
-      "jour_sans": 0.307
-     }
-    }
-   ]
-  },
-  {
-   "style": "gros",
-   "nom": "Gros gain n°2",
-   "num": 2,
-   "cote": 8.68,
-   "chance": 0.078,
-   "retour": 0.675,
-   "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-14 % sur 96 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
-   "jambes": [
-    {
-     "id": "32a32463c9642d094b2b9904ac953a75",
-     "match": "Modena - Palermo",
-     "debut": "2026-12-27T11:30:00Z",
-     "pari": "Victoire Modena",
-     "proba": 0.41,
-     "proba_marche": 0.41,
-     "pourquoi_perdre": {
-      "rouge": 0.218,
-      "penalty": 0.111,
-      "jour_sans": 0.293
-     }
-    },
-    {
-     "id": "0d2f647dc5341d3308dfff76d331634f",
-     "match": "Virtus Entella - Benevento",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Victoire Benevento",
-     "proba": 0.436,
-     "proba_marche": 0.436,
-     "pourquoi_perdre": {
-      "rouge": 0.045,
-      "penalty": 0.121,
-      "jour_sans": 0.298
-     }
-    },
-    {
-     "id": "72759da6fb4e8aabb71b26a68f4a6dfb",
-     "match": "Cesena FC - Pisa",
-     "debut": "2026-12-27T16:15:00Z",
-     "pari": "Victoire Pisa",
-     "proba": 0.435,
-     "proba_marche": 0.435,
-     "pourquoi_perdre": {
-      "rouge": 0.121,
-      "penalty": 0.133,
-      "jour_sans": 0.258
-     }
-    }
-   ]
-  },
-  {
-   "style": "systeme",
-   "nom": "Système 2 sur 3",
-   "num": 1,
-   "cote": 1.85,
-   "chance": 0.44,
-   "retour": 0.814,
-   "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-5 % sur 26 tickets). Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
-   "jambes": [
-    {
-     "id": "5b74cd66d034e40568553b0e702b69f1",
-     "match": "Manchester United - Nottingham Forest",
-     "debut": "2026-12-27T16:30:00Z",
-     "pari": "Victoire Manchester United",
-     "proba": 0.463,
-     "proba_marche": 0.463,
-     "pourquoi_perdre": {
-      "rouge": 0.189,
-      "penalty": 0.134,
-      "jour_sans": 0.272
-     }
-    },
-    {
-     "id": "da0fa9622f3aa2d6a16348bef7819c92",
-     "match": "Cremonese - Ascoli",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Victoire Cremonese",
-     "proba": 0.474,
-     "proba_marche": 0.474,
-     "pourquoi_perdre": {
-      "rouge": 0.132,
-      "penalty": 0.112,
-      "jour_sans": 0.296
-     }
-    },
-    {
-     "id": "5b77e0ab68cd14c04418de52484a4195",
-     "match": "Arezzo - Vicenza",
-     "debut": "2026-12-27T14:00:00Z",
-     "pari": "Victoire Arezzo",
-     "proba": 0.442,
-     "proba_marche": 0.442,
-     "pourquoi_perdre": {
-      "rouge": 0.043,
-      "penalty": 0.107,
-      "jour_sans": 0.307
-     }
+     "id": "66cb0f1b125af7ca4659af3183762b24",
+     "match": "Crystal Palace - Arsenal",
+     "debut": "2026-12-27T19:00:00Z",
+     "pari": "Plus de 2,5 buts",
+     "proba": 0.588,
+     "proba_marche": null,
+     "pourquoi_perdre": null
     }
    ]
   }

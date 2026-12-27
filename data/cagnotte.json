@@ -1,0 +1,107 @@
+{
+ "cagnotte": {
+  "depuis": "2026-12-27",
+  "capital": 100.0,
+  "solde": 100.0,
+  "gain": 0,
+  "n": 0,
+  "gagnes": 0,
+  "roi": 0.0,
+  "feu_vert": false,
+  "avis": "⏳ Encore 30 paris réglés avant de juger (il en faut 30).",
+  "derniers": []
+ },
+ "depuis_17_12": {
+  "depuis": "2026-12-17",
+  "capital": 100.0,
+  "solde": 102.52,
+  "gain": 2.52,
+  "n": 35,
+  "gagnes": 20,
+  "roi": 0.036,
+  "feu_vert": false,
+  "avis": "🔴 Pas encore : +3.6 % sur 35 paris (il faut +5 % ou plus).",
+  "derniers": [
+   {
+    "jour": "2026-12-26",
+    "match": "West Ham United – Norwich City",
+    "pari": "Victoire West Ham United",
+    "cote": 1.66,
+    "statut": "perdu",
+    "gain": -2.0
+   },
+   {
+    "jour": "2026-12-26",
+    "match": "Tottenham Hotspur – Bournemouth",
+    "pari": "Victoire Tottenham Hotspur",
+    "cote": 1.97,
+    "statut": "gagné",
+    "gain": 1.94
+   },
+   {
+    "jour": "2026-12-23",
+    "match": "Olympiakos Piraeus – AEK Athens",
+    "pari": "Victoire Olympiakos Piraeus",
+    "cote": 1.71,
+    "statut": "perdu",
+    "gain": -2.0
+   },
+   {
+    "jour": "2026-12-21",
+    "match": "Chelsea – Aston Villa",
+    "pari": "Victoire Chelsea",
+    "cote": 1.98,
+    "statut": "perdu",
+    "gain": -2.0
+   },
+   {
+    "jour": "2026-12-21",
+    "match": "Athletic Bilbao – Real Betis",
+    "pari": "Victoire Athletic Bilbao",
+    "cote": 1.86,
+    "statut": "gagné",
+    "gain": 1.72
+   },
+   {
+    "jour": "2026-12-20",
+    "match": "CF Estrela – CS Maritimo",
+    "pari": "Victoire CF Estrela",
+    "cote": 1.93,
+    "statut": "perdu",
+    "gain": -2.0
+   },
+   {
+    "jour": "2026-12-20",
+    "match": "Alavés – Elche CF",
+    "pari": "Victoire Alavés",
+    "cote": 1.72,
+    "statut": "gagné",
+    "gain": 1.44
+   },
+   {
+    "jour": "2026-12-20",
+    "match": "Sporting Gijón – Leganés",
+    "pari": "Victoire Sporting Gijón",
+    "cote": 1.83,
+    "statut": "gagné",
+    "gain": 1.66
+   },
+   {
+    "jour": "2026-12-20",
+    "match": "OFI Crete – Kalamata FC",
+    "pari": "Victoire OFI Crete",
+    "cote": 1.69,
+    "statut": "gagné",
+    "gain": 1.38
+   },
+   {
+    "jour": "2026-12-20",
+    "match": "Palermo – Virtus Entella",
+    "pari": "Victoire Palermo",
+    "cote": 1.33,
+    "statut": "gagné",
+    "gain": 0.66
+   }
+  ]
+ }
+}

@@ -1,162 +1,31 @@
 {
  "jour": "2026-12-27",
  "budget": 10.0,
- "engage": 5.0,
- "reserve": 5.0,
- "bataille": {
-  "cle": "buts:2026-12-27",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 2.74,
-  "proba": 0.3839,
-  "retour": 1.05,
-  "avis": "joue",
-  "eviter": [],
-  "terrain_n": 39,
-  "terrain_roi": 0.023,
-  "ids": [
-   "ed51126bb981ccdc5f5eb1ce0a811f95",
-   "5b74cd66d034e40568553b0e702b69f1"
-  ],
-  "matchs": [
-   {
-    "nom": "Südtirol–Carrarese",
-    "pari": "Les 2 ne marquent pas",
-    "debut": "2026-12-27T14:00:00Z"
-   },
-   {
-    "nom": "Manchester United–Nottingham Forest",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-27T16:30:00Z"
-   }
-  ],
-  "debut": "2026-12-27T14:00:00Z",
-  "refus": null,
-  "role": "bataille",
-  "mise": 5.0
- },
- "candidat_bataille": {
-  "cle": "buts:2026-12-27",
-  "nom": "Buts",
-  "style": "buts",
-  "cote": 2.74,
-  "proba": 0.3839,
-  "retour": 1.05,
-  "avis": "joue",
-  "eviter": [],
-  "terrain_n": 39,
-  "terrain_roi": 0.023,
-  "ids": [
-   "ed51126bb981ccdc5f5eb1ce0a811f95",
-   "5b74cd66d034e40568553b0e702b69f1"
-  ],
-  "matchs": [
-   {
-    "nom": "Südtirol–Carrarese",
-    "pari": "Les 2 ne marquent pas",
-    "debut": "2026-12-27T14:00:00Z"
-   },
-   {
-    "nom": "Manchester United–Nottingham Forest",
-    "pari": "Les 2 équipes marquent",
-    "debut": "2026-12-27T16:30:00Z"
-   }
-  ],
-  "debut": "2026-12-27T14:00:00Z",
-  "refus": null
- },
- "plan": [
-  {
-   "cle": "buts:2026-12-27",
-   "nom": "Buts",
-   "style": "buts",
-   "cote": 2.74,
-   "proba": 0.3839,
-   "retour": 1.05,
-   "avis": "joue",
-   "eviter": [],
-   "terrain_n": 39,
-   "terrain_roi": 0.023,
-   "ids": [
-    "ed51126bb981ccdc5f5eb1ce0a811f95",
-    "5b74cd66d034e40568553b0e702b69f1"
-   ],
-   "matchs": [
-    {
-     "nom": "Südtirol–Carrarese",
-     "pari": "Les 2 ne marquent pas",
-     "debut": "2026-12-27T14:00:00Z"
-    },
-    {
-     "nom": "Manchester United–Nottingham Forest",
-     "pari": "Les 2 équipes marquent",
-     "debut": "2026-12-27T16:30:00Z"
-    }
-   ],
-   "debut": "2026-12-27T14:00:00Z",
-   "refus": null,
-   "role": "bataille",
-   "mise": 5.0
-  }
- ],
+ "engage": 0,
+ "reserve": 10.0,
+ "bataille": null,
+ "candidat_bataille": null,
+ "plan": [],
  "retraite": false,
  "semaine": 0,
  "ecartes": [
-  {
-   "nom": "Mixte gros gain",
-   "cote": 6.48,
-   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal et Mantova–Padova"
-  },
   {
    "nom": "Équilibré",
    "cote": 2.78,
    "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
   },
   {
-   "nom": "Gros gain",
-   "cote": 7.56,
-   "raison": "l'IA dit d'éviter Cremonese–Ascoli"
+   "nom": "Mixte",
+   "cote": 4.36,
+   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
   },
   {
-   "nom": "Gros gain n°2",
-   "cote": 8.68,
-   "raison": "ce type de ticket perd sur la durée (-14 %)"
-  },
-  {
-   "nom": "Système 2 sur 3",
-   "cote": 1.85,
-   "raison": "l'IA dit d'éviter Cremonese–Ascoli"
+   "nom": "Buts",
+   "cote": 2.91,
+   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
   }
  ],
- "favoris": [
-  {
-   "nom": "Cremonese–Ascoli",
-   "pari": "Nul ou Cremonese",
-   "note": 7.4,
-   "cote": 1.22,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.737,
-   "debut": "2026-12-27T14:00:00Z"
-  },
-  {
-   "nom": "Arezzo–Vicenza",
-   "pari": "Nul ou Arezzo",
-   "note": 7.4,
-   "cote": 1.18,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.743,
-   "debut": "2026-12-27T14:00:00Z"
-  },
-  {
-   "nom": "Anderlecht–Sint Truiden",
-   "pari": "Nul ou Anderlecht",
-   "note": 7.1,
-   "cote": 1.22,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.755,
-   "debut": "2026-12-27T12:30:00Z"
-  }
- ],
+ "favoris": [],
  "avance": [
   {
    "jour": "2026-12-28",
@@ -271,7 +140,7 @@
    }
   }
  ],
- "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
+ "conseil_avance": "le prochain bon coup est mardi : garde tes munitions pour lui",
  "reste_semaine": 70.0,
  "favoris_bilan": {
   "n": 196,
@@ -413,5 +282,5 @@
    ]
   }
  ],
- "phrase": "⚔️ Bataille du jour : Buts (cote 2,74 : Südtirol, Manchester United), 5 €, avant 15 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mardi : garde tes munitions pour lui."
 }
