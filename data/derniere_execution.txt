@@ -3,6 +3,15 @@
 2/4 Recherche des championnats avec des matchs…
     quota cotes : 21 championnat(s) aujourd'hui (213 crédits restants ce mois-ci)
     ordre des championnats : 2. Bundesliga +13 %, Saudi Pro League +10 %, Serie A +9 %, Ligue 2 +7 %, Süper Lig +5 %, Liga 2 +5 %, Liga -1 %, Ligue des champions -2 %
+  ! soccer_germany_dfb_pokal: HTTP Error 429: Too Many Requests
+  ! soccer_spl: HTTP Error 429: Too Many Requests
+  ! soccer_switzerland_superleague: HTTP Error 429: Too Many Requests
+  ! soccer_france_ligue_one: HTTP Error 429: Too Many Requests
+  ! soccer_efl_champ: HTTP Error 429: Too Many Requests
+  ! soccer_belgium_first_div: HTTP Error 429: Too Many Requests
+  ! soccer_netherlands_eredivisie: HTTP Error 429: Too Many Requests
+  ! soccer_portugal_primeira_liga: HTTP Error 429: Too Many Requests
+  ! soccer_austria_bundesliga: HTTP Error 429: Too Many Requests
     crédits malins : 
     0 championnats retenus
 3/4 Récupération des cotes…
@@ -32,6 +41,6 @@
     classement et forme ESPN : 25 matchs
     API-Football : 0 matchs enrichis, 11 requêtes (restantes aujourd'hui : 99) · erreurs : ["{'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", "API-Football : {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}", "{'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}"]
   Archive des résultats : {'lus': 369, 'total': 21014, 'joues': 20582, 'erreurs': 0}
-  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6691}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6728}
   ⚔️ Bataille du jour : Buts (cote 2,74 : Südtirol, Manchester United), 5 €, avant 15 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon.
 Site généré : site/index.html
