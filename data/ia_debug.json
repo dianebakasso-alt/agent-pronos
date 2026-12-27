@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "arret": "end_turn",
+  "pauses": 0,
+  "longueur": 2172,
+  "fin": " 6 derniers matchs et est dernier au classement, donc le 1 à 2.03 est exclu. Forest est invaincu sur 5 matchs avec le retour de Murillo et Delap, mais n'a gagné aucun de ses 5 derniers déplacements, donc le 2 à 3.32 reste incertain.\"},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu rechercher l'actualité de ce match (limite de recherches atteinte), donc aucune information fiable sur blessés, suspendus ou rotation. Arsenal est invaincu à l'extérieur sur 5 matchs selon tes stats, mais à 1.37 la cote ne laisse aucune marge et je ne joue pas sans vérifier l'actu.\"}\n]}\n```",
+  "usage": {
+   "input_tokens": 54393,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 6502,
+   "output_tokens_details": {
+    "thinking_tokens": 5099
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 5,
+    "web_fetch_requests": 0
+   }
+  }
+ }
+]

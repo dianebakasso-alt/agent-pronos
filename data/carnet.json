@@ -158109,8 +158109,8 @@
      "fragile_domicile",
      "force_pour"
     ],
-    "p_espn_tard": 0.5062,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.5071,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.86,
@@ -158145,278 +158145,6 @@
    "championnat perdant dans la mémoire (-21 % sur 37 paris)"
   ],
   "maj_prix": "2026-12-23T05:55+00:00"
- },
- {
-  "cle": "duo:66cb0f1b125af7ca4659af3183762b24:2",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "66cb0f1b125af7ca4659af3183762b24",
-    "date": "2026-12-27T19:00:00Z",
-    "domicile": "Crystal Palace",
-    "exterieur": "Arsenal",
-    "championnat": "Premier League",
-    "pari": "Victoire Arsenal",
-    "cote": 1.37,
-    "proba": 0.6525,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401878735"
-    },
-    "p_marche": 0.651,
-    "sim_d1": -0.0491,
-    "p_espn_matin": 0.6521,
-    "p_espn_matin_quand": "2026-12-21T05:55:48.944539+00:00",
-    "traits": [
-     "exterieur",
-     "favori_net",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.6896,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00",
-    "atouts": [
-     "route_forte"
-    ]
-   }
-  ],
-  "cote": 1.37,
-  "proba": 0.6525,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.686,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "duo:35e5fdddd98872b3c4efe4a58ce46563:2",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "35e5fdddd98872b3c4efe4a58ce46563",
-    "date": "2026-12-27T14:00:00Z",
-    "domicile": "Coventry City",
-    "exterieur": "Chelsea",
-    "championnat": "Premier League",
-    "pari": "Victoire Chelsea",
-    "cote": 1.6,
-    "proba": 0.5615,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401878736"
-    },
-    "p_marche": 0.559,
-    "sim_d1": -0.126,
-    "p_espn_matin": 0.5598,
-    "p_espn_matin_quand": "2026-12-21T05:55:48.944539+00:00",
-    "traits": [
-     "exterieur",
-     "piege",
-     "force_contre"
-    ],
-    "p_espn_tard": 0.5772,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.6,
-  "proba": 0.5615,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.5762,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "bonus:5b74cd66d034e40568553b0e702b69f1:2",
-  "jour": "2026-12-27",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "5b74cd66d034e40568553b0e702b69f1",
-    "date": "2026-12-27T16:30:00Z",
-    "domicile": "Manchester United",
-    "exterieur": "Nottingham Forest",
-    "championnat": "Premier League",
-    "pari": "Victoire Nottingham Forest",
-    "cote": 3.1,
-    "proba": 0.3013,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879195"
-    },
-    "p_marche": 0.297,
-    "sim_d1": 0.0866,
-    "p_espn_matin": 0.2951,
-    "p_espn_matin_quand": "2026-12-21T05:55:48.944539+00:00",
-    "traits": [
-     "exterieur",
-     "piege"
-    ],
-    "p_espn_tard": 0.2857,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 3.1,
-  "proba": 0.3013,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.3013,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "rembourse",
-  "faute": [],
-  "a_etudier": [],
-  "maj_prix": "2026-12-23T11:51+00:00"
- },
- {
-  "cle": "bonus:35e5fdddd98872b3c4efe4a58ce46563:1",
-  "jour": "2026-12-27",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "35e5fdddd98872b3c4efe4a58ce46563",
-    "date": "2026-12-27T14:00:00Z",
-    "domicile": "Coventry City",
-    "exterieur": "Chelsea",
-    "championnat": "Premier League",
-    "pari": "Victoire Coventry City",
-    "cote": 4.35,
-    "proba": 0.2187,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401878736"
-    },
-    "p_marche": 0.2156,
-    "sim_d1": 0.1176,
-    "p_espn_matin": 0.215,
-    "p_espn_matin_quand": "2026-12-21T05:55:48.944539+00:00",
-    "traits": [
-     "piege"
-    ],
-    "p_espn_tard": 0.202,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 4.35,
-  "proba": 0.2187,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.2187,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "freebet",
-  "faute": [],
-  "a_etudier": [],
-  "maj_prix": "2026-12-23T11:51+00:00"
- },
- {
-  "cle": "crible:66cb0f1b125af7ca4659af3183762b24:2",
-  "jour": "2026-12-27",
-  "cat": "crible",
-  "jambes": [
-   {
-    "id": "66cb0f1b125af7ca4659af3183762b24",
-    "date": "2026-12-27T19:00:00Z",
-    "domicile": "Crystal Palace",
-    "exterieur": "Arsenal",
-    "championnat": "Premier League",
-    "pari": "Victoire Arsenal",
-    "cote": 1.41,
-    "proba": 0.7094,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401878735"
-    },
-    "p_marche": 0.651,
-    "sim_d1": -0.0491,
-    "p_espn_matin": 0.6521,
-    "p_espn_matin_quand": "2026-12-21T05:55:48.944539+00:00",
-    "traits": [
-     "exterieur",
-     "favori_net",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.6896,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00",
-    "atouts": [
-     "route_forte"
-    ]
-   }
-  ],
-  "cote": 1.41,
-  "proba": 0.7094,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "duo": {
-   "p_pinnacle": 0.6525,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
-  },
-  "prix_ok": false,
-  "faute": [
-   "faute connue (favori confirmé par la note de force)",
-   "championnat perdant dans la mémoire (-15 % sur 50 paris)"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-25T00:35+00:00"
  },
  {
   "cle": "match:9fbf405130be6425fe8c14643dcee1bd",
@@ -160723,7 +160451,7 @@
     "p_espn_matin": 0.4529,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
     "p_espn_tard": 0.4565,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.94,
@@ -160784,8 +160512,8 @@
     ],
     "p_espn_matin": 0.8436,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
-    "p_espn_tard": 0.8572,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.8539,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.06,
@@ -160809,7 +160537,7 @@
    "championnat en pause : 4 gagnés sur 6 (-17 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -160837,7 +160565,7 @@
     "p_espn_matin": 0.2856,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
     "p_espn_tard": 0.2836,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 3.27,
@@ -161475,7 +161203,7 @@
     "exterieur": "Ascoli",
     "championnat": "Serie B",
     "pari": "Victoire Cremonese",
-    "cote": 1.81,
+    "cote": 1.89,
     "proba": 0.466,
     "court": "1",
     "espn": {
@@ -161490,10 +161218,10 @@
      "fragile_domicile"
     ],
     "p_espn_tard": 0.4736,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.81,
+  "cote": 1.89,
   "proba": 0.466,
   "estime": false,
   "conseille": null,
@@ -161501,10 +161229,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": true,
-  "p_pinnacle": 0.4749,
-  "cote_min_pin": 2.03,
+  "p_pinnacle": 0.4714,
+  "cote_min_pin": 2.04,
   "duo": {
-   "p_pinnacle": 0.4749,
+   "p_pinnacle": 0.4714,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -161517,7 +161245,7 @@
    "aucune victoire récente à domicile"
   ],
   "faute": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -161532,7 +161260,7 @@
     "exterieur": "Sint Truiden",
     "championnat": "Pro League",
     "pari": "Victoire Anderlecht",
-    "cote": 1.77,
+    "cote": 1.79,
     "proba": 0.5116,
     "court": "1",
     "espn": {
@@ -161551,11 +161279,11 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.5136,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.5247,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.77,
+  "cote": 1.79,
   "proba": 0.5116,
   "estime": false,
   "conseille": null,
@@ -161563,14 +161291,14 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.512,
-  "cote_min_pin": 1.88,
+  "p_pinnacle": 0.5231,
+  "cote_min_pin": 1.84,
   "duo": {
-   "p_pinnacle": 0.512,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.5231,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Anderlecht est sans Bentayeb, Camara et Hey, et STVV est privé de son entraîneur De Roeck (suspendu) et de Soëllé, mais Musliu revient. Anderlecht a 6 victoires et 1 nul en 7 matchs à domicile, pourtant STVV a tiré 72 fois en 5 matchs, donc la cote 1.79 laisse peu de marge.",
+   "confiance": "forte",
    "accord": "oui"
   },
   "faute": [
@@ -161578,13 +161306,14 @@
    "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
   ],
   "a_etudier": [
+   "doute de l'IA sur le match : par le passé 24 passés sur 45 (-4 %)",
    "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
    "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
    "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 49 (-3 %)",
    "alerte « match piège »",
    "faute connue (favori confirmé par la note de force)"
   ],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -161599,7 +161328,7 @@
     "exterieur": "Empoli",
     "championnat": "Serie B",
     "pari": "Victoire US Catanzaro 1929",
-    "cote": 1.61,
+    "cote": 1.62,
     "proba": 0.5182,
     "court": "1",
     "espn": {
@@ -161618,10 +161347,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5245,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.61,
+  "cote": 1.62,
   "proba": 0.5182,
   "estime": false,
   "conseille": null,
@@ -161629,348 +161358,26 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5294,
-  "cote_min_pin": 1.82,
+  "p_pinnacle": 0.5316,
+  "cote_min_pin": 1.81,
   "duo": {
-   "p_pinnacle": 0.5294,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.5316,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Catanzaro perd Tchaouna (suspendu), Postiglione et Loubao, et Empoli est privé de Cauz, Magnino, Ceesay et Bandinelli. Catanzaro prend 1,6 point par match sous Mignani, Empoli est 19e et n'a gagné aucun de ses 5 derniers déplacements, mais la cote 1.62 n'apporte pas beaucoup de valeur.",
+   "confiance": "forte",
    "accord": "oui"
   },
   "faute": [
    "favori confirmé par la note de force"
   ],
   "a_etudier": [
+   "doute de l'IA sur le match : par le passé 24 passés sur 45 (-4 %)",
    "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "faute connue (favori confirmé par la note de force)"
   ],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "duo:ef33d9bf7ff5f3c06cca2b6781dd096d:1",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "ef33d9bf7ff5f3c06cca2b6781dd096d",
-    "date": "2026-12-27T15:00:00Z",
-    "domicile": "Genk",
-    "exterieur": "Lommel SK",
-    "championnat": "Pro League",
-    "pari": "Victoire Genk",
-    "cote": 1.33,
-    "proba": 0.6985,
-    "court": "1",
-    "espn": {
-     "ligue": "bel.1",
-     "id": "401878905"
-    },
-    "p_marche": 0.6902,
-    "sim_d1": -0.2222,
-    "p_espn_matin": 0.6835,
-    "p_espn_matin_quand": "2026-12-23T11:51:10.700523+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "force_contre"
-    ],
-    "p_espn_tard": 0.6865,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.33,
-  "proba": 0.6985,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.6985,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "duo:ef2a18ca2b80e773c4191b515527af5e:1",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "ef2a18ca2b80e773c4191b515527af5e",
-    "date": "2026-12-27T14:00:00Z",
-    "domicile": "Mantova",
-    "exterieur": "Padova",
-    "championnat": "Serie B",
-    "pari": "Victoire Mantova",
-    "cote": 1.39,
-    "proba": 0.6362,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.2",
-     "id": "401899474"
-    },
-    "p_marche": 0.6293,
-    "sim_d1": 0.0692,
-    "p_espn_matin": 0.625,
-    "p_espn_matin_quand": "2026-12-23T11:51:10.700523+00:00",
-    "traits": [
-     "petite_cote",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.6203,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.39,
-  "proba": 0.6362,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.6197,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "duo:8e03f0fcdadeb3b84faedaf069b4bad5:1",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "8e03f0fcdadeb3b84faedaf069b4bad5",
-    "date": "2026-12-27T17:30:00Z",
-    "domicile": "Gent",
-    "exterieur": "Royal Antwerp",
-    "championnat": "Pro League",
-    "pari": "Victoire Gent",
-    "cote": 1.57,
-    "proba": 0.569,
-    "court": "1",
-    "espn": {
-     "ligue": "bel.1",
-     "id": "401878904"
-    },
-    "p_marche": 0.5596,
-    "sim_d1": -0.0328,
-    "p_espn_matin": 0.5627,
-    "p_espn_matin_quand": "2026-12-23T11:51:10.700523+00:00",
-    "traits": [
-     "piege",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5809,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.57,
-  "proba": 0.569,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.5901,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "duo:f33d44439415cb0af0e83757a222d3fe:1",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "f33d44439415cb0af0e83757a222d3fe",
-    "date": "2026-12-27T14:00:00Z",
-    "domicile": "US Catanzaro 1929",
-    "exterieur": "Empoli",
-    "championnat": "Serie B",
-    "pari": "Victoire US Catanzaro 1929",
-    "cote": 1.61,
-    "proba": 0.5253,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.2",
-     "id": "401899477"
-    },
-    "p_marche": 0.5182,
-    "sim_d1": 0.1049,
-    "p_espn_matin": 0.5146,
-    "p_espn_matin_quand": "2026-12-23T11:51:10.700523+00:00",
-    "traits": [
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5245,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.61,
-  "proba": 0.5253,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.5294,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "duo:006f403d9c9e9fa3b26adeff75ad3051:1",
-  "jour": "2026-12-27",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "006f403d9c9e9fa3b26adeff75ad3051",
-    "date": "2026-12-27T12:30:00Z",
-    "domicile": "Anderlecht",
-    "exterieur": "Sint Truiden",
-    "championnat": "Pro League",
-    "pari": "Victoire Anderlecht",
-    "cote": 1.77,
-    "proba": 0.5136,
-    "court": "1",
-    "espn": {
-     "ligue": "bel.1",
-     "id": "401878901"
-    },
-    "p_marche": 0.5116,
-    "sim_d1": -0.0475,
-    "p_espn_matin": 0.5071,
-    "p_espn_matin_quand": "2026-12-23T11:51:10.700523+00:00",
-    "traits": [
-     "piege",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5136,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.77,
-  "proba": 0.5136,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "attente",
-   "confiance": null,
-   "p_pinnacle": 0.512,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "crible:da0fa9622f3aa2d6a16348bef7819c92:1",
-  "jour": "2026-12-27",
-  "cat": "crible",
-  "jambes": [
-   {
-    "id": "da0fa9622f3aa2d6a16348bef7819c92",
-    "date": "2026-12-27T14:00:00Z",
-    "domicile": "Cremonese",
-    "exterieur": "Ascoli",
-    "championnat": "Serie B",
-    "pari": "Victoire Cremonese",
-    "cote": 1.81,
-    "proba": 0.5245,
-    "court": "1",
-    "espn": {
-     "ligue": "ita.2",
-     "id": "401899475"
-    },
-    "p_marche": 0.466,
-    "sim_d1": 0.0497,
-    "p_espn_matin": 0.4609,
-    "p_espn_matin_quand": "2026-12-23T11:51:10.700523+00:00",
-    "traits": [
-     "fragile_domicile"
-    ],
-    "p_espn_tard": 0.4736,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 1.81,
-  "proba": 0.5245,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "duo": {
-   "p_pinnacle": 0.4749,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
-  },
-  "prix_ok": true,
-  "faute": [],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -161985,7 +161392,7 @@
     "exterieur": "Nottingham Forest",
     "championnat": "Premier League",
     "pari": "Victoire Manchester United",
-    "cote": 1.98,
+    "cote": 2.03,
     "proba": 0.4666,
     "court": "1",
     "espn": {
@@ -162002,10 +161409,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4557,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.98,
+  "cote": 2.03,
   "proba": 0.4666,
   "estime": false,
   "conseille": null,
@@ -162013,20 +161420,23 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.4617,
-  "cote_min_pin": 2.08,
+  "p_pinnacle": 0.457,
+  "cote_min_pin": 2.11,
   "duo": {
-   "p_pinnacle": 0.4617,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
+   "p_pinnacle": 0.457,
+   "ia": "prudence",
+   "ia_pari": "2",
+   "raison": "Manchester United est en crise avec six absents dont Martínez et De Ligt, a perdu 5 de ses 6 derniers matchs et est dernier au classement, donc le 1 à 2.03 est exclu. Forest est invaincu sur 5 matchs avec le retour de Murillo et Delap, mais n'a gagné aucun de ses 5 derniers déplacements, donc le 2 à",
+   "confiance": null,
+   "accord": "non",
+   "pourquoi": "l'IA voit une autre issue"
   },
   "faute": [
    "favori confirmé par la note de force"
   ],
   "a_etudier": [
+   "désaccord Pinnacle + IA : l'IA voit une autre issue — par le passé 24 passés sur 45 (-4 %)",
+   "doute de l'IA sur le match : par le passé 24 passés sur 45 (-4 %)",
    "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
    "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
@@ -162036,57 +161446,7 @@
    "faute connue (favori confirmé par la note de force)",
    "championnat perdant dans la mémoire (-16 % sur 60 paris)"
   ],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
-  "cle": "bonus:ef2a18ca2b80e773c4191b515527af5e:N",
-  "jour": "2026-12-27",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "ef2a18ca2b80e773c4191b515527af5e",
-    "date": "2026-12-27T14:00:00Z",
-    "domicile": "Mantova",
-    "exterieur": "Padova",
-    "championnat": "Serie B",
-    "pari": "Match nul",
-    "cote": 4.3,
-    "proba": 0.2097,
-    "court": "N",
-    "espn": {
-     "ligue": "ita.2",
-     "id": "401899474"
-    },
-    "p_marche": 0.2126,
-    "sim_d1": -0.0239,
-    "p_espn_matin": 0.2145,
-    "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
-    "traits": [],
-    "p_espn_tard": 0.2151,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 4.3,
-  "proba": 0.2097,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.2141,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "freebet",
-  "faute": [],
-  "a_etudier": [],
-  "maj_prix": "2026-12-25T00:49+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162101,7 +161461,7 @@
     "exterieur": "Manchester City",
     "championnat": "Premier League",
     "pari": "Victoire Manchester City",
-    "cote": 1.57,
+    "cote": 1.59,
     "proba": 0.5655,
     "court": "2",
     "espn": {
@@ -162117,11 +161477,11 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.5644,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.5733,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.57,
+  "cote": 1.59,
   "proba": 0.5655,
   "estime": false,
   "conseille": null,
@@ -162132,7 +161492,7 @@
   "duo": {
    "accord": "attente",
    "confiance": null,
-   "p_pinnacle": 0.566,
+   "p_pinnacle": 0.5735,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -162141,7 +161501,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162156,7 +161516,7 @@
     "exterieur": "Leeds United",
     "championnat": "Premier League",
     "pari": "Victoire Leeds United",
-    "cote": 1.69,
+    "cote": 1.76,
     "proba": 0.5526,
     "court": "2",
     "espn": {
@@ -162173,10 +161533,10 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5218,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.69,
+  "cote": 1.76,
   "proba": 0.5526,
   "estime": false,
   "conseille": null,
@@ -162187,14 +161547,14 @@
   "duo": {
    "accord": "attente",
    "confiance": null,
-   "p_pinnacle": 0.5522,
+   "p_pinnacle": 0.5207,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162209,7 +161569,7 @@
     "exterieur": "Brighton and Hove Albion",
     "championnat": "Premier League",
     "pari": "Match nul",
-    "cote": 3.38,
+    "cote": 3.37,
     "proba": 0.2749,
     "court": "N",
     "espn": {
@@ -162221,11 +161581,11 @@
     "p_espn_matin": 0.2708,
     "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
     "traits": [],
-    "p_espn_tard": 0.2723,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.2815,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 3.38,
+  "cote": 3.37,
   "proba": 0.2749,
   "estime": false,
   "conseille": null,
@@ -162234,7 +161594,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.2749,
+   "p_pinnacle": 0.2876,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -162244,7 +161604,7 @@
   "bonus_type": "rembourse",
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T05:55+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162273,8 +161633,8 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.2029,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.1991,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 4.65,
@@ -162311,7 +161671,7 @@
     "exterieur": "Arsenal",
     "championnat": "Premier League",
     "pari": "Victoire Arsenal",
-    "cote": 1.53,
+    "cote": 1.44,
     "proba": 0.604,
     "court": "2",
     "espn": {
@@ -162330,10 +161690,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6431,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.53,
+  "cote": 1.44,
   "proba": 0.604,
   "estime": false,
   "conseille": null,
@@ -162344,7 +161704,7 @@
   "duo": {
    "accord": "attente",
    "confiance": null,
-   "p_pinnacle": 0.604,
+   "p_pinnacle": 0.6376,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -162353,7 +161713,7 @@
    "favori confirmé par la note de force"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162368,7 +161728,7 @@
     "exterieur": "Sunderland",
     "championnat": "Premier League",
     "pari": "Victoire Manchester United",
-    "cote": 1.56,
+    "cote": 1.57,
     "proba": 0.5892,
     "court": "1",
     "espn": {
@@ -162382,11 +161742,11 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.5809,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.587,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.56,
+  "cote": 1.57,
   "proba": 0.5892,
   "estime": false,
   "conseille": null,
@@ -162397,14 +161757,14 @@
   "duo": {
    "accord": "attente",
    "confiance": null,
-   "p_pinnacle": 0.5874,
+   "p_pinnacle": 0.5946,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162436,7 +161796,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5688,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.6,
@@ -162450,14 +161810,14 @@
   "duo": {
    "accord": "attente",
    "confiance": null,
-   "p_pinnacle": 0.5703,
+   "p_pinnacle": 0.5726,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162472,7 +161832,7 @@
     "exterieur": "Brentford",
     "championnat": "Premier League",
     "pari": "Victoire Brentford",
-    "cote": 1.78,
+    "cote": 1.8,
     "proba": 0.5194,
     "court": "2",
     "espn": {
@@ -162487,10 +161847,10 @@
      "exterieur"
     ],
     "p_espn_tard": 0.5153,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
-  "cote": 1.78,
+  "cote": 1.8,
   "proba": 0.5194,
   "estime": false,
   "conseille": null,
@@ -162501,14 +161861,14 @@
   "duo": {
    "accord": "attente",
    "confiance": null,
-   "p_pinnacle": 0.5194,
+   "p_pinnacle": 0.5178,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
+  "maj_prix": "2026-12-27T05:56+00:00",
   "bons": []
  },
  {
@@ -162539,7 +161899,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2867,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 3.2,
@@ -162591,8 +161951,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.1888,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.1885,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 5.1,
@@ -162644,7 +162004,7 @@
     "p_espn_matin": 0.4152,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
     "p_espn_tard": 0.4152,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.73,
@@ -162676,7 +162036,7 @@
    "championnat en pause : 3 gagnés sur 11 (-56 %) dans le carnet"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "maison:e071b095b2c65b9f2657cef50f475b7b:1",
@@ -162707,8 +162067,8 @@
     ],
     "p_espn_matin": 0.5307,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
-    "p_espn_tard": 0.5307,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard": 0.5325,
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.76,
@@ -162738,7 +162098,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "maison:4ab02caf3f250a3f93f2bef187c94082:1",
@@ -162769,7 +162129,7 @@
     "p_espn_matin": 0.456,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
     "p_espn_tard": 0.456,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.94,
@@ -162834,7 +162194,7 @@
     "p_espn_matin": 0.5098,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
     "p_espn_tard": 0.5098,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.65,
@@ -162861,17 +162221,15 @@
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
    "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
-   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
    "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "alerte « match piège »",
-   "série noire (3 défaites sur 5)",
    "aucune victoire récente à domicile",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "crible:99af2e7079e930122d2be1d425da4bb7:1",
@@ -162900,7 +162258,7 @@
     "p_espn_matin": 0.4152,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
     "p_espn_tard": 0.4152,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.73,
@@ -162954,7 +162312,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4921,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.79,
@@ -162982,7 +162340,7 @@
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "maison:dc5c1f7c4ce632bb40e429bbfd4518cc:1",
@@ -163009,7 +162367,7 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.4916,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.79,
@@ -163035,7 +162393,7 @@
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "duo:fa8c1cc558cd781c039dcc755a0e91ae:1",
@@ -163062,7 +162420,7 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.5828,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.52,
@@ -163084,7 +162442,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "crible:f7f562bed8d43042b53c0fab117a9f23:1",
@@ -163113,7 +162471,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4921,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.79,
@@ -163135,7 +162493,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "crible:dc5c1f7c4ce632bb40e429bbfd4518cc:1",
@@ -163162,7 +162520,7 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.4916,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.79,
@@ -163184,57 +162542,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
- },
- {
-  "cle": "bonus:66cb0f1b125af7ca4659af3183762b24:N",
-  "jour": "2026-12-27",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "66cb0f1b125af7ca4659af3183762b24",
-    "date": "2026-12-27T19:00:00Z",
-    "domicile": "Crystal Palace",
-    "exterieur": "Arsenal",
-    "championnat": "Premier League",
-    "pari": "Match nul",
-    "cote": 4.95,
-    "proba": 0.1939,
-    "court": "N",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401878735"
-    },
-    "p_marche": 0.1957,
-    "sim_d1": 0.0065,
-    "p_espn_matin": 0.1939,
-    "p_espn_matin_quand": "2026-12-25T05:55:54.586696+00:00",
-    "traits": [],
-    "p_espn_tard": 0.191,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 4.95,
-  "proba": 0.1939,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.19,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "freebet",
-  "faute": [],
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "bonus:9c2249676e25040a6e28e430b8067ed3:1",
@@ -163263,7 +162571,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2107,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 4.4,
@@ -163275,7 +162583,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.2112,
+   "p_pinnacle": 0.2098,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -163286,7 +162594,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "duo:85f79b3f855635cf843b25a46139b0d8:2",
@@ -163316,7 +162624,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5694,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.55,
@@ -163340,7 +162648,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "maison:f5387f42bf1e682bd490c4fd05c42f4b:1",
@@ -163372,7 +162680,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5693,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.59,
@@ -163404,7 +162712,7 @@
    "championnat perdant dans la mémoire (-21 % sur 37 paris)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "duo:f5387f42bf1e682bd490c4fd05c42f4b:1",
@@ -163433,7 +162741,7 @@
      "piege"
     ],
     "p_espn_tard": 0.5693,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 1.61,
@@ -163458,56 +162766,6 @@
   "a_etudier": [],
   "bons": [],
   "maj_prix": "2026-12-26T05:55+00:00"
- },
- {
-  "cle": "bonus:5b74cd66d034e40568553b0e702b69f1:N",
-  "jour": "2026-12-27",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "5b74cd66d034e40568553b0e702b69f1",
-    "date": "2026-12-27T16:30:00Z",
-    "domicile": "Manchester United",
-    "exterieur": "Nottingham Forest",
-    "championnat": "Premier League",
-    "pari": "Match nul",
-    "cote": 3.7,
-    "proba": 0.2572,
-    "court": "N",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879195"
-    },
-    "p_marche": 0.253,
-    "sim_d1": -0.0138,
-    "p_espn_matin": 0.2543,
-    "p_espn_matin_quand": "2026-12-26T05:55:58.810897+00:00",
-    "traits": [],
-    "p_espn_tard": 0.2586,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
-   }
-  ],
-  "cote": 3.7,
-  "proba": 0.2572,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.2572,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "rembourse",
-  "faute": [],
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
  },
  {
   "cle": "maison:1bc2adecf74f1d68e8e32c5d96fdba5b:1",
@@ -163566,7 +162824,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "maison:f965485de2969e890fa437e73a1855f3:1",
@@ -163625,7 +162883,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "maison:0fa2c3a662fc40fbde07bccb020dac70:1",
@@ -163683,17 +162941,15 @@
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
    "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
-   "a perdu 3 de ses 5 derniers matchs : par le passé 3 passés sur 8 (-36 %)",
    "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
    "seulement 4 bookmakers : prix pas fiable",
    "alerte « match piège »",
-   "série noire (3 défaites sur 5)",
    "aucune victoire récente à domicile",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "maj_prix": "2026-12-27T05:56+00:00"
  },
  {
   "cle": "match:a85c893b7b5227423127b9fdfaa08c8c",
@@ -168353,7 +167609,7 @@
     "p_espn_matin_quand": "2026-12-26T11:17:22.665203+00:00",
     "traits": [],
     "p_espn_tard": 0.3125,
-    "p_espn_tard_quand": "2026-12-26T22:21:56.613570+00:00"
+    "p_espn_tard_quand": "2026-12-27T05:56:04.527826+00:00"
    }
   ],
   "cote": 3.02,
@@ -168792,5 +168048,3721 @@
   "mise": 10.0,
   "statut": "perdu",
   "gain": -10.0
+ },
+ {
+  "cle": "match:32a32463c9642d094b2b9904ac953a75",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "32a32463c9642d094b2b9904ac953a75",
+    "date": "2026-12-27T11:30:00Z",
+    "domicile": "Modena",
+    "exterieur": "Palermo",
+    "championnat": "Serie B",
+    "pari": "Victoire Modena",
+    "cote": 2.17,
+    "proba": 0.4096,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899473"
+    },
+    "p_marche": 0.4096,
+    "sim_d1": 0.0918,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.4185,
+      "2": 0.2979,
+      "N": 0.2835
+     },
+     "pmu_fr": {
+      "1": 0.4139,
+      "2": 0.3006,
+      "N": 0.2856
+     },
+     "betclic_fr": {
+      "1": 0.4115,
+      "2": 0.2909,
+      "N": 0.2976
+     },
+     "winamax_fr": {
+      "1": 0.412,
+      "2": 0.309,
+      "N": 0.2791
+     },
+     "onexbet": {
+      "1": 0.4151,
+      "2": 0.2856,
+      "N": 0.2993
+     },
+     "pinnacle": {
+      "1": 0.4045,
+      "2": 0.2864,
+      "N": 0.3092
+     },
+     "marathonbet": {
+      "1": 0.4169,
+      "2": 0.2852,
+      "N": 0.298
+     },
+     "sport888": {
+      "1": 0.3954,
+      "2": 0.3248,
+      "N": 0.2798
+     },
+     "betfair_ex_eu": {
+      "1": 0.4088,
+      "2": 0.2868,
+      "N": 0.3044
+     },
+     "netbet_fr": {
+      "1": 0.4048,
+      "2": 0.295,
+      "N": 0.3001
+     }
+    },
+    "force_p": {
+     "1": 0.35,
+     "N": 0.322,
+     "2": 0.328
+    },
+    "marche_p": {
+     "1": 0.4096,
+     "N": 0.2952,
+     "2": 0.2951
+    },
+    "p_espn_matin": 0.403,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.17,
+  "proba": 0.4096,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:006f403d9c9e9fa3b26adeff75ad3051",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "006f403d9c9e9fa3b26adeff75ad3051",
+    "date": "2026-12-27T12:30:00Z",
+    "domicile": "Anderlecht",
+    "exterieur": "Sint Truiden",
+    "championnat": "Pro League",
+    "pari": "Victoire Anderlecht",
+    "cote": 1.79,
+    "proba": 0.5151,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878901"
+    },
+    "p_marche": 0.5151,
+    "sim_d1": -0.0548,
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.5193,
+      "2": 0.2354,
+      "N": 0.2452
+     },
+     "unibet_fr": {
+      "1": 0.5112,
+      "2": 0.2512,
+      "N": 0.2376
+     },
+     "winamax_fr": {
+      "1": 0.4957,
+      "2": 0.2707,
+      "N": 0.2336
+     },
+     "betclic_fr": {
+      "1": 0.5073,
+      "2": 0.2537,
+      "N": 0.239
+     },
+     "pinnacle": {
+      "1": 0.5231,
+      "2": 0.2343,
+      "N": 0.2426
+     },
+     "onexbet": {
+      "1": 0.5164,
+      "2": 0.2488,
+      "N": 0.2347
+     },
+     "betfair_ex_eu": {
+      "1": 0.5288,
+      "2": 0.23,
+      "N": 0.2412
+     },
+     "marathonbet": {
+      "1": 0.5166,
+      "2": 0.2486,
+      "N": 0.2348
+     },
+     "sport888": {
+      "1": 0.5102,
+      "2": 0.2417,
+      "N": 0.2482
+     },
+     "netbet_fr": {
+      "1": 0.5099,
+      "2": 0.2485,
+      "N": 0.2417
+     }
+    },
+    "force_p": {
+     "1": 0.553,
+     "N": 0.197,
+     "2": 0.251
+    },
+    "marche_p": {
+     "1": 0.5151,
+     "N": 0.2401,
+     "2": 0.2448
+    },
+    "p_espn_matin": 0.5247,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.79,
+  "proba": 0.5151,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:5b77e0ab68cd14c04418de52484a4195",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "5b77e0ab68cd14c04418de52484a4195",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Arezzo",
+    "exterieur": "Vicenza",
+    "championnat": "Serie B",
+    "pari": "Victoire Arezzo",
+    "cote": 1.97,
+    "proba": 0.4424,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899479"
+    },
+    "p_marche": 0.4424,
+    "sim_d1": 0.1258,
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.4335,
+      "2": 0.2785,
+      "N": 0.288
+     },
+     "unibet_fr": {
+      "1": 0.4475,
+      "2": 0.2567,
+      "N": 0.2958
+     },
+     "betclic_fr": {
+      "1": 0.4536,
+      "2": 0.2415,
+      "N": 0.305
+     },
+     "winamax_fr": {
+      "1": 0.4378,
+      "2": 0.2653,
+      "N": 0.2968
+     },
+     "pinnacle": {
+      "1": 0.4431,
+      "2": 0.2508,
+      "N": 0.3061
+     },
+     "onexbet": {
+      "1": 0.4429,
+      "2": 0.2596,
+      "N": 0.2976
+     },
+     "marathonbet": {
+      "1": 0.4452,
+      "2": 0.2585,
+      "N": 0.2963
+     },
+     "sport888": {
+      "1": 0.4348,
+      "2": 0.2609,
+      "N": 0.3043
+     },
+     "betfair_ex_eu": {
+      "1": 0.4425,
+      "2": 0.2456,
+      "N": 0.3119
+     },
+     "netbet_fr": {
+      "1": 0.4427,
+      "2": 0.2565,
+      "N": 0.3007
+     }
+    },
+    "force_p": {
+     "1": 0.53,
+     "N": 0.256,
+     "2": 0.214
+    },
+    "marche_p": {
+     "1": 0.4424,
+     "N": 0.301,
+     "2": 0.2565
+    },
+    "p_espn_matin": 0.4418,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.97,
+  "proba": 0.4424,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:da0fa9622f3aa2d6a16348bef7819c92",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "da0fa9622f3aa2d6a16348bef7819c92",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Cremonese",
+    "exterieur": "Ascoli",
+    "championnat": "Serie B",
+    "pari": "Victoire Cremonese",
+    "cote": 1.89,
+    "proba": 0.474,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899475"
+    },
+    "p_marche": 0.474,
+    "sim_d1": 0.0406,
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.26,
+      "1": 0.4876,
+      "N": 0.2524
+     },
+     "unibet_fr": {
+      "2": 0.2636,
+      "1": 0.4728,
+      "N": 0.2636
+     },
+     "betclic_fr": {
+      "2": 0.2665,
+      "1": 0.4724,
+      "N": 0.2611
+     },
+     "winamax_fr": {
+      "2": 0.2798,
+      "1": 0.4613,
+      "N": 0.2589
+     },
+     "pinnacle": {
+      "2": 0.2596,
+      "1": 0.4714,
+      "N": 0.269
+     },
+     "onexbet": {
+      "2": 0.2625,
+      "1": 0.4793,
+      "N": 0.2582
+     },
+     "marathonbet": {
+      "2": 0.2612,
+      "1": 0.4819,
+      "N": 0.2569
+     },
+     "sport888": {
+      "2": 0.2615,
+      "1": 0.4693,
+      "N": 0.2692
+     },
+     "betfair_ex_eu": {
+      "2": 0.2572,
+      "1": 0.4715,
+      "N": 0.2713
+     },
+     "netbet_fr": {
+      "2": 0.2629,
+      "1": 0.4741,
+      "N": 0.2629
+     }
+    },
+    "force_p": {
+     "1": 0.429,
+     "N": 0.293,
+     "2": 0.278
+    },
+    "marche_p": {
+     "1": 0.474,
+     "N": 0.2631,
+     "2": 0.2629
+    },
+    "p_espn_matin": 0.4736,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "fragile_domicile"
+    ]
+   }
+  ],
+  "cote": 1.89,
+  "proba": 0.474,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:0d2f647dc5341d3308dfff76d331634f",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "0d2f647dc5341d3308dfff76d331634f",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Virtus Entella",
+    "exterieur": "Benevento",
+    "championnat": "Serie B",
+    "pari": "Victoire Benevento",
+    "cote": 2.0,
+    "proba": 0.4362,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899470"
+    },
+    "p_marche": 0.4362,
+    "sim_d1": 0.0649,
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.4241,
+      "1": 0.2904,
+      "N": 0.2855
+     },
+     "unibet_fr": {
+      "2": 0.4472,
+      "1": 0.2591,
+      "N": 0.2937
+     },
+     "betclic_fr": {
+      "2": 0.446,
+      "1": 0.2586,
+      "N": 0.2954
+     },
+     "winamax_fr": {
+      "2": 0.4364,
+      "1": 0.2727,
+      "N": 0.2909
+     },
+     "onexbet": {
+      "2": 0.4327,
+      "1": 0.2733,
+      "N": 0.2939
+     },
+     "pinnacle": {
+      "2": 0.4404,
+      "1": 0.2605,
+      "N": 0.2991
+     },
+     "marathonbet": {
+      "2": 0.435,
+      "1": 0.2722,
+      "N": 0.2928
+     },
+     "sport888": {
+      "2": 0.4322,
+      "1": 0.275,
+      "N": 0.2928
+     },
+     "betfair_ex_eu": {
+      "2": 0.4324,
+      "1": 0.2595,
+      "N": 0.3081
+     },
+     "netbet_fr": {
+      "2": 0.4342,
+      "1": 0.2714,
+      "N": 0.2944
+     }
+    },
+    "force_p": {
+     "1": 0.271,
+     "N": 0.289,
+     "2": 0.44
+    },
+    "marche_p": {
+     "1": 0.2685,
+     "N": 0.2954,
+     "2": 0.4362
+    },
+    "p_espn_matin": 0.4314,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.0,
+  "proba": 0.4362,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:ed51126bb981ccdc5f5eb1ce0a811f95",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Südtirol",
+    "exterieur": "Carrarese",
+    "championnat": "Serie B",
+    "pari": "Victoire Carrarese",
+    "cote": 2.55,
+    "proba": 0.3552,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899471"
+    },
+    "p_marche": 0.3552,
+    "sim_d1": 0.0203,
+    "bk_p": {
+     "betclic_fr": {
+      "2": 0.3502,
+      "1": 0.3166,
+      "N": 0.3332
+     },
+     "unibet_fr": {
+      "2": 0.3733,
+      "1": 0.3133,
+      "N": 0.3133
+     },
+     "pmu_fr": {
+      "2": 0.3528,
+      "1": 0.3297,
+      "N": 0.3175
+     },
+     "winamax_fr": {
+      "2": 0.3484,
+      "1": 0.3167,
+      "N": 0.335
+     },
+     "pinnacle": {
+      "2": 0.3518,
+      "1": 0.3063,
+      "N": 0.3419
+     },
+     "onexbet": {
+      "2": 0.3508,
+      "1": 0.332,
+      "N": 0.3172
+     },
+     "marathonbet": {
+      "2": 0.3508,
+      "1": 0.332,
+      "N": 0.3172
+     },
+     "sport888": {
+      "2": 0.3663,
+      "1": 0.318,
+      "N": 0.3158
+     },
+     "betfair_ex_eu": {
+      "2": 0.3576,
+      "1": 0.3134,
+      "N": 0.329
+     },
+     "netbet_fr": {
+      "2": 0.3521,
+      "1": 0.3197,
+      "N": 0.3282
+     }
+    },
+    "force_p": {
+     "1": 0.403,
+     "N": 0.303,
+     "2": 0.295
+    },
+    "marche_p": {
+     "1": 0.3188,
+     "N": 0.326,
+     "2": 0.3552
+    },
+    "p_espn_matin": 0.3491,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 2.55,
+  "proba": 0.3552,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:f33d44439415cb0af0e83757a222d3fe",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "f33d44439415cb0af0e83757a222d3fe",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "US Catanzaro 1929",
+    "exterieur": "Empoli",
+    "championnat": "Serie B",
+    "pari": "Victoire US Catanzaro 1929",
+    "cote": 1.62,
+    "proba": 0.5244,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899477"
+    },
+    "p_marche": 0.5244,
+    "sim_d1": 0.0965,
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.2371,
+      "1": 0.5081,
+      "N": 0.2548
+     },
+     "betclic_fr": {
+      "2": 0.2139,
+      "1": 0.5412,
+      "N": 0.2449
+     },
+     "unibet_fr": {
+      "2": 0.2247,
+      "1": 0.5248,
+      "N": 0.2504
+     },
+     "winamax_fr": {
+      "2": 0.242,
+      "1": 0.5125,
+      "N": 0.2454
+     },
+     "pinnacle": {
+      "2": 0.2209,
+      "1": 0.5316,
+      "N": 0.2475
+     },
+     "onexbet": {
+      "2": 0.236,
+      "1": 0.5193,
+      "N": 0.2447
+     },
+     "marathonbet": {
+      "2": 0.2338,
+      "1": 0.5227,
+      "N": 0.2436
+     },
+     "sport888": {
+      "2": 0.2274,
+      "1": 0.5199,
+      "N": 0.2527
+     },
+     "betfair_ex_eu": {
+      "2": 0.2194,
+      "1": 0.5307,
+      "N": 0.2499
+     },
+     "netbet_fr": {
+      "2": 0.2279,
+      "1": 0.5248,
+      "N": 0.2474
+     }
+    },
+    "force_p": {
+     "1": 0.614,
+     "N": 0.225,
+     "2": 0.161
+    },
+    "marche_p": {
+     "1": 0.5244,
+     "N": 0.2481,
+     "2": 0.2275
+    },
+    "p_espn_matin": 0.5245,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.62,
+  "proba": 0.5244,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:ef2a18ca2b80e773c4191b515527af5e",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "ef2a18ca2b80e773c4191b515527af5e",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Mantova",
+    "exterieur": "Padova",
+    "championnat": "Serie B",
+    "pari": "Victoire Mantova",
+    "cote": 1.37,
+    "proba": 0.6202,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899474"
+    },
+    "p_marche": 0.6202,
+    "sim_d1": 0.0771,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.6211,
+      "2": 0.1652,
+      "N": 0.2136
+     },
+     "pmu_fr": {
+      "1": 0.5977,
+      "2": 0.1744,
+      "N": 0.2279
+     },
+     "betclic_fr": {
+      "1": 0.6374,
+      "2": 0.1663,
+      "N": 0.1962
+     },
+     "winamax_fr": {
+      "1": 0.603,
+      "2": 0.1784,
+      "N": 0.2186
+     },
+     "pinnacle": {
+      "1": 0.6267,
+      "2": 0.1559,
+      "N": 0.2174
+     },
+     "onexbet": {
+      "1": 0.6234,
+      "2": 0.1607,
+      "N": 0.216
+     },
+     "marathonbet": {
+      "1": 0.6246,
+      "2": 0.1605,
+      "N": 0.2149
+     },
+     "sport888": {
+      "1": 0.6069,
+      "2": 0.1655,
+      "N": 0.2276
+     },
+     "betfair_ex_eu": {
+      "1": 0.6332,
+      "2": 0.1487,
+      "N": 0.2181
+     },
+     "netbet_fr": {
+      "1": 0.6178,
+      "2": 0.1644,
+      "N": 0.2178
+     }
+    },
+    "force_p": {
+     "1": 0.615,
+     "N": 0.225,
+     "2": 0.16
+    },
+    "marche_p": {
+     "1": 0.6202,
+     "N": 0.2169,
+     "2": 0.1629
+    },
+    "p_espn_matin": 0.6203,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "petite_cote",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6202,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:35e5fdddd98872b3c4efe4a58ce46563",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "35e5fdddd98872b3c4efe4a58ce46563",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Coventry City",
+    "exterieur": "Chelsea",
+    "championnat": "Premier League",
+    "pari": "Victoire Chelsea",
+    "cote": 1.66,
+    "proba": 0.5672,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401878736"
+    },
+    "p_marche": 0.5672,
+    "sim_d1": -0.0957,
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.5683,
+      "1": 0.1984,
+      "N": 0.2334
+     },
+     "winamax_fr": {
+      "2": 0.564,
+      "1": 0.2076,
+      "N": 0.2284
+     },
+     "onexbet": {
+      "2": 0.5666,
+      "1": 0.202,
+      "N": 0.2314
+     },
+     "sport888": {
+      "2": 0.5565,
+      "1": 0.2112,
+      "N": 0.2323
+     },
+     "marathonbet": {
+      "2": 0.5672,
+      "1": 0.2018,
+      "N": 0.231
+     },
+     "unibet_fr": {
+      "2": 0.5734,
+      "1": 0.2013,
+      "N": 0.2253
+     },
+     "betclic_fr": {
+      "2": 0.5667,
+      "1": 0.1981,
+      "N": 0.2352
+     },
+     "betfair_ex_eu": {
+      "2": 0.5792,
+      "1": 0.1905,
+      "N": 0.2303
+     },
+     "pmu_fr": {
+      "2": 0.5646,
+      "1": 0.2007,
+      "N": 0.2346
+     },
+     "netbet_fr": {
+      "2": 0.5613,
+      "1": 0.2008,
+      "N": 0.2378
+     }
+    },
+    "force_p": {
+     "1": 0.364,
+     "N": 0.295,
+     "2": 0.342
+    },
+    "marche_p": {
+     "1": 0.2007,
+     "N": 0.2321,
+     "2": 0.5672
+    },
+    "p_espn_matin": 0.5644,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.66,
+  "proba": 0.5672,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:ef33d9bf7ff5f3c06cca2b6781dd096d",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "ef33d9bf7ff5f3c06cca2b6781dd096d",
+    "date": "2026-12-27T15:00:00Z",
+    "domicile": "Genk",
+    "exterieur": "Lommel SK",
+    "championnat": "Pro League",
+    "pari": "Victoire Genk",
+    "cote": 1.33,
+    "proba": 0.6944,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878905"
+    },
+    "p_marche": 0.6944,
+    "sim_d1": -0.2265,
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.6967,
+      "2": 0.1264,
+      "N": 0.177
+     },
+     "unibet_fr": {
+      "1": 0.6844,
+      "2": 0.1369,
+      "N": 0.1788
+     },
+     "winamax_fr": {
+      "1": 0.6661,
+      "2": 0.1558,
+      "N": 0.1781
+     },
+     "betclic_fr": {
+      "1": 0.6839,
+      "2": 0.1378,
+      "N": 0.1783
+     },
+     "pinnacle": {
+      "1": 0.7057,
+      "2": 0.1235,
+      "N": 0.1708
+     },
+     "onexbet": {
+      "1": 0.7063,
+      "2": 0.1222,
+      "N": 0.1715
+     },
+     "marathonbet": {
+      "1": 0.7052,
+      "2": 0.1225,
+      "N": 0.1724
+     },
+     "sport888": {
+      "1": 0.67,
+      "2": 0.1402,
+      "N": 0.1898
+     },
+     "netbet_fr": {
+      "1": 0.6909,
+      "2": 0.13,
+      "N": 0.1791
+     },
+     "betfair_ex_eu": {
+      "1": 0.7157,
+      "2": 0.1157,
+      "N": 0.1686
+     }
+    },
+    "force_p": {
+     "1": 0.533,
+     "N": 0.204,
+     "2": 0.263
+    },
+    "marche_p": {
+     "1": 0.6944,
+     "N": 0.1758,
+     "2": 0.1299
+    },
+    "p_espn_matin": 0.6865,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.33,
+  "proba": 0.6944,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:054964c59ca26de663dc123ca3d6f0c5",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "054964c59ca26de663dc123ca3d6f0c5",
+    "date": "2026-12-27T15:30:00Z",
+    "domicile": "Santa Clara",
+    "exterieur": "CF Estrela",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire Santa Clara",
+    "cote": 1.92,
+    "proba": 0.3981,
+    "court": "1",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885351"
+    },
+    "p_marche": 0.4797,
+    "sim_d1": 0.0217,
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.2469,
+      "1": 0.4753,
+      "N": 0.2778
+     },
+     "unibet_fr": {
+      "2": 0.2458,
+      "1": 0.4861,
+      "N": 0.2681
+     },
+     "winamax_fr": {
+      "2": 0.263,
+      "1": 0.4616,
+      "N": 0.2755
+     },
+     "betclic_fr": {
+      "2": 0.2496,
+      "1": 0.4744,
+      "N": 0.276
+     },
+     "netbet_fr": {
+      "2": 0.2467,
+      "1": 0.48,
+      "N": 0.2733
+     },
+     "pinnacle": {
+      "2": 0.2435,
+      "1": 0.4883,
+      "N": 0.2682
+     },
+     "marathonbet": {
+      "2": 0.2461,
+      "1": 0.4819,
+      "N": 0.272
+     },
+     "sport888": {
+      "2": 0.2488,
+      "1": 0.4722,
+      "N": 0.279
+     },
+     "betfair_ex_eu": {
+      "2": 0.2367,
+      "1": 0.4872,
+      "N": 0.2761
+     }
+    },
+    "force_p": {
+     "1": 0.624,
+     "N": 0.184,
+     "2": 0.192
+    },
+    "marche_p": {
+     "1": 0.3981,
+     "N": 0.2737,
+     "2": 0.2467
+    },
+    "p_espn_matin": 0.5071,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.92,
+  "proba": 0.3981,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:72759da6fb4e8aabb71b26a68f4a6dfb",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "72759da6fb4e8aabb71b26a68f4a6dfb",
+    "date": "2026-12-27T16:15:00Z",
+    "domicile": "Cesena FC",
+    "exterieur": "Pisa",
+    "championnat": "Serie B",
+    "pari": "Victoire Pisa",
+    "cote": 2.0,
+    "proba": 0.4353,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899476"
+    },
+    "p_marche": 0.4353,
+    "sim_d1": -0.1231,
+    "bk_p": {
+     "betclic_fr": {
+      "1": 0.288,
+      "2": 0.4392,
+      "N": 0.2728
+     },
+     "pmu_fr": {
+      "1": 0.2899,
+      "2": 0.4342,
+      "N": 0.2759
+     },
+     "unibet_fr": {
+      "1": 0.2909,
+      "2": 0.4364,
+      "N": 0.2727
+     },
+     "onexbet": {
+      "1": 0.2914,
+      "2": 0.4413,
+      "N": 0.2673
+     },
+     "winamax_fr": {
+      "1": 0.3048,
+      "2": 0.4237,
+      "N": 0.2715
+     },
+     "pinnacle": {
+      "1": 0.2817,
+      "2": 0.4365,
+      "N": 0.2817
+     },
+     "sport888": {
+      "1": 0.2819,
+      "2": 0.4362,
+      "N": 0.2819
+     },
+     "betfair_ex_eu": {
+      "1": 0.2858,
+      "2": 0.4325,
+      "N": 0.2817
+     },
+     "netbet_fr": {
+      "1": 0.2863,
+      "2": 0.4366,
+      "N": 0.2772
+     }
+    },
+    "force_p": {
+     "1": 0.355,
+     "N": 0.32,
+     "2": 0.325
+    },
+    "marche_p": {
+     "1": 0.2882,
+     "N": 0.2765,
+     "2": 0.4353
+    },
+    "p_espn_matin": 0.4489,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 2.0,
+  "proba": 0.4353,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:5b74cd66d034e40568553b0e702b69f1",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Victoire Manchester United",
+    "cote": 2.03,
+    "proba": 0.4627,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.4627,
+    "sim_d1": -0.0903,
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.457,
+      "2": 0.2833,
+      "N": 0.2597
+     },
+     "onexbet": {
+      "1": 0.4687,
+      "2": 0.2749,
+      "N": 0.2563
+     },
+     "sport888": {
+      "1": 0.4626,
+      "2": 0.2804,
+      "N": 0.257
+     },
+     "marathonbet": {
+      "1": 0.4682,
+      "2": 0.2754,
+      "N": 0.2564
+     },
+     "winamax_fr": {
+      "1": 0.4563,
+      "2": 0.2962,
+      "N": 0.2475
+     },
+     "unibet_fr": {
+      "1": 0.4611,
+      "2": 0.2853,
+      "N": 0.2536
+     },
+     "betclic_fr": {
+      "1": 0.4639,
+      "2": 0.2836,
+      "N": 0.2525
+     },
+     "betfair_ex_eu": {
+      "1": 0.4633,
+      "2": 0.2793,
+      "N": 0.2575
+     },
+     "pmu_fr": {
+      "1": 0.4661,
+      "2": 0.2768,
+      "N": 0.257
+     },
+     "netbet_fr": {
+      "1": 0.4632,
+      "2": 0.2823,
+      "N": 0.2545
+     }
+    },
+    "force_p": {
+     "1": 0.46,
+     "N": 0.259,
+     "2": 0.28
+    },
+    "marche_p": {
+     "1": 0.4627,
+     "N": 0.2557,
+     "2": 0.2816
+    },
+    "p_espn_matin": 0.4557,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "serie_noire",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.03,
+  "proba": 0.4627,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:8e03f0fcdadeb3b84faedaf069b4bad5",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "8e03f0fcdadeb3b84faedaf069b4bad5",
+    "date": "2026-12-27T17:30:00Z",
+    "domicile": "Gent",
+    "exterieur": "Royal Antwerp",
+    "championnat": "Pro League",
+    "pari": "Victoire Gent",
+    "cote": 1.57,
+    "proba": 0.5857,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878904"
+    },
+    "p_marche": 0.5857,
+    "sim_d1": -0.0533,
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.6005,
+      "2": 0.1731,
+      "N": 0.2264
+     },
+     "netbet_fr": {
+      "1": 0.5875,
+      "2": 0.1836,
+      "N": 0.2289
+     },
+     "unibet_fr": {
+      "1": 0.5829,
+      "2": 0.1914,
+      "N": 0.2257
+     },
+     "betclic_fr": {
+      "1": 0.5797,
+      "2": 0.1916,
+      "N": 0.2287
+     },
+     "onexbet": {
+      "1": 0.5819,
+      "2": 0.1882,
+      "N": 0.2299
+     },
+     "winamax_fr": {
+      "1": 0.566,
+      "2": 0.2075,
+      "N": 0.2264
+     },
+     "betfair_ex_eu": {
+      "1": 0.5958,
+      "2": 0.1756,
+      "N": 0.2286
+     },
+     "pinnacle": {
+      "1": 0.597,
+      "2": 0.1781,
+      "N": 0.2249
+     },
+     "marathonbet": {
+      "1": 0.582,
+      "2": 0.1881,
+      "N": 0.2299
+     },
+     "sport888": {
+      "1": 0.57,
+      "2": 0.19,
+      "N": 0.24
+     }
+    },
+    "force_p": {
+     "1": 0.607,
+     "N": 0.177,
+     "2": 0.217
+    },
+    "marche_p": {
+     "1": 0.5857,
+     "N": 0.2287,
+     "2": 0.1856
+    },
+    "p_espn_matin": 0.5809,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.57,
+  "proba": 0.5857,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:2ee851b5ebd78b657ea5a33c4b05dfdc",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "2ee851b5ebd78b657ea5a33c4b05dfdc",
+    "date": "2026-12-27T18:15:00Z",
+    "domicile": "KV Mechelen",
+    "exterieur": "SV Zulte-Waregem",
+    "championnat": "Pro League",
+    "pari": "Victoire SV Zulte-Waregem",
+    "cote": 2.18,
+    "proba": 0.4052,
+    "court": "2",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878900"
+    },
+    "p_marche": 0.4052,
+    "sim_d1": -0.0318,
+    "bk_p": {
+     "winamax_fr": {
+      "1": 0.3281,
+      "2": 0.4044,
+      "N": 0.2675
+     },
+     "unibet_fr": {
+      "1": 0.3143,
+      "2": 0.419,
+      "N": 0.2667
+     },
+     "betclic_fr": {
+      "1": 0.3192,
+      "2": 0.41,
+      "N": 0.2708
+     },
+     "onexbet": {
+      "1": 0.3138,
+      "2": 0.4112,
+      "N": 0.2749
+     },
+     "pinnacle": {
+      "1": 0.3143,
+      "2": 0.402,
+      "N": 0.2838
+     },
+     "marathonbet": {
+      "1": 0.3132,
+      "2": 0.4116,
+      "N": 0.2752
+     },
+     "netbet_fr": {
+      "1": 0.324,
+      "2": 0.4006,
+      "N": 0.2754
+     },
+     "sport888": {
+      "1": 0.3171,
+      "2": 0.3999,
+      "N": 0.283
+     },
+     "pmu_fr": {
+      "1": 0.3415,
+      "2": 0.3894,
+      "N": 0.2691
+     },
+     "betfair_ex_eu": {
+      "1": 0.317,
+      "2": 0.4061,
+      "N": 0.2768
+     }
+    },
+    "force_p": {
+     "1": 0.363,
+     "N": 0.262,
+     "2": 0.375
+    },
+    "marche_p": {
+     "1": 0.3197,
+     "N": 0.2751,
+     "2": 0.4052
+    },
+    "p_espn_matin": 0.402,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.18,
+  "proba": 0.4052,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:d82b64ce7620886067e5225b534eaf21",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "d82b64ce7620886067e5225b534eaf21",
+    "date": "2026-12-27T18:30:00Z",
+    "domicile": "Sampdoria",
+    "exterieur": "Hellas Verona",
+    "championnat": "Serie B",
+    "pari": "Victoire Hellas Verona",
+    "cote": 2.4,
+    "proba": 0.3691,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899472"
+    },
+    "p_marche": 0.3691,
+    "sim_d1": -0.0627,
+    "bk_p": {
+     "winamax_fr": {
+      "2": 0.3642,
+      "1": 0.3237,
+      "N": 0.3121
+     },
+     "unibet_fr": {
+      "2": 0.3823,
+      "1": 0.3197,
+      "N": 0.298
+     },
+     "betclic_fr": {
+      "2": 0.3655,
+      "1": 0.319,
+      "N": 0.3155
+     },
+     "onexbet": {
+      "2": 0.3752,
+      "1": 0.3265,
+      "N": 0.2983
+     },
+     "pinnacle": {
+      "2": 0.3575,
+      "1": 0.3175,
+      "N": 0.325
+     },
+     "marathonbet": {
+      "2": 0.3752,
+      "1": 0.3265,
+      "N": 0.2983
+     },
+     "betfair_ex_eu": {
+      "2": 0.3611,
+      "1": 0.322,
+      "N": 0.3168
+     },
+     "sport888": {
+      "2": 0.373,
+      "1": 0.3323,
+      "N": 0.2948
+     },
+     "pmu_fr": {
+      "2": 0.3793,
+      "1": 0.3245,
+      "N": 0.2963
+     },
+     "netbet_fr": {
+      "2": 0.3691,
+      "1": 0.3212,
+      "N": 0.3097
+     }
+    },
+    "force_p": {
+     "1": 0.376,
+     "N": 0.313,
+     "2": 0.311
+    },
+    "marche_p": {
+     "1": 0.3229,
+     "N": 0.308,
+     "2": 0.3691
+    },
+    "p_espn_matin": 0.3639,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.4,
+  "proba": 0.3691,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:66cb0f1b125af7ca4659af3183762b24",
+  "jour": "2026-12-27",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "date": "2026-12-27T19:00:00Z",
+    "domicile": "Crystal Palace",
+    "exterieur": "Arsenal",
+    "championnat": "Premier League",
+    "pari": "Victoire Arsenal",
+    "cote": 1.37,
+    "proba": 0.6808,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401878735"
+    },
+    "p_marche": 0.6808,
+    "sim_d1": -0.1,
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.6884,
+      "1": 0.1173,
+      "N": 0.1943
+     },
+     "onexbet": {
+      "2": 0.6822,
+      "1": 0.1244,
+      "N": 0.1934
+     },
+     "sport888": {
+      "2": 0.6647,
+      "1": 0.1329,
+      "N": 0.2023
+     },
+     "marathonbet": {
+      "2": 0.6821,
+      "1": 0.1242,
+      "N": 0.1937
+     },
+     "winamax_fr": {
+      "2": 0.6656,
+      "1": 0.147,
+      "N": 0.1875
+     },
+     "unibet_fr": {
+      "2": 0.6734,
+      "1": 0.1408,
+      "N": 0.1858
+     },
+     "betclic_fr": {
+      "2": 0.6765,
+      "1": 0.1343,
+      "N": 0.1892
+     },
+     "betfair_ex_eu": {
+      "2": 0.6996,
+      "1": 0.1129,
+      "N": 0.1875
+     },
+     "pmu_fr": {
+      "2": 0.6835,
+      "1": 0.1203,
+      "N": 0.1961
+     },
+     "netbet_fr": {
+      "2": 0.6789,
+      "1": 0.129,
+      "N": 0.1921
+     }
+    },
+    "force_p": {
+     "1": 0.12,
+     "N": 0.166,
+     "2": 0.714
+    },
+    "marche_p": {
+     "1": 0.1269,
+     "N": 0.1923,
+     "2": 0.6808
+    },
+    "p_espn_matin": 0.6896,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6808,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "mixte_gros:2026-12-27",
+  "jour": "2026-12-27",
+  "cat": "mixte_gros",
+  "jambes": [
+   {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "date": "2026-12-27T19:00:00Z",
+    "domicile": "Crystal Palace",
+    "exterieur": "Arsenal",
+    "championnat": "Premier League",
+    "pari": "Victoire Arsenal",
+    "cote": 1.37,
+    "proba": 0.6808,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401878735"
+    },
+    "p_marche": 0.6808,
+    "sim_d1": -0.1,
+    "p_espn_matin": 0.6896,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "ef2a18ca2b80e773c4191b515527af5e",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Mantova",
+    "exterieur": "Padova",
+    "championnat": "Serie B",
+    "pari": "Victoire Mantova",
+    "cote": 1.37,
+    "proba": 0.6202,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899474"
+    },
+    "p_marche": 0.6202,
+    "sim_d1": 0.0771,
+    "p_espn_matin": 0.6203,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "petite_cote",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Südtirol",
+    "exterieur": "Carrarese",
+    "championnat": "Serie B",
+    "pari": "Les 2 ne marquent pas",
+    "cote": null,
+    "proba": 0.6268,
+    "marche": "pas_btts",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899471"
+    },
+    "p_marche": 0.597,
+    "sim_d1": -0.0201,
+    "traits": [
+     "buts_moins"
+    ]
+   },
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.6124,
+    "marche": "btts",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.5832,
+    "sim_d1": 0.0923,
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 6.48,
+  "proba": 0.1621,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "equilibre:2026-12-27",
+  "jour": "2026-12-27",
+  "cat": "equilibre",
+  "jambes": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Victoire Manchester United",
+    "cote": 2.03,
+    "proba": 0.4627,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.4627,
+    "sim_d1": -0.0903,
+    "p_espn_matin": 0.4557,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "serie_noire",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "date": "2026-12-27T19:00:00Z",
+    "domicile": "Crystal Palace",
+    "exterieur": "Arsenal",
+    "championnat": "Premier League",
+    "pari": "Victoire Arsenal",
+    "cote": 1.37,
+    "proba": 0.6808,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401878735"
+    },
+    "p_marche": 0.6808,
+    "sim_d1": -0.1,
+    "p_espn_matin": 0.6896,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.78,
+  "proba": 0.3151,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "buts:2026-12-27",
+  "jour": "2026-12-27",
+  "cat": "buts",
+  "jambes": [
+   {
+    "id": "ed51126bb981ccdc5f5eb1ce0a811f95",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Südtirol",
+    "exterieur": "Carrarese",
+    "championnat": "Serie B",
+    "pari": "Les 2 ne marquent pas",
+    "cote": null,
+    "proba": 0.6268,
+    "marche": "pas_btts",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899471"
+    },
+    "p_marche": 0.597,
+    "sim_d1": -0.0201,
+    "traits": [
+     "buts_moins"
+    ]
+   },
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Les 2 équipes marquent",
+    "cote": null,
+    "proba": 0.6124,
+    "marche": "btts",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.5832,
+    "sim_d1": 0.0923,
+    "traits": [
+     "buts_plus"
+    ]
+   }
+  ],
+  "cote": 2.74,
+  "proba": 0.3839,
+  "estime": true,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "joue"
+ },
+ {
+  "cle": "gros:2026-12-27",
+  "jour": "2026-12-27",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Victoire Manchester United",
+    "cote": 2.03,
+    "proba": 0.4627,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.4627,
+    "sim_d1": -0.0903,
+    "p_espn_matin": 0.4557,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "serie_noire",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "da0fa9622f3aa2d6a16348bef7819c92",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Cremonese",
+    "exterieur": "Ascoli",
+    "championnat": "Serie B",
+    "pari": "Victoire Cremonese",
+    "cote": 1.89,
+    "proba": 0.474,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899475"
+    },
+    "p_marche": 0.474,
+    "sim_d1": 0.0406,
+    "p_espn_matin": 0.4736,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "fragile_domicile"
+    ]
+   },
+   {
+    "id": "5b77e0ab68cd14c04418de52484a4195",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Arezzo",
+    "exterieur": "Vicenza",
+    "championnat": "Serie B",
+    "pari": "Victoire Arezzo",
+    "cote": 1.97,
+    "proba": 0.4424,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899479"
+    },
+    "p_marche": 0.4424,
+    "sim_d1": 0.1258,
+    "p_espn_matin": 0.4418,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 7.56,
+  "proba": 0.097,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "gros:2026-12-27:2",
+  "jour": "2026-12-27",
+  "cat": "gros",
+  "jambes": [
+   {
+    "id": "32a32463c9642d094b2b9904ac953a75",
+    "date": "2026-12-27T11:30:00Z",
+    "domicile": "Modena",
+    "exterieur": "Palermo",
+    "championnat": "Serie B",
+    "pari": "Victoire Modena",
+    "cote": 2.17,
+    "proba": 0.4096,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899473"
+    },
+    "p_marche": 0.4096,
+    "sim_d1": 0.0918,
+    "p_espn_matin": 0.403,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege"
+    ]
+   },
+   {
+    "id": "0d2f647dc5341d3308dfff76d331634f",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Virtus Entella",
+    "exterieur": "Benevento",
+    "championnat": "Serie B",
+    "pari": "Victoire Benevento",
+    "cote": 2.0,
+    "proba": 0.4362,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899470"
+    },
+    "p_marche": 0.4362,
+    "sim_d1": 0.0649,
+    "p_espn_matin": 0.4314,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "72759da6fb4e8aabb71b26a68f4a6dfb",
+    "date": "2026-12-27T16:15:00Z",
+    "domicile": "Cesena FC",
+    "exterieur": "Pisa",
+    "championnat": "Serie B",
+    "pari": "Victoire Pisa",
+    "cote": 2.0,
+    "proba": 0.4353,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899476"
+    },
+    "p_marche": 0.4353,
+    "sim_d1": -0.1231,
+    "p_espn_matin": 0.4489,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 8.68,
+  "proba": 0.0778,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "joue"
+ },
+ {
+  "cle": "systeme:2026-12-27",
+  "jour": "2026-12-27",
+  "cat": "systeme",
+  "jambes": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Victoire Manchester United",
+    "cote": 2.03,
+    "proba": 0.4627,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.4627,
+    "sim_d1": -0.0903,
+    "p_espn_matin": 0.4557,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "serie_noire",
+     "force_pour"
+    ]
+   },
+   {
+    "id": "da0fa9622f3aa2d6a16348bef7819c92",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Cremonese",
+    "exterieur": "Ascoli",
+    "championnat": "Serie B",
+    "pari": "Victoire Cremonese",
+    "cote": 1.89,
+    "proba": 0.474,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899475"
+    },
+    "p_marche": 0.474,
+    "sim_d1": 0.0406,
+    "p_espn_matin": 0.4736,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "fragile_domicile"
+    ]
+   },
+   {
+    "id": "5b77e0ab68cd14c04418de52484a4195",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Arezzo",
+    "exterieur": "Vicenza",
+    "championnat": "Serie B",
+    "pari": "Victoire Arezzo",
+    "cote": 1.97,
+    "proba": 0.4424,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899479"
+    },
+    "p_marche": 0.4424,
+    "sim_d1": 0.1258,
+    "p_espn_matin": 0.4418,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.85,
+  "proba": 0.4397,
+  "estime": false,
+  "conseille": false,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "analyste": "passe"
+ },
+ {
+  "cle": "duo:ef33d9bf7ff5f3c06cca2b6781dd096d:1",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "ef33d9bf7ff5f3c06cca2b6781dd096d",
+    "date": "2026-12-27T15:00:00Z",
+    "domicile": "Genk",
+    "exterieur": "Lommel SK",
+    "championnat": "Pro League",
+    "pari": "Victoire Genk",
+    "cote": 1.33,
+    "proba": 0.7057,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878905"
+    },
+    "p_marche": 0.6944,
+    "sim_d1": -0.2265,
+    "p_espn_matin": 0.6865,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.33,
+  "proba": 0.7057,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "moyenne",
+   "p_pinnacle": 0.7057,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Genk est logiquement favori face à un Lommel en crise (5 matchs sans victoire, entraîneur en partance, De Grand et Oware blessés, Genk a gagné 7 des 8 dernières confrontations). Durosinmi, son meilleur buteur, n'est pas complètement remis, et la cote 1.33 ne laisse aucune valeur."
+  },
+  "faute": [
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "duo:35e5fdddd98872b3c4efe4a58ce46563:2",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "35e5fdddd98872b3c4efe4a58ce46563",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Coventry City",
+    "exterieur": "Chelsea",
+    "championnat": "Premier League",
+    "pari": "Victoire Chelsea",
+    "cote": 1.66,
+    "proba": 0.5683,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401878736"
+    },
+    "p_marche": 0.5672,
+    "sim_d1": -0.0957,
+    "p_espn_matin": 0.5644,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.66,
+  "proba": 0.5683,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "accord": "oui",
+   "confiance": "moyenne",
+   "p_pinnacle": 0.5683,
+   "ia": "prudence",
+   "ia_pari": "2",
+   "raison": "Chelsea est privé de Colwill (suspendu), James, Hato, Anselmino et Emegha, Gittens revient à l'entraînement et João Pedro est en lice pour le onze. Coventry manque Awoniyi, Eccles et Wright, avec Rudoni incertain, et a pris 17 buts à domicile, donc la victoire des Blues à 1.66 reste risquée vu leur "
+  }
+ },
+ {
+  "cle": "duo:f33d44439415cb0af0e83757a222d3fe:1",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "f33d44439415cb0af0e83757a222d3fe",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "US Catanzaro 1929",
+    "exterieur": "Empoli",
+    "championnat": "Serie B",
+    "pari": "Victoire US Catanzaro 1929",
+    "cote": 1.62,
+    "proba": 0.5316,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899477"
+    },
+    "p_marche": 0.5244,
+    "sim_d1": 0.0965,
+    "p_espn_matin": 0.5245,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.62,
+  "proba": 0.5316,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "moyenne",
+   "p_pinnacle": 0.5316,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Catanzaro perd Tchaouna (suspendu), Postiglione et Loubao, et Empoli est privé de Cauz, Magnino, Ceesay et Bandinelli. Catanzaro prend 1,6 point par match sous Mignani, Empoli est 19e et n'a gagné aucun de ses 5 derniers déplacements, mais la cote 1.62 n'apporte pas beaucoup de valeur."
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:006f403d9c9e9fa3b26adeff75ad3051:1",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "006f403d9c9e9fa3b26adeff75ad3051",
+    "date": "2026-12-27T12:30:00Z",
+    "domicile": "Anderlecht",
+    "exterieur": "Sint Truiden",
+    "championnat": "Pro League",
+    "pari": "Victoire Anderlecht",
+    "cote": 1.79,
+    "proba": 0.5231,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878901"
+    },
+    "p_marche": 0.5151,
+    "sim_d1": -0.0548,
+    "p_espn_matin": 0.5247,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "doute_ia",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.79,
+  "proba": 0.5231,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "moyenne",
+   "p_pinnacle": 0.5231,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Anderlecht est sans Bentayeb, Camara et Hey, et STVV est privé de son entraîneur De Roeck (suspendu) et de Soëllé, mais Musliu revient. Anderlecht a 6 victoires et 1 nul en 7 matchs à domicile, pourtant STVV a tiré 72 fois en 5 matchs, donc la cote 1.79 laisse peu de marge."
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "duo:ef2a18ca2b80e773c4191b515527af5e:1",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "ef2a18ca2b80e773c4191b515527af5e",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Mantova",
+    "exterieur": "Padova",
+    "championnat": "Serie B",
+    "pari": "Victoire Mantova",
+    "cote": 1.37,
+    "proba": 0.6267,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899474"
+    },
+    "p_marche": 0.6202,
+    "sim_d1": 0.0771,
+    "p_espn_matin": 0.6203,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "petite_cote",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6267,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.6267,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:8e03f0fcdadeb3b84faedaf069b4bad5:1",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "8e03f0fcdadeb3b84faedaf069b4bad5",
+    "date": "2026-12-27T17:30:00Z",
+    "domicile": "Gent",
+    "exterieur": "Royal Antwerp",
+    "championnat": "Pro League",
+    "pari": "Victoire Gent",
+    "cote": 1.57,
+    "proba": 0.597,
+    "court": "1",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878904"
+    },
+    "p_marche": 0.5857,
+    "sim_d1": -0.0533,
+    "p_espn_matin": 0.5809,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.57,
+  "proba": 0.597,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.597,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 3 gagnés sur 8 (-43 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "duo:66cb0f1b125af7ca4659af3183762b24:2",
+  "jour": "2026-12-27",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "date": "2026-12-27T19:00:00Z",
+    "domicile": "Crystal Palace",
+    "exterieur": "Arsenal",
+    "championnat": "Premier League",
+    "pari": "Victoire Arsenal",
+    "cote": 1.37,
+    "proba": 0.6884,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401878735"
+    },
+    "p_marche": 0.6808,
+    "sim_d1": -0.1,
+    "atouts": [
+     "route_forte"
+    ],
+    "p_espn_matin": 0.6896,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6884,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "non",
+   "confiance": null,
+   "p_pinnacle": 0.6884,
+   "ia": "eviter",
+   "ia_pari": null,
+   "raison": "Je n'ai pas pu rechercher l'actualité de ce match (limite de recherches atteinte), donc aucune information fiable sur blessés, suspendus ou rotation. Arsenal est invaincu à l'extérieur sur 5 matchs selon tes stats, mais à 1.37 la cote ne laisse aucune marge et je ne joue pas sans vérifier l'actu."
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "bonus:5b74cd66d034e40568553b0e702b69f1:2",
+  "jour": "2026-12-27",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Victoire Nottingham Forest",
+    "cote": 3.32,
+    "proba": 0.2833,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879195"
+    },
+    "p_marche": 0.2816,
+    "sim_d1": 0.1064,
+    "p_espn_matin": 0.2857,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 3.32,
+  "proba": 0.2833,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "p_pinnacle": 0.2833,
+   "ia": "prudence",
+   "ia_pari": "2",
+   "raison": "Manchester United est en crise avec six absents dont Martínez et De Ligt, a perdu 5 de ses 6 derniers matchs et est dernier au classement, donc le 1 à 2.03 est exclu. Forest est invaincu sur 5 matchs avec le retour de Murillo et Delap, mais n'a gagné aucun de ses 5 derniers déplacements, donc le 2 à",
+   "confiance": "moyenne",
+   "accord": "oui"
+  },
+  "bonus_type": "rembourse",
+  "faute": [],
+  "a_etudier": [],
+  "bons": [],
+  "maj_prix": "2026-12-27T05:56+00:00"
+ },
+ {
+  "cle": "crible:da0fa9622f3aa2d6a16348bef7819c92:1",
+  "jour": "2026-12-27",
+  "cat": "crible",
+  "jambes": [
+   {
+    "id": "da0fa9622f3aa2d6a16348bef7819c92",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Cremonese",
+    "exterieur": "Ascoli",
+    "championnat": "Serie B",
+    "pari": "Victoire Cremonese",
+    "cote": 1.89,
+    "proba": 0.5281,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899475"
+    },
+    "p_marche": 0.474,
+    "sim_d1": 0.0406,
+    "p_espn_matin": 0.4736,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "fragile_domicile"
+    ]
+   }
+  ],
+  "cote": 1.89,
+  "proba": 0.5281,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "p_pinnacle": 0.4714,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bons": []
+ },
+ {
+  "cle": "bonus:9d9180226dc7290c9f2031a598678ed0:1",
+  "jour": "2026-12-30",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "9d9180226dc7290c9f2031a598678ed0",
+    "date": "2026-12-30T20:15:00Z",
+    "domicile": "Estoril",
+    "exterieur": "Alverca",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire Estoril",
+    "cote": 2.53,
+    "proba": 0.3647,
+    "court": "1",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885356"
+    },
+    "p_marche": 0.358,
+    "sim_d1": -0.0482,
+    "p_espn_matin": 0.3647,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.53,
+  "proba": 0.3647,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.3647,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": null,
+   "accord": "attente"
+  },
+  "bonus_type": "rembourse"
+ },
+ {
+  "cle": "maison:ffc65ae8ead9100f9beb4b2f1733b70f:1",
+  "jour": "2027-01-02",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+    "date": "2027-01-02T15:00:00Z",
+    "domicile": "Sunderland",
+    "exterieur": "Hull City",
+    "championnat": "Premier League",
+    "pari": "Victoire Sunderland",
+    "cote": 1.93,
+    "proba": 0.4561,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879178"
+    },
+    "p_marche": 0.4561,
+    "sim_d1": -0.1298,
+    "traits": [
+     "fragile_domicile",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.93,
+  "proba": 0.4561,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "p_pinnacle": null,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": null,
+   "accord": "non",
+   "pourquoi": "pas de cote Pinnacle"
+  },
+  "a_etudier": [
+   "désaccord Pinnacle + IA : pas de cote Pinnacle",
+   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 7 (+31 %)",
+   "favori contredit par la note de force : par le passé 9 passés sur 14 (+13 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
+   "l'adversaire répond vite quand il encaisse : par le passé 12 passés sur 29 (-24 %)",
+   "aucune victoire récente à domicile",
+   "championnat perdant dans la mémoire (-16 % sur 60 paris)"
+  ]
+ },
+ {
+  "cle": "maison:d7939407193e41593b064847154bcb03:1",
+  "jour": "2027-01-02",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "d7939407193e41593b064847154bcb03",
+    "date": "2027-01-02T17:30:00Z",
+    "domicile": "Real Valladolid CF",
+    "exterieur": "Burgos CF",
+    "championnat": "Liga 2",
+    "pari": "Victoire Real Valladolid CF",
+    "cote": 1.69,
+    "proba": 0.496,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401882284"
+    },
+    "p_marche": 0.496,
+    "sim_d1": -0.0491,
+    "p_espn_matin": 0.4867,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.69,
+  "proba": 0.496,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "p_pinnacle": 0.4938,
+  "cote_min_pin": 1.95,
+  "duo": {
+   "p_pinnacle": 0.4938,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "a_etudier": [
+   "favori contredit par la note de force : par le passé 9 passés sur 14 (+13 %)",
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
+   "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 49 (-3 %)"
+  ]
+ },
+ {
+  "cle": "maison:21f498137d04d93d35bf418f2a99467a:1",
+  "jour": "2027-01-02",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "21f498137d04d93d35bf418f2a99467a",
+    "date": "2027-01-02T20:00:00Z",
+    "domicile": "AS Monaco",
+    "exterieur": "Nice",
+    "championnat": "Ligue 1",
+    "pari": "Victoire AS Monaco",
+    "cote": 1.89,
+    "proba": 0.4858,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876363"
+    },
+    "p_marche": 0.4858,
+    "sim_d1": -0.0931,
+    "atouts": [
+     "forteresse"
+    ],
+    "p_espn_matin": 0.487,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.89,
+  "proba": 0.4858,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.4893,
+  "cote_min_pin": 1.97,
+  "duo": {
+   "p_pinnacle": 0.4893,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ],
+  "a_etudier": [
+   "alerte « match piège » : par le passé 27 passés sur 48 (+2 %)",
+   "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 49 (-3 %)",
+   "l'adversaire répond vite quand il encaisse : par le passé 12 passés sur 29 (-24 %)",
+   "alerte « match piège »",
+   "faute connue (favori confirmé par la note de force)"
+  ]
+ },
+ {
+  "cle": "maison:8f6ffa84b862696e58ac925c172d29dc:1",
+  "jour": "2027-01-02",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "8f6ffa84b862696e58ac925c172d29dc",
+    "date": "2027-01-02T20:00:00Z",
+    "domicile": "Lorient",
+    "exterieur": "Auxerre",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Lorient",
+    "cote": 1.67,
+    "proba": 0.5468,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876364"
+    },
+    "p_marche": 0.5468,
+    "sim_d1": -0.0737,
+    "p_espn_matin": 0.5452,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.67,
+  "proba": 0.5468,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.5509,
+  "cote_min_pin": 1.75,
+  "duo": {
+   "p_pinnacle": 0.5509,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ],
+  "a_etudier": [
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 66 (-4 %)",
+   "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 49 (-3 %)",
+   "faute connue (favori confirmé par la note de force)"
+  ]
+ },
+ {
+  "cle": "maison:24b0001e0f61d0669a43906bf86fe4ee:1",
+  "jour": "2027-01-02",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "24b0001e0f61d0669a43906bf86fe4ee",
+    "date": "2027-01-02T18:00:00Z",
+    "domicile": "Montpellier",
+    "exterieur": "Guingamp",
+    "championnat": "Ligue 2",
+    "pari": "Victoire Montpellier",
+    "cote": 1.86,
+    "proba": 0.4706,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.2",
+     "id": "401876658"
+    },
+    "p_marche": 0.4706,
+    "sim_d1": 0.0068,
+    "p_espn_matin": 0.4762,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.86,
+  "proba": 0.4706,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.4834,
+  "cote_min_pin": 1.99,
+  "duo": {
+   "p_pinnacle": 0.4834,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ],
+  "a_etudier": [
+   "les bookmakers ne sont pas d'accord entre eux sur ce match",
+   "faute connue (favori confirmé par la note de force)"
+  ]
+ },
+ {
+  "cle": "maison:43bc230437ade11938c5728369187b26:1",
+  "jour": "2027-01-02",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "43bc230437ade11938c5728369187b26",
+    "date": "2027-01-02T15:15:00Z",
+    "domicile": "Girona FC",
+    "exterieur": "Sabadell FC",
+    "championnat": "Liga 2",
+    "pari": "Victoire Girona FC",
+    "cote": 1.7,
+    "proba": 0.5053,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883075"
+    },
+    "p_marche": 0.5053,
+    "sim_d1": -0.1534,
+    "p_espn_matin": 0.4935,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.7,
+  "proba": 0.5053,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.4966,
+  "cote_min_pin": 1.94,
+  "duo": {
+   "p_pinnacle": 0.4966,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ],
+  "a_etudier": [
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 73 passés sur 122 (+12 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 85 passés sur 151 (+5 %)",
+   "faute connue (favori confirmé par la note de force)"
+  ]
+ },
+ {
+  "cle": "duo:4702c08839779282168d2aa43c5574e3:2",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "4702c08839779282168d2aa43c5574e3",
+    "date": "2027-01-02T20:00:00Z",
+    "domicile": "Espanyol",
+    "exterieur": "Barcelona",
+    "championnat": "Liga",
+    "pari": "Victoire Barcelona",
+    "cote": 1.17,
+    "proba": 0.7949,
+    "court": "2",
+    "espn": {
+     "ligue": "esp.1",
+     "id": "401882754"
+    },
+    "p_marche": 0.7843,
+    "sim_d1": -0.2365,
+    "p_espn_matin": 0.7794,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "petite_cote",
+     "favori_net",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.17,
+  "proba": 0.7949,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.7949,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:548e3a827dcbe0ca258fc8b87c6cf651:1",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+    "date": "2027-01-02T17:00:00Z",
+    "domicile": "AS Roma",
+    "exterieur": "Frosinone",
+    "championnat": "Serie A",
+    "pari": "Victoire AS Roma",
+    "cote": 1.37,
+    "proba": 0.6574,
+    "court": "1",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875076"
+    },
+    "p_marche": 0.6608,
+    "sim_d1": -0.1388,
+    "p_espn_matin": 0.6509,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6574,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.6574,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:4090dc4cb10ca182aaeceebaf1ec4eea:1",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "4090dc4cb10ca182aaeceebaf1ec4eea",
+    "date": "2027-01-02T20:00:00Z",
+    "domicile": "Toulouse",
+    "exterieur": "Angers",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Toulouse",
+    "cote": 1.45,
+    "proba": 0.6324,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876361"
+    },
+    "p_marche": 0.6281,
+    "sim_d1": 0.0329,
+    "p_espn_matin": 0.6273,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.45,
+  "proba": 0.6324,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.6324,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:34def6f4750119856258d02831d6c9ea:1",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "34def6f4750119856258d02831d6c9ea",
+    "date": "2027-01-02T17:30:00Z",
+    "domicile": "Real Sociedad",
+    "exterieur": "CA Osasuna",
+    "championnat": "Liga",
+    "pari": "Victoire Real Sociedad",
+    "cote": 1.6,
+    "proba": 0.5759,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.1",
+     "id": "401882748"
+    },
+    "p_marche": 0.5693,
+    "sim_d1": -0.0668,
+    "p_espn_matin": 0.5678,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.6,
+  "proba": 0.5759,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.5759,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:0ea1d0cd4cc12174f3633f2004ce3747:1",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "0ea1d0cd4cc12174f3633f2004ce3747",
+    "date": "2027-01-02T13:00:00Z",
+    "domicile": "SD Eibar",
+    "exterieur": "Real Sociedad B",
+    "championnat": "Liga 2",
+    "pari": "Victoire SD Eibar",
+    "cote": 1.48,
+    "proba": 0.5691,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883077"
+    },
+    "p_marche": 0.5663,
+    "sim_d1": -0.0223,
+    "p_espn_matin": 0.562,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.48,
+  "proba": 0.5691,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.5691,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:ff08e916069f446df13d7d0f27d89022:2",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "ff08e916069f446df13d7d0f27d89022",
+    "date": "2027-01-02T13:00:00Z",
+    "domicile": "Rayo Vallecano",
+    "exterieur": "Atlético Madrid",
+    "championnat": "Liga",
+    "pari": "Victoire Atlético Madrid",
+    "cote": 1.66,
+    "proba": 0.5539,
+    "court": "2",
+    "espn": {
+     "ligue": "esp.1",
+     "id": "401882750"
+    },
+    "p_marche": 0.5471,
+    "sim_d1": -0.198,
+    "p_espn_matin": 0.551,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.66,
+  "proba": 0.5539,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.5539,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "duo:c56867f3f674ea9250a42bfb53903091:2",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "c56867f3f674ea9250a42bfb53903091",
+    "date": "2027-01-02T19:45:00Z",
+    "domicile": "Monza",
+    "exterieur": "AC Milan",
+    "championnat": "Serie A",
+    "pari": "Victoire AC Milan",
+    "cote": 1.65,
+    "proba": 0.5528,
+    "court": "2",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401874986"
+    },
+    "p_marche": 0.5509,
+    "sim_d1": -0.1039,
+    "atouts": [
+     "route_forte"
+    ],
+    "p_espn_matin": 0.5406,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 1.65,
+  "proba": 0.5528,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.5528,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  }
+ },
+ {
+  "cle": "duo:8f6ffa84b862696e58ac925c172d29dc:1",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "8f6ffa84b862696e58ac925c172d29dc",
+    "date": "2027-01-02T20:00:00Z",
+    "domicile": "Lorient",
+    "exterieur": "Auxerre",
+    "championnat": "Ligue 1",
+    "pari": "Victoire Lorient",
+    "cote": 1.67,
+    "proba": 0.5509,
+    "court": "1",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876364"
+    },
+    "p_marche": 0.5468,
+    "sim_d1": -0.0737,
+    "p_espn_matin": 0.5452,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.67,
+  "proba": 0.5509,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "attente",
+   "confiance": null,
+   "p_pinnacle": 0.5509,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force"
+  ]
+ },
+ {
+  "cle": "bonus:24b0001e0f61d0669a43906bf86fe4ee:2",
+  "jour": "2027-01-02",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "24b0001e0f61d0669a43906bf86fe4ee",
+    "date": "2027-01-02T18:00:00Z",
+    "domicile": "Montpellier",
+    "exterieur": "Guingamp",
+    "championnat": "Ligue 2",
+    "pari": "Victoire Guingamp",
+    "cote": 3.7,
+    "proba": 0.2534,
+    "court": "2",
+    "espn": {
+     "ligue": "fra.2",
+     "id": "401876658"
+    },
+    "p_marche": 0.2573,
+    "sim_d1": 0.0131,
+    "p_espn_matin": 0.2582,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "serie_noire",
+     "bas_contre_haut"
+    ]
+   }
+  ],
+  "cote": 3.7,
+  "proba": 0.2534,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2534,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": null,
+   "accord": "attente"
+  },
+  "bonus_type": "rembourse"
+ },
+ {
+  "cle": "bonus:548e3a827dcbe0ca258fc8b87c6cf651:N",
+  "jour": "2027-01-02",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+    "date": "2027-01-02T17:00:00Z",
+    "domicile": "AS Roma",
+    "exterieur": "Frosinone",
+    "championnat": "Serie A",
+    "pari": "Match nul",
+    "cote": 5.4,
+    "proba": 0.1742,
+    "court": "N",
+    "espn": {
+     "ligue": "ita.1",
+     "id": "401875076"
+    },
+    "p_marche": 0.1746,
+    "sim_d1": -0.0054,
+    "p_espn_matin": 0.1746,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 5.4,
+  "proba": 0.1742,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.1742,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": null,
+   "accord": "attente"
+  },
+  "bonus_type": "freebet"
+ },
+ {
+  "cle": "crible:d7939407193e41593b064847154bcb03:1",
+  "jour": "2027-01-02",
+  "cat": "crible",
+  "jambes": [
+   {
+    "id": "d7939407193e41593b064847154bcb03",
+    "date": "2027-01-02T17:30:00Z",
+    "domicile": "Real Valladolid CF",
+    "exterieur": "Burgos CF",
+    "championnat": "Liga 2",
+    "pari": "Victoire Real Valladolid CF",
+    "cote": 1.69,
+    "proba": 0.5813,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401882284"
+    },
+    "p_marche": 0.496,
+    "sim_d1": -0.0491,
+    "p_espn_matin": 0.4867,
+    "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
+    "traits": [
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.69,
+  "proba": 0.5813,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "p_pinnacle": 0.4938,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bons": []
+ },
+ {
+  "cle": "crible:ffc65ae8ead9100f9beb4b2f1733b70f:1",
+  "jour": "2027-01-02",
+  "cat": "crible",
+  "jambes": [
+   {
+    "id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+    "date": "2027-01-02T15:00:00Z",
+    "domicile": "Sunderland",
+    "exterieur": "Hull City",
+    "championnat": "Premier League",
+    "pari": "Victoire Sunderland",
+    "cote": 1.93,
+    "proba": 0.4938,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879178"
+    },
+    "p_marche": 0.4561,
+    "sim_d1": -0.1298,
+    "traits": [
+     "fragile_domicile",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.93,
+  "proba": 0.4938,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "p_pinnacle": null,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": null,
+   "accord": "non",
+   "pourquoi": "pas de cote Pinnacle"
+  },
+  "bons": []
+ },
+ {
+  "cle": "prudence:da0fa9622f3aa2d6a16348bef7819c92",
+  "jour": "2026-12-27",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "da0fa9622f3aa2d6a16348bef7819c92",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Cremonese",
+    "exterieur": "Ascoli",
+    "championnat": "Serie B",
+    "pari": "Nul ou Cremonese",
+    "cote": 1.22,
+    "proba": 0.7371,
+    "court": "1N",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899475"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.22,
+  "proba": 0.7371,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.4
+ },
+ {
+  "cle": "prudence:5b77e0ab68cd14c04418de52484a4195",
+  "jour": "2026-12-27",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "5b77e0ab68cd14c04418de52484a4195",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Arezzo",
+    "exterieur": "Vicenza",
+    "championnat": "Serie B",
+    "pari": "Nul ou Arezzo",
+    "cote": 1.18,
+    "proba": 0.7435,
+    "court": "1N",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899479"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.18,
+  "proba": 0.7435,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.4
+ },
+ {
+  "cle": "prudence:006f403d9c9e9fa3b26adeff75ad3051",
+  "jour": "2026-12-27",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "006f403d9c9e9fa3b26adeff75ad3051",
+    "date": "2026-12-27T12:30:00Z",
+    "domicile": "Anderlecht",
+    "exterieur": "Sint Truiden",
+    "championnat": "Pro League",
+    "pari": "Nul ou Anderlecht",
+    "cote": 1.22,
+    "proba": 0.7552,
+    "court": "1N",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878901"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.22,
+  "proba": 0.7552,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.1
+ },
+ {
+  "cle": "prudence_combi:2026-12-27",
+  "jour": "2026-12-27",
+  "cat": "prudence_combi",
+  "jambes": [
+   {
+    "id": "5b77e0ab68cd14c04418de52484a4195",
+    "date": "2026-12-27T14:00:00Z",
+    "domicile": "Arezzo",
+    "exterieur": "Vicenza",
+    "championnat": "Serie B",
+    "pari": "Nul ou Arezzo",
+    "cote": 1.18,
+    "proba": 0.7435,
+    "court": "1N",
+    "espn": {
+     "ligue": "ita.2",
+     "id": "401899479"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "006f403d9c9e9fa3b26adeff75ad3051",
+    "date": "2026-12-27T12:30:00Z",
+    "domicile": "Anderlecht",
+    "exterieur": "Sint Truiden",
+    "championnat": "Pro League",
+    "pari": "Nul ou Anderlecht",
+    "cote": 1.22,
+    "proba": 0.7552,
+    "court": "1N",
+    "espn": {
+     "ligue": "bel.1",
+     "id": "401878901"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 1.43,
+  "proba": 0.5615,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
  }
 ]

@@ -2443,8 +2443,8 @@
   "proba": 0.2317,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "d922f07d0e54f5fa9b184e49187b4d6d",
@@ -2454,7 +2454,10 @@
     "exterieur": "Watford",
     "pari": "Victoire Portsmouth",
     "court": "1",
-    "cote": 1.86
+    "cote": 1.86,
+    "res": "N",
+    "score": "4-4",
+    "ok": false
    },
    {
     "id": "7293a091d976ef1067669bffde13cd7a",
@@ -2464,7 +2467,42 @@
     "exterieur": "Westerlo",
     "pari": "Victoire Leuven",
     "court": "1",
-    "cote": 1.93
+    "cote": 1.93,
+    "res": "N",
+    "score": "0-0",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "jour": "2026-12-27",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.78,
+  "proba": 0.3151,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "sport_key": "soccer_epl",
+    "date": "2026-12-27T16:30:00Z",
+    "domicile": "Manchester United",
+    "exterieur": "Nottingham Forest",
+    "pari": "Victoire Manchester United",
+    "court": "1",
+    "cote": 2.03
+   },
+   {
+    "id": "66cb0f1b125af7ca4659af3183762b24",
+    "sport_key": "soccer_epl",
+    "date": "2026-12-27T19:00:00Z",
+    "domicile": "Crystal Palace",
+    "exterieur": "Arsenal",
+    "pari": "Victoire Arsenal",
+    "court": "2",
+    "cote": 1.37
    }
   ]
  }

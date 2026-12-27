@@ -1,11 +1,5 @@
 [
  {
-  "jour": "2026-12-26",
-  "matchs": 25,
-  "value_bets": 0,
-  "combines": []
- },
- {
   "jour": "2026-12-27",
   "matchs": 17,
   "value_bets": 0,
@@ -13,32 +7,32 @@
    [
     "mixte_gros",
     null,
-    10.5,
-    0.1
+    6.48,
+    0.162
    ],
    [
     "gros",
     false,
-    7.53,
-    0.084
+    7.56,
+    0.097
    ],
    [
     "gros",
     false,
-    7.11,
-    0.096
+    8.68,
+    0.078
    ],
    [
     "equilibre",
     false,
-    2.35,
-    0.35
+    2.78,
+    0.315
    ],
    [
     "buts",
     null,
-    4.13,
-    0.254
+    2.74,
+    0.384
    ]
   ]
  },
@@ -54,40 +48,10 @@
   "value_bets": 0,
   "combines": [
    [
-    "mixte_gros",
+    "buts",
     null,
-    6.38,
-    0.165
-   ],
-   [
-    "mixte_gros",
-    null,
-    10.22,
-    0.103
-   ],
-   [
-    "gros",
-    false,
-    5.91,
-    0.112
-   ],
-   [
-    "gros",
-    false,
-    7.03,
-    0.094
-   ],
-   [
-    "prudent",
-    false,
-    1.64,
-    0.47
-   ],
-   [
-    "mixte",
-    null,
-    3.52,
-    0.299
+    3.0,
+    0.35
    ]
   ]
  },
@@ -95,7 +59,26 @@
   "jour": "2026-12-30",
   "matchs": 8,
   "value_bets": 0,
-  "combines": []
+  "combines": [
+   [
+    "mixte_gros",
+    null,
+    7.32,
+    0.143
+   ],
+   [
+    "gros",
+    false,
+    7.0,
+    0.111
+   ],
+   [
+    "mixte",
+    null,
+    3.78,
+    0.278
+   ]
+  ]
  },
  {
   "jour": "2026-12-31",
@@ -120,42 +103,54 @@
   "jour": "2027-01-01",
   "matchs": 12,
   "value_bets": 0,
+  "combines": []
+ },
+ {
+  "jour": "2027-01-02",
+  "matchs": 25,
+  "value_bets": 0,
   "combines": [
    [
     "mixte_gros",
     null,
-    8.34,
-    0.126
+    8.93,
+    0.118
+   ],
+   [
+    "mixte_gros",
+    null,
+    9.79,
+    0.107
    ],
    [
     "gros",
     false,
-    5.65,
-    0.117
+    6.78,
+    0.104
    ],
    [
     "gros",
     false,
-    5.0,
-    0.131
+    7.61,
+    0.093
    ],
    [
-    "equilibre",
+    "gros",
     false,
-    3.36,
-    0.226
+    4.8,
+    0.137
    ],
    [
     "prudent",
     false,
-    1.66,
-    0.461
+    1.6,
+    0.518
    ],
    [
     "mixte",
     null,
-    3.46,
-    0.303
+    2.86,
+    0.367
    ]
   ]
  }

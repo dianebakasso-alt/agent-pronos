@@ -1,5 +1,5 @@
 {
- "quand": "2026-12-26T22:21+00:00",
+ "quand": "2026-12-27T05:56+00:00",
  "signaux": {
   "ecartes": [
    {
@@ -257,7 +257,72 @@
   }
  },
  "autopsie_hier": {
-  "jour": "2026-12-25",
-  "pertes": []
+  "jour": "2026-12-26",
+  "pertes": [
+   {
+    "cat": "maison",
+    "match": "West Ham United – Norwich City",
+    "pari": "Victoire West Ham United",
+    "score": "1-1",
+    "cote": 1.66,
+    "signaux": [
+     {
+      "signal": "force_contre",
+      "nom": "favori contredit par la note de force",
+      "etat": "en observation",
+      "bilan": "9 sur 14 (+13 %)"
+     }
+    ],
+    "lecon": "aucun signal perdant connu : sans doute le hasard du match"
+   },
+   {
+    "cat": "duo",
+    "match": "Hull City – Liverpool",
+    "pari": "Victoire Liverpool",
+    "score": "1-1",
+    "cote": 1.51,
+    "signaux": [
+     {
+      "signal": "force_contre",
+      "nom": "favori contredit par la note de force",
+      "etat": "en observation",
+      "bilan": "9 sur 14 (+13 %)"
+     }
+    ],
+    "lecon": "aucun signal perdant connu : sans doute le hasard du match"
+   },
+   {
+    "cat": "duo",
+    "match": "Wolverhampton Wanderers – Swansea City",
+    "pari": "Victoire Wolverhampton Wanderers",
+    "score": "2-2",
+    "cote": 1.48,
+    "signaux": [
+     {
+      "signal": "doute_ia",
+      "nom": "doute de l'IA sur le match",
+      "etat": "en observation",
+      "bilan": "24 sur 45 (-4 %)"
+     }
+    ],
+    "lecon": "signal qui fait déjà perdre sur le carnet : doute de l'IA sur le match (24 sur 45 (-4 %))"
+   },
+   {
+    "cat": "duo",
+    "match": "Ipswich Town – Brentford",
+    "pari": "Victoire Brentford",
+    "score": "0-0",
+    "cote": 1.58,
+    "signaux": [
+     {
+      "signal": "doute_ia",
+      "nom": "doute de l'IA sur le match",
+      "etat": "en observation",
+      "bilan": "24 sur 45 (-4 %)"
+     }
+    ],
+    "lecon": "signal qui fait déjà perdre sur le carnet : doute de l'IA sur le match (24 sur 45 (-4 %))"
+   }
+  ]
  }
 }

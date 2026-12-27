@@ -5812,5 +5812,107 @@
    "N": 4.8,
    "2": 1.51
   }
+ },
+ "006f403d9c9e9fa3b26adeff75ad3051": {
+  "jour": "2026-12-27",
+  "domicile": "Anderlecht",
+  "exterieur": "Sint Truiden",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5151,
+   "N": 0.2401,
+   "2": 0.2448
+  },
+  "cotes": {
+   "1": 1.79,
+   "N": 3.8,
+   "2": 3.58
+  }
+ },
+ "f33d44439415cb0af0e83757a222d3fe": {
+  "jour": "2026-12-27",
+  "domicile": "US Catanzaro 1929",
+  "exterieur": "Empoli",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5244,
+   "N": 0.2481,
+   "2": 0.2275
+  },
+  "cotes": {
+   "1": 1.62,
+   "N": 3.58,
+   "2": 4.1
+  }
+ },
+ "35e5fdddd98872b3c4efe4a58ce46563": {
+  "jour": "2026-12-27",
+  "domicile": "Coventry City",
+  "exterieur": "Chelsea",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2007,
+   "N": 0.2321,
+   "2": 0.5672
+  },
+  "cotes": {
+   "1": 4.75,
+   "N": 4.0,
+   "2": 1.66
+  }
+ },
+ "ef33d9bf7ff5f3c06cca2b6781dd096d": {
+  "jour": "2026-12-27",
+  "domicile": "Genk",
+  "exterieur": "Lommel SK",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.6944,
+   "N": 0.1758,
+   "2": 0.1299
+  },
+  "cotes": {
+   "1": 1.33,
+   "N": 5.1,
+   "2": 6.6
+  }
+ },
+ "5b74cd66d034e40568553b0e702b69f1": {
+  "jour": "2026-12-27",
+  "domicile": "Manchester United",
+  "exterieur": "Nottingham Forest",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.4627,
+   "N": 0.2557,
+   "2": 0.2816
+  },
+  "cotes": {
+   "1": 2.03,
+   "N": 3.73,
+   "2": 3.32
+  }
+ },
+ "66cb0f1b125af7ca4659af3183762b24": {
+  "jour": "2026-12-27",
+  "domicile": "Crystal Palace",
+  "exterieur": "Arsenal",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.1269,
+   "N": 0.1923,
+   "2": 0.6808
+  },
+  "cotes": {
+   "1": 6.9,
+   "N": 4.9,
+   "2": 1.37
+  }
  }
 }

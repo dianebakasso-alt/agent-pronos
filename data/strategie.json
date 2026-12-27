@@ -1,44 +1,163 @@
 {
- "jour": "2026-12-26",
+ "jour": "2026-12-27",
  "budget": 10.0,
- "engage": 0,
- "reserve": 10.0,
- "bataille": null,
- "candidat_bataille": null,
- "plan": [],
+ "engage": 5.0,
+ "reserve": 5.0,
+ "bataille": {
+  "cle": "buts:2026-12-27",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 2.74,
+  "proba": 0.3839,
+  "retour": 1.05,
+  "avis": "joue",
+  "eviter": [],
+  "terrain_n": 39,
+  "terrain_roi": 0.023,
+  "ids": [
+   "ed51126bb981ccdc5f5eb1ce0a811f95",
+   "5b74cd66d034e40568553b0e702b69f1"
+  ],
+  "matchs": [
+   {
+    "nom": "Südtirol–Carrarese",
+    "pari": "Les 2 ne marquent pas",
+    "debut": "2026-12-27T14:00:00Z"
+   },
+   {
+    "nom": "Manchester United–Nottingham Forest",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-27T16:30:00Z"
+   }
+  ],
+  "debut": "2026-12-27T14:00:00Z",
+  "refus": null,
+  "role": "bataille",
+  "mise": 5.0
+ },
+ "candidat_bataille": {
+  "cle": "buts:2026-12-27",
+  "nom": "Buts",
+  "style": "buts",
+  "cote": 2.74,
+  "proba": 0.3839,
+  "retour": 1.05,
+  "avis": "joue",
+  "eviter": [],
+  "terrain_n": 39,
+  "terrain_roi": 0.023,
+  "ids": [
+   "ed51126bb981ccdc5f5eb1ce0a811f95",
+   "5b74cd66d034e40568553b0e702b69f1"
+  ],
+  "matchs": [
+   {
+    "nom": "Südtirol–Carrarese",
+    "pari": "Les 2 ne marquent pas",
+    "debut": "2026-12-27T14:00:00Z"
+   },
+   {
+    "nom": "Manchester United–Nottingham Forest",
+    "pari": "Les 2 équipes marquent",
+    "debut": "2026-12-27T16:30:00Z"
+   }
+  ],
+  "debut": "2026-12-27T14:00:00Z",
+  "refus": null
+ },
+ "plan": [
+  {
+   "cle": "buts:2026-12-27",
+   "nom": "Buts",
+   "style": "buts",
+   "cote": 2.74,
+   "proba": 0.3839,
+   "retour": 1.05,
+   "avis": "joue",
+   "eviter": [],
+   "terrain_n": 39,
+   "terrain_roi": 0.023,
+   "ids": [
+    "ed51126bb981ccdc5f5eb1ce0a811f95",
+    "5b74cd66d034e40568553b0e702b69f1"
+   ],
+   "matchs": [
+    {
+     "nom": "Südtirol–Carrarese",
+     "pari": "Les 2 ne marquent pas",
+     "debut": "2026-12-27T14:00:00Z"
+    },
+    {
+     "nom": "Manchester United–Nottingham Forest",
+     "pari": "Les 2 équipes marquent",
+     "debut": "2026-12-27T16:30:00Z"
+    }
+   ],
+   "debut": "2026-12-27T14:00:00Z",
+   "refus": null,
+   "role": "bataille",
+   "mise": 5.0
+  }
+ ],
  "retraite": false,
  "semaine": 0,
- "ecartes": [],
- "favoris": [],
- "avance": [
+ "ecartes": [
   {
-   "jour": "2026-12-27",
-   "nom_jour": "dimanche",
-   "coup": {
-    "nom": "Buts",
-    "cote": 4.13,
-    "proba": 0.2545,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Anderlecht–Sint Truiden",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-27T12:30:00Z"
-     },
-     {
-      "nom": "Genk–Lommel SK",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-27T15:00:00Z"
-     },
-     {
-      "nom": "Südtirol–Carrarese",
-      "pari": "Les 2 ne marquent pas",
-      "debut": "2026-12-27T14:00:00Z"
-     }
-    ],
-    "debut": "2026-12-27T12:30:00Z"
-   }
+   "nom": "Mixte gros gain",
+   "cote": 6.48,
+   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
   },
+  {
+   "nom": "Équilibré",
+   "cote": 2.78,
+   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
+  },
+  {
+   "nom": "Gros gain",
+   "cote": 7.56,
+   "raison": "l'analyste passe"
+  },
+  {
+   "nom": "Gros gain n°2",
+   "cote": 8.68,
+   "raison": "ce type de ticket perd sur la durée (-14 %)"
+  },
+  {
+   "nom": "Système 2 sur 3",
+   "cote": 1.85,
+   "raison": "l'analyste passe"
+  }
+ ],
+ "favoris": [
+  {
+   "nom": "Cremonese–Ascoli",
+   "pari": "Nul ou Cremonese",
+   "note": 7.4,
+   "cote": 1.22,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.737,
+   "debut": "2026-12-27T14:00:00Z"
+  },
+  {
+   "nom": "Arezzo–Vicenza",
+   "pari": "Nul ou Arezzo",
+   "note": 7.4,
+   "cote": 1.18,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.743,
+   "debut": "2026-12-27T14:00:00Z"
+  },
+  {
+   "nom": "Anderlecht–Sint Truiden",
+   "pari": "Nul ou Anderlecht",
+   "note": 7.1,
+   "cote": 1.22,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.755,
+   "debut": "2026-12-27T12:30:00Z"
+  }
+ ],
+ "avance": [
   {
    "jour": "2026-12-28",
    "nom_jour": "lundi",
@@ -48,34 +167,52 @@
    "jour": "2026-12-29",
    "nom_jour": "mardi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.52,
-    "proba": 0.2986,
+    "nom": "Buts",
+    "cote": 3.0,
+    "proba": 0.3499,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Middlesbrough–Bolton Wanderers",
-      "pari": "Victoire Middlesbrough",
-      "debut": "2026-12-29T19:45:00Z"
-     },
-     {
-      "nom": "Birmingham City–Cardiff City",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-29T20:00:00Z"
-     },
-     {
-      "nom": "Southampton–West Ham United",
+      "nom": "Everton–Manchester City",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-29T20:15:00Z"
+     },
+     {
+      "nom": "Tottenham Hotspur–Brighton and Hove Albion",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-29T19:30:00Z"
      }
     ],
-    "debut": "2026-12-29T19:45:00Z"
+    "debut": "2026-12-29T19:30:00Z"
    }
   },
   {
    "jour": "2026-12-30",
    "nom_jour": "mercredi",
-   "coup": null
+   "coup": {
+    "nom": "Mixte",
+    "cote": 3.78,
+    "proba": 0.2779,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Fulham–Arsenal",
+      "pari": "Victoire Arsenal",
+      "debut": "2026-12-30T19:30:00Z"
+     },
+     {
+      "nom": "Aston Villa–Liverpool",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-30T20:15:00Z"
+     },
+     {
+      "nom": "Ipswich Town–Chelsea",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2026-12-30T20:15:00Z"
+     }
+    ],
+    "debut": "2026-12-30T19:30:00Z"
+   }
   },
   {
    "jour": "2026-12-31",
@@ -103,33 +240,38 @@
   {
    "jour": "2027-01-01",
    "nom_jour": "vendredi",
+   "coup": null
+  },
+  {
+   "jour": "2027-01-02",
+   "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.46,
-    "proba": 0.3031,
+    "cote": 2.86,
+    "proba": 0.3667,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Middlesbrough–Preston North End",
-      "pari": "Victoire Middlesbrough",
-      "debut": "2027-01-01T15:00:00Z"
+      "nom": "Espanyol–Barcelona",
+      "pari": "Victoire Barcelona",
+      "debut": "2027-01-02T20:00:00Z"
      },
      {
-      "nom": "Southampton–Cardiff City",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2027-01-01T15:00:00Z"
+      "nom": "AS Roma–Frosinone",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2027-01-02T17:00:00Z"
      },
      {
-      "nom": "Bristol City–West Ham United",
+      "nom": "Fiorentina–Lazio",
       "pari": "Les 2 équipes marquent",
-      "debut": "2027-01-01T15:00:00Z"
+      "debut": "2027-01-02T14:00:00Z"
      }
     ],
-    "debut": "2027-01-01T15:00:00Z"
+    "debut": "2027-01-02T14:00:00Z"
    }
   }
  ],
- "conseil_avance": "le prochain bon coup est dimanche : garde tes munitions pour lui",
+ "conseil_avance": "rien de mieux dans les prochains jours : le coup du jour est le bon",
  "reste_semaine": 70.0,
  "favoris_bilan": {
   "n": 196,
@@ -256,7 +398,20 @@
      "debut": "2026-12-19T04:00:00Z"
     }
    ]
+  },
+  {
+   "jour": "2026-12-27",
+   "lignes": [
+    {
+     "cle": "buts:2026-12-27",
+     "nom": "Buts",
+     "role": "bataille",
+     "mise": 5.0,
+     "cote": 2.74,
+     "debut": "2026-12-27T14:00:00Z"
+    }
+   ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est dimanche : garde tes munitions pour lui."
+ "phrase": "⚔️ Bataille du jour : Buts (cote 2,74 : Südtirol, Manchester United), 5 €, avant 15 h. 🔭 Rien de mieux dans les prochains jours : le coup du jour est le bon."
 }
