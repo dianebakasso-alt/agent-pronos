@@ -1241,7 +1241,7 @@ def main():
                 pr = x.get("proba") or 0
                 if pr < CHANCES_MIN:
                     x["faute"] = list(x.get("faute") or []) + [
-                        f"chances sous 60 % : {pr * 100:.0f} % selon les bookmakers (règle du 27/12 : on marche avec le papier)"]
+                        f"chances sous 60 % : {int(pr * 100)} % selon les bookmakers (règle du 27/12 : on marche avec le papier)"]
                     x["prix_ok"] = False
                     if "jouer" in x:
                         x["jouer"] = False
