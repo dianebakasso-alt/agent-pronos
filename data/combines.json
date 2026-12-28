@@ -2481,8 +2481,8 @@
   "proba": 0.3151,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "perdu",
+  "gain": -10,
   "jambes": [
    {
     "id": "5b74cd66d034e40568553b0e702b69f1",
@@ -2492,7 +2492,10 @@
     "exterieur": "Nottingham Forest",
     "pari": "Victoire Manchester United",
     "court": "1",
-    "cote": 2.03
+    "cote": 2.03,
+    "res": "1",
+    "score": "2-0",
+    "ok": true
    },
    {
     "id": "66cb0f1b125af7ca4659af3183762b24",
@@ -2502,7 +2505,10 @@
     "exterieur": "Arsenal",
     "pari": "Victoire Arsenal",
     "court": "2",
-    "cote": 1.37
+    "cote": 1.37,
+    "res": "N",
+    "score": "1-1",
+    "ok": false
    }
   ]
  }

@@ -21,12 +21,19 @@
    "z": 1.3,
    "facteur": 0.863
   },
+  "type_champ:1|Serie B": {
+   "n": 31,
+   "reel": 0.355,
+   "annonce": 0.464,
+   "z": 1.24,
+   "facteur": 0.822
+  },
   "type_champ:1|Liga Portugal": {
-   "n": 23,
-   "reel": 0.435,
-   "annonce": 0.575,
-   "z": 1.42,
-   "facteur": 0.83
+   "n": 24,
+   "reel": 0.458,
+   "annonce": 0.572,
+   "z": 1.17,
+   "facteur": 0.86
   },
   "champ:J1 League": {
    "n": 23,
@@ -41,10 +48,11 @@
  "lecons": [
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
-  "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (43% réels pour 57%), probabilités baissées de 17 %.",
+  "🔧 Corrigé : Victoire à domicile en Serie B annoncé trop haut (35% réels pour 46%), probabilités baissées de 18 %.",
+  "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (46% réels pour 57%), probabilités baissées de 14 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 251 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 272 paris simulés déjà réglés)."
  ],
  "ecartes": [
   {
@@ -176,8 +184,8 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 2039,
+ "n_paris": 2063,
  "jour": "2026-12-28",
- "maj": "2026-12-28T05:55:59.039131+00:00",
+ "maj": "2026-12-28T13:42:43.659995+00:00",
  "tickets_du_jour": []
 }
