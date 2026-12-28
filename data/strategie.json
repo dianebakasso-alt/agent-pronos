@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-27",
+ "jour": "2026-12-28",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -8,60 +8,21 @@
  "plan": [],
  "retraite": false,
  "semaine": 0,
- "ecartes": [
-  {
-   "nom": "Équilibré",
-   "cote": 2.78,
-   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
-  },
-  {
-   "nom": "Mixte",
-   "cote": 4.36,
-   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
-  },
-  {
-   "nom": "Buts",
-   "cote": 2.91,
-   "raison": "l'IA dit d'éviter Crystal Palace–Arsenal"
-  }
- ],
+ "ecartes": [],
  "favoris": [],
  "avance": [
   {
-   "jour": "2026-12-28",
-   "nom_jour": "lundi",
-   "coup": null
-  },
-  {
    "jour": "2026-12-29",
    "nom_jour": "mardi",
-   "coup": {
-    "nom": "Buts",
-    "cote": 3.0,
-    "proba": 0.3499,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Everton–Manchester City",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-29T20:15:00Z"
-     },
-     {
-      "nom": "Tottenham Hotspur–Brighton and Hove Albion",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-29T19:30:00Z"
-     }
-    ],
-    "debut": "2026-12-29T19:30:00Z"
-   }
+   "coup": null
   },
   {
    "jour": "2026-12-30",
    "nom_jour": "mercredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.78,
-    "proba": 0.2779,
+    "cote": 3.74,
+    "proba": 0.2809,
     "retour": 1.05,
     "matchs": [
      {
@@ -86,25 +47,7 @@
   {
    "jour": "2026-12-31",
    "nom_jour": "jeudi",
-   "coup": {
-    "nom": "Buts",
-    "cote": 2.66,
-    "proba": 0.3942,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Al-Kholood–Al-Hazem",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-31T15:10:00Z"
-     },
-     {
-      "nom": "Al-Ittihad–Al-Taawoun",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-31T17:00:00Z"
-     }
-    ],
-    "debut": "2026-12-31T15:10:00Z"
-   }
+   "coup": null
   },
   {
    "jour": "2027-01-01",
@@ -116,49 +59,54 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.86,
-    "proba": 0.3667,
+    "cote": 2.33,
+    "proba": 0.4511,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Espanyol–Barcelona",
-      "pari": "Victoire Barcelona",
-      "debut": "2027-01-02T20:00:00Z"
+      "nom": "Arsenal–Ipswich Town",
+      "pari": "Victoire Arsenal",
+      "debut": "2027-01-02T15:00:00Z"
      },
      {
-      "nom": "AS Roma–Frosinone",
+      "nom": "Al-Qadsiah–Al-Khaleej",
       "pari": "Plus de 2,5 buts",
-      "debut": "2027-01-02T17:00:00Z"
+      "debut": "2027-01-02T16:30:00Z"
      },
      {
-      "nom": "Fiorentina–Lazio",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2027-01-02T14:00:00Z"
+      "nom": "Espanyol–Barcelona",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2027-01-02T20:00:00Z"
      }
     ],
-    "debut": "2027-01-02T14:00:00Z"
+    "debut": "2027-01-02T15:00:00Z"
    }
+  },
+  {
+   "jour": "2027-01-03",
+   "nom_jour": "dimanche",
+   "coup": null
   }
  ],
- "conseil_avance": "le prochain bon coup est mardi : garde tes munitions pour lui",
+ "conseil_avance": "le prochain bon coup est mercredi : garde tes munitions pour lui",
  "reste_semaine": 70.0,
  "favoris_bilan": {
-  "n": 196,
-  "gagnes": 149,
-  "roi": -0.073
+  "n": 199,
+  "gagnes": 152,
+  "roi": -0.069
  },
  "bilan": {
   "plan": {
-   "n": 6,
+   "n": 7,
    "gagnes": 1,
-   "mises": 27.5,
-   "gains": -15.35
+   "mises": 32.5,
+   "gains": -20.35
   },
   "bataille": {
-   "n": 5,
+   "n": 6,
    "gagnes": 1,
-   "mises": 25.0,
-   "gains": -12.85
+   "mises": 30.0,
+   "gains": -17.85
   }
  },
  "historique": [
@@ -277,10 +225,12 @@
      "role": "bataille",
      "mise": 5.0,
      "cote": 2.74,
-     "debut": "2026-12-27T14:00:00Z"
+     "debut": "2026-12-27T14:00:00Z",
+     "statut": "perdu",
+     "gain": -5.0
     }
    ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mardi : garde tes munitions pour lui."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mercredi : garde tes munitions pour lui."
 }

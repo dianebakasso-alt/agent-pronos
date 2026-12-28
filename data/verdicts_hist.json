@@ -6016,5 +6016,56 @@
    "N": 3.98,
    "2": 4.75
   }
+ },
+ "85f79b3f855635cf843b25a46139b0d8": {
+  "jour": "2026-12-28",
+  "domicile": "CS Maritimo",
+  "exterieur": "Braga",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.1546,
+   "N": 0.2461,
+   "2": 0.5676
+  },
+  "cotes": {
+   "1": 4.75,
+   "N": 3.73,
+   "2": 1.61
+  }
+ },
+ "c8d41176481689263151f32863984f04": {
+  "jour": "2026-12-28",
+  "domicile": "Gil Vicente",
+  "exterieur": "Arouca",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.3763,
+   "N": 0.2863,
+   "2": 0.2603
+  },
+  "cotes": {
+   "1": 2.02,
+   "N": 3.17,
+   "2": 3.45
+  }
+ },
+ "fdb2a62776da25e9c6cfea171b08cec0": {
+  "jour": "2026-12-28",
+  "domicile": "FC Porto",
+  "exterieur": "Nacional",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.7162,
+   "N": 0.0936,
+   "2": 0.0436
+  },
+  "cotes": {
+   "1": 1.07,
+   "N": 8.75,
+   "2": 19.5
+  }
  }
 }

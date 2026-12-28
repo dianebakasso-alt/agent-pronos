@@ -44,25 +44,9 @@
   "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (43% réels pour 57%), probabilités baissées de 17 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 250 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 251 paris simulés déjà réglés)."
  ],
  "ecartes": [
-  {
-   "pari": "Cesena FC - Pisa : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "KV Mechelen - SV Zulte-Waregem : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Sampdoria - Hellas Verona : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Crystal Palace - Arsenal : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
   {
    "pari": "CS Maritimo - Braga : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
@@ -77,6 +61,10 @@
   },
   {
    "pari": "Hull City - Leeds United : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Bristol City - Stoke City : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -108,10 +96,6 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Estoril - Alverca : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Aston Villa - Liverpool : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -120,7 +104,15 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Estoril - Alverca : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Millwall - Wolverhampton Wanderers : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Neom - Al-Ahli : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -132,11 +124,23 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Al-Nassr - Al-Hilal : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Burnley - Sheffield United : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Rayo Vallecano - Atlético Madrid : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
    "pari": "Fiorentina - Lazio : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Diriyah Club - Al-Shabab : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -166,122 +170,14 @@
   {
    "pari": "Espanyol - Barcelona : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Moreirense FC - Académico de Viseu : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 2038,
- "jour": "2026-12-27",
- "maj": "2026-12-27T14:34:37.234080+00:00",
- "tickets_du_jour": [
-  {
-   "style": "equilibre",
-   "nom": "Équilibré",
-   "num": 1,
-   "cote": 2.78,
-   "chance": 0.315,
-   "retour": 0.876,
-   "conseille": false,
-   "raison": "Le meilleur rapport valeur / chance du jour.",
-   "jambes": [
-    {
-     "id": "5b74cd66d034e40568553b0e702b69f1",
-     "match": "Manchester United - Nottingham Forest",
-     "debut": "2026-12-27T16:30:00Z",
-     "pari": "Victoire Manchester United",
-     "proba": 0.463,
-     "proba_marche": 0.463,
-     "pourquoi_perdre": {
-      "rouge": 0.189,
-      "penalty": 0.134,
-      "jour_sans": 0.272
-     }
-    },
-    {
-     "id": "66cb0f1b125af7ca4659af3183762b24",
-     "match": "Crystal Palace - Arsenal",
-     "debut": "2026-12-27T19:00:00Z",
-     "pari": "Victoire Arsenal",
-     "proba": 0.681,
-     "proba_marche": 0.681,
-     "pourquoi_perdre": {
-      "rouge": 0.023,
-      "penalty": 0.112,
-      "jour_sans": 0.312
-     }
-    }
-   ]
-  },
-  {
-   "style": "mixte",
-   "nom": "Mixte",
-   "num": 1,
-   "cote": 4.36,
-   "chance": 0.241,
-   "retour": 1.05,
-   "conseille": false,
-   "raison": "Un favori + des paris de buts sur d'autres matchs.",
-   "jambes": [
-    {
-     "id": "66cb0f1b125af7ca4659af3183762b24",
-     "match": "Crystal Palace - Arsenal",
-     "debut": "2026-12-27T19:00:00Z",
-     "pari": "Victoire Arsenal",
-     "proba": 0.681,
-     "proba_marche": 0.681,
-     "pourquoi_perdre": {
-      "rouge": 0.023,
-      "penalty": 0.112,
-      "jour_sans": 0.312
-     }
-    },
-    {
-     "id": "5b74cd66d034e40568553b0e702b69f1",
-     "match": "Manchester United - Nottingham Forest",
-     "debut": "2026-12-27T16:30:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.612,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    },
-    {
-     "id": "d82b64ce7620886067e5225b534eaf21",
-     "match": "Sampdoria - Hellas Verona",
-     "debut": "2026-12-27T18:30:00Z",
-     "pari": "Les 2 ne marquent pas",
-     "proba": 0.578,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    }
-   ]
-  },
-  {
-   "style": "buts",
-   "nom": "Buts",
-   "num": 1,
-   "cote": 2.91,
-   "chance": 0.36,
-   "retour": 1.05,
-   "conseille": false,
-   "raison": "2 à 3 paris de buts sur des matchs différents.",
-   "jambes": [
-    {
-     "id": "5b74cd66d034e40568553b0e702b69f1",
-     "match": "Manchester United - Nottingham Forest",
-     "debut": "2026-12-27T16:30:00Z",
-     "pari": "Les 2 équipes marquent",
-     "proba": 0.612,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    },
-    {
-     "id": "66cb0f1b125af7ca4659af3183762b24",
-     "match": "Crystal Palace - Arsenal",
-     "debut": "2026-12-27T19:00:00Z",
-     "pari": "Plus de 2,5 buts",
-     "proba": 0.588,
-     "proba_marche": null,
-     "pourquoi_perdre": null
-    }
-   ]
-  }
- ]
+ "n_paris": 2039,
+ "jour": "2026-12-28",
+ "maj": "2026-12-28T05:55:59.039131+00:00",
+ "tickets_du_jour": []
 }

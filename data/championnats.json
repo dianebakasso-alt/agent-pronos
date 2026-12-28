@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-27",
+ "jour": "2026-12-28",
  "regle": "jouable = au moins 15 paris réglés et rentabilité positive",
  "jouables": {
   "2. Bundesliga": {
@@ -90,12 +90,6 @@
    "roi": -0.024,
    "raison": "fait perdre"
   },
-  "Serie B": {
-   "n": 37,
-   "gagnes": 17,
-   "roi": -0.044,
-   "raison": "fait perdre"
-  },
   "Europa League": {
    "n": 54,
    "gagnes": 31,
@@ -114,6 +108,12 @@
    "roi": -0.061,
    "raison": "fait perdre"
   },
+  "Serie B": {
+   "n": 47,
+   "gagnes": 22,
+   "roi": -0.062,
+   "raison": "fait perdre"
+  },
   "Ligue 1": {
    "n": 77,
    "gagnes": 42,
@@ -124,12 +124,6 @@
    "n": 18,
    "gagnes": 12,
    "roi": -0.087,
-   "raison": "fait perdre"
-  },
-  "Pro League": {
-   "n": 68,
-   "gagnes": 37,
-   "roi": -0.088,
    "raison": "fait perdre"
   },
   "Eredivisie": {
@@ -151,9 +145,15 @@
    "raison": "pas encore assez de paris"
   },
   "Premier League": {
-   "n": 64,
-   "gagnes": 33,
-   "roi": -0.114,
+   "n": 67,
+   "gagnes": 35,
+   "roi": -0.098,
+   "raison": "fait perdre"
+  },
+  "Pro League": {
+   "n": 73,
+   "gagnes": 39,
+   "roi": -0.112,
    "raison": "fait perdre"
   },
   "A-League": {
@@ -162,16 +162,16 @@
    "roi": -0.121,
    "raison": "fait perdre"
   },
+  "Liga Portugal": {
+   "n": 42,
+   "gagnes": 23,
+   "roi": -0.201,
+   "raison": "fait perdre"
+  },
   "Allsvenskan": {
    "n": 17,
    "gagnes": 7,
    "roi": -0.223,
-   "raison": "fait perdre"
-  },
-  "Liga Portugal": {
-   "n": 41,
-   "gagnes": 22,
-   "roi": -0.227,
    "raison": "fait perdre"
   },
   "Liga Argentina": {

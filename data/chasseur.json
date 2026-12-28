@@ -1,13 +1,13 @@
 {
- "quand": "2026-12-27T14:34+00:00",
+ "quand": "2026-12-28T05:55+00:00",
  "signaux": {
   "ecartes": [
    {
     "nom": "favori confirmé par la note de force",
-    "n": 96,
-    "gagnes": 44,
-    "roi": -0.159,
-    "roi_sans": 0.132,
+    "n": 99,
+    "gagnes": 45,
+    "roi": -0.164,
+    "roi_sans": 0.126,
     "preuve": 2.5,
     "deux_moities": true,
     "deux_moities_bon": false,
@@ -20,12 +20,27 @@
   "bons": [],
   "bientot_faute": [
    {
+    "nom": "l'adversaire répond vite quand il encaisse",
+    "n": 29,
+    "gagnes": 12,
+    "roi": -0.237,
+    "roi_sans": 0.054,
+    "preuve": 1.6,
+    "deux_moities": true,
+    "deux_moities_bon": false,
+    "actif": false,
+    "bon": false,
+    "bientot": "faute",
+    "seuil": 2.5,
+    "cle": "ext_repond"
+   },
+   {
     "nom": "favori confirmé par la note de force + l'équipe qui reçoit se fait souvent rattraper quand elle mène",
-    "n": 51,
-    "gagnes": 23,
-    "roi": -0.171,
-    "roi_sans": 0.077,
-    "preuve": 1.7,
+    "n": 53,
+    "gagnes": 24,
+    "roi": -0.164,
+    "roi_sans": 0.067,
+    "preuve": 1.6,
     "deux_moities": true,
     "deux_moities_bon": false,
     "actif": false,
@@ -39,11 +54,11 @@
   "bientot_bon": [
    {
     "nom": "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire + l'équipe qui reçoit se fait souvent rattraper quand elle mène",
-    "n": 75,
-    "gagnes": 48,
-    "roi": 0.197,
-    "roi_sans": -0.031,
-    "preuve": -1.8,
+    "n": 76,
+    "gagnes": 49,
+    "roi": 0.208,
+    "roi_sans": -0.045,
+    "preuve": -2.1,
     "deux_moities": false,
     "deux_moities_bon": true,
     "actif": false,
@@ -54,28 +69,27 @@
     "cle": "forme_contre+dom_rattrapee"
    },
    {
-    "nom": "cote trop petite",
-    "n": 250,
-    "gagnes": 206,
-    "roi": 0.02,
-    "roi_sans": -0.041,
-    "preuve": -1.5,
+    "nom": "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire",
+    "n": 123,
+    "gagnes": 74,
+    "roi": 0.124,
+    "roi_sans": -0.055,
+    "preuve": -1.6,
     "deux_moities": false,
     "deux_moities_bon": true,
     "actif": false,
     "bon": false,
-    "seul_historique": true,
     "bientot": "bon",
     "seuil": 2.5,
-    "cle": "petite_cote"
+    "cle": "forme_contre"
    }
   ]
  },
  "controle": {
   "malgre_ia": {
-   "n": 13,
-   "gagnes": 9,
-   "roi": -0.128,
+   "n": 17,
+   "gagnes": 12,
+   "roi": -0.051,
    "active": false
   },
   "joues": {
@@ -84,9 +98,9 @@
    "roi": -0.061
   },
   "ecartes": {
-   "n": 63,
-   "gagnes": 34,
-   "roi": -0.197
+   "n": 75,
+   "gagnes": 40,
+   "roi": -0.147
   },
   "raisons": {
    "alerte « match piège »": {
@@ -112,10 +126,10 @@
     "a_surveiller": false
    },
    "championnat en pause": {
-    "n": 3,
-    "gagnes": 1,
-    "roi": -0.51,
-    "preuve": -0.9,
+    "n": 15,
+    "gagnes": 7,
+    "roi": -0.009,
+    "preuve": 0.1,
     "deux_moities": false,
     "regle_utilisatrice": true,
     "a_tort": false,
@@ -178,10 +192,10 @@
     "a_surveiller": false
    },
    "favori confirmé par la note de force": {
-    "n": 9,
-    "gagnes": 2,
-    "roi": -0.653,
-    "preuve": -2.3,
+    "n": 16,
+    "gagnes": 6,
+    "roi": -0.378,
+    "preuve": -1.3,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
@@ -257,72 +271,7 @@
   }
  },
  "autopsie_hier": {
-  "jour": "2026-12-26",
-  "pertes": [
-   {
-    "cat": "maison",
-    "match": "West Ham United – Norwich City",
-    "pari": "Victoire West Ham United",
-    "score": "1-1",
-    "cote": 1.66,
-    "signaux": [
-     {
-      "signal": "force_contre",
-      "nom": "favori contredit par la note de force",
-      "etat": "en observation",
-      "bilan": "9 sur 14 (+13 %)"
-     }
-    ],
-    "lecon": "aucun signal perdant connu : sans doute le hasard du match"
-   },
-   {
-    "cat": "duo",
-    "match": "Hull City – Liverpool",
-    "pari": "Victoire Liverpool",
-    "score": "1-1",
-    "cote": 1.51,
-    "signaux": [
-     {
-      "signal": "force_contre",
-      "nom": "favori contredit par la note de force",
-      "etat": "en observation",
-      "bilan": "9 sur 14 (+13 %)"
-     }
-    ],
-    "lecon": "aucun signal perdant connu : sans doute le hasard du match"
-   },
-   {
-    "cat": "duo",
-    "match": "Wolverhampton Wanderers – Swansea City",
-    "pari": "Victoire Wolverhampton Wanderers",
-    "score": "2-2",
-    "cote": 1.48,
-    "signaux": [
-     {
-      "signal": "doute_ia",
-      "nom": "doute de l'IA sur le match",
-      "etat": "en observation",
-      "bilan": "24 sur 45 (-4 %)"
-     }
-    ],
-    "lecon": "signal qui fait déjà perdre sur le carnet : doute de l'IA sur le match (24 sur 45 (-4 %))"
-   },
-   {
-    "cat": "duo",
-    "match": "Ipswich Town – Brentford",
-    "pari": "Victoire Brentford",
-    "score": "0-0",
-    "cote": 1.58,
-    "signaux": [
-     {
-      "signal": "doute_ia",
-      "nom": "doute de l'IA sur le match",
-      "etat": "en observation",
-      "bilan": "24 sur 45 (-4 %)"
-     }
-    ],
-    "lecon": "signal qui fait déjà perdre sur le carnet : doute de l'IA sur le match (24 sur 45 (-4 %))"
-   }
-  ]
+  "jour": "2026-12-27",
+  "pertes": []
  }
 }

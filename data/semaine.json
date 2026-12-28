@@ -1,30 +1,5 @@
 [
  {
-  "jour": "2026-12-27",
-  "matchs": 17,
-  "value_bets": 0,
-  "combines": [
-   [
-    "equilibre",
-    false,
-    2.78,
-    0.315
-   ],
-   [
-    "mixte",
-    null,
-    4.36,
-    0.241
-   ],
-   [
-    "buts",
-    null,
-    2.91,
-    0.36
-   ]
-  ]
- },
- {
   "jour": "2026-12-28",
   "matchs": 3,
   "value_bets": 0,
@@ -34,14 +9,7 @@
   "jour": "2026-12-29",
   "matchs": 17,
   "value_bets": 0,
-  "combines": [
-   [
-    "buts",
-    null,
-    3.0,
-    0.35
-   ]
-  ]
+  "combines": []
  },
  {
   "jour": "2026-12-30",
@@ -51,20 +19,20 @@
    [
     "mixte_gros",
     null,
-    7.32,
-    0.143
+    7.09,
+    0.148
    ],
    [
     "gros",
     false,
-    7.0,
+    6.81,
     0.111
    ],
    [
     "mixte",
     null,
-    3.78,
-    0.278
+    3.74,
+    0.281
    ]
   ]
  },
@@ -76,69 +44,107 @@
    [
     "equilibre",
     false,
-    3.2,
-    0.237
+    3.48,
+    0.223
    ],
    [
     "buts",
     null,
-    2.66,
-    0.394
+    2.74,
+    0.383
    ]
   ]
  },
  {
   "jour": "2027-01-01",
-  "matchs": 12,
+  "matchs": 16,
   "value_bets": 0,
-  "combines": []
+  "combines": [
+   [
+    "gros",
+    false,
+    5.63,
+    0.122
+   ],
+   [
+    "equilibre",
+    false,
+    3.31,
+    0.239
+   ],
+   [
+    "buts",
+    null,
+    2.68,
+    0.392
+   ]
+  ]
  },
  {
   "jour": "2027-01-02",
-  "matchs": 26,
-  "value_bets": 0,
+  "matchs": 35,
+  "value_bets": 1,
   "combines": [
    [
     "mixte_gros",
     null,
-    8.93,
-    0.118
+    7.0,
+    0.15
    ],
    [
     "mixte_gros",
     null,
-    9.79,
-    0.107
+    8.81,
+    0.119
    ],
    [
     "gros",
     false,
-    6.78,
+    7.03,
     0.104
    ],
    [
     "gros",
     false,
-    7.61,
-    0.093
+    7.21,
+    0.1
    ],
    [
     "gros",
     false,
-    4.8,
-    0.137
+    7.57,
+    0.09
+   ],
+   [
+    "equilibre",
+    false,
+    3.55,
+    0.239
    ],
    [
     "prudent",
     false,
-    1.6,
-    0.518
+    1.35,
+    0.627
    ],
    [
     "mixte",
     null,
-    2.86,
-    0.367
+    2.33,
+    0.451
+   ]
+  ]
+ },
+ {
+  "jour": "2027-01-03",
+  "matchs": 4,
+  "value_bets": 0,
+  "combines": [
+   [
+    "buts",
+    null,
+    2.59,
+    0.406
    ]
   ]
  }

@@ -1,30 +1,11 @@
 {
- "jour": "2026-12-27",
- "tickets": [
-  {
-   "ticket": "Équilibré",
-   "cote": 2.78,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA voit l'autre issue sur Manchester United–Nottingham Forest ; l'IA dit d'éviter Crystal Palace–Arsenal."
-  },
-  {
-   "ticket": "Mixte",
-   "cote": 4.36,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Crystal Palace–Arsenal."
-  },
-  {
-   "ticket": "Buts",
-   "cote": 2.91,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Crystal Palace–Arsenal."
-  }
- ],
+ "jour": "2026-12-28",
+ "tickets": [],
  "bilan": {
   "joue": {
-   "n": 40,
+   "n": 41,
    "gagnes": 9,
-   "roi": -0.224
+   "roi": -0.243
   },
   "petit": {
    "n": 27,
@@ -32,9 +13,9 @@
    "roi": -0.22
   },
   "passe": {
-   "n": 68,
+   "n": 73,
    "gagnes": 13,
-   "roi": -0.261
+   "roi": -0.312
   }
  }
 }
