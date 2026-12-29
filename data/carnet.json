@@ -160454,7 +160454,20 @@
     "p_espn_matin": 0.4529,
     "p_espn_matin_quand": "2026-12-23T05:55:54.207122+00:00",
     "p_espn_tard": 0.4593,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0064,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 14-16, cadrés 3-5, possession 43-57 %). Arouca a été plus dangereux (5 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.94,
@@ -160462,8 +160475,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "p_pinnacle": 0.4582,
   "cote_min_pin": 2.07,
@@ -161403,228 +161416,6 @@
   "papier": false
  },
  {
-  "cle": "duo:bcbe960e6a5b39536305f784e72be6c9:2",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "bcbe960e6a5b39536305f784e72be6c9",
-    "date": "2026-12-29T20:15:00Z",
-    "domicile": "Everton",
-    "exterieur": "Manchester City",
-    "championnat": "Premier League",
-    "pari": "Victoire Manchester City",
-    "cote": 1.59,
-    "proba": 0.5655,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879192"
-    },
-    "p_marche": 0.5679,
-    "sim_d1": -0.1774,
-    "p_espn_matin": 0.5619,
-    "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
-    "traits": [
-     "exterieur",
-     "piege",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5843,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
-    "atouts": [
-     "attaque_route",
-     "solide"
-    ]
-   }
-  ],
-  "cote": 1.59,
-  "proba": 0.5655,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5834,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
-  "bons": [],
-  "papier": false
- },
- {
-  "cle": "duo:11f8dde7b5944d106be79aee8c88f4db:2",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "11f8dde7b5944d106be79aee8c88f4db",
-    "date": "2026-12-29T19:30:00Z",
-    "domicile": "Hull City",
-    "exterieur": "Leeds United",
-    "championnat": "Premier League",
-    "pari": "Victoire Leeds United",
-    "cote": 1.79,
-    "proba": 0.5526,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879190"
-    },
-    "p_marche": 0.5455,
-    "sim_d1": -0.1608,
-    "p_espn_matin": 0.5436,
-    "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
-    "traits": [
-     "exterieur",
-     "piege",
-     "force_contre"
-    ],
-    "p_espn_tard": 0.5098,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.79,
-  "proba": 0.5526,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5227,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
-  "bons": [],
-  "papier": false
- },
- {
-  "cle": "bonus:7b8e9fbe2e01f6d226912da50200056b:N",
-  "jour": "2026-12-29",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "7b8e9fbe2e01f6d226912da50200056b",
-    "date": "2026-12-29T19:30:00Z",
-    "domicile": "Tottenham Hotspur",
-    "exterieur": "Brighton and Hove Albion",
-    "championnat": "Premier League",
-    "pari": "Match nul",
-    "cote": 3.33,
-    "proba": 0.2749,
-    "court": "N",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879186"
-    },
-    "p_marche": 0.2703,
-    "sim_d1": 0.0382,
-    "p_espn_matin": 0.2708,
-    "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
-    "traits": [],
-    "p_espn_tard": 0.2809,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 3.33,
-  "proba": 0.2749,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.2861,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
-  },
-  "bonus_type": "rembourse",
-  "faute": [
-   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
-  "bons": [],
-  "papier": false
- },
- {
-  "cle": "bonus:bcbe960e6a5b39536305f784e72be6c9:1",
-  "jour": "2026-12-29",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "bcbe960e6a5b39536305f784e72be6c9",
-    "date": "2026-12-29T20:15:00Z",
-    "domicile": "Everton",
-    "exterieur": "Manchester City",
-    "championnat": "Premier League",
-    "pari": "Victoire Everton",
-    "cote": 4.65,
-    "proba": 0.2056,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879192"
-    },
-    "p_marche": 0.2031,
-    "sim_d1": 0.1454,
-    "p_espn_matin": 0.2064,
-    "p_espn_matin_quand": "2026-12-24T05:56:10.699302+00:00",
-    "traits": [
-     "piege"
-    ],
-    "p_espn_tard": 0.1922,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 4.65,
-  "proba": 0.2056,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.2054,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "freebet",
-  "faute": [],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00",
-  "bons": []
- },
- {
   "cle": "duo:dd26c58d8d16d61459d2f466db206ed5:2",
   "jour": "2026-12-30",
   "cat": "duo",
@@ -161636,7 +161427,7 @@
     "exterieur": "Arsenal",
     "championnat": "Premier League",
     "pari": "Victoire Arsenal",
-    "cote": 1.41,
+    "cote": 1.45,
     "proba": 0.604,
     "court": "2",
     "espn": {
@@ -161657,10 +161448,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6412,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.41,
+  "cote": 1.45,
   "proba": 0.604,
   "estime": false,
   "conseille": null,
@@ -161671,7 +161462,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6417,
+   "p_pinnacle": 0.6416,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -161681,7 +161472,7 @@
    "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "bons": [],
   "papier": true
  },
@@ -161697,7 +161488,7 @@
     "exterieur": "Sunderland",
     "championnat": "Premier League",
     "pari": "Victoire Manchester United",
-    "cote": 1.51,
+    "cote": 1.52,
     "proba": 0.5892,
     "court": "1",
     "espn": {
@@ -161711,11 +161502,11 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.6012,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.6067,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.51,
+  "cote": 1.52,
   "proba": 0.5892,
   "estime": false,
   "conseille": null,
@@ -161726,7 +161517,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6046,
+   "p_pinnacle": 0.6114,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -161735,7 +161526,7 @@
    "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "bons": [],
   "papier": true
  },
@@ -161751,7 +161542,7 @@
     "exterieur": "Chelsea",
     "championnat": "Premier League",
     "pari": "Victoire Chelsea",
-    "cote": 1.5,
+    "cote": 1.55,
     "proba": 0.5561,
     "court": "2",
     "espn": {
@@ -161767,14 +161558,14 @@
      "piege",
      "force_contre"
     ],
-    "p_espn_tard": 0.5986,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "p_espn_tard": 0.593,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
     "atouts": [
      "attaque_route"
     ]
    }
   ],
-  "cote": 1.5,
+  "cote": 1.55,
   "proba": 0.5561,
   "estime": false,
   "conseille": null,
@@ -161785,7 +161576,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6042,
+   "p_pinnacle": 0.5962,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -161794,9 +161585,9 @@
    "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "bons": [],
-  "papier": true
+  "papier": false
  },
  {
   "cle": "duo:59173e89b34c91bdb63264dfe7bc8d44:2",
@@ -161810,7 +161601,7 @@
     "exterieur": "Brentford",
     "championnat": "Premier League",
     "pari": "Victoire Brentford",
-    "cote": 1.73,
+    "cote": 1.72,
     "proba": 0.5194,
     "court": "2",
     "espn": {
@@ -161825,10 +161616,10 @@
      "exterieur"
     ],
     "p_espn_tard": 0.5368,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.73,
+  "cote": 1.72,
   "proba": 0.5194,
   "estime": false,
   "conseille": null,
@@ -161839,7 +161630,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5315,
+   "p_pinnacle": 0.5445,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -161848,7 +161639,7 @@
    "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
   ],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "bons": [],
   "papier": false
  },
@@ -161880,7 +161671,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2777,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 3.2,
@@ -161917,7 +161708,7 @@
     "exterieur": "Sunderland",
     "championnat": "Premier League",
     "pari": "Victoire Sunderland",
-    "cote": 5.1,
+    "cote": 5.25,
     "proba": 0.1849,
     "court": "2",
     "espn": {
@@ -161932,11 +161723,11 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.1818,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.1815,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 5.1,
+  "cote": 5.25,
   "proba": 0.1849,
   "estime": false,
   "conseille": null,
@@ -161945,18 +161736,21 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.1849,
+   "p_pinnacle": 0.1772,
    "ia": null,
    "ia_pari": null,
    "raison": null,
-   "confiance": null,
-   "accord": "attente"
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
   },
   "bonus_type": "freebet",
-  "faute": [],
+  "faute": [
+   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
+  ],
   "a_etudier": [],
-  "maj_prix": "2026-12-25T00:49+00:00",
-  "bons": []
+  "maj_prix": "2026-12-29T05:55+00:00",
+  "bons": [],
+  "papier": false
  },
  {
   "cle": "maison:99af2e7079e930122d2be1d425da4bb7:1",
@@ -161984,8 +161778,8 @@
     ],
     "p_espn_matin": 0.4152,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
-    "p_espn_tard": 0.4152,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4249,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.73,
@@ -162032,7 +161826,7 @@
     "exterieur": "Blackburn Rovers",
     "championnat": "Championship",
     "pari": "Victoire Wrexham AFC",
-    "cote": 1.69,
+    "cote": 1.72,
     "proba": 0.4989,
     "court": "1",
     "espn": {
@@ -162050,11 +161844,11 @@
     ],
     "p_espn_matin": 0.5307,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
-    "p_espn_tard": 0.5325,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.5218,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.69,
+  "cote": 1.72,
   "proba": 0.4989,
   "estime": false,
   "conseille": null,
@@ -162063,26 +161857,28 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.535,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
+   "p_pinnacle": 0.5316,
+   "ia": "jouer",
+   "ia_pari": "1",
+   "raison": "Wrexham reste invaincu à domicile sur ses six derniers matchs et Blackburn a perdu 4 de ses 5 derniers, avec Todd Cantwell suspendu (son meneur de jeu). Les absences côté Wrexham (Smith, O'Hare, Windass, Vyner, Rathbone) touchent surtout l'attaque, et la défense de Blackburn encaisse 2 buts ou plus ",
+   "confiance": null,
+   "accord": "non",
+   "pourquoi": "5 titulaires absents selon l'IA"
   },
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
   ],
   "a_etudier": [
+   "désaccord Pinnacle + IA : 5 titulaires absents selon l'IA — par le passé 25 passés sur 48 (-6 %)",
    "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 68 (-6 %)",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false,
-  "p_pinnacle": 0.535,
-  "cote_min_pin": 1.81
+  "p_pinnacle": 0.5316,
+  "cote_min_pin": 1.82
  },
  {
   "cle": "maison:4ab02caf3f250a3f93f2bef187c94082:1",
@@ -162096,7 +161892,7 @@
     "exterieur": "Portsmouth",
     "championnat": "Championship",
     "pari": "Victoire Millwall",
-    "cote": 1.96,
+    "cote": 1.93,
     "proba": 0.4521,
     "court": "1",
     "espn": {
@@ -162112,11 +161908,14 @@
     ],
     "p_espn_matin": 0.456,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
-    "p_espn_tard": 0.456,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4652,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
+    "atouts": [
+     "solide"
+    ]
    }
   ],
-  "cote": 1.96,
+  "cote": 1.93,
   "proba": 0.4521,
   "estime": false,
   "conseille": null,
@@ -162125,7 +161924,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.4585,
+   "p_pinnacle": 0.4838,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -162144,10 +161943,10 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false,
-  "p_pinnacle": 0.4585,
-  "cote_min_pin": 2.11
+  "p_pinnacle": 0.4838,
+  "cote_min_pin": 2.0
  },
  {
   "cle": "maison:da614c397d7e606863247ea98b998b13:1",
@@ -162178,8 +161977,8 @@
     ],
     "p_espn_matin": 0.5098,
     "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
-    "p_espn_tard": 0.5098,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.5108,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.76,
@@ -162191,7 +161990,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.5118,
+   "p_pinnacle": 0.5154,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -162203,73 +162002,17 @@
    "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
   ],
   "a_etudier": [
-   "alerte « match piège » : par le passé 28 passés sur 50 (+2 %)",
    "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 8 (+14 %)",
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 74 passés sur 123 (+12 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 86 passés sur 154 (+4 %)",
-   "alerte « match piège »",
    "aucune victoire récente à domicile",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false,
-  "p_pinnacle": 0.5118,
-  "cote_min_pin": 1.89
- },
- {
-  "cle": "crible:99af2e7079e930122d2be1d425da4bb7:1",
-  "jour": "2026-12-29",
-  "cat": "crible",
-  "jambes": [
-   {
-    "id": "99af2e7079e930122d2be1d425da4bb7",
-    "date": "2026-12-29T19:45:00Z",
-    "domicile": "Burnley",
-    "exterieur": "Lincoln City",
-    "championnat": "Championship",
-    "pari": "Victoire Burnley",
-    "cote": 1.73,
-    "proba": 0.5596,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879675"
-    },
-    "p_marche": 0.5073,
-    "sim_d1": -0.0311,
-    "traits": [
-     "fragile_domicile"
-    ],
-    "p_espn_matin": 0.4152,
-    "p_espn_matin_quand": "2026-12-26T22:21:56.613570+00:00",
-    "p_espn_tard": 0.4152,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.73,
-  "proba": 0.5596,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "duo": {
-   "p_pinnacle": null,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "non",
-   "pourquoi": "pas de cote Pinnacle"
-  },
-  "bons": [],
-  "prix_ok": false,
-  "faute": [
-   "aucune victoire récente à domicile"
-  ],
-  "a_etudier": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
+  "p_pinnacle": 0.5154,
+  "cote_min_pin": 1.88
  },
  {
   "cle": "maison:f7f562bed8d43042b53c0fab117a9f23:1",
@@ -162298,7 +162041,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4886,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.81,
@@ -162326,7 +162069,7 @@
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162353,8 +162096,8 @@
     "p_espn_matin": 0.4916,
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
-    "p_espn_tard": 0.4602,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4556,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.92,
@@ -162380,7 +162123,7 @@
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162407,8 +162150,8 @@
     "p_espn_matin": 0.5828,
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
-    "p_espn_tard": 0.597,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.6127,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.52,
@@ -162430,7 +162173,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162460,7 +162203,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4886,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.81,
@@ -162482,7 +162225,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162509,8 +162252,8 @@
     "p_espn_matin": 0.4916,
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
-    "p_espn_tard": 0.4602,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4556,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.92,
@@ -162532,7 +162275,7 @@
   "prix_ok": true,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162561,8 +162304,8 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.1901,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.1905,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 5.0,
@@ -162602,7 +162345,7 @@
     "exterieur": "Sporting Lisbon",
     "championnat": "Liga Portugal",
     "pari": "Victoire Benfica",
-    "cote": 1.62,
+    "cote": 1.53,
     "proba": 0.4614,
     "court": "1",
     "espn": {
@@ -162620,11 +162363,11 @@
     "traits": [
      "piege"
     ],
-    "p_espn_tard": 0.5567,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.5928,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.62,
+  "cote": 1.53,
   "proba": 0.4614,
   "estime": false,
   "conseille": null,
@@ -162632,10 +162375,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5657,
-  "cote_min_pin": 1.71,
+  "p_pinnacle": 0.5965,
+  "cote_min_pin": 1.62,
   "duo": {
-   "p_pinnacle": 0.5657,
+   "p_pinnacle": 0.5965,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -162643,72 +162386,15 @@
    "accord": "oui"
   },
   "faute": [
-   "championnat en pause : 23 gagnés sur 42 (-20 %) dans le carnet"
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
   ],
   "a_etudier": [
    "alerte « match piège » : par le passé 28 passés sur 50 (+2 %)",
    "alerte « match piège »",
-   "championnat perdant dans la mémoire (-18 % sur 38 paris)"
+   "championnat perdant dans la mémoire (-17 % sur 41 paris)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
-  "papier": false
- },
- {
-  "cle": "duo:f5387f42bf1e682bd490c4fd05c42f4b:1",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "f5387f42bf1e682bd490c4fd05c42f4b",
-    "date": "2026-12-29T20:45:00Z",
-    "domicile": "Benfica",
-    "exterieur": "Sporting Lisbon",
-    "championnat": "Liga Portugal",
-    "pari": "Victoire Benfica",
-    "cote": 1.62,
-    "proba": 0.5669,
-    "court": "1",
-    "espn": {
-     "ligue": "por.1",
-     "id": "401885350"
-    },
-    "p_marche": 0.5559,
-    "sim_d1": -0.0508,
-    "p_espn_matin": 0.5481,
-    "p_espn_matin_quand": "2026-12-25T11:48:38.999009+00:00",
-    "traits": [
-     "piege"
-    ],
-    "p_espn_tard": 0.5567,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
-    "atouts": [
-     "solide"
-    ]
-   }
-  ],
-  "cote": 1.62,
-  "proba": 0.5669,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5657,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "championnat en pause : 23 gagnés sur 42 (-20 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162767,7 +162453,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162828,7 +162514,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -162886,15 +162572,13 @@
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
-   "alerte « match piège » : par le passé 28 passés sur 50 (+2 %)",
    "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 8 (+14 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 86 passés sur 154 (+4 %)",
-   "alerte « match piège »",
    "aucune victoire récente à domicile",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -167531,56 +167215,6 @@
   "bons": []
  },
  {
-  "cle": "bonus:56324234c01b12331f7df6a9a8afcca7:1",
-  "jour": "2026-12-29",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "56324234c01b12331f7df6a9a8afcca7",
-    "date": "2026-12-29T18:45:00Z",
-    "domicile": "Casa Pia",
-    "exterieur": "Famalicão",
-    "championnat": "Liga Portugal",
-    "pari": "Victoire Casa Pia",
-    "cote": 3.02,
-    "proba": 0.3219,
-    "court": "1",
-    "espn": {
-     "ligue": "por.1",
-     "id": "401885357"
-    },
-    "p_marche": 0.3088,
-    "sim_d1": 0.0815,
-    "p_espn_matin": 0.312,
-    "p_espn_matin_quand": "2026-12-26T11:17:22.665203+00:00",
-    "traits": [],
-    "p_espn_tard": 0.3188,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 3.02,
-  "proba": 0.3219,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.3219,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": null,
-   "accord": "attente"
-  },
-  "bonus_type": "rembourse",
-  "faute": [],
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-26T22:21+00:00"
- },
- {
   "cle": "prudence:61bf45ee8c5c3d4adbe8352cdab1a3fc",
   "jour": "2026-12-26",
   "cat": "prudence",
@@ -168022,7 +167656,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3672,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.53,
@@ -168055,7 +167689,7 @@
     "exterieur": "Hull City",
     "championnat": "Premier League",
     "pari": "Victoire Sunderland",
-    "cote": 2.0,
+    "cote": 1.98,
     "proba": 0.4561,
     "court": "1",
     "espn": {
@@ -168071,10 +167705,10 @@
     "p_espn_matin": 0.4705,
     "p_espn_matin_quand": "2026-12-27T09:40:00.494008+00:00",
     "p_espn_tard": 0.4501,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 2.0,
+  "cote": 1.98,
   "proba": 0.4561,
   "estime": false,
   "conseille": null,
@@ -168083,7 +167717,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.4461,
+   "p_pinnacle": 0.4499,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -168101,10 +167735,10 @@
    "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false,
-  "p_pinnacle": 0.4461,
-  "cote_min_pin": 2.17
+  "p_pinnacle": 0.4499,
+  "cote_min_pin": 2.15
  },
  {
   "cle": "maison:d7939407193e41593b064847154bcb03:1",
@@ -168133,7 +167767,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4867,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.69,
@@ -168161,7 +167795,7 @@
   ],
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168194,8 +167828,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.487,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4849,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.89,
@@ -168207,7 +167841,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "p_pinnacle": 0.4893,
-  "cote_min_pin": 1.97,
+  "cote_min_pin": 1.98,
   "duo": {
    "p_pinnacle": 0.4893,
    "ia": null,
@@ -168228,7 +167862,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168257,8 +167891,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5452,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "p_espn_tard": 0.5455,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
     "atouts": [
      "defense_fer"
     ]
@@ -168273,7 +167907,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "p_pinnacle": 0.5509,
-  "cote_min_pin": 1.75,
+  "cote_min_pin": 1.76,
   "duo": {
    "p_pinnacle": 0.5509,
    "ia": null,
@@ -168292,7 +167926,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168322,7 +167956,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4762,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.86,
@@ -168351,7 +167985,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168381,7 +168015,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4935,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.7,
@@ -168411,7 +168045,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168445,7 +168079,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.795,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
     "atouts": [
      "solide"
     ]
@@ -168473,7 +168107,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": true
  },
  {
@@ -168506,7 +168140,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6509,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.37,
@@ -168530,7 +168164,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": true
  },
  {
@@ -168560,7 +168194,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6273,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.45,
@@ -168585,7 +168219,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": true
  },
  {
@@ -168616,7 +168250,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5678,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.6,
@@ -168641,7 +168275,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168671,7 +168305,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.562,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
     "atouts": [
      "defense_fer"
     ]
@@ -168698,7 +168332,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168729,7 +168363,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.551,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
     "atouts": [
      "attaque_route"
     ]
@@ -168757,7 +168391,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168791,7 +168425,7 @@
      "exterieur"
     ],
     "p_espn_tard": 0.5406,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.65,
@@ -168813,7 +168447,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168842,8 +168476,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5452,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
+    "p_espn_tard": 0.5455,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00",
     "atouts": [
      "defense_fer"
     ]
@@ -168871,7 +168505,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168904,7 +168538,7 @@
      "bas_contre_haut"
     ],
     "p_espn_tard": 0.2582,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 3.7,
@@ -168927,7 +168561,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -168955,7 +168589,7 @@
     "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
     "traits": [],
     "p_espn_tard": 0.1746,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 5.4,
@@ -168978,7 +168612,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -169008,7 +168642,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4867,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.69,
@@ -169030,7 +168664,7 @@
   "bons": [],
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00",
+  "maj_prix": "2026-12-29T05:55+00:00",
   "papier": false
  },
  {
@@ -169061,7 +168695,7 @@
     "p_espn_matin": 0.4705,
     "p_espn_matin_quand": "2026-12-27T09:40:00.494008+00:00",
     "p_espn_tard": 0.4501,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.93,
@@ -169113,7 +168747,7 @@
     "p_espn_matin_quand": "2026-12-27T09:40:00.494008+00:00",
     "traits": [],
     "p_espn_tard": 0.2795,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 3.27,
@@ -169429,8 +169063,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.4267,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4249,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.03,
@@ -169471,8 +169105,8 @@
      "exterieur",
      "force_pour"
     ],
-    "p_espn_tard": 0.3918,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.3715,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.15,
@@ -169514,8 +169148,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.3898,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.4155,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.27,
@@ -169557,8 +169191,8 @@
      "piege",
      "force_contre"
     ],
-    "p_espn_tard": 0.389,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.3818,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.3,
@@ -169601,7 +169235,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.3815,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.27,
@@ -169643,7 +169277,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.3533,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.38,
@@ -169723,7 +169357,7 @@
      "piege"
     ],
     "p_espn_tard": 0.421,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.17,
@@ -169766,7 +169400,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.3854,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.33,
@@ -169808,7 +169442,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3698,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.47,
@@ -169849,8 +169483,8 @@
      "exterieur",
      "force_pour"
     ],
-    "p_espn_tard": 0.3765,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.3779,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.4,
@@ -173264,408 +172898,6 @@
   ]
  },
  {
-  "cle": "duo:1464e5b2d666925ef7cf20fdc9540e0e:1",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "1464e5b2d666925ef7cf20fdc9540e0e",
-    "date": "2026-12-29T19:45:00Z",
-    "domicile": "Middlesbrough",
-    "exterieur": "Bolton Wanderers",
-    "championnat": "Championship",
-    "pari": "Victoire Middlesbrough",
-    "cote": 1.33,
-    "proba": 0.6924,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879673"
-    },
-    "p_marche": 0.6881,
-    "sim_d1": -0.1618,
-    "atouts": [
-     "defense_fer"
-    ],
-    "p_espn_matin": 0.6898,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net"
-    ],
-    "p_espn_tard": 0.6898,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.33,
-  "proba": 0.6924,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6924,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
-  ],
-  "papier": true,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
-  "cle": "duo:dd1720cb77d181b17fd0b9da9685f471:2",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "dd1720cb77d181b17fd0b9da9685f471",
-    "date": "2026-12-29T19:45:00Z",
-    "domicile": "Watford",
-    "exterieur": "Wolverhampton Wanderers",
-    "championnat": "Championship",
-    "pari": "Victoire Wolverhampton Wanderers",
-    "cote": 1.44,
-    "proba": 0.6279,
-    "court": "2",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879668"
-    },
-    "p_marche": 0.6241,
-    "sim_d1": -0.0876,
-    "atouts": [
-     "passoire"
-    ],
-    "p_espn_matin": 0.6316,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "exterieur"
-    ],
-    "p_espn_tard": 0.618,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.44,
-  "proba": 0.6279,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6279,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
-  ],
-  "papier": true,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
-  "cle": "duo:9ff1eae910f9d622906b6d019f1a6569:1",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "9ff1eae910f9d622906b6d019f1a6569",
-    "date": "2026-12-29T19:45:00Z",
-    "domicile": "West Bromwich Albion",
-    "exterieur": "Preston North End",
-    "championnat": "Championship",
-    "pari": "Victoire West Bromwich Albion",
-    "cote": 1.31,
-    "proba": 0.6856,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879667"
-    },
-    "p_marche": 0.6819,
-    "sim_d1": -0.0145,
-    "atouts": [
-     "defense_fer"
-    ],
-    "p_espn_matin": 0.6918,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "petite_cote",
-     "favori_net",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.6918,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.31,
-  "proba": 0.6856,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6856,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
-  ],
-  "papier": true,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
-  "cle": "duo:329f6584171248cf65e86ad42b7934fb:1",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "329f6584171248cf65e86ad42b7934fb",
-    "date": "2026-12-29T19:45:00Z",
-    "domicile": "Norwich City",
-    "exterieur": "Charlton Athletic",
-    "championnat": "Championship",
-    "pari": "Victoire Norwich City",
-    "cote": 1.45,
-    "proba": 0.6362,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879671"
-    },
-    "p_marche": 0.6256,
-    "sim_d1": -0.0906,
-    "atouts": [
-     "solide"
-    ],
-    "p_espn_matin": 0.6325,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "force_pour"
-    ],
-    "p_espn_tard": 0.6325,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.45,
-  "proba": 0.6362,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6362,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
-  ],
-  "papier": true,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
-  "cle": "duo:e071b095b2c65b9f2657cef50f475b7b:1",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "e071b095b2c65b9f2657cef50f475b7b",
-    "date": "2026-12-29T18:00:00Z",
-    "domicile": "Wrexham AFC",
-    "exterieur": "Blackburn Rovers",
-    "championnat": "Championship",
-    "pari": "Victoire Wrexham AFC",
-    "cote": 1.69,
-    "proba": 0.535,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879666"
-    },
-    "p_marche": 0.5292,
-    "sim_d1": -0.0625,
-    "atouts": [
-     "defense_fer"
-    ],
-    "p_espn_matin": 0.5325,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5325,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.69,
-  "proba": 0.535,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.535,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
-  ],
-  "papier": false,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
-  "cle": "duo:da614c397d7e606863247ea98b998b13:1",
-  "jour": "2026-12-29",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "da614c397d7e606863247ea98b998b13",
-    "date": "2026-12-29T20:00:00Z",
-    "domicile": "Birmingham City",
-    "exterieur": "Cardiff City",
-    "championnat": "Championship",
-    "pari": "Victoire Birmingham City",
-    "cote": 1.76,
-    "proba": 0.5118,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.2",
-     "id": "401879677"
-    },
-    "p_marche": 0.5135,
-    "sim_d1": -0.1084,
-    "p_espn_matin": 0.5098,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "piege",
-     "fragile_domicile",
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5098,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 1.76,
-  "proba": 0.5118,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5118,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "aucune victoire récente à domicile",
-   "favori confirmé par la note de force",
-   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
-  ],
-  "papier": false,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
-  "cle": "bonus:bcbe960e6a5b39536305f784e72be6c9:N",
-  "jour": "2026-12-29",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "bcbe960e6a5b39536305f784e72be6c9",
-    "date": "2026-12-29T20:15:00Z",
-    "domicile": "Everton",
-    "exterieur": "Manchester City",
-    "championnat": "Premier League",
-    "pari": "Match nul",
-    "cote": 4.15,
-    "proba": 0.2252,
-    "court": "N",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879192"
-    },
-    "p_marche": 0.2255,
-    "sim_d1": 0.0363,
-    "p_espn_matin": 0.2235,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [],
-    "p_espn_tard": 0.2235,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
-   }
-  ],
-  "cote": 4.15,
-  "proba": 0.2252,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "p_pinnacle": 0.2252,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
-  },
-  "bonus_type": "freebet",
-  "faute": [
-   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
-  ],
-  "a_etudier": [],
-  "bons": [],
-  "papier": false,
-  "maj_prix": "2026-12-28T13:42+00:00"
- },
- {
   "cle": "voyage:d81204c5ccbb5c398f828485430bd212:2",
   "jour": "2026-12-29",
   "cat": "voyage",
@@ -173696,7 +172928,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4155,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.18,
@@ -173719,7 +172951,7 @@
     "exterieur": "Liverpool",
     "championnat": "Premier League",
     "pari": "Match nul",
-    "cote": 3.73,
+    "cote": 3.8,
     "proba": 0.2468,
     "court": "N",
     "espn": {
@@ -173732,10 +172964,10 @@
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
     "traits": [],
     "p_espn_tard": 0.2445,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 3.73,
+  "cote": 3.8,
   "proba": 0.2468,
   "estime": false,
   "conseille": null,
@@ -173744,7 +172976,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.2468,
+   "p_pinnacle": 0.2463,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -173758,7 +172990,7 @@
   "a_etudier": [],
   "bons": [],
   "papier": false,
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:464abd87432358deb60b0523b305bb33:1",
@@ -173819,7 +173051,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:13207f9928ae7f8b9c7649a7cd22d9db:1",
@@ -173833,7 +173065,7 @@
     "exterieur": "Everton",
     "championnat": "Premier League",
     "pari": "Victoire Leeds United",
-    "cote": 1.79,
+    "cote": 1.84,
     "proba": 0.5067,
     "court": "1",
     "espn": {
@@ -173852,10 +173084,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5032,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.79,
+  "cote": 1.84,
   "proba": 0.5067,
   "estime": false,
   "conseille": null,
@@ -173863,10 +173095,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5062,
+  "p_pinnacle": 0.5065,
   "cote_min_pin": 1.91,
   "duo": {
-   "p_pinnacle": 0.5062,
+   "p_pinnacle": 0.5065,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -173883,7 +173115,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:5b81cd2df3e19c274d7ffdd0519c5c16:1",
@@ -173938,15 +173170,17 @@
   ],
   "a_etudier": [
    "désaccord Pinnacle + IA : pas de cote Pinnacle",
+   "alerte « match piège » : par le passé 28 passés sur 50 (+2 %)",
    "a perdu 3 de ses 5 derniers matchs : par le passé 4 passés sur 9 (-21 %)",
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 74 passés sur 123 (+12 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 86 passés sur 154 (+4 %)",
+   "alerte « match piège »",
    "série noire (3 défaites sur 5)",
    "faute connue (favori confirmé par la note de force)"
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:5fb2429c81f14e98a729e6f7f5019f53:1",
@@ -174005,7 +173239,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:56d0998ac0b00bb894d74b92f102a05f:2",
@@ -174034,7 +173268,7 @@
      "exterieur"
     ],
     "p_espn_tard": 0.5071,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.7,
@@ -174057,7 +173291,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:13207f9928ae7f8b9c7649a7cd22d9db:1",
@@ -174071,7 +173305,7 @@
     "exterieur": "Everton",
     "championnat": "Premier League",
     "pari": "Victoire Leeds United",
-    "cote": 1.79,
+    "cote": 1.84,
     "proba": 0.5062,
     "court": "1",
     "espn": {
@@ -174089,10 +173323,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5032,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.79,
+  "cote": 1.84,
   "proba": 0.5062,
   "estime": false,
   "conseille": null,
@@ -174103,7 +173337,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5062,
+   "p_pinnacle": 0.5065,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -174115,7 +173349,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "bonus:2187e3c5549d38c194f610bb4bdabc42:N",
@@ -174141,8 +173375,8 @@
     "p_espn_matin": 0.2599,
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
     "traits": [],
-    "p_espn_tard": 0.2654,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard": 0.2635,
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 3.5,
@@ -174166,7 +173400,7 @@
   "a_etudier": [],
   "bons": [],
   "papier": false,
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:4f103472bf6a6e40f8b2b29d236b6a78:1",
@@ -174195,7 +173429,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4629,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.81,
@@ -174223,7 +173457,7 @@
   "papier": false,
   "faute": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:cada5c8a52a62c6c13d3afe23ca1b4c5:1",
@@ -174237,7 +173471,7 @@
     "exterieur": "Fulham",
     "championnat": "Premier League",
     "pari": "Victoire Nottingham Forest",
-    "cote": 1.88,
+    "cote": 1.84,
     "proba": 0.4926,
     "court": "1",
     "espn": {
@@ -174255,10 +173489,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4944,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.88,
+  "cote": 1.84,
   "proba": 0.4926,
   "estime": false,
   "conseille": null,
@@ -174266,10 +173500,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.4936,
+  "p_pinnacle": 0.4946,
   "cote_min_pin": 1.96,
   "duo": {
-   "p_pinnacle": 0.4936,
+   "p_pinnacle": 0.4946,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -174287,7 +173521,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:d66b00c3bac71ea081458cfe0c9213c8:1",
@@ -174374,7 +173608,7 @@
      "favori_net"
     ],
     "p_espn_tard": 0.7263,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.22,
@@ -174397,7 +173631,7 @@
   "faute": [],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:0adfaae378e6b3c226a470a9b771409e:1",
@@ -174427,7 +173661,7 @@
      "favori_net"
     ],
     "p_espn_tard": 0.7554,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.22,
@@ -174441,7 +173675,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.7489,
+   "p_pinnacle": 0.7564,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -174452,7 +173686,7 @@
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:b8a1f873d3951ef7d81eac51e422e5e3:1",
@@ -174466,7 +173700,7 @@
     "exterieur": "Ipswich Town",
     "championnat": "Premier League",
     "pari": "Victoire Arsenal",
-    "cote": 1.15,
+    "cote": 1.16,
     "proba": 0.7965,
     "court": "1",
     "espn": {
@@ -174486,10 +173720,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.7879,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.15,
+  "cote": 1.16,
   "proba": 0.7965,
   "estime": false,
   "conseille": null,
@@ -174500,7 +173734,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.7965,
+   "p_pinnacle": 0.793,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -174512,7 +173746,7 @@
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:65fb374c9824e5fc73c075002d5bf2d9:1",
@@ -174526,7 +173760,7 @@
     "exterieur": "Crystal Palace",
     "championnat": "Premier League",
     "pari": "Victoire Brentford",
-    "cote": 1.57,
+    "cote": 1.58,
     "proba": 0.5857,
     "court": "1",
     "espn": {
@@ -174541,10 +173775,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5878,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.57,
+  "cote": 1.58,
   "proba": 0.5857,
   "estime": false,
   "conseille": null,
@@ -174555,7 +173789,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5857,
+   "p_pinnacle": 0.5771,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -174567,7 +173801,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:463e4b62d1ce56e5db8c960ad4543782:1",
@@ -174591,7 +173825,8 @@
     "p_marche": 0.5635,
     "sim_d1": 0.0971,
     "atouts": [
-     "defense_fer"
+     "defense_fer",
+     "solide"
     ],
     "p_espn_matin": 0.5594,
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
@@ -174599,7 +173834,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5594,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.62,
@@ -174625,7 +173860,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "bonprix:d66b00c3bac71ea081458cfe0c9213c8:N",
@@ -174686,7 +173921,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4629,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.81,
@@ -174709,7 +173944,7 @@
   "papier": false,
   "faute": [],
   "a_etudier": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:6776264263d5e568f589adf3611aea7b:1",
@@ -174738,7 +173973,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5138,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.74,
@@ -174749,10 +173984,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5216,
-  "cote_min_pin": 1.85,
+  "p_pinnacle": 0.5206,
+  "cote_min_pin": 1.86,
   "duo": {
-   "p_pinnacle": 0.5216,
+   "p_pinnacle": 0.5206,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -174763,13 +173998,12 @@
    "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
   ],
   "a_etudier": [
-   "favori contredit par la note de force : par le passé 9 passés sur 14 (+13 %)",
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 74 passés sur 123 (+12 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 86 passés sur 154 (+4 %)"
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "maison:848908992ab1814b4f18ee9c32d9d3e0:1",
@@ -174783,7 +174017,7 @@
     "exterieur": "Rio Ave FC",
     "championnat": "Liga Portugal",
     "pari": "Victoire Vitória SC",
-    "cote": 1.49,
+    "cote": 1.45,
     "proba": 0.4958,
     "court": "1",
     "espn": {
@@ -174796,10 +174030,10 @@
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
     "traits": [],
     "p_espn_tard": 0.599,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.49,
+  "cote": 1.45,
   "proba": 0.4958,
   "estime": false,
   "conseille": null,
@@ -174807,10 +174041,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.6053,
+  "p_pinnacle": 0.6045,
   "cote_min_pin": 1.6,
   "duo": {
-   "p_pinnacle": 0.6053,
+   "p_pinnacle": 0.6045,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -174818,16 +174052,17 @@
    "accord": "oui"
   },
   "faute": [
-   "championnat en pause : 23 gagnés sur 42 (-20 %) dans le carnet"
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
   ],
   "a_etudier": [
    "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 68 (-6 %)",
    "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 86 passés sur 154 (+4 %)",
-   "championnat perdant dans la mémoire (-18 % sur 38 paris)"
+   "les bookmakers ne sont pas d'accord entre eux sur ce match",
+   "championnat perdant dans la mémoire (-17 % sur 41 paris)"
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:848908992ab1814b4f18ee9c32d9d3e0:1",
@@ -174841,7 +174076,7 @@
     "exterieur": "Rio Ave FC",
     "championnat": "Liga Portugal",
     "pari": "Victoire Vitória SC",
-    "cote": 1.49,
+    "cote": 1.45,
     "proba": 0.6053,
     "court": "1",
     "espn": {
@@ -174854,10 +174089,10 @@
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
     "traits": [],
     "p_espn_tard": 0.599,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.49,
+  "cote": 1.45,
   "proba": 0.6053,
   "estime": false,
   "conseille": null,
@@ -174868,18 +174103,18 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6053,
+   "p_pinnacle": 0.6045,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
-   "championnat en pause : 23 gagnés sur 42 (-20 %) dans le carnet"
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
   ],
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:6776264263d5e568f589adf3611aea7b:1",
@@ -174908,7 +174143,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.5138,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 1.74,
@@ -174922,7 +174157,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5216,
+   "p_pinnacle": 0.5206,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -174933,7 +174168,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "duo:71ae98755d91051c7f0644ef3f811520:1",
@@ -174947,7 +174182,7 @@
     "exterieur": "Tottenham Hotspur",
     "championnat": "Premier League",
     "pari": "Victoire Manchester City",
-    "cote": 1.55,
+    "cote": 1.57,
     "proba": 0.5853,
     "court": "1",
     "espn": {
@@ -174965,10 +174200,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5859,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
-  "cote": 1.55,
+  "cote": 1.57,
   "proba": 0.5853,
   "estime": false,
   "conseille": null,
@@ -174991,7 +174226,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "bonus:14aa97859c7975865ba92d0bcedc91c3:1",
@@ -175021,7 +174256,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.3694,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.57,
@@ -175033,7 +174268,7 @@
   "gain": 0.0,
   "prix_ok": false,
   "duo": {
-   "p_pinnacle": 0.3617,
+   "p_pinnacle": 0.3651,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -175043,12 +174278,12 @@
   "bonus_type": "rembourse",
   "faute": [
    "favori confirmé par la note de force",
-   "championnat en pause : 23 gagnés sur 42 (-20 %) dans le carnet"
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
   ],
   "a_etudier": [],
   "bons": [],
   "papier": false,
-  "maj_prix": "2026-12-28T13:42+00:00"
+  "maj_prix": "2026-12-29T05:55+00:00"
  },
  {
   "cle": "bonus:71ae98755d91051c7f0644ef3f811520:2",
@@ -175078,7 +174313,7 @@
      "piege"
     ],
     "p_espn_tard": 0.2002,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 4.55,
@@ -175137,7 +174372,7 @@
      "piege"
     ],
     "p_espn_tard": 0.342,
-    "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00"
+    "p_espn_tard_quand": "2026-12-29T05:55:57.651003+00:00"
    }
   ],
   "cote": 2.42,
@@ -175234,7 +174469,10 @@
      "exterieur",
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true,
+    "clv": 0.036
    }
   ],
   "cote": 1.61,
@@ -175242,8 +174480,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 6.1
  },
  {
   "cle": "match:c8d41176481689263151f32863984f04",
@@ -175329,7 +174567,20 @@
     "p_espn_tard_quand": "2026-12-28T13:42:43.659995+00:00",
     "traits": [
      "force_pour"
-    ]
+    ],
+    "score": "1-1",
+    "ok": false,
+    "clv": 0.0092,
+    "autopsie": {
+     "pourquoi": "Score 1-1 (tirs 14-16, cadrés 3-5, possession 43-57 %). Arouca a été plus dangereux (5 tirs cadrés contre 3).",
+     "previsible": "oui",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote"
+     ],
+     "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 2.02,
@@ -175337,8 +174588,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "perdu",
+  "gain": -10.0
  },
  {
   "cle": "match:fdb2a62776da25e9c6cfea171b08cec0",
@@ -175426,7 +174677,10 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true,
+    "clv": -0.006
    }
   ],
   "cote": 1.07,
@@ -175434,8 +174688,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0
+  "statut": "gagné",
+  "gain": 0.7
  },
  {
   "cle": "duo:fdb2a62776da25e9c6cfea171b08cec0:1",
@@ -175467,7 +174721,9 @@
      "petite_cote",
      "favori_net",
      "force_pour"
-    ]
+    ],
+    "score": "3-1",
+    "ok": true
    }
   ],
   "cote": 1.07,
@@ -175475,8 +174731,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 0.7,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -175522,7 +174778,9 @@
      "exterieur",
      "doute_ia",
      "piege"
-    ]
+    ],
+    "score": "0-2",
+    "ok": true
    }
   ],
   "cote": 1.61,
@@ -175530,8 +174788,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 6.1,
   "prix_ok": false,
   "duo": {
    "accord": "oui",
@@ -175545,5 +174803,2607 @@
    "championnat en pause : 23 gagnés sur 42 (-20 %) dans le carnet"
   ],
   "papier": false
+ },
+ {
+  "cle": "match:e071b095b2c65b9f2657cef50f475b7b",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "e071b095b2c65b9f2657cef50f475b7b",
+    "date": "2026-12-29T18:00:00Z",
+    "domicile": "Wrexham AFC",
+    "exterieur": "Blackburn Rovers",
+    "championnat": "Championship",
+    "pari": "Victoire Wrexham AFC",
+    "cote": 1.72,
+    "proba": 0.5222,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879666"
+    },
+    "p_marche": 0.5222,
+    "sim_d1": -0.0303,
+    "bk_p": {
+     "unibet_fr": {
+      "2": 0.2155,
+      "1": 0.5167,
+      "N": 0.2678
+     },
+     "pmu_fr": {
+      "2": 0.2115,
+      "1": 0.5194,
+      "N": 0.2691
+     },
+     "betclic_fr": {
+      "2": 0.2146,
+      "1": 0.5179,
+      "N": 0.2675
+     },
+     "winamax_fr": {
+      "2": 0.2225,
+      "1": 0.5111,
+      "N": 0.2664
+     },
+     "onexbet": {
+      "2": 0.2157,
+      "1": 0.5189,
+      "N": 0.2654
+     },
+     "marathonbet": {
+      "2": 0.2137,
+      "1": 0.5222,
+      "N": 0.2641
+     },
+     "betfair_ex_eu": {
+      "2": 0.1984,
+      "1": 0.5334,
+      "N": 0.2682
+     },
+     "pinnacle": {
+      "2": 0.2026,
+      "1": 0.5316,
+      "N": 0.2658
+     },
+     "sport888": {
+      "2": 0.211,
+      "1": 0.5159,
+      "N": 0.2731
+     },
+     "netbet_fr": {
+      "2": 0.2095,
+      "1": 0.5238,
+      "N": 0.2667
+     }
+    },
+    "force_p": {
+     "1": 0.624,
+     "N": 0.193,
+     "2": 0.184
+    },
+    "marche_p": {
+     "1": 0.5222,
+     "N": 0.2673,
+     "2": 0.2104
+    },
+    "p_espn_matin": 0.5218,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.72,
+  "proba": 0.5222,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:56324234c01b12331f7df6a9a8afcca7",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "56324234c01b12331f7df6a9a8afcca7",
+    "date": "2026-12-29T18:45:00Z",
+    "domicile": "Casa Pia",
+    "exterieur": "Famalicão",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire Famalicão",
+    "cote": 2.37,
+    "proba": 0.3786,
+    "court": "2",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885357"
+    },
+    "p_marche": 0.3786,
+    "sim_d1": -0.0397,
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.3342,
+      "2": 0.3686,
+      "N": 0.2972
+     },
+     "winamax_fr": {
+      "1": 0.3383,
+      "2": 0.3815,
+      "N": 0.2802
+     },
+     "sport888": {
+      "1": 0.3283,
+      "2": 0.3752,
+      "N": 0.2965
+     },
+     "betclic_fr": {
+      "1": 0.3306,
+      "2": 0.3836,
+      "N": 0.2859
+     },
+     "unibet_fr": {
+      "1": 0.3301,
+      "2": 0.3863,
+      "N": 0.2837
+     },
+     "marathonbet": {
+      "1": 0.3253,
+      "2": 0.3876,
+      "N": 0.2871
+     },
+     "netbet_fr": {
+      "1": 0.3296,
+      "2": 0.3787,
+      "N": 0.2918
+     },
+     "pmu_fr": {
+      "1": 0.3213,
+      "2": 0.3842,
+      "N": 0.2945
+     },
+     "betfair_ex_eu": {
+      "1": 0.3367,
+      "2": 0.3721,
+      "N": 0.2911
+     }
+    },
+    "force_p": {
+     "1": 0.266,
+     "N": 0.227,
+     "2": 0.507
+    },
+    "marche_p": {
+     "1": 0.2845,
+     "N": 0.2905,
+     "2": 0.3786
+    },
+    "p_espn_matin": 0.3715,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.37,
+  "proba": 0.3786,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:7b8e9fbe2e01f6d226912da50200056b",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "7b8e9fbe2e01f6d226912da50200056b",
+    "date": "2026-12-29T19:30:00Z",
+    "domicile": "Tottenham Hotspur",
+    "exterieur": "Brighton and Hove Albion",
+    "championnat": "Premier League",
+    "pari": "Victoire Brighton and Hove Albion",
+    "cote": 2.2,
+    "proba": 0.4164,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879186"
+    },
+    "p_marche": 0.4164,
+    "sim_d1": -0.029,
+    "bk_p": {
+     "pinnacle": {
+      "2": 0.4186,
+      "1": 0.3016,
+      "N": 0.2799
+     },
+     "unibet_fr": {
+      "2": 0.4205,
+      "1": 0.3033,
+      "N": 0.2762
+     },
+     "winamax_fr": {
+      "2": 0.414,
+      "1": 0.3141,
+      "N": 0.2719
+     },
+     "marathonbet": {
+      "2": 0.4158,
+      "1": 0.3009,
+      "N": 0.2833
+     },
+     "onexbet": {
+      "2": 0.4157,
+      "1": 0.3013,
+      "N": 0.2831
+     },
+     "betclic_fr": {
+      "2": 0.4205,
+      "1": 0.3033,
+      "N": 0.2762
+     },
+     "sport888": {
+      "2": 0.4135,
+      "1": 0.3002,
+      "N": 0.2863
+     },
+     "betfair_ex_eu": {
+      "2": 0.4222,
+      "1": 0.2931,
+      "N": 0.2847
+     },
+     "pmu_fr": {
+      "2": 0.4037,
+      "1": 0.3105,
+      "N": 0.2858
+     },
+     "netbet_fr": {
+      "2": 0.4164,
+      "1": 0.3012,
+      "N": 0.2824
+     }
+    },
+    "force_p": {
+     "1": 0.288,
+     "N": 0.264,
+     "2": 0.449
+    },
+    "marche_p": {
+     "1": 0.3025,
+     "N": 0.2811,
+     "2": 0.4164
+    },
+    "p_espn_matin": 0.4155,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.2,
+  "proba": 0.4164,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:11f8dde7b5944d106be79aee8c88f4db",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "11f8dde7b5944d106be79aee8c88f4db",
+    "date": "2026-12-29T19:30:00Z",
+    "domicile": "Hull City",
+    "exterieur": "Leeds United",
+    "championnat": "Premier League",
+    "pari": "Victoire Leeds United",
+    "cote": 1.8,
+    "proba": 0.5157,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879190"
+    },
+    "p_marche": 0.5157,
+    "sim_d1": -0.1093,
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.2107,
+      "2": 0.5199,
+      "N": 0.2694
+     },
+     "unibet_fr": {
+      "1": 0.217,
+      "2": 0.5149,
+      "N": 0.2681
+     },
+     "winamax_fr": {
+      "1": 0.2235,
+      "2": 0.5147,
+      "N": 0.2618
+     },
+     "marathonbet": {
+      "1": 0.2178,
+      "2": 0.5124,
+      "N": 0.2699
+     },
+     "onexbet": {
+      "1": 0.2177,
+      "2": 0.5126,
+      "N": 0.2696
+     },
+     "betclic_fr": {
+      "1": 0.2177,
+      "2": 0.5141,
+      "N": 0.2682
+     },
+     "sport888": {
+      "1": 0.2219,
+      "2": 0.5039,
+      "N": 0.2742
+     },
+     "betfair_ex_eu": {
+      "1": 0.2062,
+      "2": 0.5264,
+      "N": 0.2675
+     },
+     "pmu_fr": {
+      "1": 0.2149,
+      "2": 0.5157,
+      "N": 0.2694
+     },
+     "netbet_fr": {
+      "1": 0.2149,
+      "2": 0.5157,
+      "N": 0.2694
+     }
+    },
+    "force_p": {
+     "1": 0.46,
+     "N": 0.26,
+     "2": 0.28
+    },
+    "marche_p": {
+     "1": 0.2155,
+     "N": 0.2688,
+     "2": 0.5157
+    },
+    "p_espn_matin": 0.5198,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.8,
+  "proba": 0.5157,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:1464e5b2d666925ef7cf20fdc9540e0e",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "1464e5b2d666925ef7cf20fdc9540e0e",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Middlesbrough",
+    "exterieur": "Bolton Wanderers",
+    "championnat": "Championship",
+    "pari": "Victoire Middlesbrough",
+    "cote": 1.32,
+    "proba": 0.6862,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879673"
+    },
+    "p_marche": 0.6862,
+    "sim_d1": -0.2322,
+    "bk_p": {
+     "betclic_fr": {
+      "2": 0.1424,
+      "1": 0.6741,
+      "N": 0.1835
+     },
+     "pmu_fr": {
+      "2": 0.1185,
+      "1": 0.7,
+      "N": 0.1814
+     },
+     "unibet_fr": {
+      "2": 0.1428,
+      "1": 0.6708,
+      "N": 0.1864
+     },
+     "onexbet": {
+      "2": 0.1318,
+      "1": 0.6869,
+      "N": 0.1814
+     },
+     "winamax_fr": {
+      "2": 0.1584,
+      "1": 0.6601,
+      "N": 0.1815
+     },
+     "marathonbet": {
+      "2": 0.1309,
+      "1": 0.6886,
+      "N": 0.1805
+     },
+     "betfair_ex_eu": {
+      "2": 0.1205,
+      "1": 0.706,
+      "N": 0.1734
+     },
+     "pinnacle": {
+      "2": 0.133,
+      "1": 0.6949,
+      "N": 0.1722
+     },
+     "sport888": {
+      "2": 0.1413,
+      "1": 0.6751,
+      "N": 0.1836
+     },
+     "netbet_fr": {
+      "2": 0.1307,
+      "1": 0.6892,
+      "N": 0.18
+     }
+    },
+    "force_p": {
+     "1": 0.631,
+     "N": 0.19,
+     "2": 0.179
+    },
+    "marche_p": {
+     "1": 0.6862,
+     "N": 0.1796,
+     "2": 0.1342
+    },
+    "p_espn_matin": 0.6898,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.32,
+  "proba": 0.6862,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:d81204c5ccbb5c398f828485430bd212",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "d81204c5ccbb5c398f828485430bd212",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Bristol City",
+    "exterieur": "Stoke City",
+    "championnat": "Championship",
+    "pari": "Victoire Stoke City",
+    "cote": 2.18,
+    "proba": 0.4108,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879676"
+    },
+    "p_marche": 0.4108,
+    "sim_d1": 0.0499,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.3082,
+      "2": 0.4085,
+      "N": 0.2833
+     },
+     "pmu_fr": {
+      "1": 0.3029,
+      "2": 0.4183,
+      "N": 0.2788
+     },
+     "betclic_fr": {
+      "1": 0.3076,
+      "2": 0.4092,
+      "N": 0.2832
+     },
+     "onexbet": {
+      "1": 0.3085,
+      "2": 0.4065,
+      "N": 0.285
+     },
+     "winamax_fr": {
+      "1": 0.3173,
+      "2": 0.4058,
+      "N": 0.277
+     },
+     "marathonbet": {
+      "1": 0.3081,
+      "2": 0.4081,
+      "N": 0.2837
+     },
+     "betfair_ex_eu": {
+      "1": 0.3002,
+      "2": 0.4127,
+      "N": 0.2871
+     },
+     "pinnacle": {
+      "1": 0.3084,
+      "2": 0.4126,
+      "N": 0.279
+     },
+     "sport888": {
+      "1": 0.3015,
+      "2": 0.4153,
+      "N": 0.2832
+     },
+     "netbet_fr": {
+      "1": 0.3082,
+      "2": 0.4085,
+      "N": 0.2833
+     }
+    },
+    "force_p": {
+     "1": 0.297,
+     "N": 0.259,
+     "2": 0.444
+    },
+    "marche_p": {
+     "1": 0.3069,
+     "N": 0.2823,
+     "2": 0.4108
+    },
+    "p_espn_matin": 0.4155,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.18,
+  "proba": 0.4108,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:99af2e7079e930122d2be1d425da4bb7",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "99af2e7079e930122d2be1d425da4bb7",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Burnley",
+    "exterieur": "Lincoln City",
+    "championnat": "Championship",
+    "pari": "Victoire Burnley",
+    "cote": 2.1,
+    "proba": 0.4246,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879675"
+    },
+    "p_marche": 0.4246,
+    "sim_d1": -0.0048,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.4225,
+      "2": 0.2958,
+      "N": 0.2817
+     },
+     "pmu_fr": {
+      "1": 0.4291,
+      "2": 0.2947,
+      "N": 0.2762
+     },
+     "betclic_fr": {
+      "1": 0.4245,
+      "2": 0.2952,
+      "N": 0.2803
+     },
+     "onexbet": {
+      "1": 0.4208,
+      "2": 0.3004,
+      "N": 0.2788
+     },
+     "winamax_fr": {
+      "1": 0.4219,
+      "2": 0.3035,
+      "N": 0.2746
+     },
+     "marathonbet": {
+      "1": 0.4226,
+      "2": 0.2999,
+      "N": 0.2775
+     },
+     "betfair_ex_eu": {
+      "1": 0.436,
+      "2": 0.28,
+      "N": 0.284
+     },
+     "pinnacle": {
+      "1": 0.4217,
+      "2": 0.29,
+      "N": 0.2883
+     },
+     "sport888": {
+      "1": 0.4211,
+      "2": 0.2895,
+      "N": 0.2895
+     },
+     "netbet_fr": {
+      "1": 0.4241,
+      "2": 0.2927,
+      "N": 0.2832
+     }
+    },
+    "force_p": {
+     "1": 0.445,
+     "N": 0.258,
+     "2": 0.297
+    },
+    "marche_p": {
+     "1": 0.4246,
+     "N": 0.282,
+     "2": 0.2934
+    },
+    "p_espn_matin": 0.4249,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.1,
+  "proba": 0.4246,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:329f6584171248cf65e86ad42b7934fb",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "329f6584171248cf65e86ad42b7934fb",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Norwich City",
+    "exterieur": "Charlton Athletic",
+    "championnat": "Championship",
+    "pari": "Victoire Norwich City",
+    "cote": 1.46,
+    "proba": 0.6155,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879671"
+    },
+    "p_marche": 0.6155,
+    "sim_d1": -0.1659,
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.1533,
+      "1": 0.635,
+      "N": 0.2117
+     },
+     "unibet_fr": {
+      "2": 0.1702,
+      "1": 0.619,
+      "N": 0.2108
+     },
+     "betclic_fr": {
+      "2": 0.1752,
+      "1": 0.612,
+      "N": 0.2128
+     },
+     "onexbet": {
+      "2": 0.1718,
+      "1": 0.6108,
+      "N": 0.2173
+     },
+     "winamax_fr": {
+      "2": 0.1889,
+      "1": 0.5992,
+      "N": 0.2119
+     },
+     "marathonbet": {
+      "2": 0.1676,
+      "1": 0.6161,
+      "N": 0.2163
+     },
+     "betfair_ex_eu": {
+      "2": 0.1602,
+      "1": 0.6285,
+      "N": 0.2113
+     },
+     "pinnacle": {
+      "2": 0.1714,
+      "1": 0.6164,
+      "N": 0.2123
+     },
+     "sport888": {
+      "2": 0.1832,
+      "1": 0.5987,
+      "N": 0.2181
+     },
+     "netbet_fr": {
+      "2": 0.1721,
+      "1": 0.6138,
+      "N": 0.2141
+     }
+    },
+    "force_p": {
+     "1": 0.658,
+     "N": 0.18,
+     "2": 0.162
+    },
+    "marche_p": {
+     "1": 0.6155,
+     "N": 0.2135,
+     "2": 0.1709
+    },
+    "p_espn_matin": 0.6238,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.46,
+  "proba": 0.6155,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:052cf565c951029b5c3a3fb75ba31b62",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "052cf565c951029b5c3a3fb75ba31b62",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Derby County",
+    "exterieur": "Sheffield United",
+    "championnat": "Championship",
+    "pari": "Victoire Sheffield United",
+    "cote": 2.1,
+    "proba": 0.4296,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879674"
+    },
+    "p_marche": 0.4296,
+    "sim_d1": -0.0267,
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.2847,
+      "2": 0.4306,
+      "N": 0.2847
+     },
+     "betclic_fr": {
+      "1": 0.2915,
+      "2": 0.4262,
+      "N": 0.2823
+     },
+     "unibet_fr": {
+      "1": 0.2923,
+      "2": 0.4246,
+      "N": 0.2831
+     },
+     "onexbet": {
+      "1": 0.281,
+      "2": 0.4372,
+      "N": 0.2818
+     },
+     "winamax_fr": {
+      "1": 0.2998,
+      "2": 0.4241,
+      "N": 0.276
+     },
+     "marathonbet": {
+      "1": 0.2804,
+      "2": 0.4392,
+      "N": 0.2804
+     },
+     "betfair_ex_eu": {
+      "1": 0.2778,
+      "2": 0.4364,
+      "N": 0.2858
+     },
+     "pinnacle": {
+      "1": 0.2803,
+      "2": 0.4285,
+      "N": 0.2913
+     },
+     "sport888": {
+      "1": 0.2863,
+      "2": 0.4229,
+      "N": 0.2908
+     },
+     "netbet_fr": {
+      "1": 0.2879,
+      "2": 0.4242,
+      "N": 0.2879
+     }
+    },
+    "force_p": {
+     "1": 0.337,
+     "N": 0.282,
+     "2": 0.381
+    },
+    "marche_p": {
+     "1": 0.2854,
+     "N": 0.285,
+     "2": 0.4296
+    },
+    "p_espn_matin": 0.4249,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.1,
+  "proba": 0.4296,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:4ab02caf3f250a3f93f2bef187c94082",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "4ab02caf3f250a3f93f2bef187c94082",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Millwall",
+    "exterieur": "Portsmouth",
+    "championnat": "Championship",
+    "pari": "Victoire Millwall",
+    "cote": 1.93,
+    "proba": 0.4712,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879672"
+    },
+    "p_marche": 0.4712,
+    "sim_d1": -0.0428,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.4586,
+      "2": 0.2603,
+      "N": 0.281
+     },
+     "pmu_fr": {
+      "1": 0.459,
+      "2": 0.2684,
+      "N": 0.2726
+     },
+     "betclic_fr": {
+      "1": 0.4619,
+      "2": 0.2569,
+      "N": 0.2812
+     },
+     "onexbet": {
+      "1": 0.4743,
+      "2": 0.2459,
+      "N": 0.2798
+     },
+     "winamax_fr": {
+      "1": 0.4563,
+      "2": 0.2655,
+      "N": 0.2782
+     },
+     "marathonbet": {
+      "1": 0.4769,
+      "2": 0.2447,
+      "N": 0.2784
+     },
+     "betfair_ex_eu": {
+      "1": 0.4815,
+      "2": 0.2339,
+      "N": 0.2847
+     },
+     "pinnacle": {
+      "1": 0.4838,
+      "2": 0.2395,
+      "N": 0.2767
+     },
+     "sport888": {
+      "1": 0.4732,
+      "2": 0.2428,
+      "N": 0.2839
+     },
+     "netbet_fr": {
+      "1": 0.4716,
+      "2": 0.2484,
+      "N": 0.28
+     }
+    },
+    "force_p": {
+     "1": 0.515,
+     "N": 0.233,
+     "2": 0.252
+    },
+    "marche_p": {
+     "1": 0.4712,
+     "N": 0.2796,
+     "2": 0.2492
+    },
+    "p_espn_matin": 0.4652,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "piege",
+     "fragile_domicile",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.93,
+  "proba": 0.4712,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:9ff1eae910f9d622906b6d019f1a6569",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "9ff1eae910f9d622906b6d019f1a6569",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "West Bromwich Albion",
+    "exterieur": "Preston North End",
+    "championnat": "Championship",
+    "pari": "Victoire West Bromwich Albion",
+    "cote": 1.37,
+    "proba": 0.6619,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879667"
+    },
+    "p_marche": 0.6619,
+    "sim_d1": -0.0426,
+    "bk_p": {
+     "betclic_fr": {
+      "2": 0.1393,
+      "1": 0.6509,
+      "N": 0.2098
+     },
+     "pmu_fr": {
+      "2": 0.1267,
+      "1": 0.6718,
+      "N": 0.2015
+     },
+     "unibet_fr": {
+      "2": 0.1425,
+      "1": 0.6447,
+      "N": 0.2128
+     },
+     "onexbet": {
+      "2": 0.1246,
+      "1": 0.6677,
+      "N": 0.2077
+     },
+     "winamax_fr": {
+      "2": 0.1497,
+      "1": 0.64,
+      "N": 0.2103
+     },
+     "marathonbet": {
+      "2": 0.124,
+      "1": 0.6692,
+      "N": 0.2067
+     },
+     "betfair_ex_eu": {
+      "2": 0.1157,
+      "1": 0.6813,
+      "N": 0.203
+     },
+     "pinnacle": {
+      "2": 0.1307,
+      "1": 0.6633,
+      "N": 0.206
+     },
+     "sport888": {
+      "2": 0.1317,
+      "1": 0.6587,
+      "N": 0.2096
+     },
+     "netbet_fr": {
+      "2": 0.1302,
+      "1": 0.6606,
+      "N": 0.2092
+     }
+    },
+    "force_p": {
+     "1": 0.705,
+     "N": 0.163,
+     "2": 0.132
+    },
+    "marche_p": {
+     "1": 0.6619,
+     "N": 0.2074,
+     "2": 0.1308
+    },
+    "p_espn_matin": 0.6682,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6619,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:4e17fad141a9395cd652d186d98607ea",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "4e17fad141a9395cd652d186d98607ea",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Swansea City",
+    "exterieur": "Queens Park Rangers",
+    "championnat": "Championship",
+    "pari": "Victoire Swansea City",
+    "cote": 1.98,
+    "proba": 0.4526,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879669"
+    },
+    "p_marche": 0.4526,
+    "sim_d1": 0.0294,
+    "bk_p": {
+     "pmu_fr": {
+      "2": 0.2853,
+      "1": 0.4583,
+      "N": 0.2564
+     },
+     "unibet_fr": {
+      "2": 0.2864,
+      "1": 0.4485,
+      "N": 0.2651
+     },
+     "betclic_fr": {
+      "2": 0.2858,
+      "1": 0.4504,
+      "N": 0.2638
+     },
+     "onexbet": {
+      "2": 0.2825,
+      "1": 0.4518,
+      "N": 0.2657
+     },
+     "winamax_fr": {
+      "2": 0.2976,
+      "1": 0.4448,
+      "N": 0.2576
+     },
+     "betfair_ex_eu": {
+      "2": 0.2785,
+      "1": 0.4578,
+      "N": 0.2637
+     },
+     "marathonbet": {
+      "2": 0.2819,
+      "1": 0.4538,
+      "N": 0.2643
+     },
+     "pinnacle": {
+      "2": 0.2835,
+      "1": 0.4546,
+      "N": 0.2619
+     },
+     "sport888": {
+      "2": 0.2793,
+      "1": 0.4496,
+      "N": 0.2711
+     },
+     "netbet_fr": {
+      "2": 0.2845,
+      "1": 0.4523,
+      "N": 0.2633
+     }
+    },
+    "force_p": {
+     "1": 0.532,
+     "N": 0.226,
+     "2": 0.241
+    },
+    "marche_p": {
+     "1": 0.4526,
+     "N": 0.2633,
+     "2": 0.2842
+    },
+    "p_espn_matin": 0.4537,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "fragile_domicile",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.98,
+  "proba": 0.4526,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:dd1720cb77d181b17fd0b9da9685f471",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "dd1720cb77d181b17fd0b9da9685f471",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Watford",
+    "exterieur": "Wolverhampton Wanderers",
+    "championnat": "Championship",
+    "pari": "Victoire Wolverhampton Wanderers",
+    "cote": 1.53,
+    "proba": 0.5906,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879668"
+    },
+    "p_marche": 0.5906,
+    "sim_d1": -0.054,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.1899,
+      "2": 0.5808,
+      "N": 0.2293
+     },
+     "pmu_fr": {
+      "1": 0.1699,
+      "2": 0.6093,
+      "N": 0.2209
+     },
+     "betclic_fr": {
+      "1": 0.1898,
+      "2": 0.5831,
+      "N": 0.227
+     },
+     "onexbet": {
+      "1": 0.1863,
+      "2": 0.5883,
+      "N": 0.2254
+     },
+     "winamax_fr": {
+      "1": 0.2028,
+      "2": 0.5736,
+      "N": 0.2236
+     },
+     "marathonbet": {
+      "1": 0.1826,
+      "2": 0.5931,
+      "N": 0.2244
+     },
+     "betfair_ex_eu": {
+      "1": 0.18,
+      "2": 0.6,
+      "N": 0.22
+     },
+     "pinnacle": {
+      "1": 0.1771,
+      "2": 0.602,
+      "N": 0.2209
+     },
+     "sport888": {
+      "1": 0.193,
+      "2": 0.5754,
+      "N": 0.2316
+     },
+     "netbet_fr": {
+      "1": 0.1873,
+      "2": 0.5869,
+      "N": 0.2257
+     }
+    },
+    "force_p": {
+     "1": 0.239,
+     "N": 0.225,
+     "2": 0.536
+    },
+    "marche_p": {
+     "1": 0.185,
+     "N": 0.2245,
+     "2": 0.5906
+    },
+    "p_espn_matin": 0.5901,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 1.53,
+  "proba": 0.5906,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:da614c397d7e606863247ea98b998b13",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "da614c397d7e606863247ea98b998b13",
+    "date": "2026-12-29T20:00:00Z",
+    "domicile": "Birmingham City",
+    "exterieur": "Cardiff City",
+    "championnat": "Championship",
+    "pari": "Victoire Birmingham City",
+    "cote": 1.76,
+    "proba": 0.5135,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879677"
+    },
+    "p_marche": 0.5135,
+    "sim_d1": -0.1099,
+    "bk_p": {
+     "unibet_fr": {
+      "1": 0.5234,
+      "2": 0.2527,
+      "N": 0.2239
+     },
+     "pmu_fr": {
+      "1": 0.5207,
+      "2": 0.2494,
+      "N": 0.2299
+     },
+     "betclic_fr": {
+      "1": 0.5081,
+      "2": 0.2615,
+      "N": 0.2305
+     },
+     "onexbet": {
+      "1": 0.5137,
+      "2": 0.2583,
+      "N": 0.228
+     },
+     "winamax_fr": {
+      "1": 0.5003,
+      "2": 0.2788,
+      "N": 0.2209
+     },
+     "marathonbet": {
+      "1": 0.5172,
+      "2": 0.2558,
+      "N": 0.2271
+     },
+     "betfair_ex_eu": {
+      "1": 0.5133,
+      "2": 0.2508,
+      "N": 0.2359
+     },
+     "pinnacle": {
+      "1": 0.5154,
+      "2": 0.2584,
+      "N": 0.2262
+     },
+     "sport888": {
+      "1": 0.5087,
+      "2": 0.2586,
+      "N": 0.2327
+     },
+     "netbet_fr": {
+      "1": 0.5121,
+      "2": 0.2591,
+      "N": 0.2288
+     }
+    },
+    "force_p": {
+     "1": 0.559,
+     "N": 0.216,
+     "2": 0.224
+    },
+    "marche_p": {
+     "1": 0.5135,
+     "N": 0.2286,
+     "2": 0.258
+    },
+    "p_espn_matin": 0.5108,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "fragile_domicile",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.76,
+  "proba": 0.5135,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:bcbe960e6a5b39536305f784e72be6c9",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "bcbe960e6a5b39536305f784e72be6c9",
+    "date": "2026-12-29T20:15:00Z",
+    "domicile": "Everton",
+    "exterieur": "Manchester City",
+    "championnat": "Premier League",
+    "pari": "Victoire Manchester City",
+    "cote": 1.58,
+    "proba": 0.5902,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879192"
+    },
+    "p_marche": 0.5902,
+    "sim_d1": -0.1354,
+    "bk_p": {
+     "pinnacle": {
+      "1": 0.1856,
+      "2": 0.5932,
+      "N": 0.2213
+     },
+     "unibet_fr": {
+      "1": 0.1857,
+      "2": 0.5878,
+      "N": 0.2265
+     },
+     "winamax_fr": {
+      "1": 0.2018,
+      "2": 0.582,
+      "N": 0.2162
+     },
+     "marathonbet": {
+      "1": 0.1847,
+      "2": 0.5949,
+      "N": 0.2204
+     },
+     "onexbet": {
+      "1": 0.185,
+      "2": 0.594,
+      "N": 0.2211
+     },
+     "betclic_fr": {
+      "1": 0.1909,
+      "2": 0.586,
+      "N": 0.2231
+     },
+     "sport888": {
+      "1": 0.1923,
+      "2": 0.5769,
+      "N": 0.2308
+     },
+     "betfair_ex_eu": {
+      "1": 0.1771,
+      "2": 0.5975,
+      "N": 0.2254
+     },
+     "pmu_fr": {
+      "1": 0.1822,
+      "2": 0.5955,
+      "N": 0.2222
+     },
+     "netbet_fr": {
+      "1": 0.1916,
+      "2": 0.5887,
+      "N": 0.2197
+     }
+    },
+    "force_p": {
+     "1": 0.187,
+     "N": 0.205,
+     "2": 0.607
+    },
+    "marche_p": {
+     "1": 0.1871,
+     "N": 0.2227,
+     "2": 0.5902
+    },
+    "p_espn_matin": 0.5955,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.58,
+  "proba": 0.5902,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:3cbc4bf7f4501bec1088b15aa1fd19e7",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "3cbc4bf7f4501bec1088b15aa1fd19e7",
+    "date": "2026-12-29T20:15:00Z",
+    "domicile": "Southampton",
+    "exterieur": "West Ham United",
+    "championnat": "Championship",
+    "pari": "Victoire West Ham United",
+    "cote": 2.35,
+    "proba": 0.3779,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879670"
+    },
+    "p_marche": 0.3779,
+    "sim_d1": 0.1053,
+    "bk_p": {
+     "pmu_fr": {
+      "1": 0.3605,
+      "2": 0.3758,
+      "N": 0.2637
+     },
+     "unibet_fr": {
+      "1": 0.3694,
+      "2": 0.3773,
+      "N": 0.2533
+     },
+     "betclic_fr": {
+      "1": 0.3678,
+      "2": 0.3804,
+      "N": 0.2518
+     },
+     "onexbet": {
+      "1": 0.3603,
+      "2": 0.3857,
+      "N": 0.254
+     },
+     "winamax_fr": {
+      "1": 0.3784,
+      "2": 0.3784,
+      "N": 0.2432
+     },
+     "marathonbet": {
+      "1": 0.3603,
+      "2": 0.3857,
+      "N": 0.254
+     },
+     "betfair_ex_eu": {
+      "1": 0.3746,
+      "2": 0.3718,
+      "N": 0.2536
+     },
+     "pinnacle": {
+      "1": 0.3754,
+      "2": 0.374,
+      "N": 0.2506
+     },
+     "sport888": {
+      "1": 0.3683,
+      "2": 0.3759,
+      "N": 0.2558
+     },
+     "netbet_fr": {
+      "1": 0.3663,
+      "2": 0.3789,
+      "N": 0.2548
+     }
+    },
+    "force_p": {
+     "1": 0.551,
+     "N": 0.219,
+     "2": 0.23
+    },
+    "marche_p": {
+     "1": 0.3687,
+     "N": 0.2534,
+     "2": 0.3779
+    },
+    "p_espn_matin": 0.3818,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 2.35,
+  "proba": 0.3779,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "match:f5387f42bf1e682bd490c4fd05c42f4b",
+  "jour": "2026-12-29",
+  "cat": "match",
+  "jambes": [
+   {
+    "id": "f5387f42bf1e682bd490c4fd05c42f4b",
+    "date": "2026-12-29T20:45:00Z",
+    "domicile": "Benfica",
+    "exterieur": "Sporting Lisbon",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire Benfica",
+    "cote": 1.53,
+    "proba": 0.5066,
+    "court": "1",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885350"
+    },
+    "p_marche": 0.5891,
+    "sim_d1": -0.0833,
+    "bk_p": {
+     "netbet_fr": {
+      "1": 0.5871,
+      "2": 0.1899,
+      "N": 0.2231
+     },
+     "winamax_fr": {
+      "1": 0.583,
+      "2": 0.2061,
+      "N": 0.211
+     },
+     "marathonbet": {
+      "1": 0.5856,
+      "2": 0.19,
+      "N": 0.2244
+     },
+     "pmu_fr": {
+      "1": 0.5958,
+      "2": 0.1837,
+      "N": 0.2205
+     },
+     "sport888": {
+      "1": 0.572,
+      "2": 0.1919,
+      "N": 0.2361
+     },
+     "unibet_fr": {
+      "1": 0.5862,
+      "2": 0.195,
+      "N": 0.2188
+     },
+     "betclic_fr": {
+      "1": 0.593,
+      "2": 0.191,
+      "N": 0.216
+     },
+     "pinnacle": {
+      "1": 0.5965,
+      "2": 0.1792,
+      "N": 0.2244
+     },
+     "betfair_ex_eu": {
+      "1": 0.5948,
+      "2": 0.1743,
+      "N": 0.231
+     }
+    },
+    "force_p": {
+     "1": 0.522,
+     "N": 0.222,
+     "2": 0.257
+    },
+    "marche_p": {
+     "1": 0.5066,
+     "N": 0.2233,
+     "2": 0.1876
+    },
+    "p_espn_matin": 0.5928,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.53,
+  "proba": 0.5066,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "maison:4e17fad141a9395cd652d186d98607ea:1",
+  "jour": "2026-12-29",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "4e17fad141a9395cd652d186d98607ea",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Swansea City",
+    "exterieur": "Queens Park Rangers",
+    "championnat": "Championship",
+    "pari": "Victoire Swansea City",
+    "cote": 1.98,
+    "proba": 0.4526,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879669"
+    },
+    "p_marche": 0.4526,
+    "sim_d1": 0.0294,
+    "p_espn_matin": 0.4537,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "fragile_domicile",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.98,
+  "proba": 0.4526,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.4546,
+  "cote_min_pin": 2.13,
+  "duo": {
+   "p_pinnacle": 0.4546,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "a_etudier": [
+   "aucune victoire sur ses derniers matchs à domicile : par le passé 5 passés sur 8 (+14 %)",
+   "l'équipe qui reçoit se fait souvent rattraper quand elle mène : par le passé 86 passés sur 154 (+4 %)",
+   "aucune victoire récente à domicile",
+   "faute connue (favori confirmé par la note de force)"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "duo:1464e5b2d666925ef7cf20fdc9540e0e:1",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "1464e5b2d666925ef7cf20fdc9540e0e",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Middlesbrough",
+    "exterieur": "Bolton Wanderers",
+    "championnat": "Championship",
+    "pari": "Victoire Middlesbrough",
+    "cote": 1.32,
+    "proba": 0.6949,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879673"
+    },
+    "p_marche": 0.6862,
+    "sim_d1": -0.2322,
+    "atouts": [
+     "defense_fer"
+    ],
+    "p_espn_matin": 0.6898,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.32,
+  "proba": 0.6949,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "forte",
+   "p_pinnacle": 0.6949,
+   "ia": "eviter",
+   "ia_pari": null,
+   "raison": "Middlesbrough est à 1.32 (environ 76 % implicite) : la cote ne laisse aucune valeur pour un leader qui pourrait perdre des points, et Riley McGree est incertain. Bolton a gagné 4 de ses 5 derniers matchs, même si Boro a battu Bolton 5-1 en octobre et n'a pas perdu à domicile face aux Trotters en six"
+  },
+  "faute": [
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "papier": true
+ },
+ {
+  "cle": "duo:dd1720cb77d181b17fd0b9da9685f471:2",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "dd1720cb77d181b17fd0b9da9685f471",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Watford",
+    "exterieur": "Wolverhampton Wanderers",
+    "championnat": "Championship",
+    "pari": "Victoire Wolverhampton Wanderers",
+    "cote": 1.53,
+    "proba": 0.602,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879668"
+    },
+    "p_marche": 0.5906,
+    "sim_d1": -0.054,
+    "p_espn_matin": 0.5901,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur"
+    ]
+   }
+  ],
+  "cote": 1.53,
+  "proba": 0.602,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.602,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "papier": true
+ },
+ {
+  "cle": "duo:9ff1eae910f9d622906b6d019f1a6569:1",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "9ff1eae910f9d622906b6d019f1a6569",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "West Bromwich Albion",
+    "exterieur": "Preston North End",
+    "championnat": "Championship",
+    "pari": "Victoire West Bromwich Albion",
+    "cote": 1.37,
+    "proba": 0.6633,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879667"
+    },
+    "p_marche": 0.6619,
+    "sim_d1": -0.0426,
+    "atouts": [
+     "defense_fer"
+    ],
+    "p_espn_matin": 0.6682,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "petite_cote",
+     "favori_net",
+     "doute_ia",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.37,
+  "proba": 0.6633,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "forte",
+   "p_pinnacle": 0.6633,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "West Brom, invaincu sur six matchs, reçoit Preston, 24e et dernier de la zone de maintien, qui n'a gagné qu'une fois à l'extérieur cette saison. Le pari est logique, mais Nzingoula est suspendu et la cote de 1.37 (environ 73 % implicite) laisse très peu de marge, d'autant que West Brom a fait 0-0 à "
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "papier": true
+ },
+ {
+  "cle": "duo:329f6584171248cf65e86ad42b7934fb:1",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "329f6584171248cf65e86ad42b7934fb",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Norwich City",
+    "exterieur": "Charlton Athletic",
+    "championnat": "Championship",
+    "pari": "Victoire Norwich City",
+    "cote": 1.46,
+    "proba": 0.6164,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879671"
+    },
+    "p_marche": 0.6155,
+    "sim_d1": -0.1659,
+    "atouts": [
+     "solide"
+    ],
+    "p_espn_matin": 0.6238,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.46,
+  "proba": 0.6164,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.6164,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "papier": true
+ },
+ {
+  "cle": "duo:f5387f42bf1e682bd490c4fd05c42f4b:1",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "f5387f42bf1e682bd490c4fd05c42f4b",
+    "date": "2026-12-29T20:45:00Z",
+    "domicile": "Benfica",
+    "exterieur": "Sporting Lisbon",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire Benfica",
+    "cote": 1.53,
+    "proba": 0.5965,
+    "court": "1",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885350"
+    },
+    "p_marche": 0.5891,
+    "sim_d1": -0.0833,
+    "atouts": [
+     "solide"
+    ],
+    "p_espn_matin": 0.5928,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "piege"
+    ]
+   }
+  ],
+  "cote": 1.53,
+  "proba": 0.5965,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.5965,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "duo:11f8dde7b5944d106be79aee8c88f4db:2",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "11f8dde7b5944d106be79aee8c88f4db",
+    "date": "2026-12-29T19:30:00Z",
+    "domicile": "Hull City",
+    "exterieur": "Leeds United",
+    "championnat": "Premier League",
+    "pari": "Victoire Leeds United",
+    "cote": 1.8,
+    "proba": 0.5199,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879190"
+    },
+    "p_marche": 0.5157,
+    "sim_d1": -0.1093,
+    "p_espn_matin": 0.5198,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "doute_ia",
+     "piege",
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.8,
+  "proba": 0.5199,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "moyenne",
+   "p_pinnacle": 0.5199,
+   "ia": "prudence",
+   "ia_pari": "2",
+   "raison": "Hull est très diminué (McBurnie, meilleur buteur, blessé ; Gourna-Douath et Norton-Cuffy suspendus ; Coyle incertain) alors que Leeds a retrouvé Ampadu. Mais Leeds n'a gagné qu'une fois sur ses 8 derniers déplacements, et Hull reste invaincu à domicile sur 9 matchs (dont 6 nuls), donc le risque de n"
+  },
+  "faute": [
+   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "duo:bcbe960e6a5b39536305f784e72be6c9:2",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "bcbe960e6a5b39536305f784e72be6c9",
+    "date": "2026-12-29T20:15:00Z",
+    "domicile": "Everton",
+    "exterieur": "Manchester City",
+    "championnat": "Premier League",
+    "pari": "Victoire Manchester City",
+    "cote": 1.58,
+    "proba": 0.5932,
+    "court": "2",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879192"
+    },
+    "p_marche": 0.5902,
+    "sim_d1": -0.1354,
+    "atouts": [
+     "attaque_route",
+     "solide"
+    ],
+    "p_espn_matin": 0.5955,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "piege",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.58,
+  "proba": 0.5932,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.5932,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "duo:da614c397d7e606863247ea98b998b13:1",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "da614c397d7e606863247ea98b998b13",
+    "date": "2026-12-29T20:00:00Z",
+    "domicile": "Birmingham City",
+    "exterieur": "Cardiff City",
+    "championnat": "Championship",
+    "pari": "Victoire Birmingham City",
+    "cote": 1.76,
+    "proba": 0.5154,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879677"
+    },
+    "p_marche": 0.5135,
+    "sim_d1": -0.1099,
+    "p_espn_matin": 0.5108,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "fragile_domicile",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.76,
+  "proba": 0.5154,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.5154,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "aucune victoire récente à domicile",
+   "favori confirmé par la note de force",
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "duo:e071b095b2c65b9f2657cef50f475b7b:1",
+  "jour": "2026-12-29",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "e071b095b2c65b9f2657cef50f475b7b",
+    "date": "2026-12-29T18:00:00Z",
+    "domicile": "Wrexham AFC",
+    "exterieur": "Blackburn Rovers",
+    "championnat": "Championship",
+    "pari": "Victoire Wrexham AFC",
+    "cote": 1.72,
+    "proba": 0.5316,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879666"
+    },
+    "p_marche": 0.5222,
+    "sim_d1": -0.0303,
+    "atouts": [
+     "defense_fer"
+    ],
+    "p_espn_matin": 0.5218,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.72,
+  "proba": 0.5316,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "non",
+   "confiance": null,
+   "p_pinnacle": 0.5316,
+   "ia": "jouer",
+   "ia_pari": "1",
+   "raison": "Wrexham reste invaincu à domicile sur ses six derniers matchs et Blackburn a perdu 4 de ses 5 derniers, avec Todd Cantwell suspendu (son meneur de jeu). Les absences côté Wrexham (Smith, O'Hare, Windass, Vyner, Rathbone) touchent surtout l'attaque, et la défense de Blackburn encaisse 2 buts ou plus ",
+   "pourquoi": "5 titulaires absents selon l'IA"
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 103 gagnés sur 200 (-9 %) dans le carnet"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "bonus:7b8e9fbe2e01f6d226912da50200056b:N",
+  "jour": "2026-12-29",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "7b8e9fbe2e01f6d226912da50200056b",
+    "date": "2026-12-29T19:30:00Z",
+    "domicile": "Tottenham Hotspur",
+    "exterieur": "Brighton and Hove Albion",
+    "championnat": "Premier League",
+    "pari": "Match nul",
+    "cote": 3.35,
+    "proba": 0.2799,
+    "court": "N",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879186"
+    },
+    "p_marche": 0.2811,
+    "sim_d1": 0.0204,
+    "p_espn_matin": 0.2811,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 3.35,
+  "proba": 0.2799,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2799,
+   "ia": "prudence",
+   "ia_pari": "2",
+   "raison": "Tottenham est privé de Xavi Simons, Odobert et Adarabioyo, et Marmoush reste incertain, tandis que Brighton, meilleure défense du championnat, n'a plus Dunk, Ferguson et Mitoma. Brighton reste invaincu sur 5 matchs et sa cote à 2.20 n'est pas excessive, mais le nul (3.35) est à éviter comme piège, e",
+   "confiance": "moyenne",
+   "accord": "oui"
+  },
+  "bonus_type": "rembourse",
+  "faute": [
+   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "bonus:f5387f42bf1e682bd490c4fd05c42f4b:N",
+  "jour": "2026-12-29",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "f5387f42bf1e682bd490c4fd05c42f4b",
+    "date": "2026-12-29T20:45:00Z",
+    "domicile": "Benfica",
+    "exterieur": "Sporting Lisbon",
+    "championnat": "Liga Portugal",
+    "pari": "Match nul",
+    "cote": 4.2,
+    "proba": 0.2244,
+    "court": "N",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885350"
+    },
+    "p_marche": 0.2233,
+    "sim_d1": 0.0046,
+    "p_espn_matin": 0.2189,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 4.2,
+  "proba": 0.2244,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2244,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bonus_type": "freebet",
+  "faute": [
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "maison:7173e037440dfe4d2677523af25d7a9c:1",
+  "jour": "2026-12-30",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "7173e037440dfe4d2677523af25d7a9c",
+    "date": "2026-12-30T19:30:00Z",
+    "domicile": "Newcastle United",
+    "exterieur": "Nottingham Forest",
+    "championnat": "Premier League",
+    "pari": "Victoire Newcastle United",
+    "cote": 2.05,
+    "proba": 0.4531,
+    "court": "1",
+    "espn": {
+     "ligue": "eng.1",
+     "id": "401879187"
+    },
+    "p_marche": 0.4531,
+    "sim_d1": 0.0193,
+    "p_espn_matin": 0.4562,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 2.05,
+  "proba": 0.4531,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.4577,
+  "cote_min_pin": 2.12,
+  "duo": {
+   "p_pinnacle": 0.4577,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "championnat en pause : 35 gagnés sur 67 (-10 %) dans le carnet"
+  ],
+  "a_etudier": [
+   "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 68 (-6 %)",
+   "faute connue (favori confirmé par la note de force)"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "bonus:848908992ab1814b4f18ee9c32d9d3e0:2",
+  "jour": "2027-01-03",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "848908992ab1814b4f18ee9c32d9d3e0",
+    "date": "2027-01-03T20:30:00Z",
+    "domicile": "Vitória SC",
+    "exterieur": "Rio Ave FC",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire Rio Ave FC",
+    "cote": 5.5,
+    "proba": 0.168,
+    "court": "2",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885349"
+    },
+    "p_marche": 0.1737,
+    "sim_d1": 0.0379,
+    "p_espn_matin": 0.1758,
+    "p_espn_matin_quand": "2026-12-29T05:55:57.651003+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 5.5,
+  "proba": 0.168,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.168,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bonus_type": "freebet",
+  "faute": [
+   "championnat en pause : 25 gagnés sur 45 (-20 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "prudence:da614c397d7e606863247ea98b998b13",
+  "jour": "2026-12-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "da614c397d7e606863247ea98b998b13",
+    "date": "2026-12-29T20:00:00Z",
+    "domicile": "Birmingham City",
+    "exterieur": "Cardiff City",
+    "championnat": "Championship",
+    "pari": "Nul ou Birmingham City",
+    "cote": 1.21,
+    "proba": 0.742,
+    "court": "1N",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879677"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.21,
+  "proba": 0.742,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.4
+ },
+ {
+  "cle": "prudence:4e17fad141a9395cd652d186d98607ea",
+  "jour": "2026-12-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "4e17fad141a9395cd652d186d98607ea",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Swansea City",
+    "exterieur": "Queens Park Rangers",
+    "championnat": "Championship",
+    "pari": "Nul ou Swansea City",
+    "cote": 1.25,
+    "proba": 0.7158,
+    "court": "1N",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879669"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.25,
+  "proba": 0.7158,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.2
+ },
+ {
+  "cle": "prudence:99af2e7079e930122d2be1d425da4bb7",
+  "jour": "2026-12-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "99af2e7079e930122d2be1d425da4bb7",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Burnley",
+    "exterieur": "Lincoln City",
+    "championnat": "Championship",
+    "pari": "Nul ou Burnley",
+    "cote": 1.26,
+    "proba": 0.7066,
+    "court": "1N",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879675"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.26,
+  "proba": 0.7066,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.1
+ },
+ {
+  "cle": "prudence:4ab02caf3f250a3f93f2bef187c94082",
+  "jour": "2026-12-29",
+  "cat": "prudence",
+  "jambes": [
+   {
+    "id": "4ab02caf3f250a3f93f2bef187c94082",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Millwall",
+    "exterieur": "Portsmouth",
+    "championnat": "Championship",
+    "pari": "Nul ou Millwall",
+    "cote": 1.2,
+    "proba": 0.7508,
+    "court": "1N",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879672"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.2,
+  "proba": 0.7508,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "note": 7.0
+ },
+ {
+  "cle": "prudence_combi:2026-12-29",
+  "jour": "2026-12-29",
+  "cat": "prudence_combi",
+  "jambes": [
+   {
+    "id": "da614c397d7e606863247ea98b998b13",
+    "date": "2026-12-29T20:00:00Z",
+    "domicile": "Birmingham City",
+    "exterieur": "Cardiff City",
+    "championnat": "Championship",
+    "pari": "Nul ou Birmingham City",
+    "cote": 1.21,
+    "proba": 0.742,
+    "court": "1N",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879677"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   },
+   {
+    "id": "4ab02caf3f250a3f93f2bef187c94082",
+    "date": "2026-12-29T19:45:00Z",
+    "domicile": "Millwall",
+    "exterieur": "Portsmouth",
+    "championnat": "Championship",
+    "pari": "Nul ou Millwall",
+    "cote": 1.2,
+    "proba": 0.7508,
+    "court": "1N",
+    "espn": {
+     "ligue": "eng.2",
+     "id": "401879672"
+    },
+    "traits": [
+     "petite_cote",
+     "favori_net"
+    ]
+   }
+  ],
+  "cote": 1.45,
+  "proba": 0.5571,
+  "estime": false,
+  "conseille": true,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
  }
 ]

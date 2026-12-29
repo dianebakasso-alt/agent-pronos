@@ -1,25 +1,39 @@
 {
- "jour": "2026-12-28",
+ "jour": "2026-12-29",
  "v": {
-  "85f79b3f855635cf843b25a46139b0d8": {
+  "e071b095b2c65b9f2657cef50f475b7b": {
+   "verdict": "jouer",
+   "pari": "1",
+   "raison": "Wrexham reste invaincu à domicile sur ses six derniers matchs et Blackburn a perdu 4 de ses 5 derniers, avec Todd Cantwell suspendu (son meneur de jeu). Les absences côté Wrexham (Smith, O'Hare, Windass, Vyner, Rathbone) touchent surtout l'attaque, et la défense de Blackburn encaisse 2 buts ou plus ",
+   "absents_1": 5,
+   "absents_2": 4
+  },
+  "7b8e9fbe2e01f6d226912da50200056b": {
    "verdict": "prudence",
    "pari": "2",
-   "raison": "Maritimo traverse une crise (12 matchs de championnat sans victoire selon 7M) et encaisse environ 2,07 buts par match, mais Braga n'a gagné qu'1 fois sur 5 à l'extérieur et la cote 1.61 suppose environ 62 % de réussite, ce qui laisse peu de marge. Aucune absence confirmée de titulaire trouvée ; Scor",
+   "raison": "Tottenham est privé de Xavi Simons, Odobert et Adarabioyo, et Marmoush reste incertain, tandis que Brighton, meilleure défense du championnat, n'a plus Dunk, Ferguson et Mitoma. Brighton reste invaincu sur 5 matchs et sa cote à 2.20 n'est pas excessive, mais le nul (3.35) est à éviter comme piège, e",
+   "absents_1": 3,
+   "absents_2": 3
+  },
+  "11f8dde7b5944d106be79aee8c88f4db": {
+   "verdict": "prudence",
+   "pari": "2",
+   "raison": "Hull est très diminué (McBurnie, meilleur buteur, blessé ; Gourna-Douath et Norton-Cuffy suspendus ; Coyle incertain) alors que Leeds a retrouvé Ampadu. Mais Leeds n'a gagné qu'une fois sur ses 8 derniers déplacements, et Hull reste invaincu à domicile sur 9 matchs (dont 6 nuls), donc le risque de n",
+   "absents_1": 5,
+   "absents_2": 2
+  },
+  "1464e5b2d666925ef7cf20fdc9540e0e": {
+   "verdict": "eviter",
+   "pari": null,
+   "raison": "Middlesbrough est à 1.32 (environ 76 % implicite) : la cote ne laisse aucune valeur pour un leader qui pourrait perdre des points, et Riley McGree est incertain. Bolton a gagné 4 de ses 5 derniers matchs, même si Boro a battu Bolton 5-1 en octobre et n'a pas perdu à domicile face aux Trotters en six",
    "absents_1": 0,
    "absents_2": 0
   },
-  "c8d41176481689263151f32863984f04": {
-   "verdict": "eviter",
-   "pari": null,
-   "raison": "Match tactiquement fermé selon l'entraîneur de Gil Vicente, Gil n'a gagné qu'1 fois à domicile sur 5 et n'a pas battu Arouca depuis 19 confrontations selon ScoreGPT, tandis que le 1 à 2.02 et le N à 3.17 n'offrent pas de valeur claire face à un Arouca sans victoire en 5 matchs de championnat. Aucune",
-   "absents_1": 0,
-   "absents_2": 0
-  },
-  "fdb2a62776da25e9c6cfea171b08cec0": {
-   "verdict": "eviter",
-   "pari": null,
-   "raison": "Porto est invaincu à domicile cette saison et domine l'historique, mais la cote 1.07 implique environ 93 % de réussite : miser 100 pour gagner 7 rend l'espérance de gain négative même si la victoire est probable. Aucune absence confirmée trouvée pour Porto ou Nacional.",
-   "absents_1": 0,
+  "9ff1eae910f9d622906b6d019f1a6569": {
+   "verdict": "prudence",
+   "pari": "1",
+   "raison": "West Brom, invaincu sur six matchs, reçoit Preston, 24e et dernier de la zone de maintien, qui n'a gagné qu'une fois à l'extérieur cette saison. Le pari est logique, mais Nzingoula est suspendu et la cote de 1.37 (environ 73 % implicite) laisse très peu de marge, d'autant que West Brom a fait 0-0 à ",
+   "absents_1": 1,
    "absents_2": 0
   }
  }

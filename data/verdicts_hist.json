@@ -6067,5 +6067,90 @@
    "N": 8.75,
    "2": 19.5
   }
+ },
+ "e071b095b2c65b9f2657cef50f475b7b": {
+  "jour": "2026-12-29",
+  "domicile": "Wrexham AFC",
+  "exterieur": "Blackburn Rovers",
+  "verdict": "jouer",
+  "pari": "1",
+  "marche": {
+   "1": 0.5222,
+   "N": 0.2673,
+   "2": 0.2104
+  },
+  "cotes": {
+   "1": 1.72,
+   "N": 3.33,
+   "2": 4.15
+  }
+ },
+ "7b8e9fbe2e01f6d226912da50200056b": {
+  "jour": "2026-12-29",
+  "domicile": "Tottenham Hotspur",
+  "exterieur": "Brighton and Hove Albion",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.3025,
+   "N": 0.2811,
+   "2": 0.4164
+  },
+  "cotes": {
+   "1": 3.05,
+   "N": 3.35,
+   "2": 2.2
+  }
+ },
+ "11f8dde7b5944d106be79aee8c88f4db": {
+  "jour": "2026-12-29",
+  "domicile": "Hull City",
+  "exterieur": "Leeds United",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2155,
+   "N": 0.2688,
+   "2": 0.5157
+  },
+  "cotes": {
+   "1": 4.25,
+   "N": 3.45,
+   "2": 1.8
+  }
+ },
+ "1464e5b2d666925ef7cf20fdc9540e0e": {
+  "jour": "2026-12-29",
+  "domicile": "Middlesbrough",
+  "exterieur": "Bolton Wanderers",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.6862,
+   "N": 0.1796,
+   "2": 0.1342
+  },
+  "cotes": {
+   "1": 1.32,
+   "N": 4.85,
+   "2": 6.25
+  }
+ },
+ "9ff1eae910f9d622906b6d019f1a6569": {
+  "jour": "2026-12-29",
+  "domicile": "West Bromwich Albion",
+  "exterieur": "Preston North End",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.6619,
+   "N": 0.2074,
+   "2": 0.1308
+  },
+  "cotes": {
+   "1": 1.37,
+   "N": 4.25,
+   "2": 6.4
+  }
  }
 }

@@ -2,23 +2,6 @@
  {
   "date": "2026-11-14",
   "match": "Barcelona - Arsenal",
-  "pari": "Victoire Barcelona",
-  "cote": 1.18,
-  "proba": 0.7667,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 24-7, cadrés 7-3, possession 69-31 %). Barcelona a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Barcelona - Arsenal",
   "pari": "Plus de 2,5 buts",
   "cote": null,
   "proba": 0.7468,
@@ -6649,6 +6632,22 @@
   "proba": 0.4052,
   "score": "2-1",
   "pourquoi": "Score 2-1 (tirs 17-12, cadrés 6-4, possession 42-58 %). KV Mechelen a été plus dangereux (6 tirs cadrés contre 4).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-29",
+  "match": "Gil Vicente - Arouca",
+  "pari": "Victoire Gil Vicente",
+  "cote": 1.94,
+  "proba": 0.4557,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 14-16, cadrés 3-5, possession 43-57 %). Arouca a été plus dangereux (5 tirs cadrés contre 3).",
   "previsible": "oui",
   "signal_rate": "",
   "tags": [

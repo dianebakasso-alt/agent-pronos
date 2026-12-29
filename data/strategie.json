@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-28",
+ "jour": "2026-12-29",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -9,20 +9,43 @@
  "retraite": false,
  "semaine": 0,
  "ecartes": [],
- "favoris": [],
- "avance": [
+ "favoris": [
   {
-   "jour": "2026-12-29",
-   "nom_jour": "mardi",
-   "coup": null
+   "nom": "Birmingham City–Cardiff City",
+   "pari": "Nul ou Birmingham City",
+   "note": 7.4,
+   "cote": 1.21,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.742,
+   "debut": "2026-12-29T20:00:00Z"
   },
+  {
+   "nom": "Swansea City–Queens Park Rangers",
+   "pari": "Nul ou Swansea City",
+   "note": 7.2,
+   "cote": 1.25,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.716,
+   "debut": "2026-12-29T19:45:00Z"
+  },
+  {
+   "nom": "Burnley–Lincoln City",
+   "pari": "Nul ou Burnley",
+   "note": 7.1,
+   "cote": 1.26,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.707,
+   "debut": "2026-12-29T19:45:00Z"
+  }
+ ],
+ "avance": [
   {
    "jour": "2026-12-30",
    "nom_jour": "mercredi",
    "coup": {
-    "nom": "Mixte",
-    "cote": 3.74,
-    "proba": 0.2809,
+    "nom": "Mixte gros gain",
+    "cote": 6.3,
+    "proba": 0.1666,
     "retour": 1.05,
     "matchs": [
      {
@@ -31,14 +54,19 @@
       "debut": "2026-12-30T19:30:00Z"
      },
      {
+      "nom": "Manchester United–Sunderland",
+      "pari": "Victoire Manchester United",
+      "debut": "2026-12-30T19:30:00Z"
+     },
+     {
       "nom": "Aston Villa–Liverpool",
       "pari": "Les 2 équipes marquent",
       "debut": "2026-12-30T20:15:00Z"
      },
      {
-      "nom": "Ipswich Town–Chelsea",
+      "nom": "Coventry City–Brentford",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-30T20:15:00Z"
+      "debut": "2026-12-30T19:30:00Z"
      }
     ],
     "debut": "2026-12-30T19:30:00Z"
@@ -60,7 +88,7 @@
    "coup": {
     "nom": "Mixte",
     "cote": 2.33,
-    "proba": 0.4507,
+    "proba": 0.4498,
     "retour": 1.05,
     "matchs": [
      {
@@ -85,6 +113,11 @@
   {
    "jour": "2027-01-03",
    "nom_jour": "dimanche",
+   "coup": null
+  },
+  {
+   "jour": "2027-01-04",
+   "nom_jour": "lundi",
    "coup": null
   }
  ],

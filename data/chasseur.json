@@ -1,5 +1,5 @@
 {
- "quand": "2026-12-28T13:42+00:00",
+ "quand": "2026-12-29T05:55+00:00",
  "signaux": {
   "ecartes": [
    {
@@ -87,9 +87,9 @@
  },
  "controle": {
   "malgre_ia": {
-   "n": 17,
-   "gagnes": 12,
-   "roi": -0.051,
+   "n": 18,
+   "gagnes": 13,
+   "roi": -0.044,
    "active": false
   },
   "joues": {
@@ -98,9 +98,9 @@
    "roi": -0.061
   },
   "ecartes": {
-   "n": 75,
-   "gagnes": 40,
-   "roi": -0.147
+   "n": 78,
+   "gagnes": 42,
+   "roi": -0.145
   },
   "raisons": {
    "alerte « match piège »": {
@@ -126,9 +126,9 @@
     "a_surveiller": false
    },
    "championnat en pause": {
-    "n": 15,
-    "gagnes": 7,
-    "roi": -0.009,
+    "n": 18,
+    "gagnes": 9,
+    "roi": -0.026,
     "preuve": 0.1,
     "deux_moities": false,
     "regle_utilisatrice": true,
@@ -192,10 +192,10 @@
     "a_surveiller": false
    },
    "favori confirmé par la note de force": {
-    "n": 16,
-    "gagnes": 6,
-    "roi": -0.378,
-    "preuve": -1.3,
+    "n": 18,
+    "gagnes": 7,
+    "roi": -0.388,
+    "preuve": -1.4,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
@@ -271,7 +271,7 @@
   }
  },
  "autopsie_hier": {
-  "jour": "2026-12-27",
+  "jour": "2026-12-28",
   "pertes": []
  }
 }
