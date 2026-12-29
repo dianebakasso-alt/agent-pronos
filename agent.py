@@ -36,6 +36,7 @@ import site_web
 ICI = Path(__file__).parent
 DATA = ICI / "data"
 CHANCES_MIN = 0.60   # 27/12 : paris prioritaires (📄) : équipe donnée à 60 % ou plus
+PRIX_JUSTE_MIN = 1.00   # 29/12 : à jouer seulement si cote × chances Pinnacle ≥ 1 (cote au moins égale au prix juste)
 HISTORIQUE = DATA / "historique.json"
 API = "https://api.the-odds-api.com/v4"
 
@@ -1241,6 +1242,20 @@ def main():
                 txt = (f"championnat en pause : {b['gagnes']} gagnés sur {b['n']} ({b['roi'] * 100:+.0f} %) dans le carnet"
                        if b and b["n"] >= expert.CHAMP_N_MIN else
                        f"championnat en pause : pas encore assez de paris ({b['n'] if b else 0} sur {expert.CHAMP_N_MIN})")
+                x["faute"] = list(x.get("faute") or []) + [txt]
+                x["prix_ok"] = False
+                if "jouer" in x:
+                    x["jouer"] = False
+            # 💶 PRIX JUSTE (29/12/2026, demandé par l'utilisatrice : « que des améliorations ») :
+            # sur 118 paris réglés, la cote prise ne valait en moyenne que 92 % du prix juste de Pinnacle (−12,7 % réel).
+            # Un pari maison / duo / crible n'est « à jouer » que si sa cote atteint le prix juste de Pinnacle
+            # (cote × chances Pinnacle ≥ PRIX_JUSTE_MIN). Sans cote Pinnacle, on ne le joue pas. Le bonus n'est pas touché.
+            for x in (j.get("maison") or []) + (j.get("duo") or []) + (j.get("crible") or []):
+                pp = moteur._pin_issue(x["match"], x.get("court", "1"))
+                if pp and x.get("cote") and x["cote"] * pp >= PRIX_JUSTE_MIN - 1e-9:
+                    continue
+                txt = (f"prix trop bas : cote {x['cote']:.2f} sous le prix juste Pinnacle {PRIX_JUSTE_MIN / pp:.2f}"
+                       if pp else "prix trop bas : pas de cote Pinnacle pour vérifier le prix")
                 x["faute"] = list(x.get("faute") or []) + [txt]
                 x["prix_ok"] = False
                 if "jouer" in x:
