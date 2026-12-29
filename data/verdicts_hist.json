@@ -6152,5 +6152,90 @@
    "N": 4.25,
    "2": 6.4
   }
+ },
+ "329f6584171248cf65e86ad42b7934fb": {
+  "jour": "2026-12-29",
+  "domicile": "Norwich City",
+  "exterieur": "Charlton Athletic",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.6155,
+   "N": 0.2135,
+   "2": 0.1709
+  },
+  "cotes": {
+   "1": 1.46,
+   "N": 4.2,
+   "2": 5.1
+  }
+ },
+ "4ab02caf3f250a3f93f2bef187c94082": {
+  "jour": "2026-12-29",
+  "domicile": "Millwall",
+  "exterieur": "Portsmouth",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4712,
+   "N": 0.2796,
+   "2": 0.2492
+  },
+  "cotes": {
+   "1": 1.93,
+   "N": 3.17,
+   "2": 3.47
+  }
+ },
+ "dd1720cb77d181b17fd0b9da9685f471": {
+  "jour": "2026-12-29",
+  "domicile": "Watford",
+  "exterieur": "Wolverhampton Wanderers",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.185,
+   "N": 0.2245,
+   "2": 0.5906
+  },
+  "cotes": {
+   "1": 4.7,
+   "N": 3.93,
+   "2": 1.53
+  }
+ },
+ "da614c397d7e606863247ea98b998b13": {
+  "jour": "2026-12-29",
+  "domicile": "Birmingham City",
+  "exterieur": "Cardiff City",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5135,
+   "N": 0.2286,
+   "2": 0.258
+  },
+  "cotes": {
+   "1": 1.76,
+   "N": 3.88,
+   "2": 3.42
+  }
+ },
+ "bcbe960e6a5b39536305f784e72be6c9": {
+  "jour": "2026-12-29",
+  "domicile": "Everton",
+  "exterieur": "Manchester City",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.1871,
+   "N": 0.2227,
+   "2": 0.5902
+  },
+  "cotes": {
+   "1": 4.85,
+   "N": 4.15,
+   "2": 1.58
+  }
  }
 }

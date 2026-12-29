@@ -2,19 +2,19 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 2610,
-  "fin": "uspendu et la cote de 1.37 (environ 73 % implicite) laisse très peu de marge, d'autant que West Brom a fait 0-0 à Lincoln.\", \"absents_1\": 1, \"absents_2\": 0},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu récupérer d'actualité fiable (blessés, suspendus, forme récente) pour ce match, la recherche ayant échoué ; je ne parie donc pas à l'aveugle. Seuls éléments retenus : Cardiff ne gagne presque jamais à l'extérieur (1 victoire sur 5) et Birmingham a perdu 2-0 à Blackburn... non, Blackburn a perdu 2-0 à Birmingham le 26 décembre.\", \"absents_1\": 0, \"absents_2\": 0}\n]}\n```",
+  "longueur": 2125,
+  "fin": "avec Norgaard (Achille, retour vers avril) et Grealish (inéligible) absents. City, qui n'a que Kovacic sur la liste des blessés, a une attaque supérieure, mais une cote de 1.58 et une série extérieure moyenne imposent la prudence.\", \"absents_1\": 2, \"absents_2\": 1},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu récupérer l'actu de ce match (recherche en échec), donc aucune info sur blessés ou compositions. Avec une cote de 1.53 sur un derby, et un piège déjà constaté sur Benfica (49 % de réussite sur 6 saisons), je ne joue pas.\", \"absents_1\": 0, \"absents_2\": 0}\n]}\n```",
   "usage": {
-   "input_tokens": 53195,
+   "input_tokens": 54074,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 7080,
+   "output_tokens": 7007,
    "output_tokens_details": {
-    "thinking_tokens": 5443
+    "thinking_tokens": 5638
    },
    "service_tier": "standard",
    "inference_geo": "global",
