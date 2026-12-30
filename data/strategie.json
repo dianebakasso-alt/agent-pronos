@@ -27,12 +27,12 @@
   {
    "nom": "Gros gain",
    "cote": 6.52,
-   "raison": "ce type de ticket perd sur la durée (-16 %)"
+   "raison": "l'IA dit d'éviter Newcastle United–Nottingham Forest"
   },
   {
    "nom": "Système 2 sur 3",
    "cote": 1.73,
-   "raison": "ce type de ticket perd sur la durée (-8 %)"
+   "raison": "l'IA dit d'éviter Newcastle United–Nottingham Forest"
   }
  ],
  "favoris": [
@@ -53,7 +53,7 @@
    "coup": {
     "nom": "Mixte",
     "cote": 4.56,
-    "proba": 0.2303,
+    "proba": 0.23,
     "retour": 1.05,
     "matchs": [
      {
@@ -85,8 +85,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.32,
-    "proba": 0.4533,
+    "cote": 2.31,
+    "proba": 0.455,
     "retour": 1.05,
     "matchs": [
      {
@@ -111,7 +111,30 @@
   {
    "jour": "2027-01-03",
    "nom_jour": "dimanche",
-   "coup": null
+   "coup": {
+    "nom": "Mixte",
+    "cote": 2.66,
+    "proba": 0.3952,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Inter Milan–Sassuolo",
+      "pari": "Victoire Inter Milan",
+      "debut": "2027-01-03T11:30:00Z"
+     },
+     {
+      "nom": "Real Madrid–Getafe",
+      "pari": "Plus de 2,5 buts",
+      "debut": "2027-01-03T15:15:00Z"
+     },
+     {
+      "nom": "RC Lens–Paris Saint Germain",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-03T19:45:00Z"
+     }
+    ],
+    "debut": "2027-01-03T11:30:00Z"
+   }
   },
   {
    "jour": "2027-01-04",
@@ -121,7 +144,25 @@
   {
    "jour": "2027-01-05",
    "nom_jour": "mardi",
-   "coup": null
+   "coup": {
+    "nom": "Mixte",
+    "cote": 2.85,
+    "proba": 0.3678,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Venezia–AS Roma",
+      "pari": "Victoire AS Roma",
+      "debut": "2027-01-05T17:30:00Z"
+     },
+     {
+      "nom": "AC Milan–Fiorentina",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-05T19:45:00Z"
+     }
+    ],
+    "debut": "2027-01-05T17:30:00Z"
+   }
   }
  ],
  "conseil_avance": "le prochain bon coup est jeudi : garde tes munitions pour lui",

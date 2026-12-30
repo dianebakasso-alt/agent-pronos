@@ -94,76 +94,150 @@
    [
     "mixte_gros",
     null,
-    6.17,
+    6.18,
     0.17
    ],
    [
-    "mixte_gros",
-    null,
-    8.7,
-    0.121
-   ],
-   [
     "gros",
     false,
-    6.82,
-    0.103
-   ],
-   [
-    "gros",
-    false,
-    7.37,
+    6.89,
     0.104
    ],
    [
     "gros",
     false,
-    7.57,
+    7.29,
+    0.104
+   ],
+   [
+    "gros",
+    false,
+    7.6,
     0.09
    ],
    [
     "equilibre",
     false,
-    3.48,
-    0.242
+    3.44,
+    0.243
    ],
    [
     "prudent",
     false,
-    1.36,
-    0.626
+    1.42,
+    0.601
    ],
    [
     "mixte",
     null,
-    2.32,
-    0.453
+    2.31,
+    0.455
    ]
   ]
  },
  {
   "jour": "2027-01-03",
-  "matchs": 4,
+  "matchs": 23,
   "value_bets": 0,
   "combines": [
    [
-    "buts",
+    "mixte_gros",
     null,
-    2.64,
-    0.397
+    5.71,
+    0.184
+   ],
+   [
+    "mixte_gros",
+    null,
+    9.32,
+    0.113
+   ],
+   [
+    "gros",
+    false,
+    6.54,
+    0.109
+   ],
+   [
+    "gros",
+    false,
+    6.85,
+    0.109
+   ],
+   [
+    "gros",
+    false,
+    5.47,
+    0.127
+   ],
+   [
+    "equilibre",
+    false,
+    3.42,
+    0.248
+   ],
+   [
+    "prudent",
+    false,
+    1.27,
+    0.675
+   ],
+   [
+    "mixte",
+    null,
+    2.66,
+    0.395
    ]
   ]
  },
  {
   "jour": "2027-01-04",
-  "matchs": 1,
+  "matchs": 5,
   "value_bets": 0,
-  "combines": []
+  "combines": [
+   [
+    "gros",
+    false,
+    5.0,
+    0.125
+   ],
+   [
+    "prudent",
+    false,
+    2.36,
+    0.297
+   ],
+   [
+    "buts",
+    null,
+    3.05,
+    0.344
+   ]
+  ]
  },
  {
   "jour": "2027-01-05",
-  "matchs": 0,
+  "matchs": 3,
   "value_bets": 0,
-  "combines": []
+  "combines": [
+   [
+    "prudent",
+    false,
+    2.45,
+    0.334
+   ],
+   [
+    "mixte",
+    null,
+    2.85,
+    0.368
+   ],
+   [
+    "buts",
+    null,
+    2.95,
+    0.357
+   ]
+  ]
  }
 ]

@@ -6322,5 +6322,56 @@
    "N": 3.73,
    "2": 2.55
   }
+ },
+ "7173e037440dfe4d2677523af25d7a9c": {
+  "jour": "2026-12-30",
+  "domicile": "Newcastle United",
+  "exterieur": "Nottingham Forest",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.4566,
+   "N": 0.2712,
+   "2": 0.2722
+  },
+  "cotes": {
+   "1": 2.02,
+   "N": 3.42,
+   "2": 3.42
+  }
+ },
+ "9c2249676e25040a6e28e430b8067ed3": {
+  "jour": "2026-12-30",
+  "domicile": "Ipswich Town",
+  "exterieur": "Chelsea",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.1938,
+   "N": 0.2364,
+   "2": 0.5698
+  },
+  "cotes": {
+   "1": 4.7,
+   "N": 3.93,
+   "2": 1.63
+  }
+ },
+ "9d9180226dc7290c9f2031a598678ed0": {
+  "jour": "2026-12-30",
+  "domicile": "Estoril",
+  "exterieur": "Alverca",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.3276,
+   "N": 0.2794,
+   "2": 0.3475
+  },
+  "cotes": {
+   "1": 2.37,
+   "N": 3.32,
+   "2": 2.67
+  }
  }
 }

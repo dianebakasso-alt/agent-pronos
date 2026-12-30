@@ -29,11 +29,11 @@
    "facteur": 0.822
   },
   "type_champ:1|Liga Portugal": {
-   "n": 26,
-   "reel": 0.462,
-   "annonce": 0.578,
-   "z": 1.27,
-   "facteur": 0.854
+   "n": 27,
+   "reel": 0.481,
+   "annonce": 0.579,
+   "z": 1.07,
+   "facteur": 0.878
   },
   "champ:J1 League": {
    "n": 23,
@@ -49,12 +49,16 @@
   "⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).",
   "🔧 Corrigé : Victoire à domicile en Europa League annoncé trop haut (49% réels pour 59%), probabilités baissées de 14 %.",
   "🔧 Corrigé : Victoire à domicile en Serie B annoncé trop haut (35% réels pour 46%), probabilités baissées de 18 %.",
-  "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (46% réels pour 58%), probabilités baissées de 15 %.",
+  "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (48% réels pour 58%), probabilités baissées de 12 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 275 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 294 paris simulés déjà réglés)."
  ],
  "ecartes": [
+  {
+   "pari": "Espanyol - Barcelona : Victoire à l'extérieur",
+   "raison": "la simulation le voit 7 points sous la cote (favori surcoté)"
+  },
   {
    "pari": "Fulham - Arsenal : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
@@ -124,15 +128,7 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Rodez AF - Red Star : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Monza - AC Milan : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Troyes - Rennes : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -140,13 +136,53 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
+   "pari": "Troyes - Rennes : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Udinese - Atalanta BC : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Le Mans FC - Lyon : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
    "pari": "Moreirense FC - Académico de Viseu : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Parma - Napoli : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Oviedo - CD Castellón : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Real Racing Club de Santander - Athletic Bilbao : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Bologna - Juventus : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "RC Lens - Paris Saint Germain : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Metz - Nancy : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Venezia - AS Roma : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 2066,
+ "n_paris": 2089,
  "jour": "2026-12-30",
- "maj": "2026-12-30T05:55:52.765235+00:00",
+ "maj": "2026-12-30T12:18:32.241743+00:00",
  "tickets_du_jour": [
   {
    "style": "mixte_gros",
