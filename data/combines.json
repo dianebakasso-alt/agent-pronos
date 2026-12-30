@@ -2511,5 +2511,37 @@
     "ok": false
    }
   ]
+ },
+ {
+  "jour": "2026-12-30",
+  "bookmaker": "Betclic (FR)",
+  "cote": 2.9,
+  "proba": 0.3019,
+  "conseille": false,
+  "mise": 10,
+  "statut": "en attente",
+  "gain": 0,
+  "jambes": [
+   {
+    "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+    "sport_key": "soccer_epl",
+    "date": "2026-12-30T19:30:00Z",
+    "domicile": "Crystal Palace",
+    "exterieur": "Bournemouth",
+    "pari": "Victoire Bournemouth",
+    "court": "2",
+    "cote": 1.92
+   },
+   {
+    "id": "dd26c58d8d16d61459d2f466db206ed5",
+    "sport_key": "soccer_epl",
+    "date": "2026-12-30T19:30:00Z",
+    "domicile": "Fulham",
+    "exterieur": "Arsenal",
+    "pari": "Victoire Arsenal",
+    "court": "2",
+    "cote": 1.51
+   }
+  ]
  }
 ]

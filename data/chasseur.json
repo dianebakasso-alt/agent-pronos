@@ -1,14 +1,14 @@
 {
- "quand": "2026-12-29T13:06+00:00",
+ "quand": "2026-12-30T05:55+00:00",
  "signaux": {
   "ecartes": [
    {
     "nom": "favori confirmé par la note de force",
-    "n": 99,
-    "gagnes": 45,
-    "roi": -0.164,
-    "roi_sans": 0.126,
-    "preuve": 2.5,
+    "n": 103,
+    "gagnes": 46,
+    "roi": -0.177,
+    "roi_sans": 0.128,
+    "preuve": 2.7,
     "deux_moities": true,
     "deux_moities_bon": false,
     "actif": true,
@@ -20,27 +20,12 @@
   "bons": [],
   "bientot_faute": [
    {
-    "nom": "l'adversaire répond vite quand il encaisse",
-    "n": 29,
-    "gagnes": 12,
-    "roi": -0.237,
-    "roi_sans": 0.054,
-    "preuve": 1.6,
-    "deux_moities": true,
-    "deux_moities_bon": false,
-    "actif": false,
-    "bon": false,
-    "bientot": "faute",
-    "seuil": 2.5,
-    "cle": "ext_repond"
-   },
-   {
     "nom": "favori confirmé par la note de force + l'équipe qui reçoit se fait souvent rattraper quand elle mène",
-    "n": 53,
+    "n": 55,
     "gagnes": 24,
-    "roi": -0.164,
-    "roi_sans": 0.067,
-    "preuve": 1.6,
+    "roi": -0.195,
+    "roi_sans": 0.068,
+    "preuve": 1.9,
     "deux_moities": true,
     "deux_moities_bon": false,
     "actif": false,
@@ -49,16 +34,31 @@
     "bientot": "faute",
     "seuil": 3.0,
     "cle": "force_pour+dom_rattrapee"
+   },
+   {
+    "nom": "l'adversaire répond vite quand il encaisse",
+    "n": 29,
+    "gagnes": 12,
+    "roi": -0.237,
+    "roi_sans": 0.046,
+    "preuve": 1.6,
+    "deux_moities": true,
+    "deux_moities_bon": false,
+    "actif": false,
+    "bon": false,
+    "bientot": "faute",
+    "seuil": 2.5,
+    "cle": "ext_repond"
    }
   ],
   "bientot_bon": [
    {
     "nom": "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire + l'équipe qui reçoit se fait souvent rattraper quand elle mène",
-    "n": 76,
+    "n": 77,
     "gagnes": 49,
-    "roi": 0.208,
-    "roi_sans": -0.045,
-    "preuve": -2.1,
+    "roi": 0.192,
+    "roi_sans": -0.047,
+    "preuve": -2.0,
     "deux_moities": false,
     "deux_moities_bon": true,
     "actif": false,
@@ -70,11 +70,11 @@
    },
    {
     "nom": "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire",
-    "n": 123,
+    "n": 124,
     "gagnes": 74,
-    "roi": 0.124,
-    "roi_sans": -0.055,
-    "preuve": -1.6,
+    "roi": 0.115,
+    "roi_sans": -0.057,
+    "preuve": -1.5,
     "deux_moities": false,
     "deux_moities_bon": true,
     "actif": false,
@@ -87,9 +87,9 @@
  },
  "controle": {
   "malgre_ia": {
-   "n": 18,
-   "gagnes": 13,
-   "roi": -0.044,
+   "n": 20,
+   "gagnes": 14,
+   "roi": -0.073,
    "active": false
   },
   "joues": {
@@ -98,9 +98,9 @@
    "roi": -0.061
   },
   "ecartes": {
-   "n": 78,
-   "gagnes": 42,
-   "roi": -0.145
+   "n": 92,
+   "gagnes": 49,
+   "roi": -0.133
   },
   "raisons": {
    "alerte « match piège »": {
@@ -115,10 +115,10 @@
     "a_surveiller": false
    },
    "aucune victoire récente à domicile": {
-    "n": 1,
+    "n": 2,
     "gagnes": 1,
-    "roi": 0.64,
-    "preuve": 0.7,
+    "roi": -0.18,
+    "preuve": -0.1,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
@@ -126,9 +126,9 @@
     "a_surveiller": false
    },
    "championnat en pause": {
-    "n": 18,
-    "gagnes": 9,
-    "roi": -0.026,
+    "n": 32,
+    "gagnes": 16,
+    "roi": -0.042,
     "preuve": 0.1,
     "deux_moities": false,
     "regle_utilisatrice": true,
@@ -143,6 +143,39 @@
     "preuve": 0.7,
     "deux_moities": false,
     "regle_utilisatrice": false,
+    "a_tort": false,
+    "levee": false,
+    "a_surveiller": false
+   },
+   "désaccord pinnacle + ia : 3 titulaires absents selon l'ia": {
+    "n": 1,
+    "gagnes": 1,
+    "roi": 0.93,
+    "preuve": 1.0,
+    "deux_moities": false,
+    "regle_utilisatrice": true,
+    "a_tort": false,
+    "levee": false,
+    "a_surveiller": false
+   },
+   "désaccord pinnacle + ia : 4 titulaires absents selon l'ia": {
+    "n": 1,
+    "gagnes": 1,
+    "roi": 0.46,
+    "preuve": 0.5,
+    "deux_moities": false,
+    "regle_utilisatrice": true,
+    "a_tort": false,
+    "levee": false,
+    "a_surveiller": false
+   },
+   "désaccord pinnacle + ia : 5 titulaires absents selon l'ia": {
+    "n": 1,
+    "gagnes": 0,
+    "roi": -1.0,
+    "preuve": -0.9,
+    "deux_moities": false,
+    "regle_utilisatrice": true,
     "a_tort": false,
     "levee": false,
     "a_surveiller": false
@@ -180,6 +213,17 @@
     "levee": false,
     "a_surveiller": false
    },
+   "désaccord pinnacle + ia : pas de cote pinnacle": {
+    "n": 1,
+    "gagnes": 1,
+    "roi": 0.73,
+    "preuve": 0.8,
+    "deux_moities": false,
+    "regle_utilisatrice": true,
+    "a_tort": false,
+    "levee": false,
+    "a_surveiller": false
+   },
    "désaccord pinnacle + ia : pinnacle ne la donne pas gagnante": {
     "n": 2,
     "gagnes": 1,
@@ -192,10 +236,10 @@
     "a_surveiller": false
    },
    "favori confirmé par la note de force": {
-    "n": 18,
-    "gagnes": 7,
-    "roi": -0.388,
-    "preuve": -1.4,
+    "n": 25,
+    "gagnes": 9,
+    "roi": -0.424,
+    "preuve": -1.8,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
@@ -229,6 +273,17 @@
     "gagnes": 19,
     "roi": -0.026,
     "preuve": 0.2,
+    "deux_moities": true,
+    "regle_utilisatrice": false,
+    "a_tort": false,
+    "levee": false,
+    "a_surveiller": false
+   },
+   "prix trop bas": {
+    "n": 11,
+    "gagnes": 5,
+    "roi": -0.269,
+    "preuve": -0.7,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
@@ -271,7 +326,7 @@
   }
  },
  "autopsie_hier": {
-  "jour": "2026-12-28",
+  "jour": "2026-12-29",
   "pertes": []
  }
 }

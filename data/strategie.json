@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-29",
+ "jour": "2026-12-30",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -8,74 +8,72 @@
  "plan": [],
  "retraite": false,
  "semaine": 0,
- "ecartes": [],
+ "ecartes": [
+  {
+   "nom": "Mixte gros gain",
+   "cote": 7.7,
+   "raison": "l'IA dit d'éviter Manchester United–Sunderland"
+  },
+  {
+   "nom": "Équilibré",
+   "cote": 2.9,
+   "raison": "le prix ne paie pas assez le risque (0,88 € rendus pour 1 €)"
+  },
+  {
+   "nom": "Buts",
+   "cote": 2.52,
+   "raison": "ce type de ticket perd sur la durée (-0 %)"
+  },
+  {
+   "nom": "Gros gain",
+   "cote": 6.52,
+   "raison": "ce type de ticket perd sur la durée (-16 %)"
+  },
+  {
+   "nom": "Système 2 sur 3",
+   "cote": 1.73,
+   "raison": "ce type de ticket perd sur la durée (-8 %)"
+  }
+ ],
  "favoris": [
   {
-   "nom": "Birmingham City–Cardiff City",
-   "pari": "Nul ou Birmingham City",
-   "note": 7.4,
-   "cote": 1.21,
+   "nom": "Newcastle United–Nottingham Forest",
+   "pari": "Nul ou Newcastle United",
+   "note": 7.3,
+   "cote": 1.27,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.742,
-   "debut": "2026-12-29T20:00:00Z"
-  },
-  {
-   "nom": "Swansea City–Queens Park Rangers",
-   "pari": "Nul ou Swansea City",
-   "note": 7.2,
-   "cote": 1.25,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.716,
-   "debut": "2026-12-29T19:45:00Z"
-  },
-  {
-   "nom": "Burnley–Lincoln City",
-   "pari": "Nul ou Burnley",
-   "note": 7.1,
-   "cote": 1.26,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.707,
-   "debut": "2026-12-29T19:45:00Z"
+   "proba": 0.728,
+   "debut": "2026-12-30T19:30:00Z"
   }
  ],
  "avance": [
   {
-   "jour": "2026-12-30",
-   "nom_jour": "mercredi",
+   "jour": "2026-12-31",
+   "nom_jour": "jeudi",
    "coup": {
-    "nom": "Mixte gros gain",
-    "cote": 6.3,
-    "proba": 0.1666,
+    "nom": "Mixte",
+    "cote": 4.56,
+    "proba": 0.2303,
     "retour": 1.05,
     "matchs": [
      {
-      "nom": "Fulham–Arsenal",
-      "pari": "Victoire Arsenal",
-      "debut": "2026-12-30T19:30:00Z"
+      "nom": "Al-Ittihad–Al-Taawoun",
+      "pari": "Victoire Al-Ittihad",
+      "debut": "2026-12-31T17:00:00Z"
      },
      {
-      "nom": "Manchester United–Sunderland",
-      "pari": "Victoire Manchester United",
-      "debut": "2026-12-30T19:30:00Z"
-     },
-     {
-      "nom": "Aston Villa–Liverpool",
+      "nom": "Al-Kholood–Al-Hazem",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-30T20:15:00Z"
+      "debut": "2026-12-31T15:10:00Z"
      },
      {
-      "nom": "Coventry City–Brentford",
+      "nom": "Al-Ettifaq–Al-Fayha",
       "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-30T19:30:00Z"
+      "debut": "2026-12-31T13:10:00Z"
      }
     ],
-    "debut": "2026-12-30T19:30:00Z"
+    "debut": "2026-12-31T13:10:00Z"
    }
-  },
-  {
-   "jour": "2026-12-31",
-   "nom_jour": "jeudi",
-   "coup": null
   },
   {
    "jour": "2027-01-01",
@@ -87,8 +85,8 @@
    "nom_jour": "samedi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.33,
-    "proba": 0.4498,
+    "cote": 2.32,
+    "proba": 0.4533,
     "retour": 1.05,
     "matchs": [
      {
@@ -119,13 +117,18 @@
    "jour": "2027-01-04",
    "nom_jour": "lundi",
    "coup": null
+  },
+  {
+   "jour": "2027-01-05",
+   "nom_jour": "mardi",
+   "coup": null
   }
  ],
- "conseil_avance": "le prochain bon coup est mercredi : garde tes munitions pour lui",
+ "conseil_avance": "le prochain bon coup est jeudi : garde tes munitions pour lui",
  "reste_semaine": 70.0,
  "favoris_bilan": {
-  "n": 199,
-  "gagnes": 152,
+  "n": 203,
+  "gagnes": 155,
   "roi": -0.069
  },
  "bilan": {
@@ -265,5 +268,5 @@
    ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est mercredi : garde tes munitions pour lui."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est jeudi : garde tes munitions pour lui."
 }

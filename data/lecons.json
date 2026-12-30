@@ -1,156 +1,6 @@
 [
  {
   "date": "2026-11-14",
-  "match": "Barcelona - Arsenal",
-  "pari": "Plus de 2,5 buts",
-  "cote": null,
-  "proba": 0.7468,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 24-7, cadrés 7-3, possession 69-31 %). 10 tirs cadrés au total, mais peu de buts.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Beaucoup d'occasions sans buts : variance normale, le pari « buts » restait bon.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Slovakia - Faroe Islands",
-  "pari": "Victoire Slovakia",
-  "cote": 1.3,
-  "proba": 0.7073,
-  "score": "2-2",
-  "pourquoi": "Score 2-2 (tirs 14-10, cadrés 5-4, possession 72-28 %). Faroe Islands a marqué sur penalty.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "penalty"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "BK Hacken - Chelsea",
-  "pari": "Plus de 2,5 buts",
-  "cote": null,
-  "proba": 0.7062,
-  "score": "0-0",
-  "pourquoi": "Score 0-0 (tirs 4-32, cadrés 3-6, possession 22-78 %). match fermé : seulement 9 tirs cadrés au total.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace"
-  ],
-  "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Leuven - HB Køge",
-  "pari": "Victoire HB Køge",
-  "cote": 1.55,
-  "proba": 0.5768,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 10-22, cadrés 5-11, possession 48-52 %). HB Køge a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Slovenia - Switzerland",
-  "pari": "Victoire Switzerland",
-  "cote": 1.64,
-  "proba": 0.5668,
-  "score": "0-0",
-  "pourquoi": "Score 0-0 (tirs 8-13, cadrés 2-3, possession 29-71 %). Switzerland a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Italy - France",
-  "pari": "Victoire France",
-  "cote": 1.92,
-  "proba": 0.47,
-  "score": "3-1",
-  "pourquoi": "Score 3-1 (tirs 11-18, cadrés 5-5, possession 35-65 %). Italy a marqué sur penalty; France a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance",
-   "penalty"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Armenia - Cyprus",
-  "pari": "Victoire Cyprus",
-  "cote": 2.48,
-  "proba": 0.3665,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 26-10, cadrés 7-2, possession 69-31 %). Armenia a été plus dangereux (7 tirs cadrés contre 2).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Luxembourg - Estonia",
-  "pari": "Victoire Luxembourg",
-  "cote": 2.5,
-  "proba": 0.3644,
-  "score": "0-1",
-  "pourquoi": "Score 0-1 (tirs 8-10, cadrés 3-5, possession 54-46 %). Estonia a été plus dangereux (5 tirs cadrés contre 3).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
-  "match": "Real Madrid - Paris FC",
-  "pari": "Victoire Paris FC",
-  "cote": 5.1,
-  "proba": 0.2056,
-  "score": "3-0",
-  "pourquoi": "Score 3-0 (tirs 23-8, cadrés 9-2, possession 60-40 %). Real Madrid a été plus dangereux (9 tirs cadrés contre 2).",
-  "previsible": "oui",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-14",
   "match": "Kosovo - Israel",
   "pari": "Victoire Kosovo",
   "cote": 1.75,
@@ -6654,6 +6504,155 @@
    "favori_surcote"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "West Bromwich Albion - Preston North End",
+  "pari": "Victoire West Bromwich Albion",
+  "cote": 1.37,
+  "proba": 0.6619,
+  "score": "0-6",
+  "pourquoi": "Score 0-6 (tirs 14-15, cadrés 2-9, possession 67-33 %). Preston North End a été plus dangereux (9 tirs cadrés contre 2).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Watford - Wolverhampton Wanderers",
+  "pari": "Victoire Wolverhampton Wanderers",
+  "cote": 1.53,
+  "proba": 0.5906,
+  "score": "0-0",
+  "pourquoi": "Score 0-0 (tirs 12-15, cadrés 4-3, possession 42-58 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Everton - Manchester City",
+  "pari": "Victoire Manchester City",
+  "cote": 1.58,
+  "proba": 0.5902,
+  "score": "0-0",
+  "pourquoi": "Score 0-0 (tirs 11-9, cadrés 3-1, possession 42-58 %). Everton a été plus dangereux (3 tirs cadrés contre 1).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Birmingham City - Cardiff City",
+  "pari": "Victoire Birmingham City",
+  "cote": 1.76,
+  "proba": 0.5307,
+  "score": "3-4",
+  "pourquoi": "Score 3-4 (tirs 18-14, cadrés 6-6, possession 54-46 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Wrexham AFC - Blackburn Rovers",
+  "pari": "Victoire Wrexham AFC",
+  "cote": 1.72,
+  "proba": 0.4989,
+  "score": "0-1",
+  "pourquoi": "Score 0-1 (tirs 15-5, cadrés 4-1, possession 53-47 %). Wrexham AFC a pris un carton rouge à la 74e; Wrexham AFC a dominé sans marquer assez.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "carton_rouge",
+   "malchance"
+  ],
+  "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Swansea City - Queens Park Rangers",
+  "pari": "Victoire Swansea City",
+  "cote": 1.98,
+  "proba": 0.4526,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 19-10, cadrés 6-4, possession 59-41 %). Swansea City a dominé sans marquer assez; but décisif de Queens Park Rangers à la 90e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace",
+   "malchance"
+  ],
+  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Derby County - Sheffield United",
+  "pari": "Victoire Sheffield United",
+  "cote": 2.03,
+  "proba": 0.4299,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 13-15, cadrés 4-4, possession 43-57 %). Derby County a marqué sur penalty.",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "penalty"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Casa Pia - Famalicão",
+  "pari": "Victoire Famalicão",
+  "cote": 2.15,
+  "proba": 0.4042,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 21-8, cadrés 4-3, possession 59-41 %). but décisif de Casa Pia à la 90e.",
+  "previsible": "non",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "malchance"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-30",
+  "match": "Tottenham Hotspur - Brighton and Hove Albion",
+  "pari": "Victoire Brighton and Hove Albion",
+  "cote": 2.27,
+  "proba": 0.3844,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 11-15, cadrés 3-5, possession 54-46 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]

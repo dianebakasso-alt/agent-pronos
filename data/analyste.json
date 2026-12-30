@@ -1,6 +1,37 @@
 {
- "jour": "2026-12-29",
- "tickets": [],
+ "jour": "2026-12-30",
+ "tickets": [
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 7.7,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Manchester United–Sunderland."
+  },
+  {
+   "ticket": "Équilibré",
+   "cote": 2.9,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Buts",
+   "cote": 2.52,
+   "avis": "joue",
+   "phrase": "👍 Je joue : le prix paie le risque (≈ 1,05 € rendus pour 1 € misé)."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 6.52,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Système 2 sur 3",
+   "cote": 1.73,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Buts : s'ils ratent, les deux tombent."
+  }
+ ],
  "bilan": {
   "joue": {
    "n": 41,

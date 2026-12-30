@@ -56,38 +56,6 @@
  ],
  "ecartes": [
   {
-   "pari": "Casa Pia - Famalicão : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Tottenham Hotspur - Brighton and Hove Albion : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Hull City - Leeds United : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Bristol City - Stoke City : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Derby County - Sheffield United : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Watford - Wolverhampton Wanderers : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Everton - Manchester City : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Southampton - West Ham United : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
    "pari": "Fulham - Arsenal : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
@@ -97,10 +65,6 @@
   },
   {
    "pari": "Coventry City - Brentford : Double chance extérieur (nul ou victoire)",
-   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
-  },
-  {
-   "pari": "Aston Villa - Liverpool : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -181,7 +145,234 @@
   }
  ],
  "n_paris": 2066,
- "jour": "2026-12-29",
- "maj": "2026-12-29T13:06:10.734029+00:00",
- "tickets_du_jour": []
+ "jour": "2026-12-30",
+ "maj": "2026-12-30T05:55:52.765235+00:00",
+ "tickets_du_jour": [
+  {
+   "style": "mixte_gros",
+   "nom": "Mixte gros gain",
+   "num": 1,
+   "cote": 7.7,
+   "chance": 0.136,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
+   "jambes": [
+    {
+     "id": "dd26c58d8d16d61459d2f466db206ed5",
+     "match": "Fulham - Arsenal",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Arsenal",
+     "proba": 0.625,
+     "proba_marche": 0.625,
+     "pourquoi_perdre": {
+      "rouge": 0.021,
+      "penalty": 0.121,
+      "jour_sans": 0.303
+     }
+    },
+    {
+     "id": "59173e89b34c91bdb63264dfe7bc8d44",
+     "match": "Coventry City - Brentford",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Brentford",
+     "proba": 0.55,
+     "proba_marche": 0.55,
+     "pourquoi_perdre": {
+      "rouge": 0.187,
+      "penalty": 0.121,
+      "jour_sans": 0.272
+     }
+    },
+    {
+     "id": "3a22512dccf13c475e6592e80fc898e3",
+     "match": "Aston Villa - Liverpool",
+     "debut": "2026-12-30T20:15:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.667,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "f75d58e41afc77de7f5e1fbf892a579d",
+     "match": "Manchester United - Sunderland",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.595,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "equilibre",
+   "nom": "Équilibré",
+   "num": 1,
+   "cote": 2.9,
+   "chance": 0.302,
+   "retour": 0.875,
+   "conseille": false,
+   "raison": "Le meilleur rapport valeur / chance du jour.",
+   "jambes": [
+    {
+     "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+     "match": "Crystal Palace - Bournemouth",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Bournemouth",
+     "proba": 0.483,
+     "proba_marche": 0.483,
+     "pourquoi_perdre": {
+      "rouge": 0.116,
+      "penalty": 0.106,
+      "jour_sans": 0.279
+     }
+    },
+    {
+     "id": "dd26c58d8d16d61459d2f466db206ed5",
+     "match": "Fulham - Arsenal",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Arsenal",
+     "proba": 0.625,
+     "proba_marche": 0.625,
+     "pourquoi_perdre": {
+      "rouge": 0.021,
+      "penalty": 0.121,
+      "jour_sans": 0.303
+     }
+    }
+   ]
+  },
+  {
+   "style": "buts",
+   "nom": "Buts",
+   "num": 1,
+   "cote": 2.52,
+   "chance": 0.416,
+   "retour": 1.05,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-0 % sur 40 tickets). 2 à 3 paris de buts sur des matchs différents.",
+   "jambes": [
+    {
+     "id": "3a22512dccf13c475e6592e80fc898e3",
+     "match": "Aston Villa - Liverpool",
+     "debut": "2026-12-30T20:15:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.667,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    },
+    {
+     "id": "59173e89b34c91bdb63264dfe7bc8d44",
+     "match": "Coventry City - Brentford",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Les 2 équipes marquent",
+     "proba": 0.623,
+     "proba_marche": null,
+     "pourquoi_perdre": null
+    }
+   ]
+  },
+  {
+   "style": "gros",
+   "nom": "Gros gain",
+   "num": 1,
+   "cote": 6.52,
+   "chance": 0.121,
+   "retour": 0.79,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-16 % sur 98 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
+   "jambes": [
+    {
+     "id": "7173e037440dfe4d2677523af25d7a9c",
+     "match": "Newcastle United - Nottingham Forest",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Newcastle United",
+     "proba": 0.457,
+     "proba_marche": 0.457,
+     "pourquoi_perdre": {
+      "rouge": 0.114,
+      "penalty": 0.109,
+      "jour_sans": 0.287
+     }
+    },
+    {
+     "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+     "match": "Crystal Palace - Bournemouth",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Bournemouth",
+     "proba": 0.483,
+     "proba_marche": 0.483,
+     "pourquoi_perdre": {
+      "rouge": 0.116,
+      "penalty": 0.106,
+      "jour_sans": 0.279
+     }
+    },
+    {
+     "id": "59173e89b34c91bdb63264dfe7bc8d44",
+     "match": "Coventry City - Brentford",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Brentford",
+     "proba": 0.55,
+     "proba_marche": 0.55,
+     "pourquoi_perdre": {
+      "rouge": 0.187,
+      "penalty": 0.121,
+      "jour_sans": 0.272
+     }
+    }
+   ]
+  },
+  {
+   "style": "systeme",
+   "nom": "Système 2 sur 3",
+   "num": 1,
+   "cote": 1.73,
+   "chance": 0.495,
+   "retour": 0.855,
+   "conseille": false,
+   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-8 % sur 27 tickets). Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
+   "jambes": [
+    {
+     "id": "7173e037440dfe4d2677523af25d7a9c",
+     "match": "Newcastle United - Nottingham Forest",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Newcastle United",
+     "proba": 0.457,
+     "proba_marche": 0.457,
+     "pourquoi_perdre": {
+      "rouge": 0.114,
+      "penalty": 0.109,
+      "jour_sans": 0.287
+     }
+    },
+    {
+     "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+     "match": "Crystal Palace - Bournemouth",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Bournemouth",
+     "proba": 0.483,
+     "proba_marche": 0.483,
+     "pourquoi_perdre": {
+      "rouge": 0.116,
+      "penalty": 0.106,
+      "jour_sans": 0.279
+     }
+    },
+    {
+     "id": "59173e89b34c91bdb63264dfe7bc8d44",
+     "match": "Coventry City - Brentford",
+     "debut": "2026-12-30T19:30:00Z",
+     "pari": "Victoire Brentford",
+     "proba": 0.55,
+     "proba_marche": 0.55,
+     "pourquoi_perdre": {
+      "rouge": 0.187,
+      "penalty": 0.121,
+      "jour_sans": 0.272
+     }
+    }
+   ]
+  }
+ ]
 }
