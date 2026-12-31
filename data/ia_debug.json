@@ -2,25 +2,25 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 1389,
-  "fin": "e sans James, Hato, Anselmino et Emegha, avec João Pedro incertain après une blessure au genou.\", \"absents_1\": 3, \"absents_2\": 4},\n  {\"n\": 3, \"verdict\": \"prudence\", \"pari\": \"2\", \"raison\": \"Alverca est le plus crédible : il marque 1,6 but par match et se déplace avec une forme solide (VVDVD à l'extérieur), tandis qu'Estoril encaisse 2,2 buts par match et sera privé de Ferro, suspendu. Les sources divergent sur le classement d'Estoril et les modèles de prédiction ne sont pas unanimes (un modèle donne Estoril favori), d'où la prudence sur une cote de 2,67.\", \"absents_1\": 1, \"absents_2\": 1}\n]}\n```",
+  "longueur": 2370,
+  "fin": "0,8 but par match. Les infos d'absences restent anciennes et contradictoires, et la défense toulousaine encaisse autant qu'elle marque, donc la valeur est faible.\", \"absents_1\": 0, \"absents_2\": 0}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu trouver d'actualité fiable sur les blessés et suspendus de ce match, la recherche ayant échoué. Sporting est à 1,28, soit environ 78 % de probabilité implicite, alors que Santa Clara est en forme à l'extérieur (VVVVD) avec 1,8 but marqué par match, donc la cote est trop basse pour être jouée.\", \"absents_1\": 0, \"absents_2\": 0}]}",
   "usage": {
-   "input_tokens": 36489,
+   "input_tokens": 52684,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 3998,
+   "output_tokens": 6053,
    "output_tokens_details": {
-    "thinking_tokens": 3171
+    "thinking_tokens": 4579
    },
    "service_tier": "standard",
    "inference_geo": "global",
    "speed": "standard",
    "server_tool_use": {
-    "web_search_requests": 3,
+    "web_search_requests": 5,
     "web_fetch_requests": 0
    }
   }

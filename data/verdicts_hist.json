@@ -6373,5 +6373,90 @@
    "N": 3.32,
    "2": 2.67
   }
+ },
+ "548e3a827dcbe0ca258fc8b87c6cf651": {
+  "jour": "2026-12-31",
+  "domicile": "AS Roma",
+  "exterieur": "Frosinone",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.6556,
+   "N": 0.1756,
+   "2": 0.1688
+  },
+  "cotes": {
+   "1": 1.41,
+   "N": 5.1,
+   "2": 5.1
+  }
+ },
+ "c56867f3f674ea9250a42bfb53903091": {
+  "jour": "2026-12-31",
+  "domicile": "Monza",
+  "exterieur": "AC Milan",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2018,
+   "N": 0.2466,
+   "2": 0.5516
+  },
+  "cotes": {
+   "1": 4.5,
+   "N": 3.73,
+   "2": 1.64
+  }
+ },
+ "4702c08839779282168d2aa43c5574e3": {
+  "jour": "2026-12-31",
+  "domicile": "Espanyol",
+  "exterieur": "Barcelona",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.0701,
+   "N": 0.12,
+   "2": 0.8098
+  },
+  "cotes": {
+   "1": 11.5,
+   "N": 7.25,
+   "2": 1.14
+  }
+ },
+ "21f498137d04d93d35bf418f2a99467a": {
+  "jour": "2026-12-31",
+  "domicile": "AS Monaco",
+  "exterieur": "Nice",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.489,
+   "N": 0.2543,
+   "2": 0.2567
+  },
+  "cotes": {
+   "1": 1.87,
+   "N": 3.63,
+   "2": 3.47
+  }
+ },
+ "4090dc4cb10ca182aaeceebaf1ec4eea": {
+  "jour": "2026-12-31",
+  "domicile": "Toulouse",
+  "exterieur": "Angers",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.63,
+   "N": 0.2106,
+   "2": 0.1594
+  },
+  "cotes": {
+   "1": 1.44,
+   "N": 4.4,
+   "2": 5.6
+  }
  }
 }

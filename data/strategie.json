@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-30",
+ "jour": "2026-12-31",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -8,73 +8,9 @@
  "plan": [],
  "retraite": false,
  "semaine": 0,
- "ecartes": [
-  {
-   "nom": "Mixte gros gain",
-   "cote": 7.7,
-   "raison": "l'IA dit d'éviter Manchester United–Sunderland"
-  },
-  {
-   "nom": "Équilibré",
-   "cote": 2.9,
-   "raison": "le prix ne paie pas assez le risque (0,88 € rendus pour 1 €)"
-  },
-  {
-   "nom": "Buts",
-   "cote": 2.52,
-   "raison": "ce type de ticket perd sur la durée (-0 %)"
-  },
-  {
-   "nom": "Gros gain",
-   "cote": 6.52,
-   "raison": "l'IA dit d'éviter Newcastle United–Nottingham Forest"
-  },
-  {
-   "nom": "Système 2 sur 3",
-   "cote": 1.73,
-   "raison": "l'IA dit d'éviter Newcastle United–Nottingham Forest"
-  }
- ],
- "favoris": [
-  {
-   "nom": "Newcastle United–Nottingham Forest",
-   "pari": "Nul ou Newcastle United",
-   "note": 7.3,
-   "cote": 1.27,
-   "bookmaker": "Betclic (FR)",
-   "proba": 0.728,
-   "debut": "2026-12-30T19:30:00Z"
-  }
- ],
+ "ecartes": [],
+ "favoris": [],
  "avance": [
-  {
-   "jour": "2026-12-31",
-   "nom_jour": "jeudi",
-   "coup": {
-    "nom": "Mixte",
-    "cote": 4.56,
-    "proba": 0.23,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Al-Ittihad–Al-Taawoun",
-      "pari": "Victoire Al-Ittihad",
-      "debut": "2026-12-31T17:00:00Z"
-     },
-     {
-      "nom": "Al-Kholood–Al-Hazem",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-31T15:10:00Z"
-     },
-     {
-      "nom": "Al-Ettifaq–Al-Fayha",
-      "pari": "Les 2 équipes marquent",
-      "debut": "2026-12-31T13:10:00Z"
-     }
-    ],
-    "debut": "2026-12-31T13:10:00Z"
-   }
-  },
   {
    "jour": "2027-01-01",
    "nom_jour": "vendredi",
@@ -83,30 +19,7 @@
   {
    "jour": "2027-01-02",
    "nom_jour": "samedi",
-   "coup": {
-    "nom": "Mixte",
-    "cote": 2.31,
-    "proba": 0.455,
-    "retour": 1.05,
-    "matchs": [
-     {
-      "nom": "Arsenal–Ipswich Town",
-      "pari": "Victoire Arsenal",
-      "debut": "2027-01-02T15:00:00Z"
-     },
-     {
-      "nom": "Al-Qadsiah–Al-Khaleej",
-      "pari": "Plus de 2,5 buts",
-      "debut": "2027-01-02T16:30:00Z"
-     },
-     {
-      "nom": "Espanyol–Barcelona",
-      "pari": "Plus de 2,5 buts",
-      "debut": "2027-01-02T20:00:00Z"
-     }
-    ],
-    "debut": "2027-01-02T15:00:00Z"
-   }
+   "coup": null
   },
   {
    "jour": "2027-01-03",
@@ -139,7 +52,25 @@
   {
    "jour": "2027-01-04",
    "nom_jour": "lundi",
-   "coup": null
+   "coup": {
+    "nom": "Buts",
+    "cote": 3.05,
+    "proba": 0.344,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Real Betis–Alavés",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-04T20:00:00Z"
+     },
+     {
+      "nom": "Leganés–Celta Fortuna",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-04T18:00:00Z"
+     }
+    ],
+    "debut": "2027-01-04T18:00:00Z"
+   }
   },
   {
    "jour": "2027-01-05",
@@ -163,14 +94,19 @@
     ],
     "debut": "2027-01-05T17:30:00Z"
    }
+  },
+  {
+   "jour": "2027-01-06",
+   "nom_jour": "mercredi",
+   "coup": null
   }
  ],
- "conseil_avance": "le prochain bon coup est jeudi : garde tes munitions pour lui",
+ "conseil_avance": "le prochain bon coup est dimanche : garde tes munitions pour lui",
  "reste_semaine": 70.0,
  "favoris_bilan": {
-  "n": 203,
-  "gagnes": 155,
-  "roi": -0.069
+  "n": 204,
+  "gagnes": 156,
+  "roi": -0.067
  },
  "bilan": {
   "plan": {
@@ -309,5 +245,5 @@
    ]
   }
  ],
- "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est jeudi : garde tes munitions pour lui."
+ "phrase": "🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est dimanche : garde tes munitions pour lui."
 }

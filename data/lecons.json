@@ -1,88 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "match": "Kosovo - Israel",
-  "pari": "Victoire Kosovo",
-  "cote": 1.75,
-  "proba": 0.5229,
-  "score": "0-0",
-  "pourquoi": "Score 0-0 (tirs 16-6, cadrés 3-3, possession 46-54 %). Kosovo a pris un carton rouge à la 66e; Kosovo a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "carton_rouge",
-   "malchance"
-  ],
-  "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-15",
-  "match": "Portugal - Denmark",
-  "pari": "Victoire Portugal",
-  "cote": 1.44,
-  "proba": 0.6337,
-  "score": "1-4",
-  "pourquoi": "Score 1-4 (tirs 15-17, cadrés 8-6, possession 52-48 %). Denmark a marqué sur penalty.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "penalty"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-15",
-  "match": "Romania - Poland",
-  "pari": "Victoire Poland",
-  "cote": 1.74,
-  "proba": 0.5147,
-  "score": "2-1",
-  "pourquoi": "Score 2-1 (tirs 11-15, cadrés 4-3, possession 44-56 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-15",
-  "match": "Mallorca - Córdoba",
-  "pari": "Victoire Mallorca",
-  "cote": 1.8,
-  "proba": 0.4954,
-  "score": "3-3",
-  "pourquoi": "Score 3-3 (tirs 16-14, cadrés 7-4, possession 57-43 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-15",
-  "match": "Mirassol - Atletico Mineiro",
-  "pari": "Victoire Mirassol",
-  "cote": 1.93,
-  "proba": 0.4788,
-  "score": "0-0",
-  "pourquoi": "Score 0-0 (tirs 11-16, cadrés 2-1, possession 42-58 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
   "date": "2026-11-15",
   "match": "Oviedo - Girona FC",
   "pari": "Victoire Oviedo",
@@ -6653,6 +6570,87 @@
    "favori_surcote"
   ],
   "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-31",
+  "match": "Manchester United - Sunderland",
+  "pari": "Les 2 équipes marquent",
+  "cote": null,
+  "proba": 0.5954,
+  "score": "2-0",
+  "pourquoi": "Score 2-0 (tirs 9-6, cadrés 4-0, possession 59-41 %). match fermé : seulement 4 tirs cadrés au total.",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "attaque_inefficace"
+  ],
+  "lecon": "Les matchs à enjeu ou entre équipes prudentes ont moins de buts que leurs moyennes : méfie-toi du « plus de 2,5 » quand l'une des deux joue la sécurité.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-31",
+  "match": "Newcastle United - Nottingham Forest",
+  "pari": "Victoire Newcastle United",
+  "cote": 2.02,
+  "proba": 0.4531,
+  "score": "2-2",
+  "pourquoi": "Score 2-2 (tirs 12-22, cadrés 7-10, possession 50-50 %). Nottingham Forest a été plus dangereux (10 tirs cadrés contre 7).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-31",
+  "match": "Aston Villa - Liverpool",
+  "pari": "Victoire Aston Villa",
+  "cote": 2.38,
+  "proba": 0.3843,
+  "score": "2-5",
+  "pourquoi": "Score 2-5 (tirs 18-22, cadrés 7-10, possession 40-60 %). Aston Villa a pris un carton rouge à la 40e; Liverpool a été plus dangereux (10 tirs cadrés contre 7).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "carton_rouge",
+   "favori_surcote"
+  ],
+  "lecon": "Un carton rouge change tout : rien à corriger dans l'analyse d'avant-match.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-31",
+  "match": "Estoril - Alverca",
+  "pari": "Victoire Alverca",
+  "cote": 2.38,
+  "proba": 0.3616,
+  "score": "1-1",
+  "pourquoi": "Score 1-1 (tirs 13-12, cadrés 4-4, possession 51-49 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2026-12-31",
+  "match": "Manchester United - Sunderland",
+  "pari": "Victoire Sunderland",
+  "cote": 5.1,
+  "proba": 0.1809,
+  "score": "2-0",
+  "pourquoi": "Score 2-0 (tirs 9-6, cadrés 4-0, possession 59-41 %). Manchester United a été plus dangereux (4 tirs cadrés contre 0).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
   "source": "espn"
  }
 ]

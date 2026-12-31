@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-30",
+ "jour": "2026-12-31",
  "regle": "jouable = au moins 15 paris réglés et rentabilité positive",
  "jouables": {
   "2. Bundesliga": {
@@ -114,6 +114,12 @@
    "roi": -0.062,
    "raison": "fait perdre"
   },
+  "Premier League": {
+   "n": 79,
+   "gagnes": 43,
+   "roi": -0.063,
+   "raison": "fait perdre"
+  },
   "Ligue 1": {
    "n": 77,
    "gagnes": 42,
@@ -144,12 +150,6 @@
    "roi": -0.096,
    "raison": "pas encore assez de paris"
   },
-  "Premier League": {
-   "n": 70,
-   "gagnes": 36,
-   "roi": -0.111,
-   "raison": "fait perdre"
-  },
   "Pro League": {
    "n": 73,
    "gagnes": 39,
@@ -163,9 +163,9 @@
    "raison": "fait perdre"
   },
   "Liga Portugal": {
-   "n": 47,
+   "n": 48,
    "gagnes": 26,
-   "roi": -0.197,
+   "roi": -0.214,
    "raison": "fait perdre"
   },
   "Allsvenskan": {
