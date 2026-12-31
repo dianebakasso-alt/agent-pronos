@@ -1,18 +1,18 @@
 1/4 Règlement des paris passés (scores ESPN du carnet, sans crédit)…
-    🎟️ Combinés : +22% de rendement sur 64 tickets.
+    🎟️ Combinés : +25% de rendement sur 65 tickets.
 2/4 Recherche des championnats avec des matchs…
-    quota cotes : 30 championnat(s) aujourd'hui (198 crédits restants ce mois-ci)
+    quota cotes : 27 championnat(s) aujourd'hui (195 crédits restants ce mois-ci)
     ordre des championnats : 2. Bundesliga +13 %, Saudi Pro League +10 %, Serie A +9 %, Ligue 2 +7 %, Süper Lig +5 %, Liga 2 +5 %, Liga -1 %, Ligue des champions -2 %
-    crédits malins : Saudi Pro League (palier 0, 6 matchs sous 48 h), Premier League (palier 0, 1 matchs sous 48 h), Championship (palier 0, 12 matchs sous 48 h)
-    3 championnats retenus
+    crédits malins : Serie A (palier 0, 1 matchs sous 48 h)
+    1 championnats retenus
 3/4 Récupération des cotes…
-    57 matchs repris du cache (cotes d'un passage précédent)
-    54 matchs analysés, 0 value bets
+    83 matchs repris du cache (cotes d'un passage précédent)
+    59 matchs analysés, 0 value bets
     Forme et stats des équipes…
-    direct : 54 matchs reliés aux scores en direct
+    direct : 59 matchs reliés aux scores en direct
     fatigue : 0 matchs avec une équipe qui joue en Europe à 3 jours
-    stats : 108 équipes trouvées, 0 manquées
-    force : 54 matchs notés · pièges : 23 favoris en alerte
+    stats : 118 équipes trouvées, 0 manquées
+    force : 59 matchs notés · pièges : 26 favoris en alerte
     paris de buts évités : [('plus25', 0.65), ('plus25', 0.7)]
     calibrage buts : {'moins25': 0.816, 'plus25': 0.961, 'btts': 1.05, 'pas_btts': 1.05} · zones évitées : [0.55] · championnats évités : ['Allsvenskan', 'Bundesliga AUT', 'Championship', 'Eredivisie', 'J1 League', 'Liga Argentina', 'Liga Portugal', 'Pro League', 'Super League GRE']
     ⛔ Interdit dans les tickets : Double chance extérieur (nul ou victoire) (passé 64% du temps pour 74% annoncé, sur 67 paris).
@@ -21,18 +21,18 @@
     🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (48% réels pour 58%), probabilités baissées de 12 %.
     🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.
     ⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).
-    🎲 Simulateur : poids 0% (le plus juste sur 294 paris simulés déjà réglés).
-    simulation : 54 matchs joués 10000 fois · poids du simulateur 0% · 2 interdictions, 4 corrections
-    cotes de clôture suivies : 89 paris
+    🎲 Simulateur : poids 0% (le plus juste sur 308 paris simulés déjà réglés).
+    simulation : 59 matchs joués 10000 fois · poids du simulateur 0% · 2 interdictions, 4 corrections
+    cotes de clôture suivies : 86 paris
     bookmakers les plus justes (mêmes matchs) : onexbet (-0.7, 709 matchs), netbet_fr (-0.6, 631 matchs), sport888 (-0.5, 658 matchs)
-    autopsies gratuites : 5
+    autopsies gratuites : 0
     tickets par rendement : {'match': -0.029, 'prudent': -0.061, 'equilibre': 0.159, 'gros': -0.164, 'buts': 0.034, 'mixte': 0.034, 'mixte_gros': 0.175, 'systeme': -0.076, 'maison': -0.076, 'bonprix': -0.232, 'jour': -0.02, 'prudence': -0.067, 'prudence_combi': -0.253, 'prudence_gros': -0.577} · « à éviter » de l'IA affichés seulement (136 favoris écartés, 60 % gagnés pour 58 % prévus)
     IA : pas de match aujourd'hui, elle lit les matchs du 2027-01-02
 4/4 Vérification des infos et avis d'experts par l'IA…
-    combinés refaits avec 5 avis de l'IA
-    classement et forme ESPN : 17 matchs
+    combinés refaits avec 10 avis de l'IA
+    classement et forme ESPN : 18 matchs
     API-Football : 0 matchs enrichis, 0 requêtes (restantes aujourd'hui : None)
-  Archive des résultats : {'lus': 481, 'total': 21143, 'joues': 20696, 'erreurs': 0}
-  Caractère des équipes : {'lues': 8, 'vides': 0, 'erreurs': 0, 'passe': 7, 'lues_auj': 1, 'total': 6802}
+  Archive des résultats : {'lus': 410, 'total': 21144, 'joues': 20698, 'erreurs': 0}
+  Caractère des équipes : {'lues': 0, 'vides': 0, 'erreurs': 0, 'passe': 0, 'lues_auj': 0, 'total': 6809}
   🧘 Pas de bataille aujourd'hui : aucun ticket n'est en position de force. 🔭 Le prochain bon coup est dimanche : garde tes munitions pour lui.
 Site généré : site/index.html

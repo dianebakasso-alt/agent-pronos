@@ -2,19 +2,19 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 2370,
-  "fin": "0,8 but par match. Les infos d'absences restent anciennes et contradictoires, et la défense toulousaine encaisse autant qu'elle marque, donc la valeur est faible.\", \"absents_1\": 0, \"absents_2\": 0}, {\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu trouver d'actualité fiable sur les blessés et suspendus de ce match, la recherche ayant échoué. Sporting est à 1,28, soit environ 78 % de probabilité implicite, alors que Santa Clara est en forme à l'extérieur (VVVVD) avec 1,8 but marqué par match, donc la cote est trop basse pour être jouée.\", \"absents_1\": 0, \"absents_2\": 0}]}",
+  "longueur": 2445,
+  "fin": "rois succès toutes compétitions confondues. Baldé est forfait côté Lorient, et Diousse et Okoh sont absents côté Auxerre ; la cote de 1.65 correspond à l'écart de forme.\", \"absents_1\": 1, \"absents_2\": 2},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu vérifier l'actualité de ce match, faute de recherche effectuée, donc aucune info sur blessés ou compositions. À 1.28, la cote du Sporting laisse très peu de valeur, alors que Santa Clara a gagné 4 de ses 5 derniers déplacements et que le Sporting n'a pas dominé à domicile (NDVVV).\", \"absents_1\": 0, \"absents_2\": 0}\n]}\n```",
   "usage": {
-   "input_tokens": 52684,
+   "input_tokens": 51383,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 6053,
+   "output_tokens": 7269,
    "output_tokens_details": {
-    "thinking_tokens": 4579
+    "thinking_tokens": 5745
    },
    "service_tier": "standard",
    "inference_geo": "global",

@@ -2519,8 +2519,8 @@
   "proba": 0.3018,
   "conseille": false,
   "mise": 10,
-  "statut": "en attente",
-  "gain": 0,
+  "statut": "gagné",
+  "gain": 19.0,
   "jambes": [
    {
     "id": "614e16c3fea8e90c03ccb61f5f66eea7",
@@ -2530,7 +2530,10 @@
     "exterieur": "Bournemouth",
     "pari": "Victoire Bournemouth",
     "court": "2",
-    "cote": 1.92
+    "cote": 1.92,
+    "res": "2",
+    "score": "0-2",
+    "ok": true
    },
    {
     "id": "dd26c58d8d16d61459d2f466db206ed5",
@@ -2540,7 +2543,10 @@
     "exterieur": "Arsenal",
     "pari": "Victoire Arsenal",
     "court": "2",
-    "cote": 1.51
+    "cote": 1.51,
+    "res": "2",
+    "score": "1-2",
+    "ok": true
    }
   ]
  }

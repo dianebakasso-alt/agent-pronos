@@ -6458,5 +6458,90 @@
    "N": 4.4,
    "2": 5.6
   }
+ },
+ "ff08e916069f446df13d7d0f27d89022": {
+  "jour": "2026-12-31",
+  "domicile": "Rayo Vallecano",
+  "exterieur": "Atlético Madrid",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.2004,
+   "N": 0.2389,
+   "2": 0.5607
+  },
+  "cotes": {
+   "1": 4.5,
+   "N": 3.8,
+   "2": 1.63
+  }
+ },
+ "43bc230437ade11938c5728369187b26": {
+  "jour": "2026-12-31",
+  "domicile": "Girona FC",
+  "exterieur": "Sabadell FC",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5018,
+   "N": 0.2683,
+   "2": 0.2298
+  },
+  "cotes": {
+   "1": 1.72,
+   "N": 3.25,
+   "2": 3.7
+  }
+ },
+ "34def6f4750119856258d02831d6c9ea": {
+  "jour": "2026-12-31",
+  "domicile": "Real Sociedad",
+  "exterieur": "CA Osasuna",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.5823,
+   "N": 0.2263,
+   "2": 0.1914
+  },
+  "cotes": {
+   "1": 1.56,
+   "N": 4.0,
+   "2": 4.8
+  }
+ },
+ "8f6ffa84b862696e58ac925c172d29dc": {
+  "jour": "2026-12-31",
+  "domicile": "Lorient",
+  "exterieur": "Auxerre",
+  "verdict": "jouer",
+  "pari": "1",
+  "marche": {
+   "1": 0.5533,
+   "N": 0.2547,
+   "2": 0.192
+  },
+  "cotes": {
+   "1": 1.65,
+   "N": 3.58,
+   "2": 4.7
+  }
+ },
+ "d66b00c3bac71ea081458cfe0c9213c8": {
+  "jour": "2026-12-31",
+  "domicile": "Sporting Lisbon",
+  "exterieur": "Santa Clara",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.6118,
+   "N": 0.1845,
+   "2": 0.1186
+  },
+  "cotes": {
+   "1": 1.28,
+   "N": 4.8,
+   "2": 7.5
+  }
  }
 }

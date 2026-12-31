@@ -26,8 +26,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.66,
-    "proba": 0.3952,
+    "cote": 2.64,
+    "proba": 0.3972,
     "retour": 1.05,
     "matchs": [
      {
@@ -77,8 +77,8 @@
    "nom_jour": "mardi",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.85,
-    "proba": 0.3678,
+    "cote": 2.87,
+    "proba": 0.3657,
     "retour": 1.05,
     "matchs": [
      {
@@ -98,7 +98,30 @@
   {
    "jour": "2027-01-06",
    "nom_jour": "mercredi",
-   "coup": null
+   "coup": {
+    "nom": "Buts",
+    "cote": 3.78,
+    "proba": 0.2777,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Frosinone–Bologna",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-06T14:00:00Z"
+     },
+     {
+      "nom": "Atalanta BC–Como",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-06T17:00:00Z"
+     },
+     {
+      "nom": "Lazio–Inter Milan",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-06T19:45:00Z"
+     }
+    ],
+    "debut": "2027-01-06T14:00:00Z"
+   }
   }
  ],
  "conseil_avance": "le prochain bon coup est dimanche : garde tes munitions pour lui",

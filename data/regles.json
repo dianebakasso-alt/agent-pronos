@@ -52,7 +52,7 @@
   "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (48% réels pour 58%), probabilités baissées de 12 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 294 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 308 paris simulés déjà réglés)."
  ],
  "ecartes": [
   {
@@ -130,10 +130,18 @@
   {
    "pari": "Venezia - AS Roma : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Atalanta BC - Como : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
+  },
+  {
+   "pari": "Lazio - Inter Milan : Double chance extérieur (nul ou victoire)",
+   "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 2089,
+ "n_paris": 2104,
  "jour": "2026-12-31",
- "maj": "2026-12-31T05:56:02.328560+00:00",
+ "maj": "2026-12-31T12:44:17.047108+00:00",
  "tickets_du_jour": []
 }
