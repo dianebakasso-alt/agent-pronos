@@ -6543,5 +6543,90 @@
    "N": 4.8,
    "2": 7.5
   }
+ },
+ "0ea1d0cd4cc12174f3633f2004ce3747": {
+  "jour": "2027-01-01",
+  "domicile": "SD Eibar",
+  "exterieur": "Real Sociedad B",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5551,
+   "N": 0.2397,
+   "2": 0.2052
+  },
+  "cotes": {
+   "1": 1.55,
+   "N": 3.75,
+   "2": 4.35
+  }
+ },
+ "19cd4e77eb4b0ccc0a46af26273d2cc6": {
+  "jour": "2027-01-01",
+  "domicile": "Fiorentina",
+  "exterieur": "Lazio",
+  "verdict": "jouer",
+  "pari": "2",
+  "marche": {
+   "1": 0.2735,
+   "N": 0.2473,
+   "2": 0.4792
+  },
+  "cotes": {
+   "1": 3.42,
+   "N": 3.73,
+   "2": 1.86
+  }
+ },
+ "24b0001e0f61d0669a43906bf86fe4ee": {
+  "jour": "2027-01-01",
+  "domicile": "Montpellier",
+  "exterieur": "Guingamp",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4773,
+   "N": 0.266,
+   "2": 0.2567
+  },
+  "cotes": {
+   "1": 1.89,
+   "N": 3.3,
+   "2": 3.58
+  }
+ },
+ "7d56b8bc009bdf006441f03ecab8da12": {
+  "jour": "2027-01-01",
+  "domicile": "Rodez AF",
+  "exterieur": "Red Star",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.3606,
+   "N": 0.2756,
+   "2": 0.3638
+  },
+  "cotes": {
+   "1": 2.42,
+   "N": 3.37,
+   "2": 2.5
+  }
+ },
+ "906346f7b6b9a79b8e1995cdcbfc8120": {
+  "jour": "2027-01-01",
+  "domicile": "Troyes",
+  "exterieur": "Rennes",
+  "verdict": "eviter",
+  "pari": null,
+  "marche": {
+   "1": 0.2685,
+   "N": 0.2527,
+   "2": 0.4788
+  },
+  "cotes": {
+   "1": 3.42,
+   "N": 3.68,
+   "2": 1.94
+  }
  }
 }

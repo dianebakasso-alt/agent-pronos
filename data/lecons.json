@@ -1,22 +1,6 @@
 [
  {
   "date": "2026-11-15",
-  "match": "Oviedo - Girona FC",
-  "pari": "Victoire Oviedo",
-  "cote": 2.25,
-  "proba": 0.3929,
-  "score": "1-2",
-  "pourquoi": "Score 1-2 (tirs 17-17, cadrés 5-5, possession 50-50 %).",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-15",
   "match": "Real Sociedad B - Sporting Gijón",
   "pari": "Victoire Real Sociedad B",
   "cote": 2.33,
@@ -6651,6 +6635,23 @@
    "favori_surcote"
   ],
   "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
+  "source": "espn"
+ },
+ {
+  "date": "2027-01-01",
+  "match": "Al-Kholood - Al-Hazem",
+  "pari": "Victoire Al-Kholood",
+  "cote": 1.92,
+  "proba": 0.4857,
+  "score": "1-3",
+  "pourquoi": "Score 1-3 (tirs 11-12, cadrés 6-7, possession 65-35 %). Al-Hazem a marqué sur penalty.",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote",
+   "penalty"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
   "source": "espn"
  }
 ]

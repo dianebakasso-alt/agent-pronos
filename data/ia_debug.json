@@ -2,19 +2,19 @@
  {
   "arret": "end_turn",
   "pauses": 0,
-  "longueur": 2445,
-  "fin": "rois succès toutes compétitions confondues. Baldé est forfait côté Lorient, et Diousse et Okoh sont absents côté Auxerre ; la cote de 1.65 correspond à l'écart de forme.\", \"absents_1\": 1, \"absents_2\": 2},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu vérifier l'actualité de ce match, faute de recherche effectuée, donc aucune info sur blessés ou compositions. À 1.28, la cote du Sporting laisse très peu de valeur, alors que Santa Clara a gagné 4 de ses 5 derniers déplacements et que le Sporting n'a pas dominé à domicile (NDVVV).\", \"absents_1\": 0, \"absents_2\": 0}\n]}\n```",
+  "longueur": 2515,
+  "fin": "ar a perdu 3 de ses 5 derniers matchs sans absence confirmée. Cotes très proches et deux équipes qui se valent : aucun avantage net, donc pas de pari 1-N-2.\", \"absents_1\": 2, \"absents_2\": 0},\n{\"n\": 6, \"verdict\": \"eviter\", \"pari\": \"aucun\", \"raison\": \"Je n'ai pas pu vérifier l'actualité de Troyes-Rennes (recherches épuisées), donc aucune info de blessés ou de composition n'est fiable pour ce match. Sur les seules stats, Rennes (favori à 1.94) n'a gagné aucun de ses 5 derniers déplacements et Troyes a perdu 3 de ses 5 derniers matchs, donc pas de pari sûr.\", \"absents_1\": 0, \"absents_2\": 0}\n]}\n```",
   "usage": {
-   "input_tokens": 51383,
+   "input_tokens": 55090,
    "cache_creation_input_tokens": 0,
    "cache_read_input_tokens": 0,
    "cache_creation": {
     "ephemeral_5m_input_tokens": 0,
     "ephemeral_1h_input_tokens": 0
    },
-   "output_tokens": 7269,
+   "output_tokens": 10225,
    "output_tokens_details": {
-    "thinking_tokens": 5745
+    "thinking_tokens": 8641
    },
    "service_tier": "standard",
    "inference_geo": "global",

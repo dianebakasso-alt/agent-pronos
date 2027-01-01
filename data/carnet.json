@@ -161746,7 +161746,10 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.5039,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "score": "2-1",
+    "ok": true,
+    "clv": 0.0118
    }
   ],
   "cote": 1.8,
@@ -161754,8 +161757,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "gagné",
+  "gain": 8.0,
   "prix_ok": false,
   "p_pinnacle": 0.4935,
   "cote_min_pin": 1.97,
@@ -161804,7 +161807,21 @@
     "p_espn_matin_quand": "2026-12-25T00:20:32.042730+00:00",
     "traits": [],
     "p_espn_tard": 0.4497,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "score": "1-3",
+    "ok": false,
+    "clv": -0.0419,
+    "autopsie": {
+     "pourquoi": "Score 1-3 (tirs 11-12, cadrés 6-7, possession 65-35 %). Al-Hazem a marqué sur penalty.",
+     "previsible": "en partie",
+     "signal_rate": "",
+     "tags": [
+      "favori_surcote",
+      "penalty"
+     ],
+     "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+     "source": "espn"
+    }
    }
   ],
   "cote": 1.92,
@@ -161812,8 +161829,8 @@
   "estime": false,
   "conseille": null,
   "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
+  "statut": "perdu",
+  "gain": -10.0,
   "prix_ok": false,
   "p_pinnacle": 0.4609,
   "cote_min_pin": 2.11,
@@ -161932,8 +161949,8 @@
     ],
     "p_espn_matin": 0.476,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
-    "p_espn_tard": 0.4248,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4323,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.72,
@@ -161998,8 +162015,8 @@
     ],
     "p_espn_matin": 0.4972,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
-    "p_espn_tard": 0.488,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4877,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.69,
@@ -162067,8 +162084,8 @@
     ],
     "p_espn_matin": 0.5387,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
-    "p_espn_tard": 0.5387,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5411,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.64,
@@ -167180,7 +167197,7 @@
     "p_espn_matin": 0.4705,
     "p_espn_matin_quand": "2026-12-27T09:40:00.494008+00:00",
     "p_espn_tard": 0.4672,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.94,
@@ -167227,7 +167244,7 @@
     "exterieur": "Burgos CF",
     "championnat": "Liga 2",
     "pari": "Victoire Real Valladolid CF",
-    "cote": 1.71,
+    "cote": 1.65,
     "proba": 0.496,
     "court": "1",
     "espn": {
@@ -167241,11 +167258,11 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.4914,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5093,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.71,
+  "cote": 1.65,
   "proba": 0.496,
   "estime": false,
   "conseille": null,
@@ -167253,10 +167270,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.4993,
-  "cote_min_pin": 1.96,
+  "p_pinnacle": 0.5173,
+  "cote_min_pin": 1.89,
   "duo": {
-   "p_pinnacle": 0.4993,
+   "p_pinnacle": 0.5173,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -167269,10 +167286,10 @@
    "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 50 (-4 %)"
   ],
   "faute": [
-   "prix trop bas : cote 1.71 sous le prix juste Pinnacle 2.00"
+   "prix trop bas : cote 1.65 sous le prix juste Pinnacle 1.93"
   ],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167287,7 +167304,7 @@
     "exterieur": "Nice",
     "championnat": "Ligue 1",
     "pari": "Victoire AS Monaco",
-    "cote": 1.87,
+    "cote": 1.9,
     "proba": 0.4858,
     "court": "1",
     "espn": {
@@ -167305,11 +167322,11 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.4898,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4882,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.87,
+  "cote": 1.9,
   "proba": 0.4858,
   "estime": false,
   "conseille": null,
@@ -167330,7 +167347,7 @@
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet",
-   "prix trop bas : cote 1.87 sous le prix juste Pinnacle 2.02"
+   "prix trop bas : cote 1.90 sous le prix juste Pinnacle 2.02"
   ],
   "a_etudier": [
    "doute de l'IA sur le match : par le passé 25 passés sur 49 (-8 %)",
@@ -167341,7 +167358,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167371,7 +167388,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5556,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00",
     "atouts": [
      "defense_fer"
     ]
@@ -167421,7 +167438,7 @@
     "exterieur": "Guingamp",
     "championnat": "Ligue 2",
     "pari": "Victoire Montpellier",
-    "cote": 1.88,
+    "cote": 1.89,
     "proba": 0.4706,
     "court": "1",
     "espn": {
@@ -167436,10 +167453,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.478,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.88,
+  "cote": 1.89,
   "proba": 0.4706,
   "estime": false,
   "conseille": null,
@@ -167451,21 +167468,22 @@
   "cote_min_pin": 2.02,
   "duo": {
    "p_pinnacle": 0.4834,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Montpellier perd son ailier Nicolas Pays pour plusieurs semaines et Yaël Mouanga est incertain, mais Guingamp se déplace avec quatre absents majeurs, dont Samara (opéré) et Dianganga. Montpellier est fort à domicile (VVVDN) sans être en forme globale (VDDNN), et la cote de 1.89 n'offre pas de marge ",
+   "confiance": "forte",
    "accord": "oui"
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.88 sous le prix juste Pinnacle 2.07"
+   "prix trop bas : cote 1.89 sous le prix juste Pinnacle 2.07"
   ],
   "a_etudier": [
+   "doute de l'IA sur le match : par le passé 25 passés sur 49 (-8 %)",
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167480,7 +167498,7 @@
     "exterieur": "Sabadell FC",
     "championnat": "Liga 2",
     "pari": "Victoire Girona FC",
-    "cote": 1.72,
+    "cote": 1.7,
     "proba": 0.5053,
     "court": "1",
     "espn": {
@@ -167495,10 +167513,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.4966,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.72,
+  "cote": 1.7,
   "proba": 0.5053,
   "estime": false,
   "conseille": null,
@@ -167506,10 +167524,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.4966,
-  "cote_min_pin": 1.97,
+  "p_pinnacle": 0.4993,
+  "cote_min_pin": 1.96,
   "duo": {
-   "p_pinnacle": 0.4966,
+   "p_pinnacle": 0.4993,
    "ia": "prudence",
    "ia_pari": "1",
    "raison": "Aucune actu fraîche trouvée : les blessures citées (Jastin García, Bryan Gil, Gioacchini) viennent d'une page datée de septembre et ne sont pas vérifiées pour ce match. Girona gagne souvent à domicile (VVDVV), mais encaisse 1.4 but par match, et Sabadell n'a gagné aucun de ses cinq derniers déplacem",
@@ -167518,7 +167536,7 @@
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.72 sous le prix juste Pinnacle 2.01"
+   "prix trop bas : cote 1.70 sous le prix juste Pinnacle 2.00"
   ],
   "a_etudier": [
    "doute de l'IA sur le match : par le passé 25 passés sur 49 (-8 %)",
@@ -167527,7 +167545,7 @@
    "faute connue (favori confirmé par la note de force)"
   ],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167542,7 +167560,7 @@
     "exterieur": "Barcelona",
     "championnat": "Liga",
     "pari": "Victoire Barcelona",
-    "cote": 1.14,
+    "cote": 1.15,
     "proba": 0.7949,
     "court": "2",
     "espn": {
@@ -167561,13 +167579,13 @@
      "force_pour"
     ],
     "p_espn_tard": 0.8135,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00",
     "atouts": [
      "solide"
     ]
    }
   ],
-  "cote": 1.14,
+  "cote": 1.15,
   "proba": 0.7949,
   "estime": false,
   "conseille": null,
@@ -167578,18 +167596,18 @@
   "duo": {
    "accord": "oui",
    "confiance": "forte",
-   "p_pinnacle": 0.8281,
+   "p_pinnacle": 0.8229,
    "ia": "eviter",
    "ia_pari": null,
    "raison": "Barcelone est à 1,14, soit environ 88 % de probabilité implicite, ce qui ne laisse aucune valeur même avec une série de 5 victoires. Gerard Martín est suspendu, De Jong est forfait et Joan García est incertain, tandis que l'Espanyol est en difficulté avec Expósito et Moscardo absents."
   },
   "faute": [
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.14 sous le prix juste Pinnacle 1.21"
+   "prix trop bas : cote 1.15 sous le prix juste Pinnacle 1.22"
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": true
  },
  {
@@ -167622,7 +167640,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6466,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.4,
@@ -167647,7 +167665,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": true
  },
  {
@@ -167662,7 +167680,7 @@
     "exterieur": "Angers",
     "championnat": "Ligue 1",
     "pari": "Victoire Toulouse",
-    "cote": 1.44,
+    "cote": 1.47,
     "proba": 0.6324,
     "court": "1",
     "espn": {
@@ -167677,10 +167695,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6345,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.44,
+  "cote": 1.47,
   "proba": 0.6324,
   "estime": false,
   "conseille": null,
@@ -167691,7 +167709,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "forte",
-   "p_pinnacle": 0.6347,
+   "p_pinnacle": 0.6446,
    "ia": "prudence",
    "ia_pari": "1",
    "raison": "Toulouse est à 1,44, soit environ 69 % de probabilité implicite, face à un Angers qui a perdu 4 de ses 5 derniers matchs et n'a marqué que 0,8 but par match. Les infos d'absences restent anciennes et contradictoires, et la défense toulousaine encaisse autant qu'elle marque, donc la valeur est faible"
@@ -167699,11 +167717,11 @@
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet",
-   "prix trop bas : cote 1.44 sous le prix juste Pinnacle 1.58"
+   "prix trop bas : cote 1.47 sous le prix juste Pinnacle 1.55"
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": true
  },
  {
@@ -167718,7 +167736,7 @@
     "exterieur": "CA Osasuna",
     "championnat": "Liga",
     "pari": "Victoire Real Sociedad",
-    "cote": 1.56,
+    "cote": 1.59,
     "proba": 0.5759,
     "court": "1",
     "espn": {
@@ -167734,10 +167752,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5789,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.56,
+  "cote": 1.59,
   "proba": 0.5759,
   "estime": false,
   "conseille": null,
@@ -167748,19 +167766,18 @@
   "duo": {
    "accord": "oui",
    "confiance": "moyenne",
-   "p_pinnacle": 0.5905,
+   "p_pinnacle": 0.5874,
    "ia": "eviter",
    "ia_pari": null,
    "raison": "Real Sociedad a perdu 4 de ses 5 derniers matchs et encaisse 2.8 buts par match à domicile, ce qui fait douter d'une cote de 1.56. Un aperçu de LaLiga annonce Barrenetxea et Soler forfaits côté Real, et Boyomo et Moncayola suspendus côté Osasuna ; Osasuna peut donc profiter de cette fragilité défens"
   },
   "faute": [
-   "favori confirmé par la note de force",
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.56 sous le prix juste Pinnacle 1.69"
+   "prix trop bas : cote 1.59 sous le prix juste Pinnacle 1.70"
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167775,7 +167792,7 @@
     "exterieur": "Real Sociedad B",
     "championnat": "Liga 2",
     "pari": "Victoire SD Eibar",
-    "cote": 1.51,
+    "cote": 1.55,
     "proba": 0.5691,
     "court": "1",
     "espn": {
@@ -167789,14 +167806,14 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5402,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "p_espn_tard": 0.5519,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00",
     "atouts": [
      "defense_fer"
     ]
    }
   ],
-  "cote": 1.51,
+  "cote": 1.55,
   "proba": 0.5691,
   "estime": false,
   "conseille": null,
@@ -167806,19 +167823,19 @@
   "prix_ok": false,
   "duo": {
    "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5648,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
+   "confiance": "moyenne",
+   "p_pinnacle": 0.5525,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Le gardien titulaire de Real Sociedad B, Aitor Fraga, est suspendu après un carton rouge direct, et un attaquant est absent depuis août ; la réserve basque n'a gagné aucun de ses 5 derniers déplacements. Mais la cote de 1.55 laisse peu de marge, Eibar n'a gagné qu'une fois à domicile sur ses 5 derni"
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.51 sous le prix juste Pinnacle 1.77"
+   "prix trop bas : cote 1.55 sous le prix juste Pinnacle 1.81"
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167833,7 +167850,7 @@
     "exterieur": "Atlético Madrid",
     "championnat": "Liga",
     "pari": "Victoire Atlético Madrid",
-    "cote": 1.63,
+    "cote": 1.64,
     "proba": 0.5539,
     "court": "2",
     "espn": {
@@ -167849,13 +167866,13 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5635,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00",
     "atouts": [
      "attaque_route"
     ]
    }
   ],
-  "cote": 1.63,
+  "cote": 1.64,
   "proba": 0.5539,
   "estime": false,
   "conseille": null,
@@ -167866,18 +167883,18 @@
   "duo": {
    "accord": "oui",
    "confiance": "moyenne",
-   "p_pinnacle": 0.5695,
+   "p_pinnacle": 0.5716,
    "ia": "prudence",
    "ia_pari": "2",
    "raison": "Le Rayo est privé de Batalla et Luiz Felipe, et Lejeune est incertain selon un aperçu récent, alors que les absences côté Atlético (Musso, Hancko, Baena, Hjulmand) sont des doutes anciens. L'Atlético est fort à l'extérieur (VVVDV, 2.6 buts marqués par match), mais à 1.63 la marge est faible et l'inf"
   },
   "faute": [
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.63 sous le prix juste Pinnacle 1.76"
+   "prix trop bas : cote 1.64 sous le prix juste Pinnacle 1.75"
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167910,8 +167927,8 @@
     "traits": [
      "exterieur"
     ],
-    "p_espn_tard": 0.534,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5305,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.67,
@@ -167936,7 +167953,7 @@
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -167951,7 +167968,7 @@
     "exterieur": "Auxerre",
     "championnat": "Ligue 1",
     "pari": "Victoire Lorient",
-    "cote": 1.65,
+    "cote": 1.66,
     "proba": 0.5509,
     "court": "1",
     "espn": {
@@ -167966,13 +167983,13 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5556,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00",
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00",
     "atouts": [
      "defense_fer"
     ]
    }
   ],
-  "cote": 1.65,
+  "cote": 1.66,
   "proba": 0.5509,
   "estime": false,
   "conseille": null,
@@ -167983,7 +168000,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "moyenne",
-   "p_pinnacle": 0.5621,
+   "p_pinnacle": 0.5629,
    "ia": "jouer",
    "ia_pari": "1",
    "raison": "Auxerre n'a plus gagné en championnat depuis sept journées et a marqué un but ou moins lors de huit matchs consécutifs, tandis que Lorient enchaîne trois succès toutes compétitions confondues. Baldé est forfait côté Lorient, et Diousse et Okoh sont absents côté Auxerre ; la cote de 1.65 correspond à"
@@ -167991,11 +168008,11 @@
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet",
-   "prix trop bas : cote 1.65 sous le prix juste Pinnacle 1.78"
+   "prix trop bas : cote 1.66 sous le prix juste Pinnacle 1.78"
   ],
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00",
+  "maj_prix": "2027-01-01T05:55+00:00",
   "papier": false
  },
  {
@@ -168028,7 +168045,7 @@
      "bas_contre_haut"
     ],
     "p_espn_tard": 0.2592,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 3.7,
@@ -168079,7 +168096,7 @@
     "p_espn_matin_quand": "2026-12-27T05:56:04.527826+00:00",
     "traits": [],
     "p_espn_tard": 0.1767,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 5.4,
@@ -168131,8 +168148,8 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.4914,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5093,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.69,
@@ -168187,7 +168204,7 @@
     "p_espn_matin": 0.4705,
     "p_espn_matin_quand": "2026-12-27T09:40:00.494008+00:00",
     "p_espn_tard": 0.4672,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.93,
@@ -168817,8 +168834,8 @@
     ],
     "p_espn_matin": 0.4242,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
-    "p_espn_tard": 0.4242,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4226,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.48,
@@ -168860,7 +168877,7 @@
      "piege"
     ],
     "p_espn_tard": 0.4229,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.17,
@@ -168903,7 +168920,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.382,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.33,
@@ -168945,7 +168962,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3602,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.47,
@@ -168986,8 +169003,8 @@
      "exterieur",
      "force_pour"
     ],
-    "p_espn_tard": 0.3816,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.3889,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.4,
@@ -172476,8 +172493,8 @@
     ],
     "p_espn_matin": 0.565,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
-    "p_espn_tard": 0.565,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5644,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.49,
@@ -172542,7 +172559,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5222,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.72,
@@ -172606,8 +172623,8 @@
     ],
     "p_espn_matin": 0.4807,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
-    "p_espn_tard": 0.4842,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4781,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.67,
@@ -172674,7 +172691,7 @@
     "p_espn_matin": 0.611,
     "p_espn_matin_quand": "2026-12-30T05:55:52.765235+00:00",
     "p_espn_tard": 0.611,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.55,
@@ -172712,170 +172729,6 @@
   "maj_prix": "2026-12-30T12:18+00:00"
  },
  {
-  "cle": "duo:56d0998ac0b00bb894d74b92f102a05f:2",
-  "jour": "2027-01-01",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "56d0998ac0b00bb894d74b92f102a05f",
-    "date": "2027-01-01T14:00:00Z",
-    "domicile": "Neom",
-    "exterieur": "Al-Ahli",
-    "championnat": "Saudi Pro League",
-    "pari": "Victoire Al-Ahli",
-    "cote": 1.77,
-    "proba": 0.5098,
-    "court": "2",
-    "espn": {
-     "ligue": "ksa.1",
-     "id": "401900838"
-    },
-    "p_marche": 0.5094,
-    "sim_d1": 0.0,
-    "p_espn_matin": 0.5071,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "exterieur"
-    ],
-    "p_espn_tard": 0.4566,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
-   }
-  ],
-  "cote": 1.77,
-  "proba": 0.5098,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5098,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "papier": false,
-  "faute": [
-   "prix trop bas : cote 1.77 sous le prix juste Pinnacle 1.96"
-  ],
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-30T12:18+00:00"
- },
- {
-  "cle": "duo:13207f9928ae7f8b9c7649a7cd22d9db:1",
-  "jour": "2027-01-01",
-  "cat": "duo",
-  "jambes": [
-   {
-    "id": "13207f9928ae7f8b9c7649a7cd22d9db",
-    "date": "2027-01-01T20:00:00Z",
-    "domicile": "Leeds United",
-    "exterieur": "Everton",
-    "championnat": "Premier League",
-    "pari": "Victoire Leeds United",
-    "cote": 1.72,
-    "proba": 0.5062,
-    "court": "1",
-    "espn": {
-     "ligue": "eng.1",
-     "id": "401879182"
-    },
-    "p_marche": 0.5067,
-    "sim_d1": 0.045,
-    "atouts": [
-     "defense_fer"
-    ],
-    "p_espn_matin": 0.5032,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [
-     "force_pour"
-    ],
-    "p_espn_tard": 0.5222,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
-   }
-  ],
-  "cote": 1.72,
-  "proba": 0.5062,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": false,
-  "duo": {
-   "accord": "oui",
-   "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5438,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null
-  },
-  "faute": [
-   "favori confirmé par la note de force",
-   "championnat en pause : 36 gagnés sur 70 (-11 %) dans le carnet",
-   "prix trop bas : cote 1.72 sous le prix juste Pinnacle 1.84"
-  ],
-  "papier": false,
-  "a_etudier": [],
-  "bons": [],
-  "maj_prix": "2026-12-30T12:18+00:00"
- },
- {
-  "cle": "bonus:2187e3c5549d38c194f610bb4bdabc42:N",
-  "jour": "2027-01-01",
-  "cat": "bonus",
-  "jambes": [
-   {
-    "id": "2187e3c5549d38c194f610bb4bdabc42",
-    "date": "2027-01-01T16:30:00Z",
-    "domicile": "Al-Nassr",
-    "exterieur": "Al-Hilal",
-    "championnat": "Saudi Pro League",
-    "pari": "Match nul",
-    "cote": 3.48,
-    "proba": 0.266,
-    "court": "N",
-    "espn": {
-     "ligue": "ksa.1",
-     "id": "401900840"
-    },
-    "p_marche": 0.2541,
-    "sim_d1": 0.0,
-    "p_espn_matin": 0.2599,
-    "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
-    "traits": [],
-    "p_espn_tard": 0.2547,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
-   }
-  ],
-  "cote": 3.48,
-  "proba": 0.266,
-  "estime": false,
-  "conseille": null,
-  "mise": 10.0,
-  "statut": "en attente",
-  "gain": 0.0,
-  "prix_ok": true,
-  "duo": {
-   "p_pinnacle": 0.2649,
-   "ia": null,
-   "ia_pari": null,
-   "raison": null,
-   "confiance": "pinnacle_seul",
-   "accord": "oui"
-  },
-  "bonus_type": "rembourse",
-  "faute": [],
-  "a_etudier": [],
-  "bons": [],
-  "papier": false,
-  "maj_prix": "2026-12-30T12:18+00:00"
- },
- {
   "cle": "maison:4f103472bf6a6e40f8b2b29d236b6a78:1",
   "jour": "2027-01-02",
   "cat": "maison",
@@ -172902,7 +172755,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4646,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.89,
@@ -172963,8 +172816,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.509,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.84,
@@ -173027,7 +172880,7 @@
     "p_espn_matin": 0.6885,
     "p_espn_matin_quand": "2026-12-31T05:56:02.328560+00:00",
     "p_espn_tard": 0.7104,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.21,
@@ -173087,8 +172940,8 @@
      "petite_cote",
      "favori_net"
     ],
-    "p_espn_tard": 0.7328,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.7229,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.22,
@@ -173143,7 +172996,7 @@
      "favori_net"
     ],
     "p_espn_tard": 0.7728,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.22,
@@ -173203,7 +173056,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.8126,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.16,
@@ -173258,8 +173111,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.585,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.593,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.57,
@@ -173318,8 +173171,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.52,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5291,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.61,
@@ -173373,7 +173226,7 @@
     "p_espn_matin": 0.1869,
     "p_espn_matin_quand": "2026-12-31T05:56:02.328560+00:00",
     "p_espn_tard": 0.179,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 5.25,
@@ -173411,7 +173264,7 @@
      "serie_noire"
     ],
     "p_espn_tard": 0.4646,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.81,
@@ -173464,8 +173317,8 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.5408,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5398,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.75,
@@ -173522,8 +173375,8 @@
     "p_espn_matin": 0.599,
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
     "traits": [],
-    "p_espn_tard": 0.599,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.6071,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.47,
@@ -173534,10 +173387,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.6122,
-  "cote_min_pin": 1.6,
+  "p_pinnacle": 0.6075,
+  "cote_min_pin": 1.61,
   "duo": {
-   "p_pinnacle": 0.6122,
+   "p_pinnacle": 0.6075,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -173546,7 +173399,7 @@
   },
   "faute": [
    "championnat en pause : 26 gagnés sur 48 (-21 %) dans le carnet",
-   "prix trop bas : cote 1.47 sous le prix juste Pinnacle 1.63"
+   "prix trop bas : cote 1.47 sous le prix juste Pinnacle 1.65"
   ],
   "a_etudier": [
    "l'équipe qui reçoit accuse le coup quand elle encaisse : par le passé 34 passés sur 70 (-9 %)",
@@ -173555,7 +173408,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:848908992ab1814b4f18ee9c32d9d3e0:1",
@@ -173581,8 +173434,8 @@
     "p_espn_matin": 0.599,
     "p_espn_matin_quand": "2026-12-28T05:55:59.039131+00:00",
     "traits": [],
-    "p_espn_tard": 0.599,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.6071,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.47,
@@ -173596,19 +173449,19 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.6122,
+   "p_pinnacle": 0.6075,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
    "championnat en pause : 26 gagnés sur 48 (-21 %) dans le carnet",
-   "prix trop bas : cote 1.47 sous le prix juste Pinnacle 1.63"
+   "prix trop bas : cote 1.47 sous le prix juste Pinnacle 1.65"
   ],
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:6776264263d5e568f589adf3611aea7b:1",
@@ -173636,8 +173489,8 @@
     "traits": [
      "force_contre"
     ],
-    "p_espn_tard": 0.5408,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5398,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.75,
@@ -173694,8 +173547,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5631,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5654,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.61,
@@ -173751,8 +173604,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.3694,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.3687,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.57,
@@ -173808,8 +173661,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.2134,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.2123,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 4.35,
@@ -173867,8 +173720,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.342,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.3419,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.42,
@@ -174481,8 +174334,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.1758,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.1701,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 5.5,
@@ -177243,7 +177096,7 @@
     "exterieur": "Santa Clara",
     "championnat": "Liga Portugal",
     "pari": "Victoire Sporting Lisbon",
-    "cote": 1.28,
+    "cote": 1.31,
     "proba": 0.7032,
     "court": "1",
     "espn": {
@@ -177260,10 +177113,10 @@
     "p_espn_matin": 0.6885,
     "p_espn_matin_quand": "2026-12-31T05:56:02.328560+00:00",
     "p_espn_tard": 0.7104,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.28,
+  "cote": 1.31,
   "proba": 0.7032,
   "estime": false,
   "conseille": null,
@@ -177274,7 +177127,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "forte",
-   "p_pinnacle": 0.7032,
+   "p_pinnacle": 0.7119,
    "ia": "eviter",
    "ia_pari": null,
    "raison": "Je n'ai pas pu vérifier l'actualité de ce match, faute de recherche effectuée, donc aucune info sur blessés ou compositions. À 1.28, la cote du Sporting laisse très peu de valeur, alors que Santa Clara a gagné 4 de ses 5 derniers déplacements et que le Sporting n'a pas dominé à domicile (NDVVV)."
@@ -177282,12 +177135,12 @@
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 26 gagnés sur 48 (-21 %) dans le carnet",
-   "prix trop bas : cote 1.28 sous le prix juste Pinnacle 1.42"
+   "prix trop bas : cote 1.31 sous le prix juste Pinnacle 1.40"
   ],
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "match:dd26c58d8d16d61459d2f466db206ed5",
@@ -178993,8 +178846,8 @@
     "p_espn_matin": 0.2481,
     "p_espn_matin_quand": "2026-12-30T12:18:32.241743+00:00",
     "traits": [],
-    "p_espn_tard": 0.2547,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.2496,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 3.68,
@@ -179047,8 +178900,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.194,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.1905,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 4.7,
@@ -179084,7 +178937,7 @@
     "exterieur": "Deportivo La Coruña",
     "championnat": "Liga",
     "pari": "Victoire Celta Vigo",
-    "cote": 1.82,
+    "cote": 1.83,
     "proba": 0.5057,
     "court": "1",
     "espn": {
@@ -179099,11 +178952,11 @@
      "piege",
      "serie_noire"
     ],
-    "p_espn_tard": 0.4944,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4888,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.82,
+  "cote": 1.83,
   "proba": 0.5057,
   "estime": false,
   "conseille": null,
@@ -179111,10 +178964,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.502,
-  "cote_min_pin": 1.95,
+  "p_pinnacle": 0.4946,
+  "cote_min_pin": 1.98,
   "duo": {
-   "p_pinnacle": 0.502,
+   "p_pinnacle": 0.4946,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -179123,7 +178976,7 @@
   },
   "faute": [
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.82 sous le prix juste Pinnacle 1.99"
+   "prix trop bas : cote 1.83 sous le prix juste Pinnacle 2.02"
   ],
   "a_etudier": [
    "alerte « match piège » : par le passé 30 passés sur 52 (+5 %)",
@@ -179136,7 +178989,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "maison:1f9691796f4742906419afbcef5d7694:1",
@@ -179168,8 +179021,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5166,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5185,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.63,
@@ -179180,10 +179033,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5211,
-  "cote_min_pin": 1.88,
+  "p_pinnacle": 0.5227,
+  "cote_min_pin": 1.87,
   "duo": {
-   "p_pinnacle": 0.5211,
+   "p_pinnacle": 0.5227,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -179192,7 +179045,7 @@
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.63 sous le prix juste Pinnacle 1.92"
+   "prix trop bas : cote 1.63 sous le prix juste Pinnacle 1.91"
   ],
   "a_etudier": [
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 74 passés sur 124 (+12 %)",
@@ -179202,7 +179055,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "maison:98c1ced08a0ac8a0b3456f9d863eaae4:1",
@@ -179216,7 +179069,7 @@
     "exterieur": "Strasbourg",
     "championnat": "Ligue 1",
     "pari": "Victoire Lille",
-    "cote": 1.88,
+    "cote": 1.84,
     "proba": 0.4901,
     "court": "1",
     "espn": {
@@ -179231,11 +179084,11 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.4846,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.488,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.88,
+  "cote": 1.84,
   "proba": 0.4901,
   "estime": false,
   "conseille": null,
@@ -179243,10 +179096,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.4939,
-  "cote_min_pin": 1.98,
+  "p_pinnacle": 0.4986,
+  "cote_min_pin": 1.96,
   "duo": {
-   "p_pinnacle": 0.4939,
+   "p_pinnacle": 0.4986,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -179256,7 +179109,7 @@
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet",
-   "prix trop bas : cote 1.88 sous le prix juste Pinnacle 2.02"
+   "prix trop bas : cote 1.84 sous le prix juste Pinnacle 2.01"
   ],
   "a_etudier": [
    "alerte « match piège » : par le passé 30 passés sur 52 (+5 %)",
@@ -179265,7 +179118,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "maison:53155e04237a95a51fdf43b877839d10:1",
@@ -179294,8 +179147,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.4937,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4971,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.83,
@@ -179306,10 +179159,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5071,
+  "p_pinnacle": 0.5077,
   "cote_min_pin": 1.93,
   "duo": {
-   "p_pinnacle": 0.5071,
+   "p_pinnacle": 0.5077,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -179328,7 +179181,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "maison:068144fa8f5b5ff0b6f9a9161eff6138:1",
@@ -179342,7 +179195,7 @@
     "exterieur": "Andorra CF",
     "championnat": "Liga 2",
     "pari": "Victoire Córdoba",
-    "cote": 1.67,
+    "cote": 1.7,
     "proba": 0.502,
     "court": "1",
     "espn": {
@@ -179356,11 +179209,11 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.4939,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4971,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.67,
+  "cote": 1.7,
   "proba": 0.502,
   "estime": false,
   "conseille": null,
@@ -179368,10 +179221,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5013,
-  "cote_min_pin": 1.95,
+  "p_pinnacle": 0.4992,
+  "cote_min_pin": 1.96,
   "duo": {
-   "p_pinnacle": 0.5013,
+   "p_pinnacle": 0.4992,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -179380,7 +179233,7 @@
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.67 sous le prix juste Pinnacle 1.99"
+   "prix trop bas : cote 1.70 sous le prix juste Pinnacle 2.00"
   ],
   "a_etudier": [
    "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 74 passés sur 124 (+12 %)",
@@ -179390,7 +179243,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:fc024ad509a94c943ee4a8f95afbd47a:1",
@@ -179404,7 +179257,7 @@
     "exterieur": "Getafe",
     "championnat": "Liga",
     "pari": "Victoire Real Madrid",
-    "cote": 1.07,
+    "cote": 1.06,
     "proba": 0.8912,
     "court": "1",
     "espn": {
@@ -179420,10 +179273,10 @@
      "favori_net"
     ],
     "p_espn_tard": 0.8792,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.07,
+  "cote": 1.06,
   "proba": 0.8912,
   "estime": false,
   "conseille": null,
@@ -179434,19 +179287,19 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.8912,
+   "p_pinnacle": 0.8914,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.07 sous le prix juste Pinnacle 1.12"
+   "prix trop bas : cote 1.06 sous le prix juste Pinnacle 1.12"
   ],
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:a4b6f876d00cf267fe28f4bca33b3f4e:2",
@@ -179481,8 +179334,8 @@
      "piege",
      "force_contre"
     ],
-    "p_espn_tard": 0.6684,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.67,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.36,
@@ -179507,7 +179360,7 @@
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:4a44ba4af189b53114dec27d2732e98e:1",
@@ -179541,7 +179394,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.7612,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.19,
@@ -179567,7 +179420,7 @@
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:e38c9cf0c412a729c225fa2b844f4ee4:1",
@@ -179600,8 +179453,8 @@
      "favori_net",
      "force_pour"
     ],
-    "p_espn_tard": 0.7373,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.7486,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.21,
@@ -179627,7 +179480,7 @@
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:21a1e2ea6ee3772f08e760905c541ce9:1",
@@ -179641,7 +179494,7 @@
     "exterieur": "Le Havre",
     "championnat": "Ligue 1",
     "pari": "Victoire Paris FC",
-    "cote": 1.3,
+    "cote": 1.31,
     "proba": 0.7209,
     "court": "1",
     "espn": {
@@ -179660,11 +179513,11 @@
      "favori_net",
      "force_pour"
     ],
-    "p_espn_tard": 0.7079,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.7129,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.3,
+  "cote": 1.31,
   "proba": 0.7209,
   "estime": false,
   "conseille": null,
@@ -179675,7 +179528,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.7209,
+   "p_pinnacle": 0.7194,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -179683,12 +179536,12 @@
   "faute": [
    "favori confirmé par la note de force",
    "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet",
-   "prix trop bas : cote 1.30 sous le prix juste Pinnacle 1.39"
+   "prix trop bas : cote 1.31 sous le prix juste Pinnacle 1.39"
   ],
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:38cfbed2cdabbe641819359c89c516a3:2",
@@ -179702,7 +179555,7 @@
     "exterieur": "Paris Saint Germain",
     "championnat": "Ligue 1",
     "pari": "Victoire Paris Saint Germain",
-    "cote": 1.55,
+    "cote": 1.52,
     "proba": 0.5859,
     "court": "2",
     "espn": {
@@ -179721,11 +179574,11 @@
     "traits": [
      "exterieur"
     ],
-    "p_espn_tard": 0.5966,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5963,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.55,
+  "cote": 1.52,
   "proba": 0.5859,
   "estime": false,
   "conseille": null,
@@ -179736,19 +179589,19 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5859,
+   "p_pinnacle": 0.601,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
    "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet",
-   "prix trop bas : cote 1.55 sous le prix juste Pinnacle 1.71"
+   "prix trop bas : cote 1.52 sous le prix juste Pinnacle 1.66"
   ],
-  "papier": false,
+  "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:b5903f892ee330960d3215c42390d6af:2",
@@ -179778,8 +179631,8 @@
      "piege",
      "force_contre"
     ],
-    "p_espn_tard": 0.5506,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5592,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.64,
@@ -179793,19 +179646,19 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5652,
+   "p_pinnacle": 0.5621,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.64 sous le prix juste Pinnacle 1.77"
+   "prix trop bas : cote 1.64 sous le prix juste Pinnacle 1.78"
   ],
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:1f9691796f4742906419afbcef5d7694:1",
@@ -179836,8 +179689,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.5166,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.5185,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.63,
@@ -179851,19 +179704,19 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5211,
+   "p_pinnacle": 0.5227,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.63 sous le prix juste Pinnacle 1.92"
+   "prix trop bas : cote 1.63 sous le prix juste Pinnacle 1.91"
   ],
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:53155e04237a95a51fdf43b877839d10:1",
@@ -179892,8 +179745,8 @@
      "piege",
      "force_pour"
     ],
-    "p_espn_tard": 0.4937,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4971,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.83,
@@ -179907,7 +179760,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5071,
+   "p_pinnacle": 0.5077,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -179920,7 +179773,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:6c6e37e9f543534624f7d133c221021f:1",
@@ -179949,8 +179802,8 @@
      "piege",
      "serie_noire"
     ],
-    "p_espn_tard": 0.4944,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4888,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.82,
@@ -180005,8 +179858,8 @@
     "traits": [
      "force_pour"
     ],
-    "p_espn_tard": 0.4939,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.4971,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.67,
@@ -180064,8 +179917,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.3563,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.3603,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.58,
@@ -180123,8 +179976,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.3563,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.3603,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.58,
@@ -180147,7 +180000,7 @@
     "exterieur": "Celta Fortuna",
     "championnat": "Liga 2",
     "pari": "Victoire Leganés",
-    "cote": 1.54,
+    "cote": 1.56,
     "proba": 0.5453,
     "court": "1",
     "espn": {
@@ -180163,7 +180016,7 @@
     ]
    }
   ],
-  "cote": 1.54,
+  "cote": 1.56,
   "proba": 0.5453,
   "estime": false,
   "conseille": null,
@@ -180171,10 +180024,10 @@
   "statut": "en attente",
   "gain": 0.0,
   "prix_ok": false,
-  "p_pinnacle": 0.5522,
-  "cote_min_pin": 1.77,
+  "p_pinnacle": 0.5378,
+  "cote_min_pin": 1.82,
   "duo": {
-   "p_pinnacle": 0.5522,
+   "p_pinnacle": 0.5378,
    "ia": null,
    "ia_pari": null,
    "raison": null,
@@ -180182,7 +180035,7 @@
    "accord": "oui"
   },
   "faute": [
-   "prix trop bas : cote 1.54 sous le prix juste Pinnacle 1.81"
+   "prix trop bas : cote 1.56 sous le prix juste Pinnacle 1.86"
   ],
   "a_etudier": [
    "a perdu 3 de ses 5 derniers matchs : par le passé 4 passés sur 9 (-21 %)",
@@ -180195,7 +180048,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "maison:e533f7cb8f1a5a05b7d11bc40c92a521:1",
@@ -180224,7 +180077,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.55,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.53,
@@ -180286,7 +180139,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5653,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.61,
@@ -180300,7 +180153,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.569,
+   "p_pinnacle": 0.5654,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -180309,12 +180162,12 @@
    "aucune victoire récente à domicile",
    "favori confirmé par la note de force",
    "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet",
-   "prix trop bas : cote 1.61 sous le prix juste Pinnacle 1.76"
+   "prix trop bas : cote 1.61 sous le prix juste Pinnacle 1.77"
   ],
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:e533f7cb8f1a5a05b7d11bc40c92a521:1",
@@ -180328,7 +180181,7 @@
     "exterieur": "AD Ceuta FC",
     "championnat": "Liga 2",
     "pari": "Victoire CD Eldense",
-    "cote": 1.53,
+    "cote": 1.52,
     "proba": 0.5586,
     "court": "1",
     "espn": {
@@ -180343,10 +180196,10 @@
      "force_pour"
     ],
     "p_espn_tard": 0.55,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
-  "cote": 1.53,
+  "cote": 1.52,
   "proba": 0.5586,
   "estime": false,
   "conseille": null,
@@ -180357,19 +180210,19 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5586,
+   "p_pinnacle": 0.5623,
    "ia": null,
    "ia_pari": null,
    "raison": null
   },
   "faute": [
    "favori confirmé par la note de force",
-   "prix trop bas : cote 1.53 sous le prix juste Pinnacle 1.79"
+   "prix trop bas : cote 1.52 sous le prix juste Pinnacle 1.78"
   ],
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:4a6bc9ad102e03f507707d41686394b0:1",
@@ -180383,7 +180236,7 @@
     "exterieur": "Celta Fortuna",
     "championnat": "Liga 2",
     "pari": "Victoire Leganés",
-    "cote": 1.54,
+    "cote": 1.56,
     "proba": 0.5522,
     "court": "1",
     "espn": {
@@ -180399,7 +180252,7 @@
     ]
    }
   ],
-  "cote": 1.54,
+  "cote": 1.56,
   "proba": 0.5522,
   "estime": false,
   "conseille": null,
@@ -180410,7 +180263,7 @@
   "duo": {
    "accord": "oui",
    "confiance": "pinnacle_seul",
-   "p_pinnacle": 0.5522,
+   "p_pinnacle": 0.5378,
    "ia": null,
    "ia_pari": null,
    "raison": null
@@ -180418,12 +180271,12 @@
   "faute": [
    "série noire (3 défaites sur 5)",
    "aucune victoire récente à domicile",
-   "prix trop bas : cote 1.54 sous le prix juste Pinnacle 1.81"
+   "prix trop bas : cote 1.56 sous le prix juste Pinnacle 1.86"
   ],
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "bonus:4ecf9cd25fda1f3af450183680c86c44:1",
@@ -180452,7 +180305,7 @@
      "piege"
     ],
     "p_espn_tard": 0.3146,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 3.0,
@@ -180510,7 +180363,7 @@
      "force_contre"
     ],
     "p_espn_tard": 0.4125,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.12,
@@ -180552,7 +180405,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5266,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.69,
@@ -180584,7 +180437,7 @@
   ],
   "papier": false,
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:50a4b42d2076075a7c8685b5faa5409d:2",
@@ -180615,7 +180468,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.6253,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.46,
@@ -180641,7 +180494,7 @@
   "papier": true,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:2b207bc77eba283e25b2bb032cefe72c:1",
@@ -180674,7 +180527,7 @@
      "force_pour"
     ],
     "p_espn_tard": 0.5266,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.69,
@@ -180700,7 +180553,7 @@
   "papier": false,
   "a_etudier": [],
   "bons": [],
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "bonus:b124ae60cde9ff40726f7eba2d907def:N",
@@ -180727,7 +180580,7 @@
     "p_espn_matin_quand": "2026-12-30T12:18:32.241743+00:00",
     "traits": [],
     "p_espn_tard": 0.2894,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 3.25,
@@ -180751,7 +180604,7 @@
   "a_etudier": [],
   "bons": [],
   "papier": false,
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "bonus:2b207bc77eba283e25b2bb032cefe72c:2",
@@ -180783,7 +180636,7 @@
      "bas_contre_haut"
     ],
     "p_espn_tard": 0.2321,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 4.2,
@@ -180807,7 +180660,7 @@
   "a_etudier": [],
   "bons": [],
   "papier": false,
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "prudence:7173e037440dfe4d2677523af25d7a9c",
@@ -180872,8 +180725,8 @@
      "exterieur",
      "piege"
     ],
-    "p_espn_tard": 0.2214,
-    "p_espn_tard_quand": "2026-12-31T12:44:17.047108+00:00"
+    "p_espn_tard": 0.2222,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 4.2,
@@ -180927,7 +180780,9 @@
      "serie_noire",
      "fragile_domicile",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.4683,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.94,
@@ -180961,7 +180816,9 @@
    "aucune victoire récente à domicile",
    "faute connue (favori confirmé par la note de force)"
   ],
-  "papier": false
+  "papier": false,
+  "bons": [],
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "duo:4884d49402c0dbdbce082a080b94d2eb:1",
@@ -180989,7 +180846,9 @@
     "traits": [
      "piege",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.6294,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 1.44,
@@ -181012,7 +180871,10 @@
    "favori confirmé par la note de force",
    "prix trop bas : cote 1.44 sous le prix juste Pinnacle 1.57"
   ],
-  "papier": true
+  "papier": true,
+  "a_etudier": [],
+  "bons": [],
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "bonus:c00bd8b761b9d8a27296d16bf9e20571:N",
@@ -181037,7 +180899,9 @@
     "sim_d1": 0.0002,
     "p_espn_matin": 0.2528,
     "p_espn_matin_quand": "2026-12-31T12:44:17.047108+00:00",
-    "traits": []
+    "traits": [],
+    "p_espn_tard": 0.2528,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 3.7,
@@ -181061,7 +180925,7 @@
   "a_etudier": [],
   "bons": [],
   "papier": false,
-  "maj_prix": "2026-12-31T12:44+00:00"
+  "maj_prix": "2027-01-01T05:55+00:00"
  },
  {
   "cle": "voyage:c00bd8b761b9d8a27296d16bf9e20571:2",
@@ -181093,7 +180957,9 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.4439,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.02,
@@ -181135,7 +181001,9 @@
      "exterieur",
      "piege",
      "force_pour"
-    ]
+    ],
+    "p_espn_tard": 0.3977,
+    "p_espn_tard_quand": "2027-01-01T05:55:59.568440+00:00"
    }
   ],
   "cote": 2.28,
@@ -181145,5 +181013,398 @@
   "mise": 10.0,
   "statut": "en attente",
   "gain": 0.0
+ },
+ {
+  "cle": "duo:d7939407193e41593b064847154bcb03:1",
+  "jour": "2027-01-02",
+  "cat": "duo",
+  "jambes": [
+   {
+    "id": "d7939407193e41593b064847154bcb03",
+    "date": "2027-01-02T17:30:00Z",
+    "domicile": "Real Valladolid CF",
+    "exterieur": "Burgos CF",
+    "championnat": "Liga 2",
+    "pari": "Victoire Real Valladolid CF",
+    "cote": 1.65,
+    "proba": 0.5173,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401882284"
+    },
+    "p_marche": 0.5137,
+    "sim_d1": -0.0661,
+    "p_espn_matin": 0.5093,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": [
+     "force_contre"
+    ]
+   }
+  ],
+  "cote": 1.65,
+  "proba": 0.5173,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "accord": "oui",
+   "confiance": "pinnacle_seul",
+   "p_pinnacle": 0.5173,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null
+  },
+  "faute": [
+   "prix trop bas : cote 1.65 sous le prix juste Pinnacle 1.93"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "bonus:7d56b8bc009bdf006441f03ecab8da12:N",
+  "jour": "2027-01-02",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "7d56b8bc009bdf006441f03ecab8da12",
+    "date": "2027-01-02T18:00:00Z",
+    "domicile": "Rodez AF",
+    "exterieur": "Red Star",
+    "championnat": "Ligue 2",
+    "pari": "Match nul",
+    "cote": 3.37,
+    "proba": 0.2925,
+    "court": "N",
+    "espn": {
+     "ligue": "fra.2",
+     "id": "401876656"
+    },
+    "p_marche": 0.2756,
+    "sim_d1": -0.0213,
+    "p_espn_matin": 0.2796,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 3.37,
+  "proba": 0.2925,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": true,
+  "duo": {
+   "p_pinnacle": 0.2925,
+   "ia": "eviter",
+   "ia_pari": null,
+   "raison": "Rodez n'a gagné qu'une fois à domicile sur ses 5 derniers matchs, avec Loni Laurent suspendu et Hermann Tebily malade, et Red Star a perdu 3 de ses 5 derniers matchs sans absence confirmée. Cotes très proches et deux équipes qui se valent : aucun avantage net, donc pas de pari 1-N-2.",
+   "confiance": "moyenne",
+   "accord": "oui"
+  },
+  "bonus_type": "rembourse"
+ },
+ {
+  "cle": "bonus:4090dc4cb10ca182aaeceebaf1ec4eea:N",
+  "jour": "2027-01-02",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "4090dc4cb10ca182aaeceebaf1ec4eea",
+    "date": "2027-01-02T20:00:00Z",
+    "domicile": "Toulouse",
+    "exterieur": "Angers",
+    "championnat": "Ligue 1",
+    "pari": "Match nul",
+    "cote": 4.5,
+    "proba": 0.2057,
+    "court": "N",
+    "espn": {
+     "ligue": "fra.1",
+     "id": "401876361"
+    },
+    "p_marche": 0.2099,
+    "sim_d1": 0.0067,
+    "p_espn_matin": 0.2069,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": [
+     "doute_ia"
+    ]
+   }
+  ],
+  "cote": 4.5,
+  "proba": 0.2057,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2057,
+   "ia": "prudence",
+   "ia_pari": "1",
+   "raison": "Toulouse est à 1,44, soit environ 69 % de probabilité implicite, face à un Angers qui a perdu 4 de ses 5 derniers matchs et n'a marqué que 0,8 but par match. Les infos d'absences restent anciennes et contradictoires, et la défense toulousaine encaisse autant qu'elle marque, donc la valeur est faible",
+   "confiance": "moyenne",
+   "accord": "oui"
+  },
+  "bonus_type": "freebet",
+  "faute": [
+   "championnat en pause : 42 gagnés sur 77 (-7 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "maison:7ebb150849e008144ee28a79f2e8e66c:1",
+  "jour": "2027-01-03",
+  "cat": "maison",
+  "jambes": [
+   {
+    "id": "7ebb150849e008144ee28a79f2e8e66c",
+    "date": "2027-01-03T17:30:00Z",
+    "domicile": "Las Palmas",
+    "exterieur": "Tenerife",
+    "championnat": "Liga 2",
+    "pari": "Victoire Las Palmas",
+    "cote": 1.86,
+    "proba": 0.4522,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883073"
+    },
+    "p_marche": 0.4522,
+    "sim_d1": 0.052,
+    "p_espn_matin": 0.4469,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": [
+     "serie_noire",
+     "force_pour"
+    ]
+   }
+  ],
+  "cote": 1.86,
+  "proba": 0.4522,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "p_pinnacle": 0.4563,
+  "cote_min_pin": 2.14,
+  "duo": {
+   "p_pinnacle": 0.4563,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "faute": [
+   "favori confirmé par la note de force",
+   "prix trop bas : cote 1.86 sous le prix juste Pinnacle 2.19"
+  ],
+  "a_etudier": [
+   "a perdu 3 de ses 5 derniers matchs : par le passé 4 passés sur 9 (-21 %)",
+   "l'équipe qui reçoit a de moins bons résultats récents que l'adversaire : par le passé 74 passés sur 124 (+12 %)",
+   "l'équipe qui reçoit tue le match quand elle mène : par le passé 26 passés sur 50 (-4 %)",
+   "série noire (3 défaites sur 5)",
+   "faute connue (favori confirmé par la note de force)"
+  ],
+  "papier": false
+ },
+ {
+  "cle": "bonus:6c6e37e9f543534624f7d133c221021f:2",
+  "jour": "2027-01-03",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "6c6e37e9f543534624f7d133c221021f",
+    "date": "2027-01-03T20:00:00Z",
+    "domicile": "Celta Vigo",
+    "exterieur": "Deportivo La Coruña",
+    "championnat": "Liga",
+    "pari": "Victoire Deportivo La Coruña",
+    "cote": 3.93,
+    "proba": 0.2353,
+    "court": "2",
+    "espn": {
+     "ligue": "esp.1",
+     "id": "401882755"
+    },
+    "p_marche": 0.2301,
+    "sim_d1": 0.0552,
+    "p_espn_matin": 0.2385,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 3.93,
+  "proba": 0.2353,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2353,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bonus_type": "rembourse",
+  "faute": [
+   "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "bonus:b5903f892ee330960d3215c42390d6af:1",
+  "jour": "2027-01-03",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "b5903f892ee330960d3215c42390d6af",
+    "date": "2027-01-03T17:30:00Z",
+    "domicile": "Real Racing Club de Santander",
+    "exterieur": "Athletic Bilbao",
+    "championnat": "Liga",
+    "pari": "Victoire Real Racing Club de Santander",
+    "cote": 4.15,
+    "proba": 0.2264,
+    "court": "1",
+    "espn": {
+     "ligue": "esp.1",
+     "id": "401882751"
+    },
+    "p_marche": 0.2239,
+    "sim_d1": 0.119,
+    "p_espn_matin": 0.2229,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": []
+   }
+  ],
+  "cote": 4.15,
+  "proba": 0.2264,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2264,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bonus_type": "freebet",
+  "faute": [
+   "championnat en pause : 33 gagnés sur 54 (-1 %) dans le carnet"
+  ]
+ },
+ {
+  "cle": "voyage:f38172743d9576c86aac1eaddf12b33a:2",
+  "jour": "2027-01-03",
+  "cat": "voyage",
+  "jambes": [
+   {
+    "id": "f38172743d9576c86aac1eaddf12b33a",
+    "date": "2027-01-03T15:15:00Z",
+    "domicile": "Cádiz CF",
+    "exterieur": "Albacete",
+    "championnat": "Liga 2",
+    "pari": "Victoire Albacete",
+    "cote": 2.42,
+    "proba": 0.3543,
+    "court": "2",
+    "espn": {
+     "ligue": "esp.2",
+     "id": "401883079"
+    },
+    "p_marche": 0.3543,
+    "sim_d1": 0.0454,
+    "atouts": [
+     "outsider_ext"
+    ],
+    "p_espn_matin": 0.3518,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 2.42,
+  "proba": 0.3543,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0
+ },
+ {
+  "cle": "bonus:1e5a48df19c412bcd327bda5d6309054:2",
+  "jour": "2027-01-04",
+  "cat": "bonus",
+  "jambes": [
+   {
+    "id": "1e5a48df19c412bcd327bda5d6309054",
+    "date": "2027-01-04T20:15:00Z",
+    "domicile": "Estoril",
+    "exterieur": "CS Maritimo",
+    "championnat": "Liga Portugal",
+    "pari": "Victoire CS Maritimo",
+    "cote": 3.18,
+    "proba": 0.2927,
+    "court": "2",
+    "espn": {
+     "ligue": "por.1",
+     "id": "401885400"
+    },
+    "p_marche": 0.2911,
+    "sim_d1": -0.0114,
+    "p_espn_matin": 0.2877,
+    "p_espn_matin_quand": "2027-01-01T05:55:59.568440+00:00",
+    "traits": [
+     "exterieur",
+     "piege"
+    ]
+   }
+  ],
+  "cote": 3.18,
+  "proba": 0.2927,
+  "estime": false,
+  "conseille": null,
+  "mise": 10.0,
+  "statut": "en attente",
+  "gain": 0.0,
+  "prix_ok": false,
+  "duo": {
+   "p_pinnacle": 0.2927,
+   "ia": null,
+   "ia_pari": null,
+   "raison": null,
+   "confiance": "pinnacle_seul",
+   "accord": "oui"
+  },
+  "bonus_type": "rembourse",
+  "faute": [
+   "championnat en pause : 26 gagnés sur 48 (-21 %) dans le carnet"
+  ],
+  "a_etudier": [],
+  "bons": [],
+  "papier": false,
+  "maj_prix": "2027-01-01T05:55+00:00"
  }
 ]

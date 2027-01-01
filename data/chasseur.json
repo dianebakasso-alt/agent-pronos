@@ -1,5 +1,5 @@
 {
- "quand": "2026-12-31T12:44+00:00",
+ "quand": "2027-01-01T05:55+00:00",
  "signaux": {
   "ecartes": [
    {
@@ -98,9 +98,9 @@
    "roi": -0.061
   },
   "ecartes": {
-   "n": 99,
-   "gagnes": 53,
-   "roi": -0.13
+   "n": 101,
+   "gagnes": 54,
+   "roi": -0.129
   },
   "raisons": {
    "alerte « match piège »": {
@@ -291,8 +291,8 @@
     "a_surveiller": false
    },
    "prix trop bas": {
-    "n": 16,
-    "gagnes": 9,
+    "n": 18,
+    "gagnes": 10,
     "roi": -0.1,
     "preuve": -0.2,
     "deux_moities": false,
@@ -337,7 +337,7 @@
   }
  },
  "autopsie_hier": {
-  "jour": "2026-12-30",
+  "jour": "2026-12-31",
   "pertes": []
  }
 }

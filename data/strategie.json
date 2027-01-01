@@ -1,5 +1,5 @@
 {
- "jour": "2026-12-31",
+ "jour": "2027-01-01",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -12,11 +12,6 @@
  "favoris": [],
  "avance": [
   {
-   "jour": "2027-01-01",
-   "nom_jour": "vendredi",
-   "coup": null
-  },
-  {
    "jour": "2027-01-02",
    "nom_jour": "samedi",
    "coup": null
@@ -26,8 +21,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.64,
-    "proba": 0.3972,
+    "cote": 2.57,
+    "proba": 0.4091,
     "retour": 1.05,
     "matchs": [
      {
@@ -41,9 +36,9 @@
       "debut": "2027-01-03T15:15:00Z"
      },
      {
-      "nom": "RC Lens–Paris Saint Germain",
+      "nom": "Real Racing Club de Santander–Athletic Bilbao",
       "pari": "Les 2 équipes marquent",
-      "debut": "2027-01-03T19:45:00Z"
+      "debut": "2027-01-03T17:30:00Z"
      }
     ],
     "debut": "2027-01-03T11:30:00Z"
@@ -54,8 +49,8 @@
    "nom_jour": "lundi",
    "coup": {
     "nom": "Buts",
-    "cote": 3.05,
-    "proba": 0.344,
+    "cote": 3.06,
+    "proba": 0.3435,
     "retour": 1.05,
     "matchs": [
      {
@@ -122,6 +117,11 @@
     ],
     "debut": "2027-01-06T14:00:00Z"
    }
+  },
+  {
+   "jour": "2027-01-07",
+   "nom_jour": "jeudi",
+   "coup": null
   }
  ],
  "conseil_avance": "le prochain bon coup est dimanche : garde tes munitions pour lui",
