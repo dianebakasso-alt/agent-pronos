@@ -1,5 +1,5 @@
 {
- "quand": "2027-01-01T13:13+00:00",
+ "quand": "2027-01-02T05:55+00:00",
  "signaux": {
   "ecartes": [
    {
@@ -98,9 +98,9 @@
    "roi": -0.061
   },
   "ecartes": {
-   "n": 101,
-   "gagnes": 54,
-   "roi": -0.129
+   "n": 108,
+   "gagnes": 60,
+   "roi": -0.095
   },
   "raisons": {
    "alerte « match piège »": {
@@ -126,15 +126,15 @@
     "a_surveiller": false
    },
    "championnat en pause": {
-    "n": 39,
-    "gagnes": 20,
-    "roi": -0.051,
-    "preuve": 0.0,
+    "n": 46,
+    "gagnes": 26,
+    "roi": 0.018,
+    "preuve": 0.4,
     "deux_moities": false,
     "regle_utilisatrice": true,
     "a_tort": false,
     "levee": false,
-    "a_surveiller": false
+    "a_surveiller": true
    },
    "championnat perdant dans la mémoire": {
     "n": 1,
@@ -225,15 +225,15 @@
     "a_surveiller": false
    },
    "désaccord pinnacle + ia : pas de cote pinnacle": {
-    "n": 1,
-    "gagnes": 1,
-    "roi": 0.73,
-    "preuve": 0.8,
+    "n": 7,
+    "gagnes": 6,
+    "roi": 0.4,
+    "preuve": 1.7,
     "deux_moities": false,
     "regle_utilisatrice": true,
     "a_tort": false,
     "levee": false,
-    "a_surveiller": false
+    "a_surveiller": true
    },
    "désaccord pinnacle + ia : pinnacle ne la donne pas gagnante": {
     "n": 2,
@@ -247,10 +247,10 @@
     "a_surveiller": false
    },
    "favori confirmé par la note de force": {
-    "n": 27,
-    "gagnes": 10,
-    "roi": -0.41,
-    "preuve": -1.8,
+    "n": 34,
+    "gagnes": 16,
+    "roi": -0.244,
+    "preuve": -1.0,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
@@ -291,15 +291,15 @@
     "a_surveiller": false
    },
    "prix trop bas": {
-    "n": 18,
-    "gagnes": 10,
-    "roi": -0.1,
-    "preuve": -0.2,
+    "n": 25,
+    "gagnes": 16,
+    "roi": 0.04,
+    "preuve": 0.5,
     "deux_moities": false,
     "regle_utilisatrice": false,
     "a_tort": false,
     "levee": false,
-    "a_surveiller": false
+    "a_surveiller": true
    },
    "sans raison notée": {
     "n": 6,
@@ -337,7 +337,7 @@
   }
  },
  "autopsie_hier": {
-  "jour": "2026-12-31",
+  "jour": "2027-01-01",
   "pertes": []
  }
 }

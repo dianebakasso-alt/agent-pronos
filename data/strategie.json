@@ -1,5 +1,5 @@
 {
- "jour": "2027-01-01",
+ "jour": "2027-01-02",
  "budget": 10.0,
  "engage": 0,
  "reserve": 10.0,
@@ -8,21 +8,85 @@
  "plan": [],
  "retraite": false,
  "semaine": 0,
- "ecartes": [],
- "favoris": [],
- "avance": [
+ "ecartes": [
   {
-   "jour": "2027-01-02",
-   "nom_jour": "samedi",
-   "coup": null
+   "nom": "Mixte gros gain",
+   "cote": 8.26,
+   "raison": "l'IA dit d'éviter Espanyol–Barcelona et Troyes–Rennes"
   },
+  {
+   "nom": "Équilibré",
+   "cote": 3.33,
+   "raison": "le prix ne paie pas assez le risque (0,87 € rendus pour 1 €)"
+  },
+  {
+   "nom": "Buts",
+   "cote": 2.89,
+   "raison": "l'IA dit d'éviter Espanyol–Barcelona"
+  },
+  {
+   "nom": "Vérifié",
+   "cote": 3.12,
+   "raison": "terrain inconnu (trop peu de tickets de ce type réglés)"
+  },
+  {
+   "nom": "Prudent",
+   "cote": 2.1,
+   "raison": "ce type de ticket perd sur la durée (-6 %)"
+  },
+  {
+   "nom": "Gros gain",
+   "cote": 8.1,
+   "raison": "ce type de ticket perd sur la durée (-16 %)"
+  },
+  {
+   "nom": "Gros gain n°2",
+   "cote": 6.21,
+   "raison": "l'IA dit d'éviter Troyes–Rennes"
+  },
+  {
+   "nom": "Système 2 sur 3",
+   "cote": 1.93,
+   "raison": "ce type de ticket perd sur la durée (-8 %)"
+  }
+ ],
+ "favoris": [
+  {
+   "nom": "Real Sociedad–CA Osasuna",
+   "pari": "Nul ou Real Sociedad",
+   "note": 7.6,
+   "cote": 1.18,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.806,
+   "debut": "2027-01-02T17:30:00Z"
+  },
+  {
+   "nom": "Montpellier–Guingamp",
+   "pari": "Nul ou Montpellier",
+   "note": 7.3,
+   "cote": 1.22,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.73,
+   "debut": "2027-01-02T18:00:00Z"
+  },
+  {
+   "nom": "Torino–Venezia",
+   "pari": "Nul ou Torino",
+   "note": 7.1,
+   "cote": 1.31,
+   "bookmaker": "Betclic (FR)",
+   "proba": 0.709,
+   "debut": "2027-01-02T14:00:00Z"
+  }
+ ],
+ "avance": [
   {
    "jour": "2027-01-03",
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.57,
-    "proba": 0.4093,
+    "cote": 2.49,
+    "proba": 0.4216,
     "retour": 1.05,
     "matchs": [
      {
@@ -49,8 +113,8 @@
    "nom_jour": "lundi",
    "coup": {
     "nom": "Buts",
-    "cote": 3.06,
-    "proba": 0.3435,
+    "cote": 3.05,
+    "proba": 0.3439,
     "retour": 1.05,
     "matchs": [
      {
@@ -139,6 +203,29 @@
      }
     ],
     "debut": "2027-01-07T17:30:00Z"
+   }
+  },
+  {
+   "jour": "2027-01-08",
+   "nom_jour": "vendredi",
+   "coup": {
+    "nom": "Buts",
+    "cote": 2.7,
+    "proba": 0.389,
+    "retour": 1.05,
+    "matchs": [
+     {
+      "nom": "Borussia Dortmund–FSV Mainz 05",
+      "pari": "Les 2 équipes marquent",
+      "debut": "2027-01-08T19:30:00Z"
+     },
+     {
+      "nom": "Elche CF–Getafe",
+      "pari": "Les 2 ne marquent pas",
+      "debut": "2027-01-08T20:00:00Z"
+     }
+    ],
+    "debut": "2027-01-08T19:30:00Z"
    }
   }
  ],

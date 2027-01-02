@@ -1,5 +1,5 @@
 {
- "jour": "2027-01-01",
+ "jour": "2027-01-02",
  "regle": "jouable = au moins 15 paris réglés et rentabilité positive",
  "jouables": {
   "2. Bundesliga": {
@@ -90,6 +90,12 @@
    "roi": -0.024,
    "raison": "fait perdre"
   },
+  "Premier League": {
+   "n": 80,
+   "gagnes": 44,
+   "roi": -0.053,
+   "raison": "fait perdre"
+  },
   "Europa League": {
    "n": 54,
    "gagnes": 31,
@@ -114,16 +120,16 @@
    "roi": -0.062,
    "raison": "fait perdre"
   },
-  "Premier League": {
-   "n": 79,
-   "gagnes": 43,
-   "roi": -0.063,
-   "raison": "fait perdre"
-  },
   "Ligue 1": {
    "n": 77,
    "gagnes": 42,
    "roi": -0.07,
+   "raison": "fait perdre"
+  },
+  "Championship": {
+   "n": 223,
+   "gagnes": 117,
+   "roi": -0.084,
    "raison": "fait perdre"
   },
   "Super League GRE": {
@@ -136,12 +142,6 @@
    "n": 40,
    "gagnes": 21,
    "roi": -0.09,
-   "raison": "fait perdre"
-  },
-  "Championship": {
-   "n": 216,
-   "gagnes": 112,
-   "roi": -0.092,
    "raison": "fait perdre"
   },
   "Superliga": {

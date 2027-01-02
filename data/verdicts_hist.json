@@ -6628,5 +6628,56 @@
    "N": 3.68,
    "2": 1.94
   }
+ },
+ "cfbcaad691a9bb0dd489b71b3e36af54": {
+  "jour": "2027-01-02",
+  "domicile": "Torino",
+  "exterieur": "Venezia",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.4178,
+   "N": 0.2914,
+   "2": 0.2908
+  },
+  "cotes": {
+   "1": 2.22,
+   "N": 3.22,
+   "2": 3.15
+  }
+ },
+ "c44277ff0597923c6275930c59af3302": {
+  "jour": "2027-01-02",
+  "domicile": "Brest",
+  "exterieur": "Marseille",
+  "verdict": "prudence",
+  "pari": "2",
+  "marche": {
+   "1": 0.3385,
+   "N": 0.2658,
+   "2": 0.3958
+  },
+  "cotes": {
+   "1": 2.85,
+   "N": 3.6,
+   "2": 2.32
+  }
+ },
+ "d7939407193e41593b064847154bcb03": {
+  "jour": "2027-01-02",
+  "domicile": "Real Valladolid CF",
+  "exterieur": "Burgos CF",
+  "verdict": "prudence",
+  "pari": "1",
+  "marche": {
+   "1": 0.5135,
+   "N": 0.2677,
+   "2": 0.2188
+  },
+  "cotes": {
+   "1": 1.69,
+   "N": 3.23,
+   "2": 4.15
+  }
  }
 }

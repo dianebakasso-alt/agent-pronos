@@ -1,39 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "match": "Real Sociedad B - Sporting Gijón",
-  "pari": "Victoire Real Sociedad B",
-  "cote": 2.33,
-  "proba": 0.3727,
-  "score": "2-2",
-  "pourquoi": "Score 2-2 (tirs 18-13, cadrés 4-4, possession 54-46 %). Sporting Gijón a marqué sur penalty.",
-  "previsible": "en partie",
-  "signal_rate": "",
-  "tags": [
-   "favori_surcote",
-   "penalty"
-  ],
-  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
-  "source": "espn"
- },
- {
-  "date": "2026-11-16",
-  "match": "SD Eibar - Cádiz CF",
-  "pari": "Victoire SD Eibar",
-  "cote": 1.54,
-  "proba": 0.5817,
-  "score": "1-1",
-  "pourquoi": "Score 1-1 (tirs 18-8, cadrés 9-5, possession 62-38 %). SD Eibar a dominé sans marquer assez.",
-  "previsible": "non",
-  "signal_rate": "",
-  "tags": [
-   "attaque_inefficace",
-   "malchance"
-  ],
-  "lecon": "Un favori qui domine aux tirs finit par gagner sur la durée : ce genre de défaite n'est pas une raison de l'éviter.",
-  "source": "espn"
- },
- {
   "date": "2026-11-16",
   "match": "Spain - England",
   "pari": "Victoire Spain",
@@ -6652,6 +6618,38 @@
    "penalty"
   ],
   "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2027-01-02",
+  "match": "Wrexham AFC - Bolton Wanderers",
+  "pari": "Victoire Wrexham AFC",
+  "cote": 1.69,
+  "proba": 0.5212,
+  "score": "1-2",
+  "pourquoi": "Score 1-2 (tirs 14-13, cadrés 6-5, possession 51-49 %).",
+  "previsible": "en partie",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Match équilibré dans le jeu : le favori n'avait pas l'avantage net que la cote laissait croire.",
+  "source": "espn"
+ },
+ {
+  "date": "2027-01-02",
+  "match": "Burnley - Sheffield United",
+  "pari": "Victoire Sheffield United",
+  "cote": 2.48,
+  "proba": 0.3548,
+  "score": "4-2",
+  "pourquoi": "Score 4-2 (tirs 20-9, cadrés 10-2, possession 60-40 %). Burnley a été plus dangereux (10 tirs cadrés contre 2).",
+  "previsible": "oui",
+  "signal_rate": "",
+  "tags": [
+   "favori_surcote"
+  ],
+  "lecon": "Quand l'outsider se crée plus d'occasions cadrées que le favori, la cote du favori était trop basse : regarde la forme offensive réelle de l'adversaire.",
   "source": "espn"
  }
 ]

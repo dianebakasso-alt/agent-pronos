@@ -1,6 +1,55 @@
 {
- "jour": "2027-01-01",
- "tickets": [],
+ "jour": "2027-01-02",
+ "tickets": [
+  {
+   "ticket": "Mixte gros gain",
+   "cote": 8.26,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Espanyol–Barcelona ; l'IA dit d'éviter Troyes–Rennes."
+  },
+  {
+   "ticket": "Équilibré",
+   "cote": 3.33,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Buts",
+   "cote": 2.89,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : l'IA dit d'éviter Espanyol–Barcelona."
+  },
+  {
+   "ticket": "Vérifié",
+   "cote": 3.12,
+   "avis": "joue",
+   "phrase": "👍 Je joue : l'IA confirme 2 matchs sur 2."
+  },
+  {
+   "ticket": "Prudent",
+   "cote": 2.1,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+  },
+  {
+   "ticket": "Gros gain",
+   "cote": 8.1,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+  },
+  {
+   "ticket": "Gros gain n°2",
+   "cote": 6.21,
+   "avis": "passe",
+   "phrase": "✋ Je passe : l'IA dit d'éviter Troyes–Rennes."
+  },
+  {
+   "ticket": "Système 2 sur 3",
+   "cote": 1.93,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+  }
+ ],
  "bilan": {
   "joue": {
    "n": 43,
