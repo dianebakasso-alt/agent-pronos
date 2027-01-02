@@ -52,7 +52,7 @@
   "🔧 Corrigé : Victoire à domicile en Liga Portugal annoncé trop haut (48% réels pour 58%), probabilités baissées de 12 %.",
   "🔧 Corrigé : tous les paris en J1 League annoncé trop haut (30% réels pour 46%), probabilités baissées de 24 %.",
   "⛔ Interdit dans les tickets : tous les paris en Bundesliga AUT (passé 41% du temps pour 58% annoncé, sur 22 paris).",
-  "🎲 Simulateur : poids 0% (le plus juste sur 310 paris simulés déjà réglés)."
+  "🎲 Simulateur : poids 0% (le plus juste sur 318 paris simulés déjà réglés)."
  ],
  "ecartes": [
   {
@@ -96,11 +96,11 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Le Mans FC - Lyon : Double chance extérieur (nul ou victoire)",
+   "pari": "Udinese - Atalanta BC : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Udinese - Atalanta BC : Double chance extérieur (nul ou victoire)",
+   "pari": "Le Mans FC - Lyon : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -120,11 +120,11 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "RC Lens - Paris Saint Germain : Double chance extérieur (nul ou victoire)",
+   "pari": "Bologna - Juventus : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
-   "pari": "Bologna - Juventus : Double chance extérieur (nul ou victoire)",
+   "pari": "RC Lens - Paris Saint Germain : Double chance extérieur (nul ou victoire)",
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   },
   {
@@ -144,16 +144,16 @@
    "raison": "règle apprise : passe 64% pour 74% annoncé (67 paris)"
   }
  ],
- "n_paris": 2106,
+ "n_paris": 2114,
  "jour": "2027-01-02",
- "maj": "2027-01-02T05:55:52.372938+00:00",
+ "maj": "2027-01-02T11:46:50.771584+00:00",
  "tickets_du_jour": [
   {
    "style": "mixte_gros",
    "nom": "Mixte gros gain",
    "num": 1,
-   "cote": 8.26,
-   "chance": 0.127,
+   "cote": 7.93,
+   "chance": 0.132,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 favoris solides + des paris de buts sur d'autres matchs : grosse cote (6 à 12), sans pari loterie.",
@@ -163,8 +163,8 @@
      "match": "AS Roma - Frosinone",
      "debut": "2027-01-02T17:00:00Z",
      "pari": "Victoire AS Roma",
-     "proba": 0.654,
-     "proba_marche": 0.654,
+     "proba": 0.68,
+     "proba_marche": 0.68,
      "pourquoi_perdre": {
       "rouge": 0.125,
       "penalty": 0.112,
@@ -198,7 +198,7 @@
      "match": "Fiorentina - Lazio",
      "debut": "2027-01-02T14:00:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.634,
+     "proba": 0.635,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -217,9 +217,9 @@
    "style": "equilibre",
    "nom": "Équilibré",
    "num": 1,
-   "cote": 3.33,
-   "chance": 0.261,
-   "retour": 0.868,
+   "cote": 3.68,
+   "chance": 0.242,
+   "retour": 0.891,
    "conseille": false,
    "raison": "Le meilleur rapport valeur / chance du jour.",
    "jambes": [
@@ -228,8 +228,8 @@
      "match": "Monza - AC Milan",
      "debut": "2027-01-02T19:45:00Z",
      "pari": "Victoire AC Milan",
-     "proba": 0.528,
-     "proba_marche": 0.528,
+     "proba": 0.506,
+     "proba_marche": 0.506,
      "pourquoi_perdre": {
       "rouge": 0.032,
       "penalty": 0.117,
@@ -237,16 +237,16 @@
      }
     },
     {
-     "id": "21f498137d04d93d35bf418f2a99467a",
-     "match": "AS Monaco - Nice",
-     "debut": "2027-01-02T20:00:00Z",
-     "pari": "Victoire AS Monaco",
-     "proba": 0.494,
-     "proba_marche": 0.494,
+     "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+     "match": "Fiorentina - Lazio",
+     "debut": "2027-01-02T14:00:00Z",
+     "pari": "Victoire Lazio",
+     "proba": 0.478,
+     "proba_marche": 0.478,
      "pourquoi_perdre": {
-      "rouge": 0.042,
-      "penalty": 0.118,
-      "jour_sans": 0.28
+      "rouge": 0.123,
+      "penalty": 0.125,
+      "jour_sans": 0.281
      }
     }
    ]
@@ -255,8 +255,8 @@
    "style": "buts",
    "nom": "Buts",
    "num": 1,
-   "cote": 2.89,
-   "chance": 0.363,
+   "cote": 2.86,
+   "chance": 0.367,
    "retour": 1.05,
    "conseille": false,
    "raison": "2 à 3 paris de buts sur des matchs différents.",
@@ -275,7 +275,7 @@
      "match": "AS Roma - Frosinone",
      "debut": "2027-01-02T17:00:00Z",
      "pari": "Plus de 2,5 buts",
-     "proba": 0.741,
+     "proba": 0.748,
      "proba_marche": null,
      "pourquoi_perdre": null
     },
@@ -284,7 +284,7 @@
      "match": "Fiorentina - Lazio",
      "debut": "2027-01-02T14:00:00Z",
      "pari": "Les 2 équipes marquent",
-     "proba": 0.634,
+     "proba": 0.635,
      "proba_marche": null,
      "pourquoi_perdre": null
     }
@@ -294,11 +294,11 @@
    "style": "verifie",
    "nom": "Vérifié par l'IA",
    "num": 1,
-   "cote": 3.12,
-   "chance": 0.274,
-   "retour": 0.854,
+   "cote": 3.23,
+   "chance": 0.27,
+   "retour": 0.873,
    "conseille": false,
-   "raison": "💸 Pas rentable : rend environ 0,85 € pour 1 € misé en moyenne. Seulement des matchs où l'IA a lu toute l'actu (blessés, compos, forme, enjeu) et dit « je le joue ».",
+   "raison": "💸 Pas rentable : rend environ 0,87 € pour 1 € misé en moyenne. Seulement des matchs où l'IA a lu toute l'actu (blessés, compos, forme, enjeu) et dit « je le joue ».",
    "jambes": [
     {
      "id": "8f6ffa84b862696e58ac925c172d29dc",
@@ -318,8 +318,8 @@
      "match": "Fiorentina - Lazio",
      "debut": "2027-01-02T14:00:00Z",
      "pari": "Victoire Lazio",
-     "proba": 0.485,
-     "proba_marche": 0.485,
+     "proba": 0.478,
+     "proba_marche": 0.478,
      "pourquoi_perdre": {
       "rouge": 0.123,
       "penalty": 0.125,
@@ -332,9 +332,9 @@
    "style": "prudent",
    "nom": "Prudent",
    "num": 1,
-   "cote": 2.1,
-   "chance": 0.417,
-   "retour": 0.876,
+   "cote": 2.04,
+   "chance": 0.433,
+   "retour": 0.885,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-6 % sur 52 tickets). 2 matchs, des favoris : la meilleure chance de passer.",
    "jambes": [
@@ -343,8 +343,8 @@
      "match": "AS Roma - Frosinone",
      "debut": "2027-01-02T17:00:00Z",
      "pari": "Victoire AS Roma",
-     "proba": 0.654,
-     "proba_marche": 0.654,
+     "proba": 0.68,
+     "proba_marche": 0.68,
      "pourquoi_perdre": {
       "rouge": 0.125,
       "penalty": 0.112,
@@ -370,9 +370,9 @@
    "style": "gros",
    "nom": "Gros gain",
    "num": 1,
-   "cote": 8.1,
-   "chance": 0.096,
-   "retour": 0.774,
+   "cote": 8.39,
+   "chance": 0.094,
+   "retour": 0.789,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-16 % sur 99 tickets). 3 matchs bien choisis (équipes à 40-58 %, surtout à domicile) : cote 6 à 10, environ 1 chance sur 10.",
    "jambes": [
@@ -407,8 +407,8 @@
      "match": "Torino - Venezia",
      "debut": "2027-01-02T14:00:00Z",
      "pari": "Victoire Torino",
-     "proba": 0.418,
-     "proba_marche": 0.418,
+     "proba": 0.411,
+     "proba_marche": 0.411,
      "pourquoi_perdre": {
       "rouge": 0.115,
       "penalty": 0.124,
@@ -418,63 +418,12 @@
    ]
   },
   {
-   "style": "gros",
-   "nom": "Gros gain n°2",
-   "num": 2,
-   "cote": 6.21,
-   "chance": 0.118,
-   "retour": 0.735,
-   "conseille": false,
-   "raison": "⛔ En pause : ce type de ticket perd sur la durée (-16 % sur 99 tickets). Autres matchs que les autres tickets Gros gain : une chance de plus de toucher.",
-   "jambes": [
-    {
-     "id": "906346f7b6b9a79b8e1995cdcbfc8120",
-     "match": "Troyes - Rennes",
-     "debut": "2027-01-02T20:00:00Z",
-     "pari": "Victoire Rennes",
-     "proba": 0.484,
-     "proba_marche": 0.484,
-     "pourquoi_perdre": {
-      "rouge": 0.118,
-      "penalty": 0.134,
-      "jour_sans": 0.268
-     }
-    },
-    {
-     "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
-     "match": "Fiorentina - Lazio",
-     "debut": "2027-01-02T14:00:00Z",
-     "pari": "Victoire Lazio",
-     "proba": 0.485,
-     "proba_marche": 0.485,
-     "pourquoi_perdre": {
-      "rouge": 0.123,
-      "penalty": 0.125,
-      "jour_sans": 0.281
-     }
-    },
-    {
-     "id": "43bc230437ade11938c5728369187b26",
-     "match": "Girona FC - Sabadell FC",
-     "debut": "2027-01-02T15:15:00Z",
-     "pari": "Victoire Girona FC",
-     "proba": 0.505,
-     "proba_marche": 0.505,
-     "pourquoi_perdre": {
-      "rouge": 0.338,
-      "penalty": 0.124,
-      "jour_sans": 0.258
-     }
-    }
-   ]
-  },
-  {
    "style": "systeme",
    "nom": "Système 2 sur 3",
    "num": 1,
-   "cote": 1.93,
-   "chance": 0.438,
-   "retour": 0.843,
+   "cote": 1.97,
+   "chance": 0.434,
+   "retour": 0.854,
    "conseille": false,
    "raison": "⛔ En pause : ce type de ticket perd sur la durée (-8 % sur 28 tickets). Les 3 matchs du Gros gain n°1, en 3 doubles : tu gagnes dès que 2 matchs sur 3 passent.",
    "jambes": [
@@ -509,8 +458,8 @@
      "match": "Torino - Venezia",
      "debut": "2027-01-02T14:00:00Z",
      "pari": "Victoire Torino",
-     "proba": 0.418,
-     "proba_marche": 0.418,
+     "proba": 0.411,
+     "proba_marche": 0.411,
      "pourquoi_perdre": {
       "rouge": 0.115,
       "penalty": 0.124,

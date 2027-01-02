@@ -3,51 +3,45 @@
  "tickets": [
   {
    "ticket": "Mixte gros gain",
-   "cote": 8.26,
+   "cote": 7.93,
    "avis": "passe",
    "phrase": "✋ Je passe : l'IA dit d'éviter Espanyol–Barcelona ; l'IA dit d'éviter Troyes–Rennes."
   },
   {
    "ticket": "Équilibré",
-   "cote": 3.33,
+   "cote": 3.68,
    "avis": "joue",
-   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
+   "phrase": "👍 Je joue : l'IA confirme 1 match sur 2."
   },
   {
    "ticket": "Buts",
-   "cote": 2.89,
+   "cote": 2.86,
    "avis": "petit",
    "phrase": "🤏 Petite mise : l'IA dit d'éviter Espanyol–Barcelona."
   },
   {
    "ticket": "Vérifié",
-   "cote": 3.12,
-   "avis": "joue",
-   "phrase": "👍 Je joue : l'IA confirme 2 matchs sur 2."
+   "cote": 3.23,
+   "avis": "petit",
+   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
   },
   {
    "ticket": "Prudent",
-   "cote": 2.1,
+   "cote": 2.04,
    "avis": "joue",
    "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   },
   {
    "ticket": "Gros gain",
-   "cote": 8.1,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
-  },
-  {
-   "ticket": "Gros gain n°2",
-   "cote": 6.21,
-   "avis": "passe",
-   "phrase": "✋ Je passe : l'IA dit d'éviter Troyes–Rennes."
+   "cote": 8.39,
+   "avis": "joue",
+   "phrase": "👍 Je joue : 0 sur 12 ces derniers jours, mais à cette cote c'est une série noire normale : pas de panique."
   },
   {
    "ticket": "Système 2 sur 3",
-   "cote": 1.93,
-   "avis": "petit",
-   "phrase": "🤏 Petite mise : mêmes matchs que le ticket Équilibré : s'ils ratent, les deux tombent."
+   "cote": 1.97,
+   "avis": "joue",
+   "phrase": "👍 Je joue : rien de solide pour ou contre, ticket correct sans plus."
   }
  ],
  "bilan": {

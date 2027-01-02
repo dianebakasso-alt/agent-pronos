@@ -11,42 +11,37 @@
  "ecartes": [
   {
    "nom": "Mixte gros gain",
-   "cote": 8.26,
+   "cote": 7.93,
    "raison": "l'IA dit d'éviter Espanyol–Barcelona et Troyes–Rennes"
   },
   {
    "nom": "Équilibré",
-   "cote": 3.33,
-   "raison": "le prix ne paie pas assez le risque (0,87 € rendus pour 1 €)"
+   "cote": 3.68,
+   "raison": "le prix ne paie pas assez le risque (0,89 € rendus pour 1 €)"
   },
   {
    "nom": "Buts",
-   "cote": 2.89,
+   "cote": 2.86,
    "raison": "l'IA dit d'éviter Espanyol–Barcelona"
   },
   {
    "nom": "Vérifié",
-   "cote": 3.12,
+   "cote": 3.23,
    "raison": "terrain inconnu (trop peu de tickets de ce type réglés)"
   },
   {
    "nom": "Prudent",
-   "cote": 2.1,
+   "cote": 2.04,
    "raison": "ce type de ticket perd sur la durée (-6 %)"
   },
   {
    "nom": "Gros gain",
-   "cote": 8.1,
+   "cote": 8.39,
    "raison": "ce type de ticket perd sur la durée (-16 %)"
   },
   {
-   "nom": "Gros gain n°2",
-   "cote": 6.21,
-   "raison": "l'IA dit d'éviter Troyes–Rennes"
-  },
-  {
    "nom": "Système 2 sur 3",
-   "cote": 1.93,
+   "cote": 1.97,
    "raison": "ce type de ticket perd sur la durée (-8 %)"
   }
  ],
@@ -72,10 +67,10 @@
   {
    "nom": "Torino–Venezia",
    "pari": "Nul ou Torino",
-   "note": 7.1,
-   "cote": 1.31,
+   "note": 7.0,
+   "cote": 1.35,
    "bookmaker": "Betclic (FR)",
-   "proba": 0.709,
+   "proba": 0.7,
    "debut": "2027-01-02T14:00:00Z"
   }
  ],
@@ -85,8 +80,8 @@
    "nom_jour": "dimanche",
    "coup": {
     "nom": "Mixte",
-    "cote": 2.49,
-    "proba": 0.4216,
+    "cote": 2.51,
+    "proba": 0.4192,
     "retour": 1.05,
     "matchs": [
      {
@@ -137,7 +132,7 @@
    "coup": {
     "nom": "Mixte",
     "cote": 2.85,
-    "proba": 0.3686,
+    "proba": 0.3685,
     "retour": 1.05,
     "matchs": [
      {
@@ -159,8 +154,8 @@
    "nom_jour": "mercredi",
    "coup": {
     "nom": "Mixte",
-    "cote": 3.87,
-    "proba": 0.2716,
+    "cote": 3.88,
+    "proba": 0.2707,
     "retour": 1.05,
     "matchs": [
      {
@@ -188,7 +183,7 @@
    "coup": {
     "nom": "Mixte",
     "cote": 2.74,
-    "proba": 0.3826,
+    "proba": 0.3831,
     "retour": 1.05,
     "matchs": [
      {

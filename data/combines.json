@@ -2553,8 +2553,8 @@
  {
   "jour": "2027-01-02",
   "bookmaker": "Betclic (FR)",
-  "cote": 3.33,
-  "proba": 0.2609,
+  "cote": 3.68,
+  "proba": 0.2419,
   "conseille": false,
   "mise": 10,
   "statut": "en attente",
@@ -2568,17 +2568,17 @@
     "exterieur": "AC Milan",
     "pari": "Victoire AC Milan",
     "court": "2",
-    "cote": 1.77
+    "cote": 1.88
    },
    {
-    "id": "21f498137d04d93d35bf418f2a99467a",
-    "sport_key": "soccer_france_ligue_one",
-    "date": "2027-01-02T20:00:00Z",
-    "domicile": "AS Monaco",
-    "exterieur": "Nice",
-    "pari": "Victoire AS Monaco",
-    "court": "1",
-    "cote": 1.88
+    "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+    "sport_key": "soccer_italy_serie_a",
+    "date": "2027-01-02T14:00:00Z",
+    "domicile": "Fiorentina",
+    "exterieur": "Lazio",
+    "pari": "Victoire Lazio",
+    "court": "2",
+    "cote": 1.96
    }
   ]
  }
